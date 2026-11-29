@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-16",
+ "grade": 2,
+ "subject": "ICT",
+ "chapter_no": 16,
+ "lang": "en",
+ "title": "Chase the Germs",
+ "subtitle": "Washing hands the right way",
+ "hero_picture": "A boy washing his hands with soap at a clean sink, tiny cartoon germs running away scared, a small elephant giving a thumbs up.",
+ "sections": [
+  {
+   "heading": "Oh! Run!",
+   "text": [
+    "Germs are tiny. We cannot see them.",
+    "Germs on our hands can make us sick.",
+    "Soap and water chase the germs away!"
+   ],
+   "points": [
+    "Germs are tiny",
+    "They can make us sick",
+    "Soap chases them away"
+   ],
+   "caption": "Soap chases the germs",
+   "picture": "Tiny cute cartoon germs on dirty hands and a bar of soap with bubbles chasing them away."
+  },
+  {
+   "heading": "Steps to Wash",
+   "text": [
+    "Wet your hands. Put on soap.",
+    "Rub the palms, the back of the hands and between the fingers.",
+    "Rinse with water and dry with a clean towel."
+   ],
+   "points": [
+    "Wet and soap",
+    "Rub everywhere",
+    "Rinse and dry"
+   ],
+   "caption": "Handwashing steps",
+   "picture": "Six small pictures of handwashing steps in a row: wet hands, soap, rub palms, rub back of hands, rub between fingers, rinse."
+  },
+  {
+   "heading": "Open the Game",
+   "text": [
+    "Open GCompris, then Hygiene.",
+    "Pictures of handwashing are mixed up.",
+    "Arrange them in the correct order."
+   ],
+   "points": [
+    "Open GCompris",
+    "Hygiene game",
+    "Put pictures in order"
+   ],
+   "caption": "Ordering the steps",
+   "picture": "A computer screen with jumbled handwashing pictures being dragged into the correct order."
+  },
+  {
+   "heading": "Clean Hands, Happy Me",
+   "text": [
+    "Wash hands before eating and after the toilet.",
+    "Wash after playing outside.",
+    "Play the game in the Playbox too!"
+   ],
+   "points": [
+    "Before eating",
+    "After the toilet",
+    "After playing"
+   ],
+   "caption": "Clean hands",
+   "picture": "Clean shining hands held up proudly, sparkles around them, a towel nearby."
+  }
+ ],
+ "rhyme": [
+  "Wet and soap and rub, rub, rub,",
+  "Between the fingers, scrub, scrub, scrub!",
+  "Rinse the bubbles, dry them too,",
+  "Germs run away from me and you!"
+ ],
+ "activity": "Show your family the six steps of handwashing. Wash hands together before dinner.",
+ "talk": [
+  "When should we wash our hands?",
+  "Why do we use soap?",
+  "What are the steps of handwashing?"
+ ],
+ "summary": "Washing hands with soap in the right steps chases germs away and keeps us healthy.",
+ "questions": [
+  {
+   "prompt": "What chases germs away?",
+   "options": [
+    "Soap and water",
+    "Only water",
+    "Mud",
+    "Sweets"
+   ],
+   "correct_index": 0,
+   "explanation": "Soap removes germs from our hands."
+  },
+  {
+   "prompt": "When should we wash hands?",
+   "options": [
+    "Before eating",
+    "Only once a week",
+    "Never",
+    "Only at night"
+   ],
+   "correct_index": 0,
+   "explanation": "Always wash before eating."
+  },
+  {
+   "prompt": "After rubbing with soap we?",
+   "options": [
+    "Rinse with water",
+    "Eat food",
+    "Go to sleep",
+    "Touch the floor"
+   ],
+   "correct_index": 0,
+   "explanation": "Rinsing washes the soap and germs away."
+  },
+  {
+   "prompt": "In the game we arrange the pictures in?",
+   "options": [
+    "The correct order",
+    "Any order",
+    "Upside down",
+    "Alphabet order"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps must be in the right order."
+  },
+  {
+   "prompt": "Germs are?",
+   "options": [
+    "Too tiny to see",
+    "Big like ants",
+    "Friendly pets",
+    "Toys"
+   ],
+   "correct_index": 0,
+   "explanation": "We cannot see germs with our eyes."
+  }
+ ]
+}

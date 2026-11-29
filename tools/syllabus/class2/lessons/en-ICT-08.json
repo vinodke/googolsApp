@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-08",
+ "grade": 2,
+ "subject": "ICT",
+ "chapter_no": 8,
+ "lang": "en",
+ "title": "Build as Model",
+ "subtitle": "Copying a model on the computer",
+ "hero_picture": "A girl who has built a colourful tower of toy blocks and a boy trying to build the same tower, a small elephant offering to help.",
+ "sections": [
+  {
+   "heading": "Look at the Model",
+   "text": [
+    "Riya built a tower with blocks.",
+    "Raju wants to build the same one.",
+    "He looks at each block's colour and place."
+   ],
+   "points": [
+    "Look carefully",
+    "Same colour",
+    "Same place"
+   ],
+   "caption": "Two block towers",
+   "picture": "Two block models side by side: a finished model on the right and a half-built copy on the left."
+  },
+  {
+   "heading": "Open the Game",
+   "text": [
+    "Open GCompris, then Build the same model.",
+    "The model is on the right side.",
+    "Build the same on the left side."
+   ],
+   "points": [
+    "Open GCompris",
+    "Model on the right",
+    "Build on the left"
+   ],
+   "caption": "The building game",
+   "picture": "A computer screen with a grid on each side; coloured objects on the left being moved to match the right side."
+  },
+  {
+   "heading": "Move the Objects",
+   "text": [
+    "Click the buttons to move the crane.",
+    "Pick up an object and put it in the right box.",
+    "Check each row with the model."
+   ],
+   "points": [
+    "Use the buttons",
+    "Move each object",
+    "Check with the model"
+   ],
+   "caption": "Moving a block",
+   "picture": "Arrow keys on a keyboard glowing, with a small toy crane moving a block."
+  },
+  {
+   "heading": "Same as the Model",
+   "text": [
+    "When both sides match, you win!",
+    "Bigger models come in the next levels.",
+    "Play all the levels."
+   ],
+   "points": [
+    "Both sides match",
+    "Bigger models",
+    "Play all levels"
+   ],
+   "caption": "Matching models",
+   "picture": "A child smiling as both block models now look exactly the same, a star on the screen."
+  }
+ ],
+ "rhyme": [
+  "Red on top and blue below,",
+  "Look at the model, take it slow!",
+  "Move it here and move it there,",
+  "Build the same with lots of care!"
+ ],
+ "activity": "Build a small model with 5 blocks or boxes. Ask a friend to build the same model by looking at yours.",
+ "talk": [
+  "What should you look at to copy a model?",
+  "How do you move objects in the game?",
+  "Was it easy or hard? Why?"
+ ],
+ "summary": "To build the same model, look carefully at each colour and place, then move the objects to match.",
+ "questions": [
+  {
+   "prompt": "Where is the model in the game?",
+   "options": [
+    "On the right side",
+    "On the keyboard",
+    "Under the table",
+    "Nowhere"
+   ],
+   "correct_index": 0,
+   "explanation": "The model is shown on the right."
+  },
+  {
+   "prompt": "Where do we build the copy?",
+   "options": [
+    "On the left side",
+    "On the right side",
+    "On paper",
+    "In the sky"
+   ],
+   "correct_index": 0,
+   "explanation": "We build the same model on the left."
+  },
+  {
+   "prompt": "To copy a model, we look at each block's?",
+   "options": [
+    "Colour and place",
+    "Smell",
+    "Sound",
+    "Price"
+   ],
+   "correct_index": 0,
+   "explanation": "Colour and position must match."
+  },
+  {
+   "prompt": "When do you win?",
+   "options": [
+    "When both sides match",
+    "When you click fast",
+    "When the screen goes black",
+    "Never"
+   ],
+   "correct_index": 0,
+   "explanation": "Both sides must look the same."
+  },
+  {
+   "prompt": "This game is in?",
+   "options": [
+    "GCompris",
+    "Word Weaver",
+    "A calculator",
+    "A camera"
+   ],
+   "correct_index": 0,
+   "explanation": "Build the same model is a GCompris game."
+  }
+ ]
+}

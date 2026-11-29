@@ -86,8 +86,14 @@ public static partial class LearningEndpoints
     private const string AttachmentContainer = "lesson-files";
 
     /// <summary>Allowed lesson picture names: pic-0 … pic-99 and poster (nothing that could reach another blob).</summary>
-    [System.Text.RegularExpressions.GeneratedRegex("^(pic-[0-9]{1,2}|poster)$")]
+    // pic-N / poster are pictures in the lesson text; vid-N.jpg is the still shown on video N before it plays.
+    [System.Text.RegularExpressions.GeneratedRegex("^(pic-[0-9]{1,2}|vid-[0-9]{1,2}|poster)$")]
     private static partial System.Text.RegularExpressions.Regex LessonPictureName();
+
+    [System.Text.RegularExpressions.GeneratedRegex("^vid-[0-9]{1,2}$")]
+    private static partial System.Text.RegularExpressions.Regex LessonVideoName();
+
+    public static string LessonVideoBlob(Guid lessonId, string name) => $"lessons/{lessonId:D}/{name}.mp4";
 
     public static string LessonPictureBlob(Guid lessonId, string name) => $"lessons/{lessonId:D}/{name}.jpg";
 
@@ -210,6 +216,24 @@ public static partial class LearningEndpoints
             }
             response.Headers.CacheControl = "private, max-age=86400";
             return Results.File(stream, "image/jpeg");
+        });
+
+        // Videos placed inside a lesson's text with "![caption](vid:N)": lesson-files/lessons/{lessonId}/vid-N.mp4.
+        // Range requests are honoured so the player can seek and phones can stream without downloading the whole file.
+        g.MapGet("/lessons/{lessonId:guid}/videos/{name}", async (Guid lessonId, string name, StudentAccess access, IFileStorage files,
+            HttpResponse response, CancellationToken ct) =>
+        {
+            if (!LessonVideoName().IsMatch(name) || await access.GetAsync(ct) is not { } ctx)
+            {
+                return Results.NotFound();
+            }
+            if (!await access.VisibleLessons(ctx.ClassId).AnyAsync(x => x.Id == lessonId, ct)
+                || await files.OpenReadAsync(AttachmentContainer, LessonVideoBlob(lessonId, name), ct) is not { } stream)
+            {
+                return Results.NotFound();
+            }
+            response.Headers.CacheControl = "private, max-age=86400";
+            return Results.File(stream, "video/mp4", enableRangeProcessing: true);
         });
 
         g.MapPost("/lessons/{lessonId:guid}/complete", async (Guid lessonId, StudentAccess access, GoogolsDbContext db, IClock clock,

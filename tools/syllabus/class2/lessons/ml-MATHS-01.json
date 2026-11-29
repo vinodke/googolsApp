@@ -1,0 +1,157 @@
+{
+ "key": "ml-MATHS-01",
+ "grade": 2,
+ "subject": "ഗണിതം",
+ "chapter_no": 1,
+ "lang": "ml",
+ "title": "അടുക്കളയിലെ രൂപങ്ങൾ",
+ "subtitle": "ചുറ്റുമുള്ള വസ്തുക്കളുടെ രൂപങ്ങൾ",
+ "hero_picture": "A bright cheerful home kitchen with a mother, a girl and a boy; on the shelves and table are box-shaped tins, round cylinder glasses and cups, triangular slices, round plates; a playful cat on the counter.",
+ "sections": [
+  {
+   "heading": "നമുക്കു ചുറ്റും രൂപങ്ങൾ",
+   "text": [
+    "അടുക്കളയിലെ സാധനങ്ങൾ നോക്കൂ. അവയ്ക്ക് പല രൂപങ്ങളാണ്.",
+    "ടിൻ പെട്ടിപോലെ. ഗ്ലാസ് കുഴൽപോലെ. ചിലത് കൂടാരംപോലെ.",
+    "പെട്ടിയുടെ വശങ്ങൾ പരന്നതാണ്. കുഴൽരൂപം ഉരുളും."
+   ],
+   "points": [
+    "പെട്ടിരൂപം — പരന്ന വശങ്ങൾ",
+    "കുഴൽരൂപം — ഉരുളും",
+    "കൂടാരരൂപം — രണ്ടു ത്രികോണങ്ങൾ"
+   ],
+   "caption": "പെട്ടിയും കുഴലും കൂടാരവും",
+   "picture": "A neat group of everyday objects sorted into three groups on a table: box-shaped things (a shoe box, a brick, a biscuit packet), cylinder-shaped things (a glass, a tin can, a pipe), and triangular prism things (a tent-shaped toy, a cheese wedge)."
+  },
+  {
+   "heading": "പാത്രങ്ങൾ അടുക്കാം",
+   "text": [
+    "നമിത്തും നിഹാരയും പാത്രങ്ങൾ അടുക്കിവച്ചു.",
+    "ഒരേ രൂപമുള്ളവ ഒന്നിച്ചുവച്ചു.",
+    "പ്ലേറ്റുകൾ ഒരിടത്ത്, കപ്പുകൾ ഒരു നിരയിൽ, ഗ്ലാസുകൾ മറ്റൊരു നിരയിൽ."
+   ],
+   "points": [
+    "രൂപം നോക്കി തരംതിരിക്കാം",
+    "ഒരേ രൂപം ഒന്നിച്ച്",
+    "ഓരോന്നും എണ്ണാം"
+   ],
+   "caption": "ഒരേ രൂപമുള്ളവ ഒന്നിച്ച്",
+   "picture": "A girl and a boy stacking plates, cups and glasses neatly on a kitchen counter, putting the same shapes together: round plates in one stack, cups in a row, glasses in a row."
+  },
+  {
+   "heading": "കുത്തുകൾ ചേർത്ത് രൂപങ്ങൾ",
+   "text": [
+    "കുത്തുകൾ യോജിപ്പിച്ച് രൂപങ്ങൾ വരയ്ക്കാം.",
+    "ത്രികോണത്തിന് 3 വശങ്ങളും 3 മൂലകളും. ചതുരത്തിന് 4 വശങ്ങളും 4 മൂലകളും.",
+    "വൃത്തത്തിന് മൂലകളില്ല."
+   ],
+   "points": [
+    "ത്രികോണം — 3 വശം",
+    "ചതുരം — 4 വശം",
+    "വൃത്തം — മൂലയില്ല"
+   ],
+   "caption": "കുത്തുകൾ ചേർത്ത രൂപങ്ങൾ",
+   "picture": "A dotted grid paper with a rectangle, a square, a triangle and a circle drawn by joining dots in bright colours, a pencil beside it."
+  },
+  {
+   "heading": "രൂപങ്ങൾകൊണ്ട് ചിത്രം",
+   "text": [
+    "രൂപങ്ങൾകൊണ്ട് ചിത്രങ്ങൾ ഉണ്ടാക്കാം.",
+    "സമചതുരത്തിനു മുകളിൽ ഒരു ത്രികോണം — ഒരു വീടായി!",
+    "ഓരോ രൂപവും എത്ര തവണ ഉപയോഗിച്ചു എന്ന് എണ്ണാം."
+   ],
+   "points": [
+    "വീട് — സമചതുരം + ത്രികോണം",
+    "മരം — വൃത്തങ്ങൾ + ചതുരം",
+    "രൂപങ്ങൾ എണ്ണാം"
+   ],
+   "caption": "രൂപങ്ങൾകൊണ്ടുള്ള ചിത്രങ്ങൾ",
+   "picture": "Simple pictures made from shapes: a house made of a square and a triangle, a tree made of circles and a rectangle, a rocket made of a rectangle and triangles, a sun made of a circle."
+  },
+  {
+   "heading": "അടുത്തത് ഏത്?",
+   "text": [
+    "ത്രികോണം, സമചതുരം, വൃത്തം, ത്രികോണം, സമചതുരം, വൃത്തം...",
+    "ഈ ക്രമം വീണ്ടും വീണ്ടും വരുന്നു.",
+    "അടുത്ത രൂപം ഏതെന്നു പറയാമോ?"
+   ],
+   "points": [
+    "ക്രമം ആവർത്തിക്കും",
+    "നിയമം കണ്ടെത്താം",
+    "അടുത്തത് വരയ്ക്കാം"
+   ],
+   "caption": "ആവർത്തിക്കുന്ന രൂപക്രമം",
+   "picture": "A pattern strip of coloured paper shapes repeating: triangle, square, circle, triangle, square, circle, with a child pasting the next shape."
+  }
+ ],
+ "rhyme": [
+  "പെട്ടി പരന്നു, കുഴൽ ഉരുണ്ടു,",
+  "വൃത്തം വട്ടം, മൂലയില്ല,",
+  "മൂന്നു വശം ത്രികോണം,",
+  "നാലു വശം ചതുരം!"
+ ],
+ "activity": "വീട്ടിൽനിന്ന് പെട്ടിരൂപമുള്ള അഞ്ചും കുഴൽരൂപമുള്ള അഞ്ചും സാധനങ്ങൾ കണ്ടെത്തി രണ്ടു കൂട്ടമായി വരയ്ക്കൂ.",
+ "talk": [
+  "നിന്റെ അടുക്കളയിൽ ഉരുളുന്ന സാധനങ്ങൾ ഏതെല്ലാം?",
+  "ത്രികോണത്തിന് എത്ര മൂലകളുണ്ട്?",
+  "രൂപങ്ങൾകൊണ്ട് ഒരു കാറിന്റെ ചിത്രം ഉണ്ടാക്കാമോ?"
+ ],
+ "summary": "വസ്തുക്കൾക്ക് പെട്ടി, കുഴൽ, ത്രികോണം, വൃത്തം എന്നിങ്ങനെ പല രൂപങ്ങൾ. രൂപങ്ങൾകൊണ്ട് ചിത്രങ്ങളും ക്രമങ്ങളും ഉണ്ടാക്കാം.",
+ "questions": [
+  {
+   "prompt": "എളുപ്പത്തിൽ ഉരുളുന്ന രൂപം ഏത്?",
+   "options": [
+    "കുഴൽരൂപം",
+    "പെട്ടിരൂപം",
+    "ത്രികോണം",
+    "സമചതുരം"
+   ],
+   "correct_index": 0,
+   "explanation": "കുഴൽരൂപത്തിന് ഉരുണ്ട വശമുള്ളതുകൊണ്ട് അത് ഉരുളും."
+  },
+  {
+   "prompt": "ത്രികോണത്തിന് എത്ര വശങ്ങൾ?",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "ത്രികോണത്തിന് 3 വശങ്ങളും 3 മൂലകളും."
+  },
+  {
+   "prompt": "മൂലകളില്ലാത്ത രൂപം?",
+   "options": [
+    "വൃത്തം",
+    "സമചതുരം",
+    "ത്രികോണം",
+    "ചതുരം"
+   ],
+   "correct_index": 0,
+   "explanation": "വൃത്തം വട്ടമാണ്; അതിന് മൂലകളില്ല."
+  },
+  {
+   "prompt": "ഗ്ലാസിന് ഏതു രൂപം?",
+   "options": [
+    "കുഴൽരൂപം",
+    "പെട്ടിരൂപം",
+    "ത്രികോണം",
+    "കൂടാരരൂപം"
+   ],
+   "correct_index": 0,
+   "explanation": "ഗ്ലാസ് ഉരുണ്ടതും നീണ്ടതുമാണ് — കുഴൽരൂപം."
+  },
+  {
+   "prompt": "ത്രികോണം, സമചതുരം, വൃത്തം, ത്രികോണം, സമചതുരം, ... അടുത്തത്?",
+   "options": [
+    "വൃത്തം",
+    "ത്രികോണം",
+    "സമചതുരം",
+    "നക്ഷത്രം"
+   ],
+   "correct_index": 0,
+   "explanation": "ത്രികോണം, സമചതുരം, വൃത്തം എന്ന ക്രമം ആവർത്തിക്കുന്നു."
+  }
+ ]
+}

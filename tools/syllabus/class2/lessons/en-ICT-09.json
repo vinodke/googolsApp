@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-09",
+ "grade": 2,
+ "subject": "ICT",
+ "chapter_no": 9,
+ "lang": "en",
+ "title": "How Countless the Creatures are!",
+ "subtitle": "Making an album with TuxPaint",
+ "hero_picture": "Children sitting together drawing animals in a notebook album: a rabbit, an elephant, a fish, a cat, a duck, a cow.",
+ "sections": [
+  {
+   "heading": "So Many Animals",
+   "text": [
+    "Ami and her friends named many animals.",
+    "Rabbit, elephant, fish, cat, duck, cow...",
+    "They wanted to make an album of animals."
+   ],
+   "points": [
+    "Name the animals",
+    "Draw them",
+    "Make an album"
+   ],
+   "caption": "Drawing animals",
+   "picture": "A drawing app screen with a blank canvas and a row of animal stamp pictures on the side (no text)."
+  },
+  {
+   "heading": "Open TuxPaint",
+   "text": [
+    "Open the TuxPaint program.",
+    "Click Stamps on the left.",
+    "Choose the animal stamps on the right side."
+   ],
+   "points": [
+    "Open TuxPaint",
+    "Click Stamps",
+    "Choose animals"
+   ],
+   "caption": "TuxPaint stamps",
+   "picture": "A colourful page full of animal stamps: lions, birds, fish, elephants, arranged like an album."
+  },
+  {
+   "heading": "Make Your Album",
+   "text": [
+    "Click on the page to put a stamp.",
+    "Change the size of the stamp if you like.",
+    "Click to get more images."
+   ],
+   "points": [
+    "Put stamps on the page",
+    "Change the size",
+    "Get more images"
+   ],
+   "caption": "An animal album page",
+   "picture": "A page of flower stamps and a page of vehicle stamps side by side: roses, sunflowers, cars, a bus, a boat."
+  },
+  {
+   "heading": "Save Your Work",
+   "text": [
+    "Click Save to keep your picture.",
+    "Make albums of flowers and vehicles too.",
+    "Show your album to your friends!"
+   ],
+   "points": [
+    "Click Save",
+    "Flowers and vehicles",
+    "Share with friends"
+   ],
+   "caption": "More albums",
+   "picture": "A child proudly showing a printed animal album to friends."
+  }
+ ],
+ "rhyme": [
+  "Lion, tiger, fish and bee,",
+  "So many creatures, come and see!",
+  "Stamp them here and stamp them there,",
+  "An album full of animals rare!"
+ ],
+ "activity": "Cut pictures of animals from old papers. Paste them in a notebook to make your own animal album.",
+ "talk": [
+  "How many animals can you name?",
+  "Where are the stamps in TuxPaint?",
+  "Why should we save our picture?"
+ ],
+ "summary": "In TuxPaint we can use stamps to make albums of animals, flowers and vehicles, and save our work.",
+ "questions": [
+  {
+   "prompt": "Which program has stamps?",
+   "options": [
+    "TuxPaint",
+    "Calculator",
+    "Word Weaver",
+    "Tic Tac Toe"
+   ],
+   "correct_index": 0,
+   "explanation": "TuxPaint has many picture stamps."
+  },
+  {
+   "prompt": "To keep your picture, click?",
+   "options": [
+    "Save",
+    "Quit",
+    "New",
+    "Undo"
+   ],
+   "correct_index": 0,
+   "explanation": "Save stores your work."
+  },
+  {
+   "prompt": "An album of animals shows?",
+   "options": [
+    "Many animals",
+    "Only cars",
+    "Numbers",
+    "Clocks"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a collection of animal pictures."
+  },
+  {
+   "prompt": "Can we change the stamp size?",
+   "options": [
+    "Yes",
+    "No",
+    "Only on Sunday",
+    "Only red ones"
+   ],
+   "correct_index": 0,
+   "explanation": "TuxPaint lets us adjust the size."
+  },
+  {
+   "prompt": "What other albums can we make?",
+   "options": [
+    "Flowers and vehicles",
+    "Only homework",
+    "Nothing else",
+    "Only letters"
+   ],
+   "correct_index": 0,
+   "explanation": "We can make many kinds of albums."
+  }
+ ]
+}

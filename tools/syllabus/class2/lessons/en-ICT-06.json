@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-06",
+ "grade": 2,
+ "subject": "ICT",
+ "chapter_no": 6,
+ "lang": "en",
+ "title": "Ascending and Descending Numbers",
+ "subtitle": "Putting numbers in order",
+ "hero_picture": "Children climbing up a staircase counting steps and a child coming down counting backwards, numbers shown as dots on each step.",
+ "sections": [
+  {
+   "heading": "Up and Down",
+   "text": [
+    "Going up the stairs we count 1, 2, 3...",
+    "Coming down we count 3, 2, 1.",
+    "Small to big is ascending. Big to small is descending."
+   ],
+   "points": [
+    "Up: 1, 2, 3",
+    "Down: 3, 2, 1",
+    "Ascending and descending"
+   ],
+   "caption": "Up and down the stairs",
+   "picture": "A staircase with children going up counting 1, 2, 3 (shown as dots), and coming down 3, 2, 1."
+  },
+  {
+   "heading": "Open the Game",
+   "text": [
+    "Open GCompris, then Numeration, then Ordering numbers.",
+    "Some numbers are given.",
+    "Put them in order."
+   ],
+   "points": [
+    "Open GCompris",
+    "Ordering numbers",
+    "Put in order"
+   ],
+   "caption": "Number tiles",
+   "picture": "A computer screen with number tiles that a child drags into order from small to big."
+  },
+  {
+   "heading": "Small to Large",
+   "text": [
+    "Find the smallest number first.",
+    "Then the next bigger one.",
+    "Click the numbers and drag them into place."
+   ],
+   "points": [
+    "Smallest first",
+    "Then the next",
+    "Drag into place"
+   ],
+   "caption": "Growing bigger",
+   "picture": "Five apples in a row getting bigger from left to right, then smaller from left to right."
+  },
+  {
+   "heading": "Bigger Numbers",
+   "text": [
+    "Next levels have bigger numbers.",
+    "Try large to small too.",
+    "Finish all the levels!"
+   ],
+   "points": [
+    "Bigger numbers",
+    "Large to small",
+    "Finish all levels"
+   ],
+   "caption": "Well done!",
+   "picture": "A happy child completing a number-order game, stars on the screen."
+  }
+ ],
+ "rhyme": [
+  "One, two, three, up I go,",
+  "Three, two, one, down below!",
+  "Small to big, big to small,",
+  "Put in order, one and all!"
+ ],
+ "activity": "Write 8 numbers on cards. Arrange them from small to big, then from big to small.",
+ "talk": [
+  "What does ascending mean?",
+  "Arrange 12, 5, 30 from big to small.",
+  "Which number comes first in ascending order?"
+ ],
+ "summary": "Ascending order goes from small to big. Descending order goes from big to small.",
+ "questions": [
+  {
+   "prompt": "Small to big is called?",
+   "options": [
+    "Ascending",
+    "Descending",
+    "Adding",
+    "Sharing"
+   ],
+   "correct_index": 0,
+   "explanation": "Ascending means going up."
+  },
+  {
+   "prompt": "Big to small is called?",
+   "options": [
+    "Descending",
+    "Ascending",
+    "Counting",
+    "Doubling"
+   ],
+   "correct_index": 0,
+   "explanation": "Descending means going down."
+  },
+  {
+   "prompt": "Ascending order of 7, 2, 5?",
+   "options": [
+    "2, 5, 7",
+    "7, 5, 2",
+    "5, 2, 7",
+    "2, 7, 5"
+   ],
+   "correct_index": 0,
+   "explanation": "Start with the smallest."
+  },
+  {
+   "prompt": "Descending order of 10, 30, 20?",
+   "options": [
+    "30, 20, 10",
+    "10, 20, 30",
+    "20, 30, 10",
+    "10, 30, 20"
+   ],
+   "correct_index": 0,
+   "explanation": "Start with the biggest."
+  },
+  {
+   "prompt": "To move a number tile, we?",
+   "options": [
+    "Drag it",
+    "Delete it",
+    "Print it",
+    "Close it"
+   ],
+   "correct_index": 0,
+   "explanation": "Click and drag it into place."
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "key": "en-MATHS-08",
+ "grade": 2,
+ "subject": "Mathematics",
+ "chapter_no": 8,
+ "lang": "en",
+ "title": "Let's Measure",
+ "subtitle": "Length, height, weight and capacity",
+ "hero_picture": "A classroom where children are measuring things: one measuring a bench with hand spans, one measuring a friend's height against the wall, one using a balance scale.",
+ "sections": [
+  {
+   "heading": "Longer or Shorter?",
+   "text": [
+    "Niba made a house picture with sticks.",
+    "Some sticks were long and some were short.",
+    "Put two sticks side by side to find the longer one."
+   ],
+   "points": [
+    "Compare side by side",
+    "Long and short",
+    "Start at the same point"
+   ],
+   "caption": "Comparing sticks",
+   "picture": "A boy holding two coconut leaf sticks side by side, one clearly longer than the other, a stick house picture on paper beside him."
+  },
+  {
+   "heading": "Measure with Your Hand",
+   "text": [
+    "Let's measure the length of a table with hand spans.",
+    "I measured 8 spans. My teacher measured 6 spans.",
+    "Different hands give different answers!"
+   ],
+   "points": [
+    "Hand spans",
+    "Different hands, different answers",
+    "Compare results"
+   ],
+   "caption": "Measuring with hand spans",
+   "picture": "A child and a teacher both measuring the length of a wooden table with their open hands (hand spans), other children watching."
+  },
+  {
+   "heading": "How Tall?",
+   "text": [
+    "Niba measured her brother's height.",
+    "He stood against the wall. She marked his height with a pencil.",
+    "Then she measured it with a stick. Who is the tallest in your family?"
+   ],
+   "points": [
+    "Stand against the wall",
+    "Mark the height",
+    "Measure and compare"
+   ],
+   "caption": "Measuring height",
+   "picture": "A boy standing straight against a wall while his sister marks his height with a pencil, height marks of family members on the wall."
+  },
+  {
+   "heading": "Heavier or Lighter?",
+   "text": [
+    "Niba bought 1 kilogram of apples and 1 kilogram of oranges.",
+    "There were 9 oranges but only 6 apples. Why?",
+    "Some fruits are heavier. A balance shows which side is heavier."
+   ],
+   "points": [
+    "Use a balance",
+    "Heavier side goes down",
+    "Same weight, different count"
+   ],
+   "caption": "Using a balance",
+   "picture": "A simple two-pan balance scale at a fruit shop with apples on one side and oranges on the other, a girl and her mother looking."
+  },
+  {
+   "heading": "How Much Water?",
+   "text": [
+    "How many glasses of water fill a jug? Guess first, then check.",
+    "A bucket holds more water than a jug.",
+    "We measure water with cups, glasses and bottles."
+   ],
+   "points": [
+    "Guess, then check",
+    "Bucket holds more",
+    "Measure with cups"
+   ],
+   "caption": "Filling the bucket",
+   "picture": "Two children pouring cups of water into a bucket in a garden, a jug and a water bottle beside them, plants around."
+  }
+ ],
+ "rhyme": [
+  "Hand spans, steps and sticks,",
+  "Measuring is full of tricks!",
+  "Long or short, heavy or light,",
+  "Measure it and get it right!"
+ ],
+ "activity": "Measure your table with your hand spans and with a pencil. Write both answers. Ask a friend to do the same.",
+ "talk": [
+  "Why did the teacher get fewer spans than the child?",
+  "How can you find who is taller?",
+  "Which holds more water, a cup or a bucket?"
+ ],
+ "summary": "We can measure length with spans or sticks, height against a wall, weight with a balance and water with cups.",
+ "questions": [
+  {
+   "prompt": "To compare two sticks, we should?",
+   "options": [
+    "Keep them side by side",
+    "Throw them",
+    "Paint them",
+    "Break them"
+   ],
+   "correct_index": 0,
+   "explanation": "Keep them side by side, starting at the same point."
+  },
+  {
+   "prompt": "Why did the teacher need fewer hand spans?",
+   "options": [
+    "Her hand is bigger",
+    "The table got smaller",
+    "She counted wrong",
+    "She used a stick"
+   ],
+   "correct_index": 0,
+   "explanation": "Bigger hands cover more length in one span."
+  },
+  {
+   "prompt": "Which tool shows which side is heavier?",
+   "options": [
+    "A balance",
+    "A clock",
+    "A ruler",
+    "A calendar"
+   ],
+   "correct_index": 0,
+   "explanation": "The heavier side of a balance goes down."
+  },
+  {
+   "prompt": "Which holds the most water?",
+   "options": [
+    "A bucket",
+    "A cup",
+    "A spoon",
+    "A glass"
+   ],
+   "correct_index": 0,
+   "explanation": "A bucket is the biggest container."
+  },
+  {
+   "prompt": "1 kg apples had fewer fruits than 1 kg oranges because?",
+   "options": [
+    "Each apple was heavier",
+    "Apples are red",
+    "Oranges are round",
+    "The shop was closed"
+   ],
+   "correct_index": 0,
+   "explanation": "Heavier fruits mean fewer fruits in the same weight."
+  }
+ ],
+ "rhyme_title": "A song to remember"
+}

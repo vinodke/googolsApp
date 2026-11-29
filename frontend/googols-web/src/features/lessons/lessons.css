@@ -18,3 +18,7 @@
 .lesson-picture.wide { max-width: 100%; }
 .lesson-picture img { display: block; width: 100%; height: auto; border-radius: var(--radius-lg, 14px); border: 1px solid var(--color-border, #e5e7eb); }
 .lesson-picture figcaption { font-size: var(--text-sm, .9rem); color: var(--color-text-muted, #6b7280); margin-top: var(--space-1); }
+.lesson-video { margin: var(--space-4) auto var(--space-5); max-width: 640px; }
+.lesson-video video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #0b0f24; border-radius: var(--radius-lg, 14px); }
+.lesson-video figcaption { font-size: var(--text-sm, .9rem); color: var(--color-text-muted, #6b7280); margin-top: var(--space-1); text-align: center; font-weight: 600; }
+@media (max-width: 760px) { .lesson-video { margin-left: calc(-1 * var(--space-2)); margin-right: calc(-1 * var(--space-2)); } }

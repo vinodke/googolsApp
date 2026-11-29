@@ -1,0 +1,158 @@
+{
+ "key": "en-ENG-06",
+ "grade": 2,
+ "subject": "English",
+ "chapter_no": 6,
+ "lang": "en",
+ "title": "Robo and Friends",
+ "subtitle": "A robot that helps Danny",
+ "hero_picture": "A smiling boy in a wheelchair at a school gate with his friendly blue robot standing next to him, a girl waving, green school grounds and children in uniform.",
+ "sections": [
+  {
+   "heading": "Danny's New Wheelchair",
+   "text": [
+    "School opened after the holidays.",
+    "Danny came to school in his new wheelchair.",
+    "The children gathered around. \"How cute!\" But this wheelchair was special."
+   ],
+   "points": [
+    "School opened",
+    "Danny's new wheelchair",
+    "The children were curious"
+   ],
+   "caption": "Danny at school",
+   "picture": "A happy boy in a wheelchair arriving at school, a friendly blue robot standing beside him, classmates gathering around smiling."
+  },
+  {
+   "heading": "Up the Stairs",
+   "text": [
+    "There was a magic show on the next floor. Danny felt sad — how could he go up?",
+    "Buzz! The wheelchair turned into a robot. \"Hi, I am Robo.\"",
+    "Robo's wheels became chain-wheels and rolled up the stairs. Danny was on the first floor for the first time!"
+   ],
+   "points": [
+    "A magic show upstairs",
+    "The wheelchair became Robo",
+    "Robo climbed the stairs"
+   ],
+   "caption": "Robo climbs the stairs",
+   "picture": "A wheelchair with tank-like chain wheels rolling up a staircase carrying a delighted boy, a blue robot head on its back."
+  },
+  {
+   "heading": "Our Hero!",
+   "text": [
+    "The children's cricket ball fell on the sunshade.",
+    "Robo's arm grew long and took the ball down.",
+    "\"Here is your ball!\" The children clapped. \"Robo, you are our hero!\""
+   ],
+   "points": [
+    "The ball was stuck",
+    "Robo's long arm",
+    "The children clapped"
+   ],
+   "caption": "Robo gets the ball",
+   "picture": "A tall blue robot stretching one very long arm up to a school building's sunshade to bring down a red cricket ball, children cheering below."
+  },
+  {
+   "heading": "Flying to the Sea",
+   "text": [
+    "Two wings popped out of Robo. Zoom! Robo flew with Danny on his back.",
+    "They watched the red sun go down into the sea.",
+    "Robo became a boat and sailed on the waves. \"I will never forget this evening!\""
+   ],
+   "points": [
+    "Robo flew with wings",
+    "A red sunset",
+    "Robo became a boat"
+   ],
+   "caption": "Sailing at sunset",
+   "picture": "A boy sitting in a small blue boat that has a robot head at the front, sailing on an orange sea at sunset, birds flying in the sky."
+  },
+  {
+   "heading": "Battery Low!",
+   "text": [
+    "Beep, beep! Robo's screen showed BATTERY LOW. The boat drifted to the shore.",
+    "Danny's friend Zia saw the message on the phone.",
+    "Zia's father came and charged Robo. \"Thank you, Zia!\" said Danny."
+   ],
+   "points": [
+    "Robo's battery was low",
+    "Zia got the message",
+    "Robo was charged"
+   ],
+   "caption": "Zia's family helps Robo",
+   "picture": "A girl and her parents at a seashore connecting a charging cable from their car to a sleepy blue robot lying on the sand, a boy smiling beside them."
+  }
+ ],
+ "rhyme": [
+  "You are my friend, so kind and true,",
+  "When I need help, you are there too.",
+  "Up the stairs and over the sea,",
+  "Robo and Danny, happy and free!"
+ ],
+ "activity": "Draw your dream robot. Write two ways your robot would help people.",
+ "talk": [
+  "What could Robo turn into?",
+  "Why was Danny sad about the magic show?",
+  "How did Zia help Danny and Robo?"
+ ],
+ "summary": "Robo helped Danny go everywhere. Friends like Zia helped Robo too. Good friends help each other.",
+ "questions": [
+  {
+   "prompt": "What was special about Danny's wheelchair?",
+   "options": [
+    "It was a robot",
+    "It was red",
+    "It could sing",
+    "It was very big"
+   ],
+   "correct_index": 0,
+   "explanation": "The wheelchair was Robo, a robot."
+  },
+  {
+   "prompt": "How did Danny go upstairs?",
+   "options": [
+    "Robo climbed the stairs with chain-wheels",
+    "He took a lift",
+    "His teacher carried him",
+    "He did not go"
+   ],
+   "correct_index": 0,
+   "explanation": "Robo's wheels turned into chain-wheels."
+  },
+  {
+   "prompt": "What did Robo get down for the children?",
+   "options": [
+    "Their cricket ball",
+    "A kite",
+    "A cat",
+    "A book"
+   ],
+   "correct_index": 0,
+   "explanation": "Robo's long arm brought the ball down from the sunshade."
+  },
+  {
+   "prompt": "What did Robo's screen show at the sea?",
+   "options": [
+    "Battery low",
+    "Good night",
+    "Welcome",
+    "Game over"
+   ],
+   "correct_index": 0,
+   "explanation": "Robo needed charging."
+  },
+  {
+   "prompt": "Who helped charge Robo?",
+   "options": [
+    "Zia's father",
+    "The teacher",
+    "A fisherman",
+    "Danny's dog"
+   ],
+   "correct_index": 0,
+   "explanation": "Zia's father connected the charger to his car."
+  }
+ ],
+ "rhyme_title": "A song to remember"
+}

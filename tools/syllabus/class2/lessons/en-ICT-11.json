@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-11",
+ "grade": 2,
+ "subject": "ICT",
+ "chapter_no": 11,
+ "lang": "en",
+ "title": "How Much is Left?",
+ "subtitle": "Giving back change",
+ "hero_picture": "A boy buying from a colourful ice-cream cart under a big umbrella, giving a note to the smiling seller, coins in the seller's hand.",
+ "sections": [
+  {
+   "heading": "Buying Ice Cream",
+   "text": [
+    "Raju gave 10 rupees for an ice cream.",
+    "The ice cream cost less than 10 rupees.",
+    "The seller has to give back the balance."
+   ],
+   "points": [
+    "Pay the money",
+    "Price is less",
+    "Get the balance"
+   ],
+   "caption": "Getting change",
+   "picture": "A seller giving back coins as change to a child at a small shop counter."
+  },
+  {
+   "heading": "Count the Change",
+   "text": [
+    "If the price is 7 rupees and you pay 10, the balance is 3.",
+    "10 - 7 = 3.",
+    "Count up: 7, 8, 9, 10 — three steps."
+   ],
+   "points": [
+    "10 - 7 = 3",
+    "Count up from the price",
+    "Check the balance"
+   ],
+   "caption": "Coins for change",
+   "picture": "Indian coins of 1, 2, 5 and 10 rupees laid out neatly on a table (no readable text)."
+  },
+  {
+   "heading": "Give Tux His Change",
+   "text": [
+    "Open GCompris, then Measures, then Give Tux his change.",
+    "Tux pays for something.",
+    "Drag the right coins to give his balance."
+   ],
+   "points": [
+    "Open GCompris",
+    "Tux pays",
+    "Drag the coins"
+   ],
+   "caption": "Giving Tux his change",
+   "picture": "A computer screen with a penguin shopkeeper and coins being dragged into a tray."
+  },
+  {
+   "heading": "Play Ten Levels",
+   "text": [
+    "Count carefully before you drag.",
+    "Click OK to check.",
+    "Play up to 10 levels!"
+   ],
+   "points": [
+    "Count first",
+    "Click OK",
+    "Play 10 levels"
+   ],
+   "caption": "Counting coins",
+   "picture": "A child counting coins on their fingers and smiling."
+  }
+ ],
+ "rhyme": [
+  "Ten rupees I give to you,",
+  "The ice cream costs seven, it's true.",
+  "Three rupees you give me back,",
+  "Counting change is a happy knack!"
+ ],
+ "activity": "Play shop at home with paper coins. Your friend buys things and you give back the change.",
+ "talk": [
+  "You pay 20 rupees for something that costs 15. How much is left?",
+  "Which coins have you seen?",
+  "How do you check your change?"
+ ],
+ "summary": "When we pay more than the price, we get back the balance. Balance = money paid - price.",
+ "questions": [
+  {
+   "prompt": "Pay 10, price 7. Balance?",
+   "options": [
+    "3 rupees",
+    "17 rupees",
+    "7 rupees",
+    "10 rupees"
+   ],
+   "correct_index": 0,
+   "explanation": "10 - 7 = 3."
+  },
+  {
+   "prompt": "Pay 20, price 15. Balance?",
+   "options": [
+    "5 rupees",
+    "35 rupees",
+    "15 rupees",
+    "20 rupees"
+   ],
+   "correct_index": 0,
+   "explanation": "20 - 15 = 5."
+  },
+  {
+   "prompt": "In the game, who needs change?",
+   "options": [
+    "Tux",
+    "The teacher",
+    "A cat",
+    "Nobody"
+   ],
+   "correct_index": 0,
+   "explanation": "We give Tux his change."
+  },
+  {
+   "prompt": "To give the change we?",
+   "options": [
+    "Drag the coins",
+    "Delete coins",
+    "Close the game",
+    "Draw coins"
+   ],
+   "correct_index": 0,
+   "explanation": "Drag the right coins to the tray."
+  },
+  {
+   "prompt": "Balance means?",
+   "options": [
+    "Money given back",
+    "The price",
+    "A toy",
+    "A shop"
+   ],
+   "correct_index": 0,
+   "explanation": "Balance is the money returned to us."
+  }
+ ]
+}

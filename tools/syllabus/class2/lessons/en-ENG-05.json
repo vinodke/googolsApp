@@ -1,0 +1,158 @@
+{
+ "key": "en-ENG-05",
+ "grade": 2,
+ "subject": "English",
+ "chapter_no": 5,
+ "lang": "en",
+ "title": "The Friend from Mars",
+ "subtitle": "Zog, the kind alien",
+ "hero_picture": "A round silver spaceship landing in a green forest clearing, a cute green alien with big eyes stepping out and waving, a monkey, a rabbit and an eagle peeping from behind the trees.",
+ "sections": [
+  {
+   "heading": "Zoooommm!",
+   "text": [
+    "A monkey and a rabbit heard a loud sound: Zoooommm!",
+    "Thud! An eagle fell down. \"A big bird with fire burned my wings!\"",
+    "The monkey climbed a tree and the rabbit hopped away."
+   ],
+   "points": [
+    "A loud sound",
+    "The eagle fell down",
+    "Everyone was scared"
+   ],
+   "caption": "Something is coming down!",
+   "picture": "A surprised monkey on a tree branch and a rabbit in the grass looking up at the sky, an eagle with singed wings lying on the ground."
+  },
+  {
+   "heading": "A Spaceship Lands",
+   "text": [
+    "A big spaceship landed on the ground.",
+    "Its door opened. A cute green alien with big eyes jumped out.",
+    "\"Hi friends, I am Zog. I am from Mars.\""
+   ],
+   "points": [
+    "A spaceship landed",
+    "A green alien came out",
+    "His name is Zog"
+   ],
+   "caption": "Zog from Mars",
+   "picture": "A friendly green alien with big round eyes and antennae standing in front of a shiny round spaceship, waving hello."
+  },
+  {
+   "heading": "Zog's Magic Watch",
+   "text": [
+    "Zog touched his watch. A blue light fell on the eagle.",
+    "The eagle's wings were healed! New feathers appeared.",
+    "\"What magic!\" said the monkey."
+   ],
+   "points": [
+    "Zog's watch",
+    "A blue light",
+    "The eagle was healed"
+   ],
+   "caption": "The blue healing light",
+   "picture": "A green alien pointing his wrist watch at an eagle, a soft blue beam of light shining on the eagle's wings, a monkey and rabbit watching amazed."
+  },
+  {
+   "heading": "A Gift for Lucky",
+   "text": [
+    "Zog showed a picture of a boy. \"Do you know him?\"",
+    "\"This is Lucky, our friend!\" said the monkey.",
+    "Zog had a gift for Lucky — from a little star."
+   ],
+   "points": [
+    "Zog looked for Lucky",
+    "Lucky was at the river",
+    "A gift from a little star"
+   ],
+   "caption": "Zog meets Lucky by the river",
+   "picture": "A green alien giving a small wrapped gift box to a smiling boy fishing by a riverside, a monkey, rabbit and eagle beside them."
+  },
+  {
+   "heading": "Bye-Bye, Zog!",
+   "text": [
+    "They all played in the river. Oh no! Zog's watch was lost.",
+    "Lucky dived into the water and found it.",
+    "\"Thank you, friends!\" Zog flew home in his spaceship. Zoooom!"
+   ],
+   "points": [
+    "They played in the river",
+    "Lucky found the watch",
+    "Zog flew back"
+   ],
+   "caption": "The spaceship flies away",
+   "picture": "A round spaceship rising into the sky in a beam of light, a boy, a monkey, a rabbit and an eagle waving goodbye from a green hill."
+  }
+ ],
+ "rhyme": [
+  "Zoom, zoom, up so high,",
+  "A spaceship flying in the sky.",
+  "Zog from Mars, so kind and true,",
+  "Come again, we'll play with you!"
+ ],
+ "activity": "Draw your own friendly alien and its spaceship. Give your alien a name.",
+ "talk": [
+  "What happened to the eagle?",
+  "How did Zog help the eagle?",
+  "How did Lucky help Zog?"
+ ],
+ "summary": "Zog from Mars was kind and helped the eagle. Lucky helped Zog find his watch. Friends help each other.",
+ "questions": [
+  {
+   "prompt": "Where was Zog from?",
+   "options": [
+    "Mars",
+    "The moon",
+    "The sea",
+    "A city"
+   ],
+   "correct_index": 0,
+   "explanation": "Zog said, \"I am from Mars.\""
+  },
+  {
+   "prompt": "Who fell down from the sky?",
+   "options": [
+    "An eagle",
+    "A monkey",
+    "A rabbit",
+    "A star"
+   ],
+   "correct_index": 0,
+   "explanation": "The eagle's wings were burned and it fell down."
+  },
+  {
+   "prompt": "What did Zog use to heal the eagle?",
+   "options": [
+    "His watch",
+    "A bandage",
+    "Water",
+    "A leaf"
+   ],
+   "correct_index": 0,
+   "explanation": "A blue light from his watch healed the eagle."
+  },
+  {
+   "prompt": "Who did Zog have a gift for?",
+   "options": [
+    "Lucky",
+    "The rabbit",
+    "The eagle",
+    "Mili"
+   ],
+   "correct_index": 0,
+   "explanation": "The gift was for Lucky, from a little star."
+  },
+  {
+   "prompt": "Who found Zog's watch?",
+   "options": [
+    "Lucky",
+    "The monkey",
+    "Zog",
+    "The eagle"
+   ],
+   "correct_index": 0,
+   "explanation": "Lucky dived into the river and found it."
+  }
+ ],
+ "rhyme_title": "A song to remember"
+}

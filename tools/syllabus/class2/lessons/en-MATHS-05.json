@@ -1,0 +1,157 @@
+{
+ "key": "en-MATHS-05",
+ "grade": 2,
+ "subject": "Mathematics",
+ "chapter_no": 5,
+ "lang": "en",
+ "title": "United We Stand",
+ "subtitle": "Adding two-digit numbers",
+ "hero_picture": "A cheerful women's self-help group workshop making colourful soap bars, women in aprons and caps stacking soaps in neat piles of ten, a small boy helping his mother, boxes on the floor.",
+ "sections": [
+  {
+   "heading": "Soap Makers",
+   "text": [
+    "The Nirav group makes soaps.",
+    "Shantha counted 1 group of ten and 3 ones. That is 13.",
+    "We count soaps in groups of tens and ones."
+   ],
+   "points": [
+    "Group the soaps in tens",
+    "Count the ones",
+    "10 + 3 = 13"
+   ],
+   "caption": "Soaps in tens and ones",
+   "picture": "Colourful soap bars arranged in stacks of ten and a few loose soaps, three women counting them at a table."
+  },
+  {
+   "heading": "Add Tens, Add Ones",
+   "text": [
+    "Rosie counted 24 and Shantha counted 13.",
+    "Add the tens: 20 + 10 = 30. Add the ones: 4 + 3 = 7.",
+    "30 and 7 make 37. Together they counted 37."
+   ],
+   "points": [
+    "Tens with tens",
+    "Ones with ones",
+    "24 + 13 = 37"
+   ],
+   "caption": "Joining two piles",
+   "picture": "Two piles of soap boxes side by side being pushed together into one bigger pile by two children, showing adding tens and ones."
+  },
+  {
+   "heading": "When Ones Make a Ten",
+   "text": [
+    "Avina stacked 27 soaps and Manav stacked 15.",
+    "7 + 5 = 12 ones. 12 ones = 1 ten and 2 ones.",
+    "20 + 10 + 10 + 2 = 42. So 27 + 15 = 42."
+   ],
+   "points": [
+    "7 + 5 = 12",
+    "12 ones = 1 ten 2 ones",
+    "27 + 15 = 42"
+   ],
+   "caption": "Beads on a number chain",
+   "picture": "A long chain of colourful beads on a string, beads in two colours showing two groups joined together, a child holding it up."
+  },
+  {
+   "heading": "Add in Your Head",
+   "text": [
+    "Nita had 45 rupees and got 8 more.",
+    "45 + 5 = 50, then 50 + 3 = 53.",
+    "We can add in many clever ways."
+   ],
+   "points": [
+    "Make a ten first",
+    "45 + 8 = 53",
+    "Try your own way"
+   ],
+   "caption": "Playing with blocks",
+   "picture": "Children playing with colourful wooden blocks on the floor, building two rows and then joining them."
+  },
+  {
+   "heading": "Shopping at the Park",
+   "text": [
+    "Avina had 40 rupees at the park.",
+    "Swing 25 rupees and car ride 17 rupees: 25 + 17 = 42.",
+    "42 is more than 40, so she can't do both!"
+   ],
+   "points": [
+    "Add the prices",
+    "25 + 17 = 42",
+    "Check if money is enough"
+   ],
+   "caption": "Fun at the park",
+   "picture": "A small tea shop price board (blank, no text) at a park, children with coins buying juice and snacks, swings and a small toy car ride in the background."
+  }
+ ],
+ "rhyme": [
+  "Tens with tens and ones with ones,",
+  "Adding numbers, here it comes!",
+  "Ten ones jump and make a ten,",
+  "Count it up and add again!"
+ ],
+ "activity": "Use tamarind seeds or sticks. Make 26 and 17 with tens and ones. Join them and count the total.",
+ "talk": [
+  "How do you add 24 and 13?",
+  "What happens when the ones add up to more than 9?",
+  "What will you buy with 40 rupees?"
+ ],
+ "summary": "To add two-digit numbers, add tens with tens and ones with ones. Ten ones make one more ten.",
+ "questions": [
+  {
+   "prompt": "24 + 13 = ?",
+   "options": [
+    "37",
+    "27",
+    "47",
+    "11"
+   ],
+   "correct_index": 0,
+   "explanation": "20 + 10 = 30; 4 + 3 = 7; 30 + 7 = 37."
+  },
+  {
+   "prompt": "12 ones make?",
+   "options": [
+    "1 ten and 2 ones",
+    "2 tens",
+    "12 tens",
+    "1 ten"
+   ],
+   "correct_index": 0,
+   "explanation": "10 ones make a ten, with 2 ones left."
+  },
+  {
+   "prompt": "27 + 15 = ?",
+   "options": [
+    "42",
+    "32",
+    "312",
+    "41"
+   ],
+   "correct_index": 0,
+   "explanation": "7 + 5 = 12; 20 + 10 + 12 = 42."
+  },
+  {
+   "prompt": "45 + 8 = ?",
+   "options": [
+    "53",
+    "49",
+    "52",
+    "125"
+   ],
+   "correct_index": 0,
+   "explanation": "45 + 5 = 50; 50 + 3 = 53."
+  },
+  {
+   "prompt": "30 + 12 = ?",
+   "options": [
+    "42",
+    "32",
+    "312",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "30 and 12 make 42."
+  }
+ ]
+}

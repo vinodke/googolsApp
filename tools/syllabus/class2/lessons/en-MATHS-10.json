@@ -1,0 +1,158 @@
+{
+ "key": "en-MATHS-10",
+ "grade": 2,
+ "subject": "Mathematics",
+ "chapter_no": 10,
+ "lang": "en",
+ "title": "Pretty Relations",
+ "subtitle": "Odd and even numbers and number patterns",
+ "hero_picture": "School children sitting in a circle on the ground under a big tree in the school yard playing a bead game, colourful beads in the middle.",
+ "sections": [
+  {
+   "heading": "The Bead Game",
+   "text": [
+    "Each player takes some beads and makes sets of two.",
+    "If nothing is left over, the player gets a point.",
+    "16 beads make 8 sets of two with nothing left."
+   ],
+   "points": [
+    "Make sets of two",
+    "Nothing left: a point!",
+    "16 = 8 twos"
+   ],
+   "caption": "Making sets of two",
+   "picture": "Children in a school yard grouping colourful beads into pairs on the ground, one child with one bead left over looking puzzled."
+  },
+  {
+   "heading": "Even and Odd",
+   "text": [
+    "Numbers that make sets of two with nothing left are even: 2, 4, 6, 8, 10.",
+    "Numbers that leave one are odd: 1, 3, 5, 7, 9.",
+    "Even numbers end in 0, 2, 4, 6 or 8."
+   ],
+   "points": [
+    "Even: 2, 4, 6, 8, 10",
+    "Odd: 1, 3, 5, 7, 9",
+    "Look at the last digit"
+   ],
+   "caption": "Even and odd",
+   "picture": "Two baskets: one with pairs of red apples neatly matched, one with pairs and one single extra green apple, a girl pointing."
+  },
+  {
+   "heading": "Odd + Odd",
+   "text": [
+    "Miya added two odd numbers: 1 + 3 = 4, 3 + 5 = 8, 5 + 7 = 12.",
+    "The sum of two odd numbers is always even!",
+    "What about two even numbers?"
+   ],
+   "points": [
+    "1 + 3 = 4",
+    "5 + 7 = 12",
+    "Odd + odd = even"
+   ],
+   "caption": "Miya's discovery",
+   "picture": "A smiling girl holding up two sets of beads that join into neat pairs, a small blackboard behind her with simple dots."
+  },
+  {
+   "heading": "Adding the Same Number",
+   "text": [
+    "Start with 2 and keep adding 2: 2, 4, 6, 8...",
+    "Start with 5 and keep adding 5: 5, 10, 15, 20...",
+    "Start with 10 and add 10: 10, 20, 30, 40..."
+   ],
+   "points": [
+    "Add 2 again and again",
+    "Add 5 again and again",
+    "Add 10 again and again"
+   ],
+   "caption": "Number steps",
+   "picture": "Children hopping on numbered stepping stones in a garden path, each stone a different colour, jumping over equal gaps."
+  },
+  {
+   "heading": "Making Numbers",
+   "text": [
+    "Miya has the cards 3 and 5.",
+    "She can make 35 and 53.",
+    "Which is bigger? 53, because it has more tens."
+   ],
+   "points": [
+    "Cards 3 and 5",
+    "Make 35 and 53",
+    "53 is bigger"
+   ],
+   "caption": "Number cards game",
+   "picture": "Two children holding up two large coloured cards each, swapping places to show different orders, classmates guessing."
+  }
+ ],
+ "rhyme": [
+  "Two, four, six, eight, ten,",
+  "Even numbers, say again!",
+  "One, three, five, seven, nine,",
+  "Odd numbers stand in line!"
+ ],
+ "activity": "Take 15 beads or seeds. Make sets of two. Is 15 odd or even? Try with 18.",
+ "talk": [
+  "Is 9 odd or even? How do you know?",
+  "What comes next: 5, 10, 15, ...?",
+  "What numbers can you make with the cards 4 and 7?"
+ ],
+ "summary": "Even numbers make sets of two with nothing left. Odd numbers leave one. Numbers make many pretty patterns.",
+ "questions": [
+  {
+   "prompt": "Which number is even?",
+   "options": [
+    "8",
+    "7",
+    "5",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "8 makes 4 sets of two with nothing left."
+  },
+  {
+   "prompt": "Which number is odd?",
+   "options": [
+    "9",
+    "10",
+    "4",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "9 leaves one when made into sets of two."
+  },
+  {
+   "prompt": "3 + 5 = 8. Odd + odd gives?",
+   "options": [
+    "Even",
+    "Odd",
+    "Zero",
+    "Ten"
+   ],
+   "correct_index": 0,
+   "explanation": "Two odd numbers always add to an even number."
+  },
+  {
+   "prompt": "What comes next: 5, 10, 15, ...?",
+   "options": [
+    "20",
+    "16",
+    "25",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "Add 5 each time: 15 + 5 = 20."
+  },
+  {
+   "prompt": "With cards 3 and 5, the bigger number is?",
+   "options": [
+    "53",
+    "35",
+    "8",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "53 has 5 tens, which is more than 3 tens."
+  }
+ ],
+ "rhyme_title": "A song to remember"
+}

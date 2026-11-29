@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-14",
+ "grade": 2,
+ "subject": "ICT",
+ "chapter_no": 14,
+ "lang": "en",
+ "title": "Arrange the Symbols",
+ "subtitle": "A shape puzzle",
+ "hero_picture": "A girl and a boy looking at a colourful grid board on a classroom wall with different shapes placed in rows and columns, a small elephant pointing.",
+ "sections": [
+  {
+   "heading": "Shapes in Rows",
+   "text": [
+    "Look at the grid of shapes.",
+    "Each row has a circle, a square, a triangle and a star.",
+    "No shape repeats in a row."
+   ],
+   "points": [
+    "Each row has all shapes",
+    "No repeats in a row",
+    "Look carefully"
+   ],
+   "caption": "A shape grid",
+   "picture": "A 4 by 4 grid with coloured shapes: a circle, a square, a triangle and a star, each appearing once in every row."
+  },
+  {
+   "heading": "Columns Too",
+   "text": [
+    "Each column also has every shape once.",
+    "Check both the row and the column.",
+    "Find which shape is missing."
+   ],
+   "points": [
+    "No repeats in a column",
+    "Check row and column",
+    "Find the missing one"
+   ],
+   "caption": "The puzzle on the computer",
+   "picture": "A computer screen with a sudoku-style grid of coloured shapes and some empty boxes, shapes waiting at the side."
+  },
+  {
+   "heading": "Open the Game",
+   "text": [
+    "Open GCompris, then Logic, then Sudoku.",
+    "Click a shape at the side.",
+    "Bring it to the right empty box."
+   ],
+   "points": [
+    "Open GCompris",
+    "Sudoku with shapes",
+    "Put shapes in boxes"
+   ],
+   "caption": "Placing a shape",
+   "picture": "A child placing a red star into an empty box of a shape grid, thinking carefully."
+  },
+  {
+   "heading": "Finish the Puzzle",
+   "text": [
+    "Fill all the empty boxes.",
+    "Every row and column should be complete.",
+    "Play all the levels!"
+   ],
+   "points": [
+    "Fill every box",
+    "All rows and columns",
+    "Play all levels"
+   ],
+   "caption": "Puzzle complete",
+   "picture": "A finished shape grid with every row and column complete, a big smile and stars."
+  }
+ ],
+ "rhyme": [
+  "Circle, square and star so bright,",
+  "Triangle too — place them right!",
+  "Once in a row, once in a line,",
+  "Solve the puzzle — feeling fine!"
+ ],
+ "activity": "Draw a 3 by 3 grid. Use three colours so that each colour comes once in every row and every column.",
+ "talk": [
+  "What is the rule for each row?",
+  "How do you find the missing shape?",
+  "Which shape did you place last?"
+ ],
+ "summary": "In this puzzle each shape comes only once in every row and every column.",
+ "questions": [
+  {
+   "prompt": "In each row, a shape comes?",
+   "options": [
+    "Only once",
+    "Twice",
+    "Never",
+    "Three times"
+   ],
+   "correct_index": 0,
+   "explanation": "No shape repeats in a row."
+  },
+  {
+   "prompt": "What about each column?",
+   "options": [
+    "Each shape only once",
+    "Any shape any time",
+    "Only circles",
+    "Empty"
+   ],
+   "correct_index": 0,
+   "explanation": "Columns follow the same rule."
+  },
+  {
+   "prompt": "This puzzle is called?",
+   "options": [
+    "Sudoku",
+    "Tic Tac Toe",
+    "Balance box",
+    "Word Weaver"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a sudoku with shapes."
+  },
+  {
+   "prompt": "To find the missing shape we check the?",
+   "options": [
+    "Row and column",
+    "Clock",
+    "Calendar",
+    "Keyboard"
+   ],
+   "correct_index": 0,
+   "explanation": "Both must have every shape."
+  },
+  {
+   "prompt": "The puzzle is done when?",
+   "options": [
+    "All boxes are filled correctly",
+    "You close it",
+    "The screen is empty",
+    "You click fast"
+   ],
+   "correct_index": 0,
+   "explanation": "Every row and column must be complete."
+  }
+ ]
+}

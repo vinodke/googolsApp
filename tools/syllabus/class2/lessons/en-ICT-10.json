@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-10",
+ "grade": 2,
+ "subject": "ICT",
+ "chapter_no": 10,
+ "lang": "en",
+ "title": "Odd or Even?",
+ "subtitle": "Sorting odd and even numbers",
+ "hero_picture": "Two cats arguing over a plate of dosas and a clever monkey watching from a tree, playful scene.",
+ "sections": [
+  {
+   "heading": "Don't Fight!",
+   "text": [
+    "Two cats wanted to share some dosas equally.",
+    "If each gets the same with nothing left, the number is even.",
+    "If one is left over, the number is odd."
+   ],
+   "points": [
+    "Share in two",
+    "Nothing left: even",
+    "One left: odd"
+   ],
+   "caption": "Pairs and a leftover",
+   "picture": "Seeds arranged in pairs: one group with all pairs, another group with one seed left alone."
+  },
+  {
+   "heading": "Find Them",
+   "text": [
+    "Even numbers: 2, 4, 6, 8, 10.",
+    "Odd numbers: 1, 3, 5, 7, 9.",
+    "Look at the last digit to tell."
+   ],
+   "points": [
+    "Even ends in 0, 2, 4, 6, 8",
+    "Odd ends in 1, 3, 5, 7, 9",
+    "Check the last digit"
+   ],
+   "caption": "Sorting on the computer",
+   "picture": "A computer screen with number tiles on the left being dragged into two baskets: one for odd and one for even (no digits shown, coloured tiles)."
+  },
+  {
+   "heading": "Open the Game",
+   "text": [
+    "Open GCompris, then Vocabulary, then Categorization, then Odd and Even numbers.",
+    "Drag odd numbers to the left.",
+    "Drag even numbers to the right."
+   ],
+   "points": [
+    "Open GCompris",
+    "Odd to the left",
+    "Even to the right"
+   ],
+   "caption": "Standing in pairs",
+   "picture": "Children standing in pairs in a line in the school yard, one child without a partner raising a hand."
+  },
+  {
+   "heading": "Check Your Answer",
+   "text": [
+    "Click OK after sorting.",
+    "Fix any mistakes.",
+    "Play all the levels!"
+   ],
+   "points": [
+    "Click OK",
+    "Fix mistakes",
+    "Play all levels"
+   ],
+   "caption": "All sorted",
+   "picture": "A happy child clicking OK after sorting numbers on a computer, a big tick."
+  }
+ ],
+ "rhyme": [
+  "Pairs and pairs, nothing left,",
+  "That's an even number, deft!",
+  "One left over, all alone,",
+  "That's an odd one, now you've known!"
+ ],
+ "activity": "Take 11 seeds. Make pairs. Is anything left? Try with 12 seeds. Which is odd and which is even?",
+ "talk": [
+  "Is 7 odd or even?",
+  "How can the last digit help you?",
+  "In your class, can everyone stand in pairs?"
+ ],
+ "summary": "Even numbers make pairs with nothing left. Odd numbers have one left over. We can sort them in GCompris.",
+ "questions": [
+  {
+   "prompt": "Which number is even?",
+   "options": [
+    "6",
+    "5",
+    "7",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "6 makes 3 pairs with nothing left."
+  },
+  {
+   "prompt": "Which number is odd?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "3 has one left over after a pair."
+  },
+  {
+   "prompt": "In the game, odd numbers go to the?",
+   "options": [
+    "Left",
+    "Right",
+    "Top",
+    "Bin"
+   ],
+   "correct_index": 0,
+   "explanation": "Drag odd numbers to the left side."
+  },
+  {
+   "prompt": "A number ending in 4 is?",
+   "options": [
+    "Even",
+    "Odd",
+    "Zero",
+    "Big"
+   ],
+   "correct_index": 0,
+   "explanation": "Numbers ending in 0, 2, 4, 6, 8 are even."
+  },
+  {
+   "prompt": "After sorting, click?",
+   "options": [
+    "OK",
+    "Close",
+    "Delete",
+    "New"
+   ],
+   "correct_index": 0,
+   "explanation": "OK checks your sorting."
+  }
+ ]
+}

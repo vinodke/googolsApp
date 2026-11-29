@@ -25,6 +25,17 @@ describe('LessonBody', () => {
     expect(screen.getByText('പറവകൾ').tagName).toBe('FIGCAPTION')
     expect(screen.getByText('![x](https://evil.example/a.png)')).toBeInTheDocument()
   })
+
+  it("plays the lesson's own videos only, with their still picture", () => {
+    const text = '![പറവകൾ പറക്കുന്നു](vid:1)\n\n![x](vid:https://evil.example/a.mp4)'
+    const { container } = render(<LessonBody text={text} lessonId="l1" />)
+    const videos = container.querySelectorAll('video')
+    expect(videos).toHaveLength(1)
+    expect(videos[0].getAttribute('src')).toBe('/api/v1/learning/lessons/l1/videos/vid-1')
+    expect(videos[0].getAttribute('poster')).toBe('/api/v1/learning/lessons/l1/pictures/vid-1')
+    expect(videos[0].getAttribute('preload')).toBe('none')
+    expect(screen.getByText('![x](vid:https://evil.example/a.mp4)')).toBeInTheDocument()
+  })
 })
 
 const me = {

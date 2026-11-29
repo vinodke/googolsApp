@@ -1,0 +1,157 @@
+{
+ "key": "ml-MATHS-05",
+ "grade": 2,
+ "subject": "ഗണിതം",
+ "chapter_no": 5,
+ "lang": "ml",
+ "title": "ഒന്നായ് ചേരാം നന്നായ് വളരാം",
+ "subtitle": "രണ്ടക്കസംഖ്യകൾ കൂട്ടാം",
+ "hero_picture": "A cheerful women's self-help group workshop making colourful soap bars, women in aprons and caps stacking soaps in neat piles of ten, a small boy helping his mother, boxes on the floor.",
+ "sections": [
+  {
+   "heading": "സോപ്പുനിർമാണം",
+   "text": [
+    "'നിറവ്' കുടുംബശ്രീ യൂണിറ്റ് സോപ്പുണ്ടാക്കുന്നു.",
+    "ശാന്ത ഒരു പത്തും 3 ഒന്നും എണ്ണി. ആകെ 13.",
+    "സോപ്പുകൾ പത്തുകളും ഒന്നുകളുമായി എണ്ണാം."
+   ],
+   "points": [
+    "പത്തു വീതം കൂട്ടം",
+    "ഒന്നുകൾ എണ്ണാം",
+    "10 + 3 = 13"
+   ],
+   "caption": "പത്തുകളും ഒന്നുകളുമായി സോപ്പുകൾ",
+   "picture": "Colourful soap bars arranged in stacks of ten and a few loose soaps, three women counting them at a table."
+  },
+  {
+   "heading": "പത്തും പത്തും, ഒന്നും ഒന്നും",
+   "text": [
+    "റോസി 24 എണ്ണി, ശാന്ത 13 എണ്ണി.",
+    "പത്തുകൾ കൂട്ടാം: 20 + 10 = 30. ഒന്നുകൾ കൂട്ടാം: 4 + 3 = 7.",
+    "30-ഉം 7-ഉം ചേർന്ന് 37. ഒന്നിച്ച് 37 സോപ്പുകൾ."
+   ],
+   "points": [
+    "പത്തുകൾ പത്തുകളോട്",
+    "ഒന്നുകൾ ഒന്നുകളോട്",
+    "24 + 13 = 37"
+   ],
+   "caption": "രണ്ടു കൂമ്പാരങ്ങൾ ചേർക്കുന്നു",
+   "picture": "Two piles of soap boxes side by side being pushed together into one bigger pile by two children, showing adding tens and ones."
+  },
+  {
+   "heading": "ഒന്നുകൾ പത്താകുമ്പോൾ",
+   "text": [
+    "അവിന 27 സോപ്പും മാനവ് 15 സോപ്പും അടുക്കി.",
+    "7 + 5 = 12 ഒന്നുകൾ. 12 ഒന്ന് = 1 പത്തും 2 ഒന്നും.",
+    "20 + 10 + 10 + 2 = 42. അതായത് 27 + 15 = 42."
+   ],
+   "points": [
+    "7 + 5 = 12",
+    "12 ഒന്ന് = 1 പത്ത് 2 ഒന്ന്",
+    "27 + 15 = 42"
+   ],
+   "caption": "മുത്തുമാല",
+   "picture": "A long chain of colourful beads on a string, beads in two colours showing two groups joined together, a child holding it up."
+  },
+  {
+   "heading": "മനക്കണക്ക്",
+   "text": [
+    "നിതയുടെ കയ്യിൽ 45 രൂപ. 8 രൂപ കൂടി കിട്ടി.",
+    "45 + 5 = 50. പിന്നെ 50 + 3 = 53.",
+    "പല സൂത്രവഴികളിലൂടെ കൂട്ടാം."
+   ],
+   "points": [
+    "ആദ്യം പത്താക്കാം",
+    "45 + 8 = 53",
+    "നിന്റെ വഴി കണ്ടെത്താം"
+   ],
+   "caption": "കട്ടകൾകൊണ്ട് കളി",
+   "picture": "Children playing with colourful wooden blocks on the floor, building two rows and then joining them."
+  },
+  {
+   "heading": "പാർക്കിലെ കളികൾ",
+   "text": [
+    "അവിനയുടെ കയ്യിൽ 40 രൂപയുണ്ട്.",
+    "ഊഞ്ഞാലിന് 25 രൂപ, കാർസവാരിക്ക് 17 രൂപ: 25 + 17 = 42.",
+    "42 എന്നത് 40-നേക്കാൾ കൂടുതലാണ്. രണ്ടും പറ്റില്ല!"
+   ],
+   "points": [
+    "വിലകൾ കൂട്ടാം",
+    "25 + 17 = 42",
+    "പണം തികയുമോ?"
+   ],
+   "caption": "പാർക്കിലെ രസം",
+   "picture": "A small tea shop price board (blank, no text) at a park, children with coins buying juice and snacks, swings and a small toy car ride in the background."
+  }
+ ],
+ "rhyme": [
+  "പത്തും പത്തും ചേർത്തിട്ട്",
+  "ഒന്നും ഒന്നും ചേർത്തിട്ട്",
+  "പത്തൊന്നായാൽ പത്താക്കി",
+  "കൂട്ടിയെടുക്കാം ഉത്തരം!"
+ ],
+ "activity": "പുളിങ്കുരുവോ കമ്പുകളോ ഉപയോഗിച്ച് 26-ഉം 17-ഉം പത്തുകളും ഒന്നുകളുമായി ഉണ്ടാക്കൂ. ചേർത്ത് ആകെ എണ്ണൂ.",
+ "talk": [
+  "24-ഉം 13-ഉം എങ്ങനെ കൂട്ടും?",
+  "ഒന്നുകൾ കൂട്ടുമ്പോൾ 9-നേക്കാൾ കൂടിയാൽ എന്തു ചെയ്യും?",
+  "40 രൂപയുണ്ടെങ്കിൽ നീ എന്തു വാങ്ങും?"
+ ],
+ "summary": "രണ്ടക്കസംഖ്യകൾ കൂട്ടുമ്പോൾ പത്തുകൾ പത്തുകളോടും ഒന്നുകൾ ഒന്നുകളോടും കൂട്ടാം. പത്ത് ഒന്നുകൾ ഒരു പത്താകും.",
+ "questions": [
+  {
+   "prompt": "24 + 13 = ?",
+   "options": [
+    "37",
+    "27",
+    "47",
+    "11"
+   ],
+   "correct_index": 0,
+   "explanation": "20 + 10 = 30; 4 + 3 = 7; 30 + 7 = 37."
+  },
+  {
+   "prompt": "12 ഒന്നുകൾ = ?",
+   "options": [
+    "1 പത്തും 2 ഒന്നും",
+    "2 പത്ത്",
+    "12 പത്ത്",
+    "1 പത്ത്"
+   ],
+   "correct_index": 0,
+   "explanation": "10 ഒന്ന് ഒരു പത്ത്; 2 ഒന്ന് ബാക്കി."
+  },
+  {
+   "prompt": "27 + 15 = ?",
+   "options": [
+    "42",
+    "32",
+    "312",
+    "41"
+   ],
+   "correct_index": 0,
+   "explanation": "7 + 5 = 12; 20 + 10 + 12 = 42."
+  },
+  {
+   "prompt": "45 + 8 = ?",
+   "options": [
+    "53",
+    "49",
+    "52",
+    "125"
+   ],
+   "correct_index": 0,
+   "explanation": "45 + 5 = 50; 50 + 3 = 53."
+  },
+  {
+   "prompt": "30 + 12 = ?",
+   "options": [
+    "42",
+    "32",
+    "312",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "30-ഉം 12-ഉം ചേർന്നാൽ 42."
+  }
+ ]
+}

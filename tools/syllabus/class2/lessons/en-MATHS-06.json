@@ -1,0 +1,158 @@
+{
+ "key": "en-MATHS-06",
+ "grade": 2,
+ "subject": "Mathematics",
+ "chapter_no": 6,
+ "lang": "en",
+ "title": "Forest Fest",
+ "subtitle": "Taking away two-digit numbers",
+ "hero_picture": "A happy forest festival: a red and white circus tent, a giant wheel, a lion with a crown, a giraffe, an elephant, monkeys playing drums, colourful flags between the trees.",
+ "sections": [
+  {
+   "heading": "Tickets for the Dance",
+   "text": [
+    "An old monkey and a young monkey came to the dance.",
+    "Tickets cost 8 rupees and 6 rupees. They gave a 20-rupee note.",
+    "20 - 14 = 6. They got 6 rupees back."
+   ],
+   "points": [
+    "Add the ticket prices: 8 + 6 = 14",
+    "Take 14 from 20",
+    "6 rupees back"
+   ],
+   "caption": "Buying tickets at the fest",
+   "picture": "Two monkeys, one old and one young, at a ticket booth of a forest dance tent, giving a note to a bear selling tickets."
+  },
+  {
+   "heading": "The Flying Contest",
+   "text": [
+    "29 crows and 20 eagles came for the flying contest.",
+    "Which are more? Take 20 from 29: 29 - 20 = 9.",
+    "There were 9 more crows than eagles."
+   ],
+   "points": [
+    "29 crows, 20 eagles",
+    "29 - 20 = 9",
+    "Crows were more"
+   ],
+   "caption": "Birds at the flying contest",
+   "picture": "Many black crows sitting on tree branches and a group of brown eagles on a rock, a giraffe and a deer watching, a sunny forest."
+  },
+  {
+   "heading": "Crows on Two Branches",
+   "text": [
+    "29 crows sat on two branches. 18 sat on one branch.",
+    "29 - 18: 20 - 10 = 10 and 9 - 8 = 1. So 11 sat on the other branch.",
+    "Take tens from tens and ones from ones."
+   ],
+   "points": [
+    "29 - 18 = 11",
+    "Tens from tens",
+    "Ones from ones"
+   ],
+   "caption": "Crows on two branches",
+   "picture": "Black crows sitting on two long tree branches, one branch with more crows than the other, a monkey counting them from below."
+  },
+  {
+   "heading": "When Ones Are Not Enough",
+   "text": [
+    "35 sparrows and 29 crows. How many more sparrows?",
+    "35 - 29: take 30 from 35 to get 5, then take 1 more to get... 6!",
+    "Another way: 29 + 6 = 35. So the difference is 6."
+   ],
+   "points": [
+    "35 - 29 = 6",
+    "Count up from 29",
+    "Check by adding"
+   ],
+   "caption": "Sparrows and crows",
+   "picture": "A flock of small brown sparrows on one branch and black crows on another branch, a little bird with a notebook counting."
+  },
+  {
+   "heading": "Fruit Stall",
+   "text": [
+    "The monkey bought bananas for 40 rupees and mangoes for 45 rupees.",
+    "He paid with two 50-rupee notes. That is 100 rupees.",
+    "40 + 45 = 85. 100 - 85 = 15. He got 15 rupees back."
+   ],
+   "points": [
+    "40 + 45 = 85",
+    "100 - 85 = 15",
+    "Check the change"
+   ],
+   "caption": "Shopping at the fruit stall",
+   "picture": "A colourful forest fruit stall with bananas, mangoes, pineapples and watermelons, a monkey paying a bear shopkeeper, other animals waiting."
+  }
+ ],
+ "rhyme": [
+  "Twenty take away fourteen, six is left,",
+  "Count it back, you're very deft!",
+  "Tens from tens and ones from ones,",
+  "Taking away is so much fun!"
+ ],
+ "activity": "Take 35 seeds. Give away 18. Count how many are left. Check by adding back.",
+ "talk": [
+  "How do you take away 18 from 29?",
+  "How can adding help you check a subtraction?",
+  "If you have 50 rupees and spend 32, how much is left?"
+ ],
+ "summary": "To take away, subtract tens from tens and ones from ones. We can check the answer by adding back.",
+ "questions": [
+  {
+   "prompt": "20 - 14 = ?",
+   "options": [
+    "6",
+    "14",
+    "34",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "Take 14 from 20 and 6 is left."
+  },
+  {
+   "prompt": "29 - 18 = ?",
+   "options": [
+    "11",
+    "21",
+    "47",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "20 - 10 = 10 and 9 - 8 = 1. So 11."
+  },
+  {
+   "prompt": "35 - 29 = ?",
+   "options": [
+    "6",
+    "14",
+    "64",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "29 + 6 = 35, so the difference is 6."
+  },
+  {
+   "prompt": "100 - 85 = ?",
+   "options": [
+    "15",
+    "25",
+    "85",
+    "185"
+   ],
+   "correct_index": 0,
+   "explanation": "85 + 15 = 100."
+  },
+  {
+   "prompt": "29 crows and 20 eagles. How many more crows?",
+   "options": [
+    "9",
+    "49",
+    "20",
+    "29"
+   ],
+   "correct_index": 0,
+   "explanation": "29 - 20 = 9."
+  }
+ ],
+ "rhyme_title": "A song to remember"
+}

@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-03",
+ "grade": 2,
+ "subject": "ICT",
+ "chapter_no": 3,
+ "lang": "en",
+ "title": "Show Me the Way",
+ "subtitle": "A car puzzle on the computer",
+ "hero_picture": "A busy road where a traffic policeman stops cars to let an ambulance pass first, people watching from the footpath.",
+ "sections": [
+  {
+   "heading": "Make Way!",
+   "text": [
+    "An ambulance must go first.",
+    "Other vehicles move aside to make a way.",
+    "Making way helps someone in need."
+   ],
+   "points": [
+    "Ambulance goes first",
+    "Others move aside",
+    "Help people in need"
+   ],
+   "caption": "Making way for the ambulance",
+   "picture": "An ambulance with flashing lights driving through a road while other cars move aside."
+  },
+  {
+   "heading": "The Car Puzzle",
+   "text": [
+    "Open GCompris, then Logic, then Finding the way.",
+    "A red car wants to get out of the parking area.",
+    "Other cars are blocking the way."
+   ],
+   "points": [
+    "Open GCompris",
+    "Find the way",
+    "Cars are blocking"
+   ],
+   "caption": "The parking puzzle",
+   "picture": "A laptop showing a parking-lot puzzle with small cars and one red car that must get out."
+  },
+  {
+   "heading": "Move the Cars",
+   "text": [
+    "Cars can move only forward or backward.",
+    "Move the other cars to make a path.",
+    "Then drive the red car out."
+   ],
+   "points": [
+    "Forward or backward",
+    "Make a path",
+    "Drive the red car out"
+   ],
+   "caption": "Moving the cars",
+   "picture": "Small toy cars on a grid; one car moves forward, another moves back to make a way."
+  },
+  {
+   "heading": "Think Ahead",
+   "text": [
+    "Think before you move.",
+    "Fewer moves is better.",
+    "Play all the levels!"
+   ],
+   "points": [
+    "Think first",
+    "Use fewer moves",
+    "Play all levels"
+   ],
+   "caption": "Puzzle solved",
+   "picture": "A smiling child solving a puzzle on a computer, a trophy cup on the screen."
+  }
+ ],
+ "rhyme": [
+  "Honk, honk, move aside,",
+  "Let the ambulance ride!",
+  "Forward, backward, find the way,",
+  "Solve the puzzle, hip hooray!"
+ ],
+ "activity": "Draw a road. Draw an ambulance and other vehicles making way for it.",
+ "talk": [
+  "Why should vehicles make way for an ambulance?",
+  "How can the cars move in the puzzle?",
+  "What did you do to get the red car out?"
+ ],
+ "summary": "Vehicles make way for an ambulance. In the puzzle, move the other cars forward or back to free the red car.",
+ "questions": [
+  {
+   "prompt": "Which vehicle should go first?",
+   "options": [
+    "Ambulance",
+    "Bicycle",
+    "Lorry",
+    "Auto"
+   ],
+   "correct_index": 0,
+   "explanation": "An ambulance carries people who need help fast."
+  },
+  {
+   "prompt": "In the puzzle, cars move?",
+   "options": [
+    "Only forward or backward",
+    "Any way they like",
+    "Up into the sky",
+    "Not at all"
+   ],
+   "correct_index": 0,
+   "explanation": "Cars slide only along their own line."
+  },
+  {
+   "prompt": "Which car must get out?",
+   "options": [
+    "The red car",
+    "The bus",
+    "The blue car",
+    "The truck"
+   ],
+   "correct_index": 0,
+   "explanation": "The goal is to free the red car."
+  },
+  {
+   "prompt": "What should you do before moving?",
+   "options": [
+    "Think",
+    "Close the game",
+    "Shout",
+    "Sleep"
+   ],
+   "correct_index": 0,
+   "explanation": "Thinking first saves moves."
+  },
+  {
+   "prompt": "This game is in which part of GCompris?",
+   "options": [
+    "Logic",
+    "Painting",
+    "Music",
+    "Sports"
+   ],
+   "correct_index": 0,
+   "explanation": "Finding the way is a logic game."
+  }
+ ]
+}

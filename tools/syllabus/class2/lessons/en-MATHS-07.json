@@ -1,0 +1,158 @@
+{
+ "key": "en-MATHS-07",
+ "grade": 2,
+ "subject": "Mathematics",
+ "chapter_no": 7,
+ "lang": "en",
+ "title": "Among Friends",
+ "subtitle": "Equal groups and times",
+ "hero_picture": "A friendly Kerala classroom with children sitting on benches in neat rows, a teacher in a saree giving oranges to the children from a basket on her table.",
+ "sections": [
+  {
+   "heading": "Oranges for All",
+   "text": [
+    "The teacher gave 2 oranges each to 5 children.",
+    "2 + 2 + 2 + 2 + 2 = 10.",
+    "5 sets of 2 is 5 times 2. We write 5 x 2 = 10."
+   ],
+   "points": [
+    "5 sets of 2",
+    "2 + 2 + 2 + 2 + 2 = 10",
+    "5 x 2 = 10"
+   ],
+   "caption": "Two oranges for each child",
+   "picture": "A teacher placing two oranges in front of each of five children sitting on a bench, the children smiling."
+  },
+  {
+   "heading": "Gift Boxes",
+   "text": [
+    "Each gift box has 2 cups.",
+    "3 boxes of 2 cups: 3 x 2 = 6 cups.",
+    "10 boxes: 10 x 2 = 20 cups."
+   ],
+   "points": [
+    "Each box has 2 cups",
+    "3 x 2 = 6",
+    "10 x 2 = 20"
+   ],
+   "caption": "Boxes of two cups",
+   "picture": "Colourful gift boxes in a row, each open box showing two cups inside, a girl counting them."
+  },
+  {
+   "heading": "Bicycle Song",
+   "text": [
+    "One cycle has two wheels.",
+    "Two cycles have four wheels. Three cycles have six wheels.",
+    "Counting in twos: 2, 4, 6, 8, 10."
+   ],
+   "points": [
+    "1 cycle: 2 wheels",
+    "3 cycles: 6 wheels",
+    "Count in twos"
+   ],
+   "caption": "Counting wheels",
+   "picture": "Five bicycles standing in a row in a school yard, children singing and counting the wheels together."
+  },
+  {
+   "heading": "Groups of Five",
+   "text": [
+    "One shoe flower has five petals.",
+    "Two flowers have ten petals. Three flowers have fifteen petals.",
+    "6 sets of 5 is 6 x 5 = 30."
+   ],
+   "points": [
+    "1 flower: 5 petals",
+    "3 x 5 = 15",
+    "6 x 5 = 30"
+   ],
+   "caption": "Shoe flowers with five petals",
+   "picture": "Red hibiscus flowers with five petals each arranged in a row on a green background, a child pointing and counting."
+  },
+  {
+   "heading": "Packets of Unniyappam",
+   "text": [
+    "Each packet has 10 unniyappams.",
+    "3 packets: 10 + 10 + 10 = 30. That is 3 x 10.",
+    "7 packets of 10 make 70."
+   ],
+   "points": [
+    "Each packet has 10",
+    "3 x 10 = 30",
+    "7 x 10 = 70"
+   ],
+   "caption": "Packets of ten unniyappams",
+   "picture": "A family at a home kitchen packing small round golden unniyappams into packets of ten, children helping, packets lined up on a table."
+  }
+ ],
+ "rhyme": [
+  "Two, four, six, eight,",
+  "Counting wheels, isn't it great!",
+  "Five, ten, fifteen, twenty,",
+  "Equal groups give us plenty!"
+ ],
+ "activity": "Make 4 equal groups of 5 seeds each. Write it as adding and as times. How many seeds in all?",
+ "talk": [
+  "How many legs do 4 birds have?",
+  "What is 3 times 5?",
+  "How can you share 10 laddus equally among 2 friends?"
+ ],
+ "summary": "Adding the same number again and again is called times. 5 sets of 2 is 5 x 2 = 10.",
+ "questions": [
+  {
+   "prompt": "5 sets of 2 = ?",
+   "options": [
+    "10",
+    "7",
+    "52",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "2 + 2 + 2 + 2 + 2 = 10."
+  },
+  {
+   "prompt": "3 x 5 = ?",
+   "options": [
+    "15",
+    "8",
+    "35",
+    "53"
+   ],
+   "correct_index": 0,
+   "explanation": "5 + 5 + 5 = 15."
+  },
+  {
+   "prompt": "How many wheels on 4 bicycles?",
+   "options": [
+    "8",
+    "4",
+    "6",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "4 x 2 = 8 wheels."
+  },
+  {
+   "prompt": "7 packets of 10 = ?",
+   "options": [
+    "70",
+    "17",
+    "710",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "7 x 10 = 70."
+  },
+  {
+   "prompt": "2 + 2 + 2 is the same as?",
+   "options": [
+    "3 x 2",
+    "2 x 2",
+    "3 + 2",
+    "6 x 2"
+   ],
+   "correct_index": 0,
+   "explanation": "Three sets of 2 is 3 x 2."
+  }
+ ],
+ "rhyme_title": "A song to remember"
+}

@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-02",
+ "grade": 2,
+ "subject": "ICT",
+ "chapter_no": 2,
+ "lang": "en",
+ "title": "Where?",
+ "subtitle": "Words for position",
+ "hero_picture": "Two school children looking around for hidden kittens in a sunny room, three kittens peeping out of a basket, a panda pointing.",
+ "sections": [
+  {
+   "heading": "Hide and Seek",
+   "text": [
+    "Kingini and her friends are hiding.",
+    "Where are they? Under the table, behind the box, on the chair.",
+    "Words like under, on and behind tell us where things are."
+   ],
+   "points": [
+    "Under",
+    "On",
+    "Behind"
+   ],
+   "caption": "Kittens hiding",
+   "picture": "Kittens hiding in different places: one under a table, one on a chair, one behind a box."
+  },
+  {
+   "heading": "The Game of Positions",
+   "text": [
+    "Open GCompris, then Logic, then Find the location.",
+    "The computer asks where something is.",
+    "Click the right answer and press OK."
+   ],
+   "points": [
+    "Open GCompris",
+    "Find the location",
+    "Click OK"
+   ],
+   "caption": "Playing on the computer",
+   "picture": "A laptop showing a simple room with a box, and a child pointing at the screen to say where a toy is."
+  },
+  {
+   "heading": "In Front and Behind",
+   "text": [
+    "The ball is in front of the box.",
+    "The ball is behind the box.",
+    "The ball is on the box or under the box."
+   ],
+   "points": [
+    "In front of",
+    "Behind",
+    "On, under"
+   ],
+   "caption": "Where is the ball?",
+   "picture": "A small toy shown in front of, behind, on top of and under a box, four little pictures side by side."
+  },
+  {
+   "heading": "Play All Levels",
+   "text": [
+    "Each level is a little harder.",
+    "Read the question carefully.",
+    "Play all the levels!"
+   ],
+   "points": [
+    "Levels get harder",
+    "Read carefully",
+    "Play all levels"
+   ],
+   "caption": "Getting it right",
+   "picture": "A child happily clicking OK on a computer game, a green tick appearing on the screen."
+  }
+ ],
+ "rhyme": [
+  "Under the table, on the chair,",
+  "Behind the box — who's there?",
+  "In front, behind, up and down,",
+  "Find the kitten all around!"
+ ],
+ "activity": "Hide a toy in your room. Give your friend clues using on, under, behind and in front of.",
+ "talk": [
+  "Where is your school bag now?",
+  "What is behind you?",
+  "Which words tell us where things are?"
+ ],
+ "summary": "Words like on, under, behind and in front of tell us where things are.",
+ "questions": [
+  {
+   "prompt": "The cat sits ___ the chair (on top).",
+   "options": [
+    "on",
+    "under",
+    "behind",
+    "in"
+   ],
+   "correct_index": 0,
+   "explanation": "On top means on."
+  },
+  {
+   "prompt": "The ball is below the table. It is ___ the table.",
+   "options": [
+    "under",
+    "on",
+    "above",
+    "behind"
+   ],
+   "correct_index": 0,
+   "explanation": "Below means under."
+  },
+  {
+   "prompt": "Which game finds positions in GCompris?",
+   "options": [
+    "Find the location",
+    "Tic Tac Toe",
+    "Paint",
+    "Calculator"
+   ],
+   "correct_index": 0,
+   "explanation": "The Logic section has the location game."
+  },
+  {
+   "prompt": "After choosing the answer, we click?",
+   "options": [
+    "OK",
+    "Close",
+    "Delete",
+    "Shut down"
+   ],
+   "correct_index": 0,
+   "explanation": "OK checks the answer."
+  },
+  {
+   "prompt": "Behind means?",
+   "options": [
+    "At the back",
+    "On top",
+    "In front",
+    "Inside"
+   ],
+   "correct_index": 0,
+   "explanation": "Behind is at the back of something."
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "key": "en-ENG-01",
+ "grade": 2,
+ "subject": "English",
+ "chapter_no": 1,
+ "lang": "en",
+ "title": "An Umbrella for All",
+ "subtitle": "There is always room for one more friend",
+ "hero_picture": "A big red mushroom with white spots in a rainy green meadow, a small ant, a butterfly, a mouse, a sparrow and a rabbit happily squeezed together underneath it, a frog sitting on top.",
+ "sections": [
+  {
+   "heading": "Rain, Rain!",
+   "text": [
+    "A small ant was looking for food.",
+    "Suddenly it started raining.",
+    "The ant saw a tiny mushroom and sat under it. The mushroom was his umbrella!"
+   ],
+   "points": [
+    "The ant was looking for food",
+    "It started raining",
+    "The mushroom became an umbrella"
+   ],
+   "caption": "The ant under a tiny mushroom",
+   "picture": "A small red ant sitting under a tiny red mushroom with yellow spots while rain pours down on the grass around it."
+  },
+  {
+   "heading": "Please Let Me In",
+   "text": [
+    "A wet butterfly came. \"I can't fly. Please let me in.\"",
+    "\"There is no space,\" said the ant. \"I shall sit close to you,\" said the butterfly.",
+    "Then a mouse came, and a little sparrow too. They all moved closer."
+   ],
+   "points": [
+    "The butterfly was wet",
+    "The mouse came running",
+    "The sparrow could not fly"
+   ],
+   "caption": "Friends move closer to make space",
+   "picture": "A wet orange butterfly, a grey mouse and a small dripping sparrow squeezing in next to an ant under a mushroom in the rain."
+  },
+  {
+   "heading": "Hide the Rabbit!",
+   "text": [
+    "A rabbit came running. \"Save me! A fox is chasing me.\"",
+    "The friends made space and hid the rabbit.",
+    "The fox came and looked around. \"There is no space here,\" said the ant. The fox ran off."
+   ],
+   "points": [
+    "The rabbit was afraid",
+    "The friends hid him",
+    "The fox went away"
+   ],
+   "caption": "The fox cannot find the rabbit",
+   "picture": "A sly fox sniffing around in the rain near a big mushroom, a scared white rabbit hidden behind the butterfly's wings and the sparrow under the mushroom."
+  },
+  {
+   "heading": "The Mushroom Has Grown!",
+   "text": [
+    "The rain stopped. The sun came out.",
+    "\"At first there was space only for me. How did we all fit?\" asked the ant.",
+    "The frog laughed. \"Mushrooms grow in the rain!\" The mushroom had grown big."
+   ],
+   "points": [
+    "The rain stopped",
+    "The frog laughed",
+    "Mushrooms grow in the rain"
+   ],
+   "caption": "The big mushroom and the laughing frog",
+   "picture": "A sunny meadow after rain, a now very big mushroom, a green frog sitting on top laughing, the ant, butterfly, mouse, sparrow and rabbit looking up surprised."
+  },
+  {
+   "heading": "Snail Brings the Mail",
+   "text": [
+    "Mr. Snail is the postman of the forest.",
+    "Every day he brings the mail without fail.",
+    "\"Hello, Mr. Fox, you have a box!\" Slow and steady, he never forgets."
+   ],
+   "points": [
+    "Mr. Snail is the postman",
+    "He brings mail every day",
+    "Slow and steady"
+   ],
+   "caption": "Mr. Snail, the forest postman",
+   "picture": "A friendly snail with a red postman's bag full of letters on its shell, giving a small parcel box to a smiling fox in a sunny forest."
+  }
+ ],
+ "rhyme": [
+  "Pitter patter, falling rain,",
+  "Come inside, my friends, again.",
+  "Move a little, make some room,",
+  "We all fit under the mushroom!"
+ ],
+ "activity": "Draw a mushroom umbrella and the friends who hid under it. Write their names.",
+ "talk": [
+  "Who came first to the mushroom?",
+  "Why did the friends hide the rabbit?",
+  "Why did the mushroom have space for everyone?"
+ ],
+ "summary": "The friends shared the mushroom and kept each other safe. Mushrooms grow in the rain!",
+ "questions": [
+  {
+   "prompt": "Where did the ant sit when it rained?",
+   "options": [
+    "Under a mushroom",
+    "On a tree",
+    "In a house",
+    "Under a stone"
+   ],
+   "correct_index": 0,
+   "explanation": "The ant made the mushroom his umbrella."
+  },
+  {
+   "prompt": "Why could the butterfly not fly?",
+   "options": [
+    "Her wings were wet",
+    "She was sleepy",
+    "She was hungry",
+    "She was tiny"
+   ],
+   "correct_index": 0,
+   "explanation": "Wet wings are too heavy to fly."
+  },
+  {
+   "prompt": "Who was chasing the rabbit?",
+   "options": [
+    "A fox",
+    "A cat",
+    "A frog",
+    "A mouse"
+   ],
+   "correct_index": 0,
+   "explanation": "A fox was chasing the rabbit."
+  },
+  {
+   "prompt": "Why did all the animals fit under the mushroom?",
+   "options": [
+    "The mushroom grew in the rain",
+    "They became small",
+    "The ant went away",
+    "The frog helped"
+   ],
+   "correct_index": 0,
+   "explanation": "The frog laughed: mushrooms grow in the rain."
+  },
+  {
+   "prompt": "Who brings the mail in the forest?",
+   "options": [
+    "Mr. Snail",
+    "Mr. Fox",
+    "The frog",
+    "The rabbit"
+   ],
+   "correct_index": 0,
+   "explanation": "Mr. Snail brings the mail every day."
+  }
+ ],
+ "rhyme_title": "A song to remember"
+}

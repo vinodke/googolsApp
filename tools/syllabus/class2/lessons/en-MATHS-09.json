@@ -1,0 +1,158 @@
+{
+ "key": "en-MATHS-09",
+ "grade": 2,
+ "subject": "Mathematics",
+ "chapter_no": 9,
+ "lang": "en",
+ "title": "Calendar Games",
+ "subtitle": "Clocks, days and months",
+ "hero_picture": "A family with two children standing on a railway platform next to a long modern train, a big platform clock on a pillar, backpacks and suitcases.",
+ "sections": [
+  {
+   "heading": "Train Journey",
+   "text": [
+    "Heera's train started at 7 o'clock in the morning.",
+    "It reached the next town at 8 o'clock. One hour passed.",
+    "The short hand shows the hour. The long hand shows the minutes."
+   ],
+   "points": [
+    "Started at 7 o'clock",
+    "Reached at 8 o'clock",
+    "Short hand shows the hour"
+   ],
+   "caption": "Clocks on the journey",
+   "picture": "A girl looking out of a train window at backwaters and coconut trees, a round wall clock in the train showing the hands clearly (no numbers)."
+  },
+  {
+   "heading": "Days of the Week",
+   "text": [
+    "There are 7 days in a week.",
+    "Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday.",
+    "The family started on a Tuesday and came back on Saturday."
+   ],
+   "points": [
+    "7 days in a week",
+    "Say them in order",
+    "Count the days"
+   ],
+   "caption": "A week of fun",
+   "picture": "Seven little suns in a row, each in a different colour, with a happy child doing a different activity under each one."
+  },
+  {
+   "heading": "Reading the Calendar",
+   "text": [
+    "A calendar shows the days and dates of a month.",
+    "They started on the 9th and came back on the 13th.",
+    "9, 10, 11, 12, 13 — they were away for 5 days."
+   ],
+   "points": [
+    "A calendar has dates",
+    "Count from 9 to 13",
+    "5 days away"
+   ],
+   "caption": "Looking at the calendar",
+   "picture": "A boy and a girl pointing at a big wall calendar with coloured squares, some squares circled with a red pen (no readable numbers)."
+  },
+  {
+   "heading": "Twelve Months",
+   "text": [
+    "There are 12 months in a year.",
+    "Some months have 31 days and some have 30 days.",
+    "February has only 28 days, or 29 in a leap year."
+   ],
+   "points": [
+    "12 months in a year",
+    "31 or 30 days",
+    "February is short"
+   ],
+   "caption": "Months of the year",
+   "picture": "Twelve small calendar pages in a circle, each with a different seasonal picture: rain, sun, flowers, kites, a festival lamp, a Christmas star."
+  },
+  {
+   "heading": "Calendar Puzzles",
+   "text": [
+    "Look at four dates in a square on the calendar: 6, 7, 13, 14.",
+    "6 + 14 = 20 and 7 + 13 = 20. The diagonals give the same sum!",
+    "Try it with other squares."
+   ],
+   "points": [
+    "Pick a 2 by 2 square",
+    "Add the diagonals",
+    "Same sum!"
+   ],
+   "caption": "A calendar puzzle",
+   "picture": "Two children smiling and doing a puzzle on a big calendar on the classroom wall, one drawing a square around four dates."
+  }
+ ],
+ "rhyme": [
+  "Sunday, Monday, Tuesday too,",
+  "Wednesday, Thursday, something new!",
+  "Friday, Saturday, now we're done,",
+  "Seven days — let's have fun!"
+ ],
+ "activity": "Make a calendar for this month. Mark your birthday or a holiday. Count the days until then.",
+ "talk": [
+  "What time do you go to school?",
+  "How many days are there in a week?",
+  "Which month has your birthday?"
+ ],
+ "summary": "Clocks show the time. A week has 7 days and a year has 12 months. A calendar helps us count days.",
+ "questions": [
+  {
+   "prompt": "How many days are in a week?",
+   "options": [
+    "7",
+    "5",
+    "12",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "There are seven days in a week."
+  },
+  {
+   "prompt": "How many months are in a year?",
+   "options": [
+    "12",
+    "7",
+    "10",
+    "31"
+   ],
+   "correct_index": 0,
+   "explanation": "A year has twelve months."
+  },
+  {
+   "prompt": "Which hand of the clock shows the hour?",
+   "options": [
+    "The short hand",
+    "The long hand",
+    "Both",
+    "Neither"
+   ],
+   "correct_index": 0,
+   "explanation": "The short hand points to the hour."
+  },
+  {
+   "prompt": "From the 9th to the 13th, how many days?",
+   "options": [
+    "5",
+    "4",
+    "13",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "9, 10, 11, 12, 13 — that is 5 days."
+  },
+  {
+   "prompt": "Which month is the shortest?",
+   "options": [
+    "February",
+    "January",
+    "May",
+    "December"
+   ],
+   "correct_index": 0,
+   "explanation": "February has 28 or 29 days."
+  }
+ ],
+ "rhyme_title": "A song to remember"
+}

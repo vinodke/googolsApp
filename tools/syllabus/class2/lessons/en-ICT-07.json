@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-07",
+ "grade": 2,
+ "subject": "ICT",
+ "chapter_no": 7,
+ "lang": "en",
+ "title": "Wonders in Mirror",
+ "subtitle": "Mirror images",
+ "hero_picture": "A boy looking into a round standing mirror and seeing his reflection raising the opposite hand, his friends watching amazed.",
+ "sections": [
+  {
+   "heading": "In the Mirror",
+   "text": [
+    "Brother wore a watch on his right hand.",
+    "In the mirror, the watch looks like it is on the left!",
+    "A mirror shows things the other way round."
+   ],
+   "points": [
+    "Mirror shows the opposite side",
+    "Right looks like left",
+    "Try it yourself"
+   ],
+   "caption": "Looking in the mirror",
+   "picture": "A child raising the right hand in front of a mirror while the reflection seems to raise the left hand."
+  },
+  {
+   "heading": "Open the Game",
+   "text": [
+    "Open GCompris, then Mirror the given image.",
+    "A picture is made of coloured boxes.",
+    "Make the same picture on the other side, like in a mirror."
+   ],
+   "points": [
+    "Open GCompris",
+    "Mirror the image",
+    "Make it on the other side"
+   ],
+   "caption": "The mirror game",
+   "picture": "A computer screen with a grid of coloured squares on one side and an empty grid on the other side, separated by a mirror line."
+  },
+  {
+   "heading": "Colour the Boxes",
+   "text": [
+    "Choose a colour.",
+    "Click the boxes on the empty side.",
+    "The two sides should look like mirror images."
+   ],
+   "points": [
+    "Pick a colour",
+    "Click the boxes",
+    "Match like a mirror"
+   ],
+   "caption": "Mirror patterns in nature",
+   "picture": "A butterfly whose two wings are exactly the same on both sides, a dotted mirror line through its body."
+  },
+  {
+   "heading": "Play All Levels",
+   "text": [
+    "The pictures get bigger.",
+    "Check each row carefully.",
+    "Play all the levels!"
+   ],
+   "points": [
+    "Bigger pictures",
+    "Check each row",
+    "Play all levels"
+   ],
+   "caption": "Mirror image done",
+   "picture": "A child happily colouring the mirror image grid on a computer, a green tick appearing."
+  }
+ ],
+ "rhyme": [
+  "Lift your right, and in the glass,",
+  "Your left goes up — how funny, alas!",
+  "A butterfly with wings the same,",
+  "Mirror pictures — what a game!"
+ ],
+ "activity": "Fold a paper in half. Put paint on one side and press. Open it to see a mirror picture.",
+ "talk": [
+  "What happens when you raise your right hand in front of a mirror?",
+  "Name a thing that looks the same on both sides.",
+  "How do you make the mirror picture in the game?"
+ ],
+ "summary": "A mirror shows things the other way round. Mirror images look the same on both sides of the mirror line.",
+ "questions": [
+  {
+   "prompt": "In a mirror, your right hand looks like your?",
+   "options": [
+    "Left hand",
+    "Right hand",
+    "Foot",
+    "Head"
+   ],
+   "correct_index": 0,
+   "explanation": "Mirrors swap left and right."
+  },
+  {
+   "prompt": "Which has two sides that look the same?",
+   "options": [
+    "A butterfly",
+    "A shoe",
+    "A key",
+    "The letter F"
+   ],
+   "correct_index": 0,
+   "explanation": "A butterfly's wings match."
+  },
+  {
+   "prompt": "In the game, we colour the?",
+   "options": [
+    "Empty side to match",
+    "Whole screen black",
+    "Mirror line",
+    "Keyboard"
+   ],
+   "correct_index": 0,
+   "explanation": "Make the empty side a mirror image."
+  },
+  {
+   "prompt": "Before clicking boxes, we choose a?",
+   "options": [
+    "Colour",
+    "Song",
+    "Word",
+    "Number"
+   ],
+   "correct_index": 0,
+   "explanation": "Pick the colour first."
+  },
+  {
+   "prompt": "A mirror shows things?",
+   "options": [
+    "The other way round",
+    "Upside down always",
+    "Bigger",
+    "In black and white"
+   ],
+   "correct_index": 0,
+   "explanation": "Left and right swap in a mirror."
+  }
+ ]
+}

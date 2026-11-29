@@ -1,0 +1,157 @@
+{
+ "key": "en-MATHS-04",
+ "grade": 2,
+ "subject": "Mathematics",
+ "chapter_no": 4,
+ "lang": "en",
+ "title": "Gift Box",
+ "subtitle": "Coins, notes and money sums",
+ "hero_picture": "An uncle arriving at a cosy home holding two colourful wrapped gift boxes, a happy boy and girl running to greet him, a little house-shaped savings box on a table.",
+ "sections": [
+  {
+   "heading": "The Savings Box",
+   "text": [
+    "Uncle gave Fisin and Fisa a savings box that looks like a little house.",
+    "They kept their coins and notes in it.",
+    "They counted: 1-rupee, 2-rupee, 5-rupee and 10-rupee coins."
+   ],
+   "points": [
+    "A house-shaped savings box",
+    "Coins and notes",
+    "Count your money"
+   ],
+   "caption": "Coins in the savings box",
+   "picture": "A little house-shaped money box with Indian coins of 1, 2, 5 and 10 rupees and a few currency notes spread out beside it, a boy and girl counting."
+  },
+  {
+   "heading": "Notes We Know",
+   "text": [
+    "We have notes of 10, 20, 50, 100, 200 and 500 rupees.",
+    "Two 50-rupee notes make 100 rupees.",
+    "Ten 10-rupee notes also make 100 rupees."
+   ],
+   "points": [
+    "50 + 50 = 100",
+    "Ten 10s = 100",
+    "Five 20s = 100"
+   ],
+   "caption": "Rupee notes",
+   "picture": "Indian rupee notes of 10, 20, 50 and 100 laid out neatly in groups on a table, with small simple counting stones next to each group. No readable text."
+  },
+  {
+   "heading": "Half Price!",
+   "text": [
+    "The toy shop had a half-price sale.",
+    "A doll priced 40 rupees costs only 20 rupees.",
+    "Half of 10 is 5. Twice 5 is 10."
+   ],
+   "points": [
+    "Half of 40 = 20",
+    "Half of 10 = 5",
+    "Twice 5 = 10"
+   ],
+   "caption": "The toy shop sale",
+   "picture": "A colourful toy shop with a teddy bear, a toy duck, a toy aeroplane, a ball and a toy rabbit on the shelves with small blank price tags, a half-price sale sign shape (blank)."
+  },
+  {
+   "heading": "Money Matters",
+   "text": [
+    "After a month they opened the savings box.",
+    "20 one-rupee coins add up to 20 rupees.",
+    "To make 50 rupees, we need five 10-rupee notes."
+   ],
+   "points": [
+    "Count your savings",
+    "20 ones = 20 rupees",
+    "Five 10s = 50"
+   ],
+   "caption": "Counting the savings",
+   "picture": "A girl and a boy happily counting coins from a broken-open house-shaped savings box into piles of ten."
+  },
+  {
+   "heading": "Sharing Helps",
+   "text": [
+    "They read about a young woman who needed help.",
+    "Fisin and Fisa gave some of their savings.",
+    "Saving money helps us and helps others too."
+   ],
+   "points": [
+    "Save a little",
+    "Help others",
+    "Sharing is caring"
+   ],
+   "caption": "Giving to help",
+   "picture": "Two children with their parents putting money into a donation box at a small help table, a kind feeling, plants around."
+  }
+ ],
+ "rhyme": [
+  "One rupee, two rupee, five and ten,",
+  "Put them in the box, count again!",
+  "Twenty, fifty, a hundred too,",
+  "Saving is fun for me and you!"
+ ],
+ "activity": "Make a play shop with old boxes. Put price tags from 1 to 50 rupees. Buy and sell with paper coins.",
+ "talk": [
+  "What notes and coins have you seen?",
+  "How many 10-rupee notes make 50 rupees?",
+  "Why is it good to save money?"
+ ],
+ "summary": "We use coins and notes to buy things. We can add money, find half and twice, and save to help others.",
+ "questions": [
+  {
+   "prompt": "Two 50-rupee notes make?",
+   "options": [
+    "100 rupees",
+    "50 rupees",
+    "150 rupees",
+    "20 rupees"
+   ],
+   "correct_index": 0,
+   "explanation": "50 + 50 = 100."
+  },
+  {
+   "prompt": "Half of 40 rupees is?",
+   "options": [
+    "20 rupees",
+    "10 rupees",
+    "80 rupees",
+    "4 rupees"
+   ],
+   "correct_index": 0,
+   "explanation": "40 split into two equal parts is 20 each."
+  },
+  {
+   "prompt": "How many 10-rupee notes make 50 rupees?",
+   "options": [
+    "5",
+    "10",
+    "2",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "10 + 10 + 10 + 10 + 10 = 50."
+  },
+  {
+   "prompt": "Twice 5 is?",
+   "options": [
+    "10",
+    "5",
+    "15",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "5 + 5 = 10."
+  },
+  {
+   "prompt": "Ten 10-rupee notes make?",
+   "options": [
+    "100 rupees",
+    "10 rupees",
+    "20 rupees",
+    "1000 rupees"
+   ],
+   "correct_index": 0,
+   "explanation": "10 tens make 100."
+  }
+ ]
+}

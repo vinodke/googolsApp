@@ -1,0 +1,158 @@
+{
+ "key": "en-ENG-02",
+ "grade": 2,
+ "subject": "English",
+ "chapter_no": 2,
+ "lang": "en",
+ "title": "A Piece of Cake",
+ "subtitle": "The elephant family and the midnight cake",
+ "hero_picture": "A cosy living room with a cheerful elephant family: a mother elephant in a flowery dress, a father elephant and four little elephant kids gathered around a beautiful cream cake on a table.",
+ "sections": [
+  {
+   "heading": "Too Fat!",
+   "text": [
+    "The mother elephant looked sad. \"I am very fat!\"",
+    "\"No more cakes and biscuits from today,\" she said.",
+    "\"We will eat less and work more.\""
+   ],
+   "points": [
+    "Mother felt fat",
+    "No more cakes",
+    "Eat less, work more"
+   ],
+   "caption": "The worried mother elephant",
+   "picture": "A mother elephant in a flowery dress looking at herself sadly, her little elephant kids patting her and smiling."
+  },
+  {
+   "heading": "Exercise Every Day",
+   "text": [
+    "Breakfast was coconut and sugarcane. Tea was bitter gourd juice!",
+    "The family went jogging, stretching, bending and cycling.",
+    "Everyone got tired, but nobody got thinner."
+   ],
+   "points": [
+    "Coconut and sugarcane",
+    "Bitter gourd juice",
+    "Jogging and cycling"
+   ],
+   "caption": "The elephant family exercising in the park",
+   "picture": "An elephant family exercising in a green park: one jogging, one doing sit-ups, one cycling, one stretching, all sweating and smiling."
+  },
+  {
+   "heading": "A Parcel from Grandma",
+   "text": [
+    "Ding-dong! The door bell rang. A parcel had come from Grandma.",
+    "Inside was a big cake with sugar flowers on it.",
+    "\"Let's keep it for guests,\" said the mother. She put it in the fridge."
+   ],
+   "points": [
+    "A parcel came",
+    "A cake from Grandma",
+    "The cake went into the fridge"
+   ],
+   "caption": "Grandma's cake",
+   "picture": "Elephant kids dancing with joy around a big round sponge cake decorated with colourful sugar flowers on a table."
+  },
+  {
+   "heading": "Midnight in the Kitchen",
+   "text": [
+    "At midnight the mother elephant tiptoed to the kitchen.",
+    "She opened the fridge. Only one piece of cake was left!",
+    "\"Got you!\" The father and the kids were under the table, eating cake."
+   ],
+   "points": [
+    "Mother went to the kitchen",
+    "Only one piece was left",
+    "Everyone was eating cake"
+   ],
+   "caption": "Caught under the table!",
+   "picture": "A dark kitchen at night lit by the open fridge light, a surprised mother elephant holding an almost empty cake box, the father and kids hiding under the table with cake on their trunks."
+  },
+  {
+   "heading": "Cake is Energy!",
+   "text": [
+    "Everyone laughed.",
+    "Mother ate the last piece with a smile.",
+    "\"Tomorrow we will work out even harder!\" she said."
+   ],
+   "points": [
+    "Everyone laughed",
+    "Mother ate the last piece",
+    "Work out tomorrow"
+   ],
+   "caption": "The happy elephant family",
+   "picture": "The whole elephant family laughing together in the kitchen, the mother elephant happily eating the last piece of cake."
+  }
+ ],
+ "rhyme": [
+  "Coconut and sugarcane,",
+  "Jogging in the sun and rain,",
+  "A piece of cake, a little treat,",
+  "Then exercise from head to feet!"
+ ],
+ "activity": "Draw your favourite cake and decorate it with colours. Write three words about how it tastes.",
+ "talk": [
+  "Why did the mother elephant stop making cakes?",
+  "Who sent the cake?",
+  "Who ate the cake at night?"
+ ],
+ "summary": "The elephant family tried to eat less and exercise. In the end, everyone enjoyed Grandma's cake together.",
+ "questions": [
+  {
+   "prompt": "Why was the mother elephant sad?",
+   "options": [
+    "She thought she was too fat",
+    "She lost her bag",
+    "It was raining",
+    "She was hungry"
+   ],
+   "correct_index": 0,
+   "explanation": "She said, \"I am very fat!\""
+  },
+  {
+   "prompt": "What did they drink for tea?",
+   "options": [
+    "Bitter gourd juice",
+    "Milk shake",
+    "Hot chocolate",
+    "Lemon tea"
+   ],
+   "correct_index": 0,
+   "explanation": "Mother gave them bitter gourd juice."
+  },
+  {
+   "prompt": "Who sent the cake?",
+   "options": [
+    "Grandma",
+    "The teacher",
+    "A friend",
+    "The shopkeeper"
+   ],
+   "correct_index": 0,
+   "explanation": "The parcel came from Grandma."
+  },
+  {
+   "prompt": "Where did the mother keep the cake?",
+   "options": [
+    "In the fridge",
+    "On the roof",
+    "Under the bed",
+    "In the garden"
+   ],
+   "correct_index": 0,
+   "explanation": "She put it in the fridge for guests."
+  },
+  {
+   "prompt": "Where were the father and kids at midnight?",
+   "options": [
+    "Under the table eating cake",
+    "In the park",
+    "Asleep in bed",
+    "At school"
+   ],
+   "correct_index": 0,
+   "explanation": "They were all eating cake under the table!"
+  }
+ ],
+ "rhyme_title": "A song to remember"
+}

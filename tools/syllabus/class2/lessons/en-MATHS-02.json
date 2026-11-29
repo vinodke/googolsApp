@@ -1,0 +1,157 @@
+{
+ "key": "en-MATHS-02",
+ "grade": 2,
+ "subject": "Mathematics",
+ "chapter_no": 2,
+ "lang": "en",
+ "title": "Hide and Seek",
+ "subtitle": "Numbers up to 50 and beyond",
+ "hero_picture": "Children playing hide and seek in a green backyard with many shady trees and a house with a red-tiled roof; one girl counting with eyes closed against a tree trunk, others hiding behind trees.",
+ "sections": [
+  {
+   "heading": "Count up to 50",
+   "text": [
+    "Niya counted up to 50 while her friends hid.",
+    "She skipped some numbers! 13, 14, 15... 27, 28, 29, 30.",
+    "When we count, we say every number in order."
+   ],
+   "points": [
+    "Count in order",
+    "Do not skip numbers",
+    "Count up to 50"
+   ],
+   "caption": "Counting for hide and seek",
+   "picture": "A girl leaning on a tree with eyes covered, counting; floating number bubbles 1 to 50 drawn only as dots and fruit groups (no digits), other children hiding."
+  },
+  {
+   "heading": "Groups of Ten",
+   "text": [
+    "Count 45 apples. Make groups of ten.",
+    "4 groups of ten and 5 more: 40 and 5 make 45.",
+    "Groups of ten make counting quick."
+   ],
+   "points": [
+    "Group in tens",
+    "4 tens and 5 ones = 45",
+    "Counting is faster"
+   ],
+   "caption": "Fruits in groups of ten",
+   "picture": "Fruits in neat groups of ten: five bunches of ten red apples, three bunches of ten mangoes and some loose fruits, a basket beside them."
+  },
+  {
+   "heading": "Tens and Ones",
+   "text": [
+    "A bundle of 10 straws is one ten.",
+    "3 tens and 6 ones make 36.",
+    "In 36, 3 is in the tens place and 6 is in the ones place."
+   ],
+   "points": [
+    "10 ones = 1 ten",
+    "3 tens 6 ones = 36",
+    "Tens place, ones place"
+   ],
+   "caption": "Bundles of ten and loose straws",
+   "picture": "Bundles of ten paper straws tied with rubber bands and some single loose straws next to them on a table, a child counting them."
+  },
+  {
+   "heading": "More and Less",
+   "text": [
+    "Niya got 7 more points than Sohan's 40. That is 47.",
+    "Sohan got 14 less than 44. That is 30.",
+    "Mother is 5 years more than 40. She is 45."
+   ],
+   "points": [
+    "7 more than 40 = 47",
+    "14 less than 44 = 30",
+    "Use more and less"
+   ],
+   "caption": "Ages in the family",
+   "picture": "A family on a sofa: a grandfather, a mother, a father and two children, with a small birthday cake on a table, everyone smiling."
+  },
+  {
+   "heading": "Smallest to Biggest",
+   "text": [
+    "Look at the cards: 30, 49, 18, 21, 37.",
+    "The smallest is 18. The biggest is 49.",
+    "In order: 18, 21, 30, 37, 49."
+   ],
+   "points": [
+    "Find the smallest",
+    "Find the biggest",
+    "Write in order"
+   ],
+   "caption": "Cards in order",
+   "picture": "Two children playing with cards on the floor, arranging them in a row from small pile to big pile, looking happy."
+  }
+ ],
+ "rhyme": [
+  "One ten, two tens, three tens, four,",
+  "Five tens make fifty, count some more!",
+  "Tens on the left and ones on the right,",
+  "Counting numbers is my delight!"
+ ],
+ "activity": "Collect 40 small sticks or seeds. Make bundles of ten. How many tens? How many ones?",
+ "talk": [
+  "How many tens are there in 50?",
+  "What number comes just after 29?",
+  "What is the age of each person in your home?"
+ ],
+ "summary": "Numbers can be made of tens and ones. 4 tens and 5 ones make 45. We can compare and order numbers.",
+ "questions": [
+  {
+   "prompt": "4 tens and 5 ones make?",
+   "options": [
+    "45",
+    "54",
+    "9",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "4 tens = 40, and 5 more makes 45."
+  },
+  {
+   "prompt": "What comes just after 29?",
+   "options": [
+    "30",
+    "28",
+    "39",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "After 29 comes 30."
+  },
+  {
+   "prompt": "7 more than 40 is?",
+   "options": [
+    "47",
+    "33",
+    "70",
+    "41"
+   ],
+   "correct_index": 0,
+   "explanation": "40 and 7 make 47."
+  },
+  {
+   "prompt": "Which is the biggest: 18, 49, 30, 21?",
+   "options": [
+    "49",
+    "18",
+    "30",
+    "21"
+   ],
+   "correct_index": 0,
+   "explanation": "49 has the most tens."
+  },
+  {
+   "prompt": "How many ones make one ten?",
+   "options": [
+    "10",
+    "5",
+    "100",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "10 ones make one ten."
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "key": "en-MATHS-03",
+ "grade": 2,
+ "subject": "Mathematics",
+ "chapter_no": 3,
+ "lang": "en",
+ "title": "For a Better Tomorrow",
+ "subtitle": "Numbers up to 100 and beyond",
+ "hero_picture": "A Kerala family cleaning their house and yard together for a village cleanliness competition: father sweeping with a broom, mother cleaning the veranda, a boy and a girl carrying a bucket, a neat house with a garden.",
+ "sections": [
+  {
+   "heading": "Clean Village",
+   "text": [
+    "The village started a cleanliness competition.",
+    "Raihan and Riya's family cleaned the house.",
+    "They bought a mop, soap and brooms. 2 brooms of Rs. 20 each cost Rs. 40. 20 doubled is 40."
+   ],
+   "points": [
+    "A cleanliness competition",
+    "Buy things for cleaning",
+    "20 + 20 = 40"
+   ],
+   "caption": "Separating the waste",
+   "picture": "Two children sorting garbage into separate bins: plastic bottles in one, paper in another, food waste in a third, wearing gloves."
+  },
+  {
+   "heading": "Numbers to 99",
+   "text": [
+    "The Haritha team collected waste from houses 45 to 99.",
+    "We write numbers in order: 58, 59, 60, 61 ... 99.",
+    "84 is eighty-four: 8 tens and 4 ones."
+   ],
+   "points": [
+    "Count from 45 to 99",
+    "Write in order",
+    "84 = 8 tens 4 ones"
+   ],
+   "caption": "Number cards in order",
+   "picture": "Rows of colourful number cards scattered on a floor and a girl arranging them in a long line in order, a bag beside her (cards shown as plain coloured cards, no digits)."
+  },
+  {
+   "heading": "Tens and Ones Again",
+   "text": [
+    "The Hygiene Club made badges.",
+    "6 tens make 60. 50 + 10 = 60. 59 + 1 = 60.",
+    "One number can be made in many ways."
+   ],
+   "points": [
+    "6 tens = 60",
+    "50 + 10 = 60",
+    "Many ways to make a number"
+   ],
+   "caption": "Bundles of straws and badges",
+   "picture": "Children in a school club sitting at a table making paper-straw bundles of ten, some loose straws, and colourful round badges with ribbons."
+  },
+  {
+   "heading": "99 and One More",
+   "text": [
+    "Ameya's house won with 99 marks!",
+    "99 is the largest two-digit number. 99 + 1 = 100.",
+    "10 tens make 100."
+   ],
+   "points": [
+    "99 = 9 tens 9 ones",
+    "99 + 1 = 100",
+    "10 tens = 100"
+   ],
+   "caption": "The winning house",
+   "picture": "A big sun-shaped chart with rays, children standing around it happily, one girl jumping with joy holding a gold trophy."
+  },
+  {
+   "heading": "Beyond 100",
+   "text": [
+    "After 100 comes 101, 102, 103...",
+    "100 + 10 = 110. 110 + 10 = 120.",
+    "100 + 100 = 200."
+   ],
+   "points": [
+    "100 + 1 = 101",
+    "100 + 10 = 110",
+    "100 + 100 = 200"
+   ],
+   "caption": "Hopping in tens",
+   "picture": "A long number path painted on the ground like hopscotch going on and on, children hopping along it in tens, balloons at the end."
+  }
+ ],
+ "rhyme": [
+  "Ninety-nine, add one more,",
+  "A hundred knocks upon the door!",
+  "Hundred and ten, hundred and twenty,",
+  "Numbers, numbers, there are plenty!"
+ ],
+ "activity": "Write numbers from 100 to 150 on a sheet. Colour every tenth number: 110, 120, 130...",
+ "talk": [
+  "What is the largest two-digit number?",
+  "What number comes after 109?",
+  "How did your family keep your home clean this week?"
+ ],
+ "summary": "We can count, read and write numbers up to 100 and beyond. 99 + 1 = 100 and 100 + 10 = 110.",
+ "questions": [
+  {
+   "prompt": "What is 99 + 1?",
+   "options": [
+    "100",
+    "90",
+    "101",
+    "999"
+   ],
+   "correct_index": 0,
+   "explanation": "One more than 99 is 100."
+  },
+  {
+   "prompt": "How many tens make 100?",
+   "options": [
+    "10",
+    "100",
+    "1",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "10 tens make 100."
+  },
+  {
+   "prompt": "84 has how many tens?",
+   "options": [
+    "8",
+    "4",
+    "84",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "84 = 8 tens and 4 ones."
+  },
+  {
+   "prompt": "What is 100 + 10?",
+   "options": [
+    "110",
+    "101",
+    "1010",
+    "200"
+   ],
+   "correct_index": 0,
+   "explanation": "Adding one ten to 100 makes 110."
+  },
+  {
+   "prompt": "Which is the largest two-digit number?",
+   "options": [
+    "99",
+    "100",
+    "10",
+    "90"
+   ],
+   "correct_index": 0,
+   "explanation": "99 is the biggest number with two digits."
+  }
+ ]
+}

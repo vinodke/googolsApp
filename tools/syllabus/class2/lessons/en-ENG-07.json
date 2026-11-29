@@ -1,0 +1,158 @@
+{
+ "key": "en-ENG-07",
+ "grade": 2,
+ "subject": "English",
+ "chapter_no": 7,
+ "lang": "en",
+ "title": "Joe, the Ant",
+ "subtitle": "Together we are strong",
+ "hero_picture": "A colony of small pink ants carrying grains in a sunny meadow, one brave little ant standing on a pebble giving a speech, a big leafy bird shape hanging on a tree in the background.",
+ "sections": [
+  {
+   "heading": "Working for the Masters",
+   "text": [
+    "A colony of ants was collecting grains.",
+    "But the food was for the cockroaches, their masters.",
+    "\"Mom, I am hungry.\" \"No, no. The cockroaches will be angry.\""
+   ],
+   "points": [
+    "Ants collected grains",
+    "The food was for cockroaches",
+    "The ants were hungry"
+   ],
+   "caption": "The hard-working ants",
+   "picture": "Little ants carrying grains to a big golden heap of grain in a meadow, looking tired."
+  },
+  {
+   "heading": "The Bullies",
+   "text": [
+    "The ants asked, \"Please spare some grains for us.\"",
+    "The cockroaches pushed the ants away.",
+    "They took all the grains."
+   ],
+   "points": [
+    "The ants asked for food",
+    "The cockroaches pushed them",
+    "They took all the grains"
+   ],
+   "caption": "The greedy cockroaches",
+   "picture": "Big brown cockroaches pointing angrily and pushing small ants away from a heap of grain, the ants looking sad. Cartoon, not scary."
+  },
+  {
+   "heading": "Joe Has an Idea",
+   "text": [
+    "One day Joe, the ant, called his friends.",
+    "\"We should stop working for the cockroaches.\" \"But they are big!\"",
+    "\"I have an idea,\" said Joe. Everyone agreed."
+   ],
+   "points": [
+    "Joe called his friends",
+    "They were afraid",
+    "Joe had an idea"
+   ],
+   "caption": "Joe talks to his friends",
+   "picture": "A small brave ant standing on a pebble talking to a group of listening ants, a light bulb above his head."
+  },
+  {
+   "heading": "The Giant Bird",
+   "text": [
+    "The ants made a giant bird with leaves and sticks.",
+    "They hung it on the branch of a tree.",
+    "The cockroaches came again. \"Oh! A big bird! Run! It will eat us!\" They ran away."
+   ],
+   "points": [
+    "A bird of leaves and sticks",
+    "Hung on a tree",
+    "The cockroaches ran away"
+   ],
+   "caption": "The leafy bird scares the cockroaches",
+   "picture": "A huge bird shape made of green leaves and twigs hanging from a tree branch, little cockroaches running away scared, ants hiding and smiling."
+  },
+  {
+   "heading": "Joe, Our Hero!",
+   "text": [
+    "The ants were free.",
+    "They had enough food for everyone.",
+    "\"Joe, you are our hero!\" they cheered."
+   ],
+   "points": [
+    "The ants were free",
+    "Food for everyone",
+    "Joe is a hero"
+   ],
+   "caption": "The ants cheer for Joe",
+   "picture": "A happy crowd of ants lifting little Joe up and cheering in a sunny meadow full of flowers and grain."
+  }
+ ],
+ "rhyme": [
+  "Little ants, one by one,",
+  "Working hard in the sun.",
+  "Stand together, hand in hand,",
+  "We are strong across the land!"
+ ],
+ "activity": "Make a bird with leaves and sticks like the ants did. Paste it on paper and colour the sky.",
+ "talk": [
+  "Why were the ants hungry?",
+  "What was Joe's idea?",
+  "What does this story teach us?"
+ ],
+ "summary": "Alone the ants were afraid; together they were strong. Joe's clever idea set them free.",
+ "questions": [
+  {
+   "prompt": "Who were the ants collecting food for?",
+   "options": [
+    "The cockroaches",
+    "The birds",
+    "Their queen",
+    "The children"
+   ],
+   "correct_index": 0,
+   "explanation": "The cockroaches were their masters."
+  },
+  {
+   "prompt": "What did the cockroaches do?",
+   "options": [
+    "Took all the grains",
+    "Shared the grains",
+    "Helped the ants",
+    "Sang songs"
+   ],
+   "correct_index": 0,
+   "explanation": "They pushed the ants and took all the grains."
+  },
+  {
+   "prompt": "Who had an idea?",
+   "options": [
+    "Joe",
+    "The cockroach",
+    "The bird",
+    "The mother ant"
+   ],
+   "correct_index": 0,
+   "explanation": "Joe, the ant, said, \"I got an idea.\""
+  },
+  {
+   "prompt": "What did the ants make?",
+   "options": [
+    "A giant bird of leaves and sticks",
+    "A wall of stones",
+    "A boat",
+    "A house"
+   ],
+   "correct_index": 0,
+   "explanation": "They hung a leafy bird on a tree."
+  },
+  {
+   "prompt": "What does the story teach?",
+   "options": [
+    "Together we are strong",
+    "Always run away",
+    "Never share",
+    "Sleep all day"
+   ],
+   "correct_index": 0,
+   "explanation": "When the ants worked together, they were free."
+  }
+ ],
+ "rhyme_title": "A song to remember"
+}

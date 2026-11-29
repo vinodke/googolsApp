@@ -1,0 +1,157 @@
+{
+ "key": "ml-MATHS-02",
+ "grade": 2,
+ "subject": "ഗണിതം",
+ "chapter_no": 2,
+ "lang": "ml",
+ "title": "ഒളിച്ചേ... കണ്ടേ...",
+ "subtitle": "50 വരെയും അതിനപ്പുറവും എണ്ണാം",
+ "hero_picture": "Children playing hide and seek in a green backyard with many shady trees and a house with a red-tiled roof; one girl counting with eyes closed against a tree trunk, others hiding behind trees.",
+ "sections": [
+  {
+   "heading": "50 വരെ എണ്ണാം",
+   "text": [
+    "കൂട്ടുകാർ ഒളിച്ചപ്പോൾ നിയ 50 വരെ എണ്ണി.",
+    "അവൾ ചില സംഖ്യകൾ വിട്ടുപോയി! 13, 14, 15... 27, 28, 29, 30.",
+    "എണ്ണുമ്പോൾ എല്ലാ സംഖ്യകളും ക്രമത്തിൽ പറയണം."
+   ],
+   "points": [
+    "ക്രമത്തിൽ എണ്ണാം",
+    "സംഖ്യകൾ വിടരുത്",
+    "50 വരെ എണ്ണാം"
+   ],
+   "caption": "ഒളിച്ചുകളിക്ക് എണ്ണുന്നു",
+   "picture": "A girl leaning on a tree with eyes covered, counting; floating number bubbles 1 to 50 drawn only as dots and fruit groups (no digits), other children hiding."
+  },
+  {
+   "heading": "പത്തിന്റെ കൂട്ടങ്ങൾ",
+   "text": [
+    "45 ആപ്പിളുകൾ എണ്ണാം. പത്തു വീതം കൂട്ടമാക്കാം.",
+    "4 പത്തും 5 ഒന്നും: 40-ഉം 5-ഉം ചേർന്നാൽ 45.",
+    "പത്തിന്റെ കൂട്ടങ്ങളാക്കിയാൽ എണ്ണാൻ എളുപ്പം."
+   ],
+   "points": [
+    "പത്തു വീതം കൂട്ടം",
+    "4 പത്തും 5 ഒന്നും = 45",
+    "എണ്ണാൻ എളുപ്പം"
+   ],
+   "caption": "പത്തിന്റെ കൂട്ടങ്ങളായി പഴങ്ങൾ",
+   "picture": "Fruits in neat groups of ten: five bunches of ten red apples, three bunches of ten mangoes and some loose fruits, a basket beside them."
+  },
+  {
+   "heading": "പത്തുകളും ഒന്നുകളും",
+   "text": [
+    "10 സ്ട്രോകളുടെ ഒരു കെട്ട് — ഒരു പത്ത്.",
+    "3 പത്തും 6 ഒന്നും ചേർന്നാൽ 36.",
+    "36-ൽ 3 പത്തിന്റെ സ്ഥാനത്തും 6 ഒന്നിന്റെ സ്ഥാനത്തും."
+   ],
+   "points": [
+    "10 ഒന്ന് = 1 പത്ത്",
+    "3 പത്ത് 6 ഒന്ന് = 36",
+    "പത്തിന്റെ സ്ഥാനം, ഒന്നിന്റെ സ്ഥാനം"
+   ],
+   "caption": "പത്തിന്റെ കെട്ടുകളും ഒറ്റ സ്ട്രോകളും",
+   "picture": "Bundles of ten paper straws tied with rubber bands and some single loose straws next to them on a table, a child counting them."
+  },
+  {
+   "heading": "കൂടുതലും കുറവും",
+   "text": [
+    "സോഹന്റെ 40-നേക്കാൾ 7 കൂടുതൽ നിയയ്ക്ക് കിട്ടി — 47.",
+    "44-നേക്കാൾ 14 കുറവ് — 30.",
+    "അമ്മയുടെ വയസ്സ് 40-നേക്കാൾ 5 കൂടുതൽ — 45."
+   ],
+   "points": [
+    "40-നേക്കാൾ 7 കൂടുതൽ = 47",
+    "44-നേക്കാൾ 14 കുറവ് = 30",
+    "കൂടുതലും കുറവും"
+   ],
+   "caption": "വീട്ടിലുള്ളവരുടെ വയസ്സ്",
+   "picture": "A family on a sofa: a grandfather, a mother, a father and two children, with a small birthday cake on a table, everyone smiling."
+  },
+  {
+   "heading": "ചെറുതിൽനിന്ന് വലുതിലേക്ക്",
+   "text": [
+    "കാർഡുകൾ നോക്കൂ: 30, 49, 18, 21, 37.",
+    "ഏറ്റവും ചെറുത് 18. ഏറ്റവും വലുത് 49.",
+    "ക്രമത്തിൽ: 18, 21, 30, 37, 49."
+   ],
+   "points": [
+    "ഏറ്റവും ചെറുത്",
+    "ഏറ്റവും വലുത്",
+    "ക്രമത്തിൽ എഴുതാം"
+   ],
+   "caption": "ക്രമത്തിലാക്കിയ കാർഡുകൾ",
+   "picture": "Two children playing with cards on the floor, arranging them in a row from small pile to big pile, looking happy."
+  }
+ ],
+ "rhyme": [
+  "ഒരു പത്ത്, രണ്ടു പത്ത്,",
+  "മൂന്നു പത്ത്, നാലു പത്ത്,",
+  "അഞ്ചു പത്ത് അമ്പതായി,",
+  "എണ്ണാനെന്തൊരു രസമാണേ!"
+ ],
+ "activity": "40 ചെറിയ കമ്പുകളോ കുരുക്കളോ ശേഖരിക്കൂ. പത്തു വീതം കെട്ടുകളാക്കൂ. എത്ര പത്ത്? എത്ര ഒന്ന്?",
+ "talk": [
+  "50-ൽ എത്ര പത്തുകളുണ്ട്?",
+  "29-നു തൊട്ടുശേഷം വരുന്ന സംഖ്യ ഏത്?",
+  "നിന്റെ വീട്ടിലുള്ളവരുടെ വയസ്സ് എത്രയാണ്?"
+ ],
+ "summary": "സംഖ്യകൾ പത്തുകളും ഒന്നുകളും ചേർന്നതാണ്. 4 പത്തും 5 ഒന്നും ചേർന്നാൽ 45. സംഖ്യകൾ താരതമ്യം ചെയ്ത് ക്രമത്തിലാക്കാം.",
+ "questions": [
+  {
+   "prompt": "4 പത്തും 5 ഒന്നും ചേർന്നാൽ?",
+   "options": [
+    "45",
+    "54",
+    "9",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "4 പത്ത് = 40; 5 കൂടി ചേർന്നാൽ 45."
+  },
+  {
+   "prompt": "29-നു തൊട്ടുശേഷം?",
+   "options": [
+    "30",
+    "28",
+    "39",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "29 കഴിഞ്ഞാൽ 30."
+  },
+  {
+   "prompt": "40-നേക്കാൾ 7 കൂടുതൽ?",
+   "options": [
+    "47",
+    "33",
+    "70",
+    "41"
+   ],
+   "correct_index": 0,
+   "explanation": "40-ഉം 7-ഉം ചേർന്നാൽ 47."
+  },
+  {
+   "prompt": "18, 49, 30, 21 — ഏറ്റവും വലുത്?",
+   "options": [
+    "49",
+    "18",
+    "30",
+    "21"
+   ],
+   "correct_index": 0,
+   "explanation": "49-ലാണ് ഏറ്റവും കൂടുതൽ പത്തുകൾ."
+  },
+  {
+   "prompt": "എത്ര ഒന്നുകൾ ചേർന്നാൽ ഒരു പത്ത്?",
+   "options": [
+    "10",
+    "5",
+    "100",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "10 ഒന്നുകൾ ചേർന്നാൽ ഒരു പത്ത്."
+  }
+ ]
+}

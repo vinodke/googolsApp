@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-04",
+ "grade": 2,
+ "subject": "ICT",
+ "chapter_no": 4,
+ "lang": "en",
+ "title": "Can You Take it from the Card?",
+ "subtitle": "Matching pictures and names",
+ "hero_picture": "A boy holding a picture card with an apple and a big letter shape on it, a girl looking at an apple in her hand, simple classroom.",
+ "sections": [
+  {
+   "heading": "Picture Cards",
+   "text": [
+    "Each card has a picture and its name.",
+    "Look at the picture and read the name.",
+    "Is there a card with your name on it?"
+   ],
+   "points": [
+    "Picture and name",
+    "Read the name",
+    "Find your card"
+   ],
+   "caption": "Picture cards",
+   "picture": "A set of picture cards on a table: an apple, a ball, a cat, a mango, each with a blank space below for its name."
+  },
+  {
+   "heading": "Open the Game",
+   "text": [
+    "Open GCompris, then Words, then Name the image.",
+    "You will see some pictures.",
+    "Word cards are given below."
+   ],
+   "points": [
+    "Open GCompris",
+    "Name the image",
+    "Word cards below"
+   ],
+   "caption": "The naming game",
+   "picture": "A laptop screen with pictures of everyday things on a shelf and empty boxes under them for names."
+  },
+  {
+   "heading": "Drag and Drop",
+   "text": [
+    "Read each word.",
+    "Drag the word to the right picture.",
+    "Drop it in the box under the picture."
+   ],
+   "points": [
+    "Read the word",
+    "Drag to the picture",
+    "Drop it in the box"
+   ],
+   "caption": "Dragging a word",
+   "picture": "A child dragging a word card from one place to another under a picture of a lamp on a computer screen."
+  },
+  {
+   "heading": "More Images",
+   "text": [
+    "Click to get more images.",
+    "Read the name of each one aloud.",
+    "Play all the levels."
+   ],
+   "points": [
+    "Get more images",
+    "Read aloud",
+    "Play all levels"
+   ],
+   "caption": "Reading together",
+   "picture": "Two children reading picture cards together and pointing, happy."
+  }
+ ],
+ "rhyme": [
+  "Apple, ball and cat and cup,",
+  "Read the word and pick it up!",
+  "Drag it, drop it, in the box,",
+  "Learning names is fun — it rocks!"
+ ],
+ "activity": "Make five picture cards of things at home. Write their names below. Play a matching game with your friend.",
+ "talk": [
+  "What is on your picture card?",
+  "How do you drag a word on the computer?",
+  "Which word was the hardest to read?"
+ ],
+ "summary": "In the game, we read words and drag them to the matching pictures.",
+ "questions": [
+  {
+   "prompt": "A picture card has a picture and its?",
+   "options": [
+    "Name",
+    "Price",
+    "Colour only",
+    "Number"
+   ],
+   "correct_index": 0,
+   "explanation": "Each card shows a picture with its name."
+  },
+  {
+   "prompt": "To move a word, we?",
+   "options": [
+    "Drag and drop it",
+    "Delete it",
+    "Close it",
+    "Print it"
+   ],
+   "correct_index": 0,
+   "explanation": "Click, hold, move and let go."
+  },
+  {
+   "prompt": "Where do we drop the word?",
+   "options": [
+    "In the box under the right picture",
+    "On the desktop",
+    "Anywhere",
+    "In the bin"
+   ],
+   "correct_index": 0,
+   "explanation": "Match the word to its picture."
+  },
+  {
+   "prompt": "Which GCompris section has this game?",
+   "options": [
+    "Words",
+    "Maths",
+    "Puzzle",
+    "Music"
+   ],
+   "correct_index": 0,
+   "explanation": "Name the image is in the Words section."
+  },
+  {
+   "prompt": "Before dragging, we should?",
+   "options": [
+    "Read the word",
+    "Shut down",
+    "Turn off the screen",
+    "Close the game"
+   ],
+   "correct_index": 0,
+   "explanation": "Reading helps us match correctly."
+  }
+ ]
+}

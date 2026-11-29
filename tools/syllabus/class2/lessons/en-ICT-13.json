@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-13",
+ "grade": 2,
+ "subject": "ICT",
+ "chapter_no": 13,
+ "lang": "en",
+ "title": "Without Breaking the Order",
+ "subtitle": "A tower puzzle",
+ "hero_picture": "A boy looking at a tower of coloured boxes stacked from big at the bottom to small at the top, wanting the violet box from the bottom.",
+ "sections": [
+  {
+   "heading": "The Box Tower",
+   "text": [
+    "Raju has to take the violet box at the bottom.",
+    "He must not drop the other boxes.",
+    "How can he do it? Move the boxes one by one!"
+   ],
+   "points": [
+    "The box is at the bottom",
+    "Don't drop the others",
+    "Move one at a time"
+   ],
+   "caption": "A tower of boxes",
+   "picture": "A tower of five coloured boxes, biggest at the bottom and smallest on top, on a table."
+  },
+  {
+   "heading": "The Rule",
+   "text": [
+    "Move only one ring at a time.",
+    "Take only the top ring.",
+    "A big ring can never go on a small ring."
+   ],
+   "points": [
+    "One at a time",
+    "Only the top one",
+    "Big never on small"
+   ],
+   "caption": "Rings on sticks",
+   "picture": "Three sticks on a board with coloured rings stacked on the first stick, a child moving the top ring."
+  },
+  {
+   "heading": "Open the Game",
+   "text": [
+    "Open GCompris, then Logic, then Simplified Tower of Hanoi.",
+    "Build the same tower as shown on the right.",
+    "Click and drag the top disc."
+   ],
+   "points": [
+    "Open GCompris",
+    "Tower of Hanoi",
+    "Drag the top disc"
+   ],
+   "caption": "The tower game",
+   "picture": "A computer screen with a simplified Tower of Hanoi game: coloured discs on three pegs."
+  },
+  {
+   "heading": "Think and Move",
+   "text": [
+    "Use the empty stick as a helper.",
+    "Plan your next move.",
+    "Play all the levels!"
+   ],
+   "points": [
+    "Use the helper stick",
+    "Plan ahead",
+    "Play all levels"
+   ],
+   "caption": "Tower complete",
+   "picture": "A child happily completing the tower on another peg, all discs in order."
+  }
+ ],
+ "rhyme": [
+  "One by one, from the top,",
+  "Move the rings and never drop!",
+  "Big below and small above,",
+  "Order kept — the tower we love!"
+ ],
+ "activity": "Stack 3 coins of different sizes. Move them to another place one by one, never putting a big coin on a small one.",
+ "talk": [
+  "Why can't we take the bottom box first?",
+  "What is the rule for moving rings?",
+  "How does the empty stick help?"
+ ],
+ "summary": "In the tower puzzle, move one disc at a time and never put a big disc on a small one.",
+ "questions": [
+  {
+   "prompt": "How many discs can you move at a time?",
+   "options": [
+    "One",
+    "Two",
+    "All",
+    "Three"
+   ],
+   "correct_index": 0,
+   "explanation": "Only one disc moves at a time."
+  },
+  {
+   "prompt": "Which disc can you move?",
+   "options": [
+    "The top one",
+    "The bottom one",
+    "The middle one",
+    "Any one"
+   ],
+   "correct_index": 0,
+   "explanation": "Only the top disc is free."
+  },
+  {
+   "prompt": "Can a big disc go on a small disc?",
+   "options": [
+    "No",
+    "Yes",
+    "Only red ones",
+    "Sometimes"
+   ],
+   "correct_index": 0,
+   "explanation": "Big on small is not allowed."
+  },
+  {
+   "prompt": "What is the game called?",
+   "options": [
+    "Simplified Tower of Hanoi",
+    "Tic Tac Toe",
+    "Balance box",
+    "Word Weaver"
+   ],
+   "correct_index": 0,
+   "explanation": "It is in the Logic section."
+  },
+  {
+   "prompt": "The empty stick is used as a?",
+   "options": [
+    "Helper",
+    "Bin",
+    "Ruler",
+    "Pencil"
+   ],
+   "correct_index": 0,
+   "explanation": "It holds discs while you move others."
+  }
+ ]
+}

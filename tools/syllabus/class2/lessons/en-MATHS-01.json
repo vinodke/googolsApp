@@ -1,0 +1,157 @@
+{
+ "key": "en-MATHS-01",
+ "grade": 2,
+ "subject": "Mathematics",
+ "chapter_no": 1,
+ "lang": "en",
+ "title": "Shapes in the Kitchen",
+ "subtitle": "Boxes, cylinders and flat shapes around us",
+ "hero_picture": "A bright cheerful home kitchen with a mother, a girl and a boy; on the shelves and table are box-shaped tins, round cylinder glasses and cups, triangular slices, round plates; a playful cat on the counter.",
+ "sections": [
+  {
+   "heading": "Shapes Around Us",
+   "text": [
+    "Look at the things in the kitchen. They have different shapes.",
+    "A tin is like a box. A glass is like a cylinder. Some things are like a tent.",
+    "A box has flat faces. A cylinder is round and can roll."
+   ],
+   "points": [
+    "Box shape: flat faces",
+    "Cylinder shape: can roll",
+    "Tent shape: two triangles"
+   ],
+   "caption": "Box, cylinder and tent shapes",
+   "picture": "A neat group of everyday objects sorted into three groups on a table: box-shaped things (a shoe box, a brick, a biscuit packet), cylinder-shaped things (a glass, a tin can, a pipe), and triangular prism things (a tent-shaped toy, a cheese wedge)."
+  },
+  {
+   "heading": "Arrange the Dishes",
+   "text": [
+    "Namith and Nihara arranged the dishes.",
+    "They kept the same shapes together.",
+    "Round plates in one stack, cups in one row, glasses in another."
+   ],
+   "points": [
+    "Sort by shape",
+    "Same shapes together",
+    "Count each group"
+   ],
+   "caption": "Same shapes together",
+   "picture": "A girl and a boy stacking plates, cups and glasses neatly on a kitchen counter, putting the same shapes together: round plates in one stack, cups in a row, glasses in a row."
+  },
+  {
+   "heading": "Shapes by Joining Dots",
+   "text": [
+    "We can draw shapes by joining dots.",
+    "A triangle has 3 sides and 3 corners. A rectangle has 4 sides and 4 corners.",
+    "A circle has no corners."
+   ],
+   "points": [
+    "Triangle: 3 sides",
+    "Rectangle: 4 sides",
+    "Circle: no corners"
+   ],
+   "caption": "Shapes made by joining dots",
+   "picture": "A dotted grid paper with a rectangle, a square, a triangle and a circle drawn by joining dots in bright colours, a pencil beside it."
+  },
+  {
+   "heading": "Pictures with Shapes",
+   "text": [
+    "We can make pictures with shapes.",
+    "A house is a square with a triangle on top.",
+    "Count how many of each shape you used."
+   ],
+   "points": [
+    "House: square + triangle",
+    "Tree: circles + rectangle",
+    "Count the shapes"
+   ],
+   "caption": "Pictures made of shapes",
+   "picture": "Simple pictures made from shapes: a house made of a square and a triangle, a tree made of circles and a rectangle, a rocket made of a rectangle and triangles, a sun made of a circle."
+  },
+  {
+   "heading": "What Comes Next?",
+   "text": [
+    "Look at the pattern: triangle, square, circle, triangle, square, circle.",
+    "The pattern repeats again and again.",
+    "Can you say the next shape?"
+   ],
+   "points": [
+    "Patterns repeat",
+    "Find the rule",
+    "Draw the next shape"
+   ],
+   "caption": "A repeating shape pattern",
+   "picture": "A pattern strip of coloured paper shapes repeating: triangle, square, circle, triangle, square, circle, with a child pasting the next shape."
+  }
+ ],
+ "rhyme": [
+  "A box is flat, a can can roll,",
+  "A circle is round like a bowl.",
+  "Three sides make a triangle,",
+  "Four sides make a rectangle!"
+ ],
+ "activity": "Find five box-shaped things and five cylinder-shaped things in your home. Draw them in two groups.",
+ "talk": [
+  "Which things in your kitchen can roll?",
+  "How many corners does a triangle have?",
+  "Can you make a picture of a car using shapes?"
+ ],
+ "summary": "Things have different shapes: box, cylinder, triangle and circle. Shapes can make pictures and patterns.",
+ "questions": [
+  {
+   "prompt": "Which shape can roll easily?",
+   "options": [
+    "Cylinder",
+    "Box",
+    "Triangle",
+    "Square"
+   ],
+   "correct_index": 0,
+   "explanation": "A cylinder is round on one side, so it rolls."
+  },
+  {
+   "prompt": "How many sides does a triangle have?",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "A triangle has 3 sides and 3 corners."
+  },
+  {
+   "prompt": "Which shape has no corners?",
+   "options": [
+    "Circle",
+    "Square",
+    "Triangle",
+    "Rectangle"
+   ],
+   "correct_index": 0,
+   "explanation": "A circle is round; it has no corners."
+  },
+  {
+   "prompt": "A glass is like which shape?",
+   "options": [
+    "Cylinder",
+    "Box",
+    "Triangle",
+    "Cone"
+   ],
+   "correct_index": 0,
+   "explanation": "A glass is round and tall like a cylinder."
+  },
+  {
+   "prompt": "Triangle, square, circle, triangle, square, ... What comes next?",
+   "options": [
+    "Circle",
+    "Triangle",
+    "Square",
+    "Star"
+   ],
+   "correct_index": 0,
+   "explanation": "The pattern repeats: triangle, square, circle."
+  }
+ ]
+}

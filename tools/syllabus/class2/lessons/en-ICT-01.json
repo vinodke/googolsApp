@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-01",
+ "grade": 2,
+ "subject": "ICT",
+ "chapter_no": 1,
+ "lang": "en",
+ "title": "Tic Tac Toe",
+ "subtitle": "Play and win on the computer",
+ "hero_picture": "A girl and a boy playing tic tac toe on a paper grid on the floor, a cute panda sitting beside them, a small elephant using a laptop.",
+ "sections": [
+  {
+   "heading": "The Game Board",
+   "text": [
+    "Tic Tac Toe is played on a board of 9 boxes.",
+    "One player uses O and the other uses X.",
+    "Take turns to mark a box."
+   ],
+   "points": [
+    "9 boxes",
+    "O and X",
+    "Take turns"
+   ],
+   "caption": "The tic tac toe board",
+   "picture": "A 3 by 3 grid of nine empty blue squares drawn on paper, a teacher pointing at it."
+  },
+  {
+   "heading": "Play with Tux",
+   "text": [
+    "Open GCompris and choose Tic Tac Toe (against Tux).",
+    "Click a box to put your mark.",
+    "Tux the penguin plays next."
+   ],
+   "points": [
+    "Open GCompris",
+    "Click to mark",
+    "Tux plays too"
+   ],
+   "caption": "Playing against Tux",
+   "picture": "A laptop screen showing a 3 by 3 game grid with a few round O and cross X marks, a penguin character on the side."
+  },
+  {
+   "heading": "How to Win",
+   "text": [
+    "Get 3 of your marks in a line.",
+    "The line can go across, down or from corner to corner.",
+    "Stop Tux from making his line!"
+   ],
+   "points": [
+    "3 in a line",
+    "Across, down or diagonal",
+    "Block your friend"
+   ],
+   "caption": "Three in a line wins",
+   "picture": "Three O marks in a straight diagonal line on a 3 by 3 grid glowing to show a win, confetti."
+  },
+  {
+   "heading": "Play with a Friend",
+   "text": [
+    "There are 5 levels. Play them all.",
+    "Then play Tic Tac Toe with a friend.",
+    "Win or lose, have fun!"
+   ],
+   "points": [
+    "5 levels",
+    "Play with a friend",
+    "Have fun"
+   ],
+   "caption": "Playing together",
+   "picture": "Two children sitting at one computer playing a game together and giving each other a high five."
+  }
+ ],
+ "rhyme": [
+  "Click, click, put an X,",
+  "Tux will put an O next.",
+  "Three in a line, hip hooray,",
+  "Tic Tac Toe is fun to play!"
+ ],
+ "activity": "Draw a tic tac toe board on paper. Play three games with a friend. Who won?",
+ "talk": [
+  "How many boxes are there on the board?",
+  "How do you win the game?",
+  "How can you stop the other player from winning?"
+ ],
+ "summary": "In Tic Tac Toe, players take turns. Get three marks in a line to win.",
+ "questions": [
+  {
+   "prompt": "How many boxes on a tic tac toe board?",
+   "options": [
+    "9",
+    "6",
+    "3",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "The board has 3 rows of 3 boxes."
+  },
+  {
+   "prompt": "How do you win?",
+   "options": [
+    "Get 3 marks in a line",
+    "Fill all boxes",
+    "Mark the corners",
+    "Click fast"
+   ],
+   "correct_index": 0,
+   "explanation": "Three of your marks in a straight line wins."
+  },
+  {
+   "prompt": "Who plays against you on the computer?",
+   "options": [
+    "Tux the penguin",
+    "A cat",
+    "A robot",
+    "Nobody"
+   ],
+   "correct_index": 0,
+   "explanation": "In GCompris, Tux plays the other side."
+  },
+  {
+   "prompt": "Which way can a line go?",
+   "options": [
+    "Across, down or corner to corner",
+    "Only across",
+    "Only down",
+    "In a circle"
+   ],
+   "correct_index": 0,
+   "explanation": "All three directions count."
+  },
+  {
+   "prompt": "Where do we find this game?",
+   "options": [
+    "GCompris",
+    "A calculator",
+    "A camera",
+    "A TV remote"
+   ],
+   "correct_index": 0,
+   "explanation": "Tic Tac Toe is in GCompris."
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "key": "en-ENG-04",
+ "grade": 2,
+ "subject": "English",
+ "chapter_no": 4,
+ "lang": "en",
+ "title": "Star in the Jar",
+ "subtitle": "Lucky helps a little star go home",
+ "hero_picture": "A boy in a white school shirt sitting at his study table at night, smiling at a glass jar on the table that glows with a small bright golden star inside.",
+ "sections": [
+  {
+   "heading": "A Special Treasure",
+   "text": [
+    "Lucky loved finding treasures.",
+    "One morning he found something shining in the garden.",
+    "It looked like a star. It was thick, glossy and a little heavy."
+   ],
+   "points": [
+    "Lucky loves treasures",
+    "Something in the garden",
+    "It looked like a star"
+   ],
+   "caption": "Lucky finds a treasure",
+   "picture": "A boy and his sister in a green garden with flowers, the boy pointing excitedly at something glowing between the plants."
+  },
+  {
+   "heading": "Whose Is It?",
+   "text": [
+    "Lucky and his sister Lucy asked their friend Mili. \"Is it yours?\"",
+    "\"No, it is not mine,\" said Mili.",
+    "Nobody knew. So Lucky put the treasure in a glass jar on his table."
+   ],
+   "points": [
+    "They asked Mili",
+    "It was not hers",
+    "Into a glass jar"
+   ],
+   "caption": "The treasure in a glass jar",
+   "picture": "A boy carefully putting a small glowing star into a big glass jar on his wooden study table."
+  },
+  {
+   "heading": "Lost: A Little Star",
+   "text": [
+    "In the evening the jar was shining brightly.",
+    "Lucky opened the window. The sky was full of stars.",
+    "The stars had made a message in the sky: LOST A LITTLE STAR."
+   ],
+   "points": [
+    "The jar was shining",
+    "Stars made a message",
+    "The star was lost"
+   ],
+   "caption": "A message in the sky",
+   "picture": "A night sky full of twinkling stars arranged in wavy glowing lines above dark rooftops, a small house window lit up below. No letters."
+  },
+  {
+   "heading": "Candle Message",
+   "text": [
+    "Lucky climbed a ladder and held the jar up. \"Fly up!\" But the star did not move.",
+    "Lucy had an idea. They lit many candles on the terrace.",
+    "The candles made a message: YOUR LITTLE STAR IS HERE."
+   ],
+   "points": [
+    "The star could not fly",
+    "Lucy's idea",
+    "A message with candles"
+   ],
+   "caption": "Candles on the terrace",
+   "picture": "A girl and a boy arranging many small lit candles in rows on a flat house terrace at night, a crescent moon above."
+  },
+  {
+   "heading": "Thank You, Friends!",
+   "text": [
+    "Fizzzz! A chain of stars came down from the sky like a string of lights.",
+    "The chain lifted the little star gently back to the sky.",
+    "The stars twinkled a message: THANK YOU FRIENDS. The children's eyes glittered too."
+   ],
+   "points": [
+    "A chain of stars came down",
+    "The little star went home",
+    "The stars said thank you"
+   ],
+   "caption": "The star chain goes back to the sky",
+   "picture": "A sparkling chain of white stars curving down from the night sky to a happy boy holding up an open glass jar on a terrace, his sister watching."
+  }
+ ],
+ "rhyme": [
+  "Twinkle, little star so bright,",
+  "You fell into my garden one night.",
+  "We lit the candles, row by row,",
+  "Now home to the sky you go!"
+ ],
+ "activity": "Draw the night sky with stars and the moon. Make a star with paper and hang it in your class.",
+ "talk": [
+  "What did Lucky find in the garden?",
+  "What message did the stars make?",
+  "How did the children help the little star?"
+ ],
+ "summary": "Lucky found a little lost star and kept it safe. With Lucy's candle message, the stars took it home.",
+ "questions": [
+  {
+   "prompt": "What was Lucky's hobby?",
+   "options": [
+    "Finding treasures",
+    "Flying kites",
+    "Painting",
+    "Cooking"
+   ],
+   "correct_index": 0,
+   "explanation": "Lucky loved searching for treasures."
+  },
+  {
+   "prompt": "Where did Lucky keep the treasure?",
+   "options": [
+    "In a glass jar",
+    "In his pocket",
+    "Under the bed",
+    "In the fridge"
+   ],
+   "correct_index": 0,
+   "explanation": "He put it in a big glass jar on his table."
+  },
+  {
+   "prompt": "What did the message in the sky say?",
+   "options": [
+    "Lost a little star",
+    "Happy birthday",
+    "Good night",
+    "Come and play"
+   ],
+   "correct_index": 0,
+   "explanation": "The stars were looking for their lost little star."
+  },
+  {
+   "prompt": "Whose idea was the candle message?",
+   "options": [
+    "Lucy's",
+    "Mili's",
+    "Mother's",
+    "The star's"
+   ],
+   "correct_index": 0,
+   "explanation": "Lucy said, \"I have an idea,\" and they lit candles."
+  },
+  {
+   "prompt": "How did the little star go back?",
+   "options": [
+    "A chain of stars lifted it",
+    "Lucky threw it",
+    "It rode a kite",
+    "A bird carried it"
+   ],
+   "correct_index": 0,
+   "explanation": "The stars came down like a glittering chain and lifted it up."
+  }
+ ],
+ "rhyme_title": "A song to remember"
+}

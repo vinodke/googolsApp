@@ -1,0 +1,158 @@
+{
+ "key": "en-MATHS-11",
+ "grade": 2,
+ "subject": "Mathematics",
+ "chapter_no": 11,
+ "lang": "en",
+ "title": "Picture Counting",
+ "subtitle": "Collecting and reading data",
+ "hero_picture": "A colourful festival fair with stalls selling toys and balloons, a big bunch of balloons, toy animals on shelves, families and children walking happily.",
+ "sections": [
+  {
+   "heading": "Festival Fair",
+   "text": [
+    "There was a fair at Thannikkara.",
+    "The toy stall had many teddy bears, rabbits, monkeys and dolls.",
+    "Count each toy and write the number in a table."
+   ],
+   "points": [
+    "Count each toy",
+    "Write in a table",
+    "Which is the most?"
+   ],
+   "caption": "Toys at the fair",
+   "picture": "A toy stall shelf with many soft toys in groups: teddy bears, rabbits, monkeys, ducks and roosters, clearly separate groups."
+  },
+  {
+   "heading": "Toy Birds",
+   "text": [
+    "Count the toy birds: parrots, ducks, chickens, owls and eagles.",
+    "Make a table: write each bird and its number.",
+    "Which bird is the most? Which is the least?"
+   ],
+   "points": [
+    "Count each bird",
+    "Make a table",
+    "Most and least"
+   ],
+   "caption": "Toy birds",
+   "picture": "Many colourful toy birds scattered on a table: green parrots, yellow ducks, red chickens, brown owls, eagles, in different numbers."
+  },
+  {
+   "heading": "Price of Toys",
+   "text": [
+    "A rabbit costs 89 rupees. A monkey costs 99 rupees. A cat costs 79 rupees.",
+    "The monkey costs the most.",
+    "The rabbit and the cat differ by 10 rupees."
+   ],
+   "points": [
+    "Compare prices",
+    "Find the costliest",
+    "Find the difference"
+   ],
+   "caption": "Toys with price tags",
+   "picture": "A neat row of toys — a rabbit, a monkey, a duck and a cat — each with a small blank price tag, a boy with a 100-rupee note thinking."
+  },
+  {
+   "heading": "What Do Friends Like?",
+   "text": [
+    "Paru asked her friends which toy they liked.",
+    "She drew a picture for each answer.",
+    "The car got the most pictures. It is the favourite!"
+   ],
+   "points": [
+    "Ask friends",
+    "Draw one picture each",
+    "Count to find the favourite"
+   ],
+   "caption": "Paru's survey",
+   "picture": "A girl with a notebook asking friends about their favourite toys, small drawings of cars, dolls and balls above their heads."
+  },
+  {
+   "heading": "Counting Flowers",
+   "text": [
+    "There are many kinds of flowers in the garden.",
+    "Count each kind and write it in a table.",
+    "A table makes it easy to compare."
+   ],
+   "points": [
+    "Count each kind",
+    "Fill the table",
+    "Compare easily"
+   ],
+   "caption": "Flowers in the garden",
+   "picture": "A garden bed with different kinds of flowers in clear groups: red roses, yellow sunflowers, white jasmine, pink lotus in a small pond, children counting them."
+  }
+ ],
+ "rhyme": [
+  "Count the teddies, count the cars,",
+  "Count the balloons and count the stars!",
+  "Make a table, line by line,",
+  "Reading data — that's so fine!"
+ ],
+ "activity": "Ask 10 friends their favourite fruit. Draw one small picture for each answer. Which fruit won?",
+ "talk": [
+  "Which toy was the most at the stall?",
+  "How does a table help us?",
+  "What is the favourite food in your class?"
+ ],
+ "summary": "We can count things, write them in a table and compare them to find the most and the least.",
+ "questions": [
+  {
+   "prompt": "Why do we write counts in a table?",
+   "options": [
+    "To compare easily",
+    "To hide them",
+    "To make them bigger",
+    "To colour them"
+   ],
+   "correct_index": 0,
+   "explanation": "A table puts the numbers neatly so we can compare."
+  },
+  {
+   "prompt": "Rabbit 89, cat 79. Difference?",
+   "options": [
+    "10 rupees",
+    "9 rupees",
+    "168 rupees",
+    "1 rupee"
+   ],
+   "correct_index": 0,
+   "explanation": "89 - 79 = 10."
+  },
+  {
+   "prompt": "Monkey 99, rabbit 89, cat 79. Which costs the most?",
+   "options": [
+    "Monkey",
+    "Rabbit",
+    "Cat",
+    "All same"
+   ],
+   "correct_index": 0,
+   "explanation": "99 is the biggest price."
+  },
+  {
+   "prompt": "To find the favourite toy, Paru?",
+   "options": [
+    "Asked her friends",
+    "Guessed",
+    "Bought all toys",
+    "Slept"
+   ],
+   "correct_index": 0,
+   "explanation": "She asked friends and counted the answers."
+  },
+  {
+   "prompt": "The toy with the most pictures is?",
+   "options": [
+    "The favourite",
+    "The least liked",
+    "The cheapest",
+    "Broken"
+   ],
+   "correct_index": 0,
+   "explanation": "Most votes means most friends liked it."
+  }
+ ],
+ "rhyme_title": "A song to remember"
+}

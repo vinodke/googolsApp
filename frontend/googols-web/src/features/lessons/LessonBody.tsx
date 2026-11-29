@@ -2,10 +2,13 @@ import type { ReactNode } from 'react'
 
 /** A block that is only "![caption](pic:N)" or "![caption](pic:poster)": one of the lesson's own pictures. */
 const PICTURE = /^!\[([^\]]*)\]\(pic:(\d{1,2}|poster)\)$/
+/** A block that is only "![caption](vid:N)": one of the lesson's own videos (with its still picture vid-N). */
+const VIDEO = /^!\[([^\]]*)\]\(vid:(\d{1,2})\)$/
 
 /**
  * Renders lesson text: blank-line paragraphs, "## " headings, "- " bullet lists, **bold**, and the lesson's
- * pictures ("![caption](pic:N)", served by the API for that lesson only; no other image URLs are possible).
+ * pictures ("![caption](pic:N)") and videos ("![caption](vid:N)"), served by the API for that lesson only;
+ * no other image or video URLs are possible.
  * Built from React elements only (no innerHTML), so lesson text can never inject markup.
  */
 export function LessonBody({ text, lessonId }: { text: string; lessonId?: string }) {
@@ -13,6 +16,19 @@ export function LessonBody({ text, lessonId }: { text: string; lessonId?: string
   return (
     <div className="lesson-body">
       {blocks.map((b, i) => {
+        const vid = VIDEO.exec(b)
+        if (vid) {
+          const [, caption, n] = vid
+          if (!lessonId) return <p key={i} className="small muted">[{caption || 'video'}]</p>
+          const base = `/api/v1/learning/lessons/${encodeURIComponent(lessonId)}`
+          return (
+            <figure key={i} className="lesson-video">
+              <video controls playsInline preload="none" poster={`${base}/pictures/vid-${n}`} src={`${base}/videos/vid-${n}`}
+                aria-label={caption || 'Lesson video'} />
+              {caption && <figcaption><span aria-hidden>▶ </span>{caption}</figcaption>}
+            </figure>
+          )
+        }
         const pic = PICTURE.exec(b)
         if (pic) {
           const [, caption, n] = pic

@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-12",
+ "grade": 2,
+ "subject": "ICT",
+ "chapter_no": 12,
+ "lang": "en",
+ "title": "Let's Drop the Ball",
+ "subtitle": "Using the arrow keys",
+ "hero_picture": "A boy tilting a round wooden maze board in his hands trying to roll a small ball into a hole, a friend cheering.",
+ "sections": [
+  {
+   "heading": "Tilt the Board",
+   "text": [
+    "The ball is not falling into the hole.",
+    "Tilt the board slightly and try.",
+    "The ball rolls to the lower side."
+   ],
+   "points": [
+    "Tilt gently",
+    "The ball rolls",
+    "Aim for the hole"
+   ],
+   "caption": "Tilting the maze",
+   "picture": "A wooden tilting maze board with a small silver ball and numbered-looking holes shown as coloured circles."
+  },
+  {
+   "heading": "Arrow Keys",
+   "text": [
+    "The keyboard has four arrow keys: up, down, left and right.",
+    "Each key tilts the board one way.",
+    "Press gently, not too fast."
+   ],
+   "points": [
+    "Up and down",
+    "Left and right",
+    "Press gently"
+   ],
+   "caption": "The arrow keys",
+   "picture": "A computer keyboard with the four arrow keys highlighted in bright colours."
+  },
+  {
+   "heading": "Open Balance Box",
+   "text": [
+    "Open GCompris, then Balance box.",
+    "Use the arrow keys to roll the ball.",
+    "Drop it into the holes in the given order."
+   ],
+   "points": [
+    "Open GCompris",
+    "Balance box",
+    "Follow the order"
+   ],
+   "caption": "The balance box game",
+   "picture": "A computer screen showing a square maze board with walls, a ball and a hole in the centre."
+  },
+  {
+   "heading": "Steady Hands",
+   "text": [
+    "Go slowly around the walls.",
+    "Bring the ball to the hole at the centre.",
+    "Play all the levels."
+   ],
+   "points": [
+    "Go slowly",
+    "Centre hole last",
+    "Play all levels"
+   ],
+   "caption": "The ball drops in",
+   "picture": "A child smiling as the ball drops into the hole, stars around."
+  }
+ ],
+ "rhyme": [
+  "Up and down and left and right,",
+  "Roll the ball, hold on tight!",
+  "Tilt it slow, around the wall,",
+  "Into the hole drops the ball!"
+ ],
+ "activity": "Make a maze in a shoe box lid with paper walls. Roll a marble through it by tilting the lid.",
+ "talk": [
+  "Which keys did you use to move the ball?",
+  "Why should you go slowly?",
+  "What happens when you tilt the board left?"
+ ],
+ "summary": "Arrow keys tilt the board up, down, left and right. Go slowly to drop the ball into the holes in order.",
+ "questions": [
+  {
+   "prompt": "How many arrow keys are there?",
+   "options": [
+    "4",
+    "2",
+    "10",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "Up, down, left and right."
+  },
+  {
+   "prompt": "When you tilt the board, the ball rolls?",
+   "options": [
+    "To the lower side",
+    "Upwards",
+    "Nowhere",
+    "Into the sky"
+   ],
+   "correct_index": 0,
+   "explanation": "Balls roll down a slope."
+  },
+  {
+   "prompt": "Which game is this?",
+   "options": [
+    "Balance box",
+    "Tic Tac Toe",
+    "TuxPaint",
+    "Word Weaver"
+   ],
+   "correct_index": 0,
+   "explanation": "Balance box is in GCompris."
+  },
+  {
+   "prompt": "To move the ball we use the?",
+   "options": [
+    "Arrow keys",
+    "Space bar only",
+    "Mouse wheel only",
+    "Power button"
+   ],
+   "correct_index": 0,
+   "explanation": "Arrow keys tilt the board."
+  },
+  {
+   "prompt": "Best way to play?",
+   "options": [
+    "Slowly and carefully",
+    "Very fast",
+    "With eyes closed",
+    "Without looking"
+   ],
+   "correct_index": 0,
+   "explanation": "Going slowly keeps the ball on track."
+  }
+ ]
+}

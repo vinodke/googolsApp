@@ -1,0 +1,157 @@
+{
+ "key": "ml-MATHS-03",
+ "grade": 2,
+ "subject": "ഗണിതം",
+ "chapter_no": 3,
+ "lang": "ml",
+ "title": "നല്ല നാടിനായ്... നല്ല നാളേക്കായ്...",
+ "subtitle": "100 വരെയും അതിനപ്പുറവുമുള്ള സംഖ്യകൾ",
+ "hero_picture": "A Kerala family cleaning their house and yard together for a village cleanliness competition: father sweeping with a broom, mother cleaning the veranda, a boy and a girl carrying a bucket, a neat house with a garden.",
+ "sections": [
+  {
+   "heading": "വൃത്തിയുള്ള ഗ്രാമം",
+   "text": [
+    "ഗ്രാമപഞ്ചായത്ത് ഒരു ശുചിത്വമത്സരം തുടങ്ങി.",
+    "റൈഹാനും റിയയും വീട്ടുകാരും ചേർന്ന് വീട് വൃത്തിയാക്കി.",
+    "20 രൂപ വീതമുള്ള 2 ചൂലിന് 40 രൂപ. 20-ന്റെ ഇരട്ടി 40."
+   ],
+   "points": [
+    "ശുചിത്വമത്സരം",
+    "വൃത്തിയാക്കാൻ സാധനങ്ങൾ",
+    "20 + 20 = 40"
+   ],
+   "caption": "മാലിന്യം തരംതിരിക്കുന്നു",
+   "picture": "Two children sorting garbage into separate bins: plastic bottles in one, paper in another, food waste in a third, wearing gloves."
+  },
+  {
+   "heading": "99 വരെയുള്ള സംഖ്യകൾ",
+   "text": [
+    "ഹരിതകർമസേന 45 മുതൽ 99 വരെയുള്ള വീടുകളിൽനിന്ന് മാലിന്യം ശേഖരിച്ചു.",
+    "ക്രമത്തിൽ എഴുതാം: 58, 59, 60, 61 ... 99.",
+    "84 — എൺപത്തിനാല്: 8 പത്തും 4 ഒന്നും."
+   ],
+   "points": [
+    "45 മുതൽ 99 വരെ",
+    "ക്രമത്തിൽ എഴുതാം",
+    "84 = 8 പത്ത് 4 ഒന്ന്"
+   ],
+   "caption": "ക്രമത്തിലാക്കിയ കാർഡുകൾ",
+   "picture": "Rows of colourful number cards scattered on a floor and a girl arranging them in a long line in order, a bag beside her (cards shown as plain coloured cards, no digits)."
+  },
+  {
+   "heading": "വീണ്ടും പത്തുകളും ഒന്നുകളും",
+   "text": [
+    "ശുചിത്വക്ലബ്ബ് ബാഡ്ജുകൾ ഉണ്ടാക്കി.",
+    "6 പത്ത് = 60. 50 + 10 = 60. 59 + 1 = 60.",
+    "ഒരേ സംഖ്യ പല വിധത്തിൽ ഉണ്ടാക്കാം."
+   ],
+   "points": [
+    "6 പത്ത് = 60",
+    "50 + 10 = 60",
+    "പല വഴികൾ"
+   ],
+   "caption": "സ്ട്രോക്കെട്ടുകളും ബാഡ്ജുകളും",
+   "picture": "Children in a school club sitting at a table making paper-straw bundles of ten, some loose straws, and colourful round badges with ribbons."
+  },
+  {
+   "heading": "99-ഉം ഒന്നും",
+   "text": [
+    "99 മാർക്കോടെ അമേയയുടെ വീട് ഒന്നാമതെത്തി!",
+    "രണ്ടക്കസംഖ്യകളിൽ ഏറ്റവും വലുത് 99. 99 + 1 = 100.",
+    "10 പത്തുകൾ ചേർന്നാൽ 100."
+   ],
+   "points": [
+    "99 = 9 പത്ത് 9 ഒന്ന്",
+    "99 + 1 = 100",
+    "10 പത്ത് = 100"
+   ],
+   "caption": "ഒന്നാമതെത്തിയ വീട്",
+   "picture": "A big sun-shaped chart with rays, children standing around it happily, one girl jumping with joy holding a gold trophy."
+  },
+  {
+   "heading": "100-നപ്പുറം",
+   "text": [
+    "100 കഴിഞ്ഞാൽ 101, 102, 103...",
+    "100 + 10 = 110. 110 + 10 = 120.",
+    "100 + 100 = 200."
+   ],
+   "points": [
+    "100 + 1 = 101",
+    "100 + 10 = 110",
+    "100 + 100 = 200"
+   ],
+   "caption": "പത്തു വീതം ചാടാം",
+   "picture": "A long number path painted on the ground like hopscotch going on and on, children hopping along it in tens, balloons at the end."
+  }
+ ],
+ "rhyme": [
+  "തൊണ്ണൂറ്റൊമ്പതിനൊന്നു ചേർത്താൽ",
+  "നൂറു വന്നു വാതിൽക്കൽ!",
+  "നൂറ്റിപ്പത്ത്, നൂറ്റിരുപത്,",
+  "എണ്ണിയെണ്ണി മുന്നോട്ട്!"
+ ],
+ "activity": "100 മുതൽ 150 വരെ ഒരു കടലാസിൽ എഴുതൂ. 110, 120, 130 എന്നിങ്ങനെ പത്തു വീതമുള്ളവയ്ക്ക് നിറം നൽകൂ.",
+ "talk": [
+  "രണ്ടക്കസംഖ്യകളിൽ ഏറ്റവും വലുത് ഏത്?",
+  "109 കഴിഞ്ഞാൽ ഏതു സംഖ്യ?",
+  "ഈ ആഴ്ച വീട് വൃത്തിയാക്കാൻ നീ എന്തു ചെയ്തു?"
+ ],
+ "summary": "100 വരെയും അതിനപ്പുറവുമുള്ള സംഖ്യകൾ എണ്ണാം, വായിക്കാം, എഴുതാം. 99 + 1 = 100; 100 + 10 = 110.",
+ "questions": [
+  {
+   "prompt": "99 + 1 = ?",
+   "options": [
+    "100",
+    "90",
+    "101",
+    "999"
+   ],
+   "correct_index": 0,
+   "explanation": "99-നേക്കാൾ ഒന്ന് കൂടുതൽ 100."
+  },
+  {
+   "prompt": "എത്ര പത്തുകൾ ചേർന്നാൽ 100?",
+   "options": [
+    "10",
+    "100",
+    "1",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "10 പത്തുകൾ ചേർന്നാൽ 100."
+  },
+  {
+   "prompt": "84-ൽ എത്ര പത്തുകൾ?",
+   "options": [
+    "8",
+    "4",
+    "84",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "84 = 8 പത്തും 4 ഒന്നും."
+  },
+  {
+   "prompt": "100 + 10 = ?",
+   "options": [
+    "110",
+    "101",
+    "1010",
+    "200"
+   ],
+   "correct_index": 0,
+   "explanation": "100-നോട് ഒരു പത്തു ചേർത്താൽ 110."
+  },
+  {
+   "prompt": "രണ്ടക്കസംഖ്യകളിൽ ഏറ്റവും വലുത്?",
+   "options": [
+    "99",
+    "100",
+    "10",
+    "90"
+   ],
+   "correct_index": 0,
+   "explanation": "രണ്ടക്കമുള്ള ഏറ്റവും വലിയ സംഖ്യ 99."
+  }
+ ]
+}

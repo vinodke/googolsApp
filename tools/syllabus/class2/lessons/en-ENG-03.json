@@ -1,0 +1,158 @@
+{
+ "key": "en-ENG-03",
+ "grade": 2,
+ "subject": "English",
+ "chapter_no": 3,
+ "lang": "en",
+ "title": "The Village of Birds",
+ "subtitle": "Goldie and the rainbow birds",
+ "hero_picture": "A beautiful green village with a clean river flowing through it, tall trees with colourful flowers on both banks, and many bright rainbow-coloured birds flying in the summer sky.",
+ "sections": [
+  {
+   "heading": "The Festival of Birds",
+   "text": [
+    "Harithagiri is a beautiful village with a river.",
+    "Every summer, many birds visit the village. It is the festival of birds.",
+    "People keep the village quiet. No crackers, no loud horns — the birds are their guests."
+   ],
+   "points": [
+    "A village with a river",
+    "Birds come every summer",
+    "No loud sounds"
+   ],
+   "caption": "Birds arriving at Harithagiri",
+   "picture": "Colourful birds of many sizes sitting on flowering tree branches by a river, children decorating a tree with paper festoons and putting fruits on a plate for the birds."
+  },
+  {
+   "heading": "The Golden Egg",
+   "text": [
+    "At the end of summer the birds flew away.",
+    "Twinkle and Dimple found a golden egg near the trees.",
+    "They put it near their hen. The hen kept it warm with her own eggs."
+   ],
+   "points": [
+    "The birds flew away",
+    "A golden egg!",
+    "The hen kept it warm"
+   ],
+   "caption": "The golden egg under the hen",
+   "picture": "Two children, a boy and a girl, gently placing a shiny golden egg next to a brown hen sitting on her eggs in a small wooden coop."
+  },
+  {
+   "heading": "Goldie the Chick",
+   "text": [
+    "After some weeks the golden egg hatched.",
+    "A tiny chick with short wings and a yellow beak came out.",
+    "The children named it Goldie. One day Goldie jumped into the river and swam!"
+   ],
+   "points": [
+    "The egg hatched",
+    "They named it Goldie",
+    "Goldie could swim"
+   ],
+   "caption": "Goldie swims in the river",
+   "picture": "A tiny bright blue-and-gold chick swimming happily in a river while a surprised brown hen and two children watch from the grassy bank."
+  },
+  {
+   "heading": "Clean the River",
+   "text": [
+    "Grandpa saw Goldie. \"This is a rainbow bird!\" he said.",
+    "\"Long ago, rainbow birds came here. Now the river is dirty, so they stopped coming.\"",
+    "The villagers took out plastic bottles and waste. The river became clean again."
+   ],
+   "points": [
+    "Goldie is a rainbow bird",
+    "The river was dirty",
+    "Everyone cleaned the river"
+   ],
+   "caption": "The villagers clean the river",
+   "picture": "Happy villagers and children in a river pulling out plastic bottles and rubbish into big baskets, the water becoming clear and blue."
+  },
+  {
+   "heading": "The Rainbow Birds Return",
+   "text": [
+    "The next summer, hundreds of rainbow birds came!",
+    "They swam in the clean river and built nests.",
+    "At the end of summer Goldie flew away with them. \"Bye, Goldie! See you next festival!\""
+   ],
+   "points": [
+    "Rainbow birds came back",
+    "They swam in the clean river",
+    "Goodbye, Goldie!"
+   ],
+   "caption": "Goldie flies with the rainbow birds",
+   "picture": "A flock of glowing rainbow-coloured birds flying over a clean river towards snowy mountains, two children waving goodbye from tall grass."
+  }
+ ],
+ "rhyme": [
+  "A birdie flies so high,",
+  "Up, up in the sky.",
+  "Keep our rivers clean and bright,",
+  "And birds will come in summer light!"
+ ],
+ "activity": "Draw a rainbow bird with many colours. Make a poster: \"Keep our rivers clean.\"",
+ "talk": [
+  "Why did the villagers keep the village quiet?",
+  "Why did the rainbow birds stop coming?",
+  "How did the children help Goldie?"
+ ],
+ "summary": "Birds come where the river is clean and the village is quiet. When we keep nature clean, birds return.",
+ "questions": [
+  {
+   "prompt": "What is the name of the village?",
+   "options": [
+    "Harithagiri",
+    "Greenville",
+    "Mazhavil",
+    "Birdland"
+   ],
+   "correct_index": 0,
+   "explanation": "The village of birds is Harithagiri."
+  },
+  {
+   "prompt": "What did the children find?",
+   "options": [
+    "A golden egg",
+    "A red ball",
+    "A blue feather only",
+    "A nest of ants"
+   ],
+   "correct_index": 0,
+   "explanation": "Twinkle and Dimple found a golden egg."
+  },
+  {
+   "prompt": "Who kept the golden egg warm?",
+   "options": [
+    "The hen",
+    "The cat",
+    "Grandpa",
+    "The cow"
+   ],
+   "correct_index": 0,
+   "explanation": "They put it near the hen, who kept it warm."
+  },
+  {
+   "prompt": "Why did the rainbow birds stop coming?",
+   "options": [
+    "The river was dirty",
+    "It was too cold",
+    "There were no trees",
+    "They forgot the way"
+   ],
+   "correct_index": 0,
+   "explanation": "Grandpa said the river became dirty."
+  },
+  {
+   "prompt": "What happened after the river was cleaned?",
+   "options": [
+    "The rainbow birds came back",
+    "The river dried up",
+    "Goldie got lost",
+    "The festival stopped"
+   ],
+   "correct_index": 0,
+   "explanation": "Hundreds of rainbow birds came back to the clean river."
+  }
+ ],
+ "rhyme_title": "A song to remember"
+}

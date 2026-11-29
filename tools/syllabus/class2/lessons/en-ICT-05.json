@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-05",
+ "grade": 2,
+ "subject": "ICT",
+ "chapter_no": 5,
+ "lang": "en",
+ "title": "Write Correctly",
+ "subtitle": "Making sentences on the computer",
+ "hero_picture": "Three children in a classroom: one writing in a notebook, one pointing to a sentence on the blackboard (no text), one using a computer.",
+ "sections": [
+  {
+   "heading": "Words Make Sentences",
+   "text": [
+    "Words in the right order make a sentence.",
+    "\"The crow flew away\" makes sense.",
+    "\"Away crow the flew\" does not!"
+   ],
+   "points": [
+    "Order matters",
+    "A sentence makes sense",
+    "Read it aloud"
+   ],
+   "caption": "Arranging word cards",
+   "picture": "Word cards scattered on a desk and a child arranging them in a line to make a sentence."
+  },
+  {
+   "heading": "Open Word Weaver",
+   "text": [
+    "Open the Word Weaver game on the computer.",
+    "You will see some mixed-up words.",
+    "Arrange them to make a meaningful sentence."
+   ],
+   "points": [
+    "Open Word Weaver",
+    "Words are mixed up",
+    "Arrange them"
+   ],
+   "caption": "The word game",
+   "picture": "A computer screen with colourful word blocks being arranged in order, a smiling cartoon fox character on the side."
+  },
+  {
+   "heading": "Listen and Arrange",
+   "text": [
+    "Listen to the audio.",
+    "Put the words in the order you hear.",
+    "Click OK to check."
+   ],
+   "points": [
+    "Listen first",
+    "Arrange in order",
+    "Click OK"
+   ],
+   "caption": "A story sentence",
+   "picture": "A crow and a pot of water with stones, a simple story picture."
+  },
+  {
+   "heading": "Play All Levels",
+   "text": [
+    "Each level has new sentences.",
+    "Read the sentence when it is correct.",
+    "Play all the levels!"
+   ],
+   "points": [
+    "New sentences",
+    "Read the answer",
+    "Play all levels"
+   ],
+   "caption": "Getting it right",
+   "picture": "A child clicking OK and getting a green tick, friends clapping."
+  }
+ ],
+ "rhyme": [
+  "Word by word, in a line,",
+  "Make a sentence, make it fine!",
+  "Listen well and put in place,",
+  "Click OK — a smiling face!"
+ ],
+ "activity": "Write five words on small cards. Mix them up. Ask a friend to arrange them into a sentence.",
+ "talk": [
+  "Why must words be in the right order?",
+  "What does the OK button do?",
+  "Make a sentence with the words: cat, the, sleeps."
+ ],
+ "summary": "Words in the right order make a meaningful sentence. Word Weaver helps us practise.",
+ "questions": [
+  {
+   "prompt": "Words in the right order make a?",
+   "options": [
+    "Sentence",
+    "Picture",
+    "Number",
+    "Song only"
+   ],
+   "correct_index": 0,
+   "explanation": "A sentence is words in a meaningful order."
+  },
+  {
+   "prompt": "Which game is used here?",
+   "options": [
+    "Word Weaver",
+    "Tic Tac Toe",
+    "TuxPaint",
+    "Calculator"
+   ],
+   "correct_index": 0,
+   "explanation": "Word Weaver arranges words."
+  },
+  {
+   "prompt": "Which sentence is correct?",
+   "options": [
+    "The crow flew away.",
+    "Away crow the flew.",
+    "Flew the away crow.",
+    "Crow away the flew."
+   ],
+   "correct_index": 0,
+   "explanation": "Only this one makes sense."
+  },
+  {
+   "prompt": "To check your answer, click?",
+   "options": [
+    "OK",
+    "Close",
+    "Delete",
+    "Back"
+   ],
+   "correct_index": 0,
+   "explanation": "OK checks the sentence."
+  },
+  {
+   "prompt": "What do we do first in this game?",
+   "options": [
+    "Listen to the audio",
+    "Turn off the computer",
+    "Draw a picture",
+    "Sing"
+   ],
+   "correct_index": 0,
+   "explanation": "The audio tells us the sentence."
+  }
+ ]
+}

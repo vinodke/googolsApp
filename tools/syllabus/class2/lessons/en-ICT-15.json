@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-15",
+ "grade": 2,
+ "subject": "ICT",
+ "chapter_no": 15,
+ "lang": "en",
+ "title": "How Much in Total?",
+ "subtitle": "Adding race with Tux",
+ "hero_picture": "Children at a mango-picking contest under a big mango tree, baskets of mangoes, a small elephant holding a sign shape (blank), a sailing boat on a river behind.",
+ "sections": [
+  {
+   "heading": "The Mango Contest",
+   "text": [
+    "Manju picked 10 mangoes. Jinu picked 15.",
+    "The one with the most mangoes wins.",
+    "How many did they pick together? 10 + 15 = 25."
+   ],
+   "points": [
+    "Count each basket",
+    "Add them",
+    "10 + 15 = 25"
+   ],
+   "caption": "Mangoes together",
+   "picture": "Two baskets of mangoes being poured together into one big basket, children counting."
+  },
+  {
+   "heading": "Race with Tux",
+   "text": [
+    "Open GCompris, then Arithmetic, then Addition of numbers.",
+    "Click to start the game.",
+    "Your boat races Tux's boat."
+   ],
+   "points": [
+    "Open GCompris",
+    "Addition of numbers",
+    "Race with Tux"
+   ],
+   "caption": "The boat race",
+   "picture": "A computer screen with a sailing race: a child's boat and Tux's boat on a river."
+  },
+  {
+   "heading": "Answer Fast",
+   "text": [
+    "An addition question appears.",
+    "Type the answer and click OK.",
+    "Each right answer moves your boat ahead."
+   ],
+   "points": [
+    "Read the sum",
+    "Type the answer",
+    "Click OK"
+   ],
+   "caption": "Typing the answer",
+   "picture": "A child typing an answer on a keyboard, a big plus sign floating above in bright colours."
+  },
+  {
+   "heading": "Win the Race",
+   "text": [
+    "Give the answer before Tux.",
+    "Practice makes you faster.",
+    "Complete all the levels!"
+   ],
+   "points": [
+    "Beat Tux",
+    "Practise more",
+    "All levels"
+   ],
+   "caption": "Winning the race",
+   "picture": "A child's boat reaching the finish flag first, Tux's boat behind, confetti."
+  }
+ ],
+ "rhyme": [
+  "Ten and fifteen, add them up,",
+  "Twenty-five fills the cup!",
+  "Type it quick and sail away,",
+  "Beat Tux in the race today!"
+ ],
+ "activity": "Make 10 addition cards with sums up to 50. Race with a friend: who answers first?",
+ "talk": [
+  "What is 10 + 15?",
+  "How do you give the answer in the game?",
+  "How can you get faster at adding?"
+ ],
+ "summary": "Adding tells us how many in total. In the GCompris race, each correct sum moves our boat ahead.",
+ "questions": [
+  {
+   "prompt": "10 + 15 = ?",
+   "options": [
+    "25",
+    "20",
+    "35",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "10 and 15 make 25."
+  },
+  {
+   "prompt": "Who races against you?",
+   "options": [
+    "Tux",
+    "A rabbit",
+    "The teacher",
+    "Nobody"
+   ],
+   "correct_index": 0,
+   "explanation": "Tux the penguin races too."
+  },
+  {
+   "prompt": "After typing the answer, click?",
+   "options": [
+    "OK",
+    "Close",
+    "Delete",
+    "Back"
+   ],
+   "correct_index": 0,
+   "explanation": "OK sends your answer."
+  },
+  {
+   "prompt": "Each correct answer?",
+   "options": [
+    "Moves your boat ahead",
+    "Stops the game",
+    "Turns off the screen",
+    "Sinks the boat"
+   ],
+   "correct_index": 0,
+   "explanation": "Right answers move you forward."
+  },
+  {
+   "prompt": "Total means?",
+   "options": [
+    "All together",
+    "Take away",
+    "Half",
+    "Nothing"
+   ],
+   "correct_index": 0,
+   "explanation": "Total is everything added together."
+  }
+ ]
+}
