@@ -174,3 +174,11 @@ All Class 1 KL-SCERT lessons (Malayalam 16, English 7, Maths 11, ICT 15; both me
 - Rollback file: `class1_publish_rollback_20261128025027.json` (copy kept on the owner's PC as rollback.json).
 - Cloud Shell has no fribidi, so Malayalam posters need `LD_LIBRARY_PATH=~/lib` with libfribidi from Ubuntu's archive (see the class1 README notes in this section).
 - Chapter titles in the DB still carry suffixes such as "(Read and Rejoice)"; lesson titles are the book titles.
+
+## Class 2 picture lessons and lesson videos (29 Nov 2026) - published live
+- 66 hand-written Class 2 lessons (`tools/syllabus/class2/lessons`): Malayalam 11, English 7, Maths 11 (en) + 5 (ml), ICT 16 + 16; titles as printed in the SCERT textbooks (lesson and chapter titles corrected). Malayalam-medium Maths volume 2 is not on Samagra yet.
+- Pictures: 45 text-free gpt-image-2 grids (ml Maths/ICT reuse the en grids), cut into panels by `compose_lesson.py`; Malayalam is typeset with real fonts (raqm), not drawn by the model.
+- Lesson videos: `make_video.py` turns each lesson into a narrated 1280x720 video (pictures with slow zoom, captions, Azure AI Speech narration in ml-IN / en-IN). Stored as `lessons/{id}/vid-1.mp4` + `vid-1.jpg` in `lesson-files`; the lesson body embeds `![Video: title](vid:1)`.
+- API: `GET /api/v1/learning/lessons/{id}/videos/vid-N` (same access rules as pictures, range requests). Frontend plays it with a native `<video>` player.
+- Narration used the `icoon-ai` AI Services resource (eastus2). AI motion clips (Sora) are supported by `make_video.py` (`clips/sec-N.mp4`) but not used for Class 2; planned for higher classes where motion explains the idea.
+- Published 82 lessons (both mediums), 410 questions, 788 AI-teacher chunks. Rollback files: blob `deploy/rollbacks/class2_publish_rollback_*.json`.
