@@ -2,6 +2,7 @@ import { useMutation } from '@tanstack/react-query'
 import { useState, type FormEvent, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { Icon, type IconName } from '../../app/Icons'
+import { GalaxyStarfield } from './GalaxyStarfield'
 import { api, errorMessage, fieldErrors } from '../../core/api/client'
 
 // ---------- shared pieces
@@ -53,6 +54,7 @@ function Steps({ steps }: { steps: { title: string; text: string }[] }) {
       {steps.map((s, i) => (
         <li key={s.title} className="card step">
           <span className="step-no">{i + 1}</span>
+          <span className={`step-icon ${STEP_TINTS[i % STEP_TINTS.length]}`}><Icon name={STEP_ICONS[i % STEP_ICONS.length]} size={20} /></span>
           <h3>{s.title}</h3>
           <p className="muted small">{s.text}</p>
         </li>
@@ -87,6 +89,9 @@ const STUDENT_STEPS = [
   { title: 'Practise and grow', text: 'Take chapter quizzes, earn XP and badges, and keep your streak.' },
 ]
 
+const STEP_ICONS: IconName[] = ['sparkles', 'grad', 'send', 'trophy']
+const STEP_TINTS = ['tint-indigo', 'tint-teal', 'tint-sky', 'tint-amber']
+
 /** Space illustrations used in the homepage hero. */
 const SPACE = {
   jupiter: '/images/space/jupiter.png',
@@ -103,6 +108,7 @@ export function HomePage() {
   return (
     <>
       <section className="hero hero-space">
+        <GalaxyStarfield seed={17} />
         <SpaceScene />
         <div className="site-container hero-grid">
           <div className="hero-copy">
@@ -132,7 +138,7 @@ export function HomePage() {
         </div>
       </section>
 
-      <Section eyebrow="Features" title="Everything a student needs to learn well" intro="One place to read lessons, clear doubts, practise and track progress." tone="space" scene={<FeatureSpaceScene />}>
+      <Section eyebrow="Features" title="Everything a student needs to learn well" intro="One place to read lessons, clear doubts, practise and track progress." tone="space" scene={<><GalaxyStarfield seed={43} /><FeatureSpaceScene /></>}>
         <FeatureGrid items={FEATURES} />
         <p style={{ textAlign: 'center', marginTop: 'var(--space-5)' }}><Link to="/features" className="btn btn-ghost">See all features <Icon name="chevron" size={16} /></Link></p>
       </Section>
