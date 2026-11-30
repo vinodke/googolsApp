@@ -102,6 +102,27 @@ const SPACE = {
   stars: '/images/space/star-kids.png',
 } as const
 
+const LEARNING_ICONS = [
+  { name: 'book', className: 'learn-book' },
+  { name: 'grad', className: 'learn-grad' },
+  { name: 'pen', className: 'learn-pen' },
+  { name: 'trophy', className: 'learn-trophy' },
+  { name: 'target', className: 'learn-target' },
+  { name: 'clipboard', className: 'learn-clipboard' },
+] as const
+
+/** Small learning-themed decorations drifting behind the space artwork. */
+function LearningIcons({ scene }: { scene: 'hero' | 'features' }) {
+  const icons = scene === 'hero' ? LEARNING_ICONS.slice(0, 3) : LEARNING_ICONS.slice(3)
+  return (
+    <div className={`learning-icons learning-icons-${scene}`} aria-hidden="true">
+      {icons.map(({ name, className }) => (
+        <span key={className} className={`learning-deco ${className}`}><Icon name={name} size={22} /></span>
+      ))}
+    </div>
+  )
+}
+
 // ---------- Home
 
 export function HomePage() {
@@ -195,6 +216,7 @@ function SpaceScene() {
       <img className="space-deco space-jupiter" src={SPACE.jupiter} alt="" />
       <img className="space-deco space-satellite" src={SPACE.satellite} alt="" />
       <img className="space-deco space-stars" src={SPACE.stars} alt="" />
+      <LearningIcons scene="hero" />
     </div>
   )
 }
@@ -205,6 +227,7 @@ function FeatureSpaceScene() {
     <div className="feature-space-scene" aria-hidden="true">
       <img className="feature-space-icon feature-space-saturn" src={SPACE.saturn} alt="" />
       <img className="feature-space-icon feature-space-rocket" src={SPACE.rocket} alt="" />
+      <LearningIcons scene="features" />
     </div>
   )
 }
