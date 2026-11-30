@@ -1,0 +1,7 @@
+/* Googols logo: theme-aware swap between the navy-text and white-text versions. */
+.logo { display: inline-flex; align-items: center; line-height: 0; flex: none; }
+.logo-img { display: block; height: 100%; width: auto; max-width: none; }
+.logo-auto .logo-on-dark { display: none; }
+[data-theme="dark"] .logo-auto .logo-on-light { display: none; }
+[data-theme="dark"] .logo-auto .logo-on-dark { display: block; }
+.logo-mark { display: block; width: auto; flex: none; }

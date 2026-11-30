@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import { Logo } from './Brand'
 import { Icon } from './Icons'
 import { useTheme } from './theme'
 import './layout.css'
@@ -9,7 +10,7 @@ export function AuthShell({ children }: { children: ReactNode }) {
   return (
     <div className="auth-page">
       <aside className="auth-art">
-        <a href="/" className="brand" style={{ textDecoration: 'none', position: 'relative', zIndex: 1 }}><span className="brand-mark">G</span><span className="brand-name">Googols</span></a>
+        <a href="/" className="brand" style={{ textDecoration: 'none', position: 'relative', zIndex: 1 }}><Logo kind="full" tone="white" height={58} /></a>
         <div>
           <h2>Learn Smarter. Grow Further.</h2>
           <ul className="auth-points">
@@ -22,8 +23,7 @@ export function AuthShell({ children }: { children: ReactNode }) {
       </aside>
       <div className="auth-form-wrap fade-in">
         <a href="/" className="auth-mobile-brand" aria-label="Googols home">
-          <span className="brand-mark" aria-hidden>G</span>
-          <span><span className="brand-name">Googols</span><span className="brand-sub">Learn Smarter. Grow Further.</span></span>
+          <Logo kind="full" height={52} />
         </a>
         {children}
       </div>

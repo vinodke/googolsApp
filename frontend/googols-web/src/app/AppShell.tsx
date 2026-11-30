@@ -2,6 +2,7 @@ import { useEffect, useState, type ReactNode } from 'react'
 import { Link, NavLink, matchPath, useLocation, useNavigate } from 'react-router'
 import { useAuth } from '../core/auth/auth'
 import { Icon, type IconName } from './Icons'
+import { Logo, LogoMark } from './Brand'
 import { useTheme } from './theme'
 import './layout.css'
 
@@ -68,8 +69,7 @@ export function AppShell({ subtitle, sectionLabel, links, stats, signOutLabel, f
       <aside className="sidebar" aria-label="Main navigation">
         <div className="sidebar-inner">
           <Link to="/" className="brand">
-            <span className="brand-mark" aria-hidden>G</span>
-            <span><span className="brand-name">Googols</span><span className="brand-sub">{subtitle}</span></span>
+            <span className="brand-stack"><Logo height={30} /><span className="brand-sub">{subtitle}</span></span>
           </Link>
           <div>
             <div className="nav-section">{sectionLabel}</div>
@@ -87,7 +87,7 @@ export function AppShell({ subtitle, sectionLabel, links, stats, signOutLabel, f
       <div className="main">
         <header className="topbar">
           {isTopLevel
-            ? <Link to={links[0]?.to ?? '/'} className="topbar-brand" aria-label="Googols home"><span className="brand-mark" aria-hidden>G</span></Link>
+            ? <Link to={links[0]?.to ?? '/'} className="topbar-brand" aria-label="Googols home"><LogoMark size={20} /></Link>
             : <button type="button" className="topbar-brand back-btn" onClick={goBack} aria-label="Back"><Icon name="chevron" size={22} /></button>}
           <div className="topbar-heading">
             <strong>{title ?? 'Googols'}</strong>

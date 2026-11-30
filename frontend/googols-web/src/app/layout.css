@@ -172,3 +172,9 @@ body.no-scroll { overflow: hidden; }
 .google-btn { width: 100%; margin-bottom: var(--space-3); }
 .or { display: flex; align-items: center; gap: var(--space-3); color: var(--color-text-muted); font-size: var(--text-sm); margin: 0 0 var(--space-4); }
 .or::before, .or::after { content: ""; flex: 1; height: 1px; background: var(--color-border); }
+
+/* Logo placements */
+.brand-stack { display: grid; gap: 4px; justify-items: start; }
+.brand-stack .brand-sub { padding-left: 2px; }
+.topbar-brand .logo-mark { height: 20px; }
+.auth-mobile-brand { justify-content: center; }
