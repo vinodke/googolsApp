@@ -1,5 +1,6 @@
 import { useEffect, useRef, type CSSProperties } from 'react'
 import { Link } from 'react-router'
+import { GalaxyStarfield } from './GalaxyStarfield'
 import './home.css'
 
 /** Photos are AI-generated illustrations of places and adults; see the note at the foot of the page. */
@@ -10,6 +11,20 @@ const PHOTO = {
   young: '/images/home/young.jpg',
   teacher: '/images/home/teacher.jpg',
 } as const
+
+const SPACE = {
+  moon: '/images/space/moon-kids.png',
+  rocket: '/images/space/rocket-kids.png',
+  stars: '/images/space/star-kids.png',
+  saturn: '/images/space/saturn.png',
+  jupiter: '/images/space/jupiter.png',
+} as const
+
+const REWARDS = [
+  ['XP', 'for every lesson, chapter and quiz'],
+  ['Badges', 'like Bookworm and Full marks'],
+  ['Streaks', 'and levels for showing up daily'],
+] as const
 
 const FACTS = [
   ['Kerala SCERT', 'Lessons follow your textbook, chapter by chapter'],
@@ -138,7 +153,29 @@ export function HomePage() {
         </div>
       </section>
 
+      <section className="hp-space" aria-labelledby="hp-space-title">
+        <GalaxyStarfield seed={17} />
+        <div className="hp-nebula" aria-hidden="true" />
+        <div className="hp-space-art" aria-hidden="true">
+          <img className="hp-planet hp-saturn" src={SPACE.saturn} alt="" loading="lazy" />
+          <img className="hp-planet hp-jupiter" src={SPACE.jupiter} alt="" loading="lazy" />
+          <img className="hp-kids hp-kids-moon" src={SPACE.moon} alt="" loading="lazy" />
+          <img className="hp-kids hp-kids-stars" src={SPACE.stars} alt="" loading="lazy" />
+          <div className="hp-rocket-path"><img className="hp-kids hp-kids-rocket" src={SPACE.rocket} alt="" loading="lazy" /></div>
+        </div>
+        <div className="site-container hp-space-inner" data-reveal>
+          <p className="hp-label">Learning as an adventure</p>
+          <h2 id="hp-space-title">Every chapter is a new world to explore</h2>
+          <p className="hp-space-lead">Children stay curious when progress feels like a journey. Googols rewards real effort, not screen time, so every lesson finished takes them a little further.</p>
+          <div className="hp-rewards">
+            {REWARDS.map(([big, small]) => <div key={big}><strong>{big}</strong><span>{small}</span></div>)}
+          </div>
+          <Link to="/register" className="hp-btn hp-btn-primary">Start the journey free</Link>
+        </div>
+      </section>
+
       <section className="hp-section hp-ink">
+        <GalaxyStarfield seed={43} shooting={false} network={false} />
         <div className="site-container">
           <header className="hp-head" data-reveal>
             <p className="hp-label">Why Googols is different</p>
@@ -214,6 +251,7 @@ export function HomePage() {
       </section>
 
       <section className="hp-cta">
+        <GalaxyStarfield seed={71} network={false} />
         <div className="site-container hp-cta-inner" data-reveal>
           <h2>Give your child a patient teacher for every chapter.</h2>
           <p>Free to start. Choose your class and medium in under a minute.</p>

@@ -261,3 +261,71 @@
 .hp-board-soon { color: var(--hp-gold); border-color: rgb(224 176 86 / 0.45) !important; }
 @keyframes hp-pulse { 0% { box-shadow: 0 0 0 0 rgb(52 211 153 / 0.55); } 70% { box-shadow: 0 0 0 9px rgb(52 211 153 / 0); } 100% { box-shadow: 0 0 0 0 rgb(52 211 153 / 0); } }
 @media (prefers-reduced-motion: reduce) { .hp-board-live::before { animation: none; } }
+
+/* ================= Galaxy adventure section ================= */
+.hp-space {
+  position: relative; isolation: isolate; overflow: hidden; color: #fff;
+  background: radial-gradient(120% 80% at 50% 0%, #1a1f4d 0%, #0b1026 55%, #060914 100%);
+  padding: clamp(96px, 12vw, 150px) 0; min-height: 640px; display: flex; align-items: center;
+}
+.hp-space .galaxy-starfield, .hp-ink .galaxy-starfield, .hp-cta .galaxy-starfield { z-index: -1; }
+.hp-ink > .site-container, .hp-cta > .site-container { position: relative; z-index: 1; }
+.hp-cta { position: relative; isolation: isolate; overflow: hidden; }
+.hp-nebula { position: absolute; inset: -20%; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(30% 35% at 22% 40%, rgb(139 92 246 / 0.32), transparent 70%),
+    radial-gradient(28% 30% at 78% 65%, rgb(56 189 248 / 0.22), transparent 70%),
+    radial-gradient(25% 25% at 60% 20%, rgb(236 72 153 / 0.16), transparent 70%);
+  filter: blur(10px); animation: hp-nebula 26s ease-in-out infinite alternate; }
+@keyframes hp-nebula { from { transform: rotate(0deg) scale(1); } to { transform: rotate(8deg) scale(1.08); } }
+
+.hp-space-inner { position: relative; z-index: 2; max-width: 640px; text-align: center; display: grid; justify-items: center; }
+.hp-space .hp-label { color: var(--hp-gold); }
+.hp-space h2 { color: #fff; font-size: clamp(2rem, 4vw, 3.1rem); text-shadow: 0 6px 30px rgb(0 0 0 / 0.45); }
+.hp-space-lead { color: rgb(220 226 255 / 0.86); font-size: 1.1rem; line-height: 1.7; margin-bottom: var(--space-6); }
+.hp-rewards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; width: 100%; margin-bottom: var(--space-6); }
+.hp-rewards div { padding: 16px 12px; border-radius: 16px; background: rgb(255 255 255 / 0.06); border: 1px solid rgb(255 255 255 / 0.14); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+.hp-rewards strong { display: block; font-size: 1.35rem; font-weight: 800; background: linear-gradient(90deg, #f5d48f, #e0b056); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hp-rewards span { font-size: var(--text-sm); color: rgb(220 226 255 / 0.78); line-height: 1.4; }
+
+.hp-space-art { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.hp-space-art img { position: absolute; filter: drop-shadow(0 20px 40px rgb(0 0 0 / 0.5)); }
+.hp-planet { opacity: 0.95; }
+.hp-saturn { width: clamp(110px, 12vw, 190px); right: 7%; top: 9%; animation: hp-orbit 30s linear infinite; }
+.hp-jupiter { width: clamp(90px, 10vw, 160px); left: -2%; bottom: 6%; opacity: 0.8; animation: hp-spin 90s linear infinite; }
+.hp-kids-moon { width: clamp(200px, 22vw, 330px); left: 3%; top: 12%; animation: hp-bob 7s ease-in-out infinite; }
+.hp-kids-stars { width: clamp(200px, 21vw, 320px); right: 3%; bottom: 8%; animation: hp-bob 6s ease-in-out -2s infinite, hp-glint 4s ease-in-out infinite; }
+.hp-rocket-path { position: absolute; inset: 0; animation: hp-fly 16s cubic-bezier(.45,.05,.55,.95) infinite; }
+.hp-kids-rocket { width: clamp(150px, 15vw, 230px); left: 0; top: 0; animation: hp-wobble 2.4s ease-in-out infinite; }
+@keyframes hp-bob { 0%, 100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-22px) rotate(2deg); } }
+@keyframes hp-wobble { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(3deg) translateY(-6px); } }
+@keyframes hp-orbit { from { transform: rotate(0deg) translateX(10px) rotate(0deg); } to { transform: rotate(360deg) translateX(10px) rotate(-360deg); } }
+@keyframes hp-spin { to { transform: rotate(360deg); } }
+@keyframes hp-glint { 0%, 100% { filter: drop-shadow(0 20px 40px rgb(0 0 0 / 0.5)) brightness(1); } 50% { filter: drop-shadow(0 0 28px rgb(250 204 21 / 0.55)) brightness(1.1); } }
+@keyframes hp-fly {
+  0%   { transform: translate(-25vw, 3%) rotate(6deg); opacity: 0; }
+  8%   { opacity: 1; }
+  30%  { transform: translate(22vw, 0%) rotate(2deg); opacity: 1; }
+  42%  { opacity: 0.3; }
+  58%  { transform: translate(60vw, -1%) rotate(-2deg); opacity: 0.3; }
+  70%  { opacity: 1; }
+  92%, 100% { transform: translate(112vw, 4%) rotate(-6deg); opacity: 0; }
+}
+
+@media (max-width: 960px) {
+  .hp-space { padding-top: 260px; padding-bottom: 300px; }
+  .hp-kids-moon { left: 2%; top: 30px; width: 210px; }
+  .hp-kids-stars { right: 2%; bottom: 20px; width: 220px; }
+  .hp-saturn { top: 40px; right: 6%; width: 110px; }
+  .hp-jupiter { bottom: 40px; left: 4%; width: 90px; }
+}
+@media (max-width: 640px) {
+  .hp-space { padding-top: 220px; padding-bottom: 250px; }
+  .hp-kids-moon { width: 170px; top: 26px; }
+  .hp-kids-stars { width: 180px; }
+  .hp-kids-rocket { width: 120px; }
+  .hp-rewards { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hp-rocket-path { display: none; }
+}
