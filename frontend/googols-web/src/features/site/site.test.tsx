@@ -15,8 +15,8 @@ describe('Public website', () => {
       expect(screen.getAllByRole('link', { name }).length).toBeGreaterThan(0)
     }
     expect((await screen.findAllByRole('link', { name: 'Log in' }))[0]).toHaveAttribute('href', '/login')
-    expect(screen.getAllByRole('link', { name: 'Sign up free' })[0]).toHaveAttribute('href', '/register')
-    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('AI teacher')
+    expect(screen.getAllByRole('link', { name: 'Get Started for Free' })[0]).toHaveAttribute('href', '/register')
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Learning Made Smarter')
   })
 
   it('sends the contact form and thanks the visitor', async () => {

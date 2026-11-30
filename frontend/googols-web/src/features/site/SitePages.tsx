@@ -10,17 +10,17 @@ import { api, errorMessage, fieldErrors } from '../../core/api/client'
 interface Feature { icon: IconName; tint: string; title: string; text: string }
 
 const FEATURES: Feature[] = [
-  { icon: 'sparkles', tint: 'tint-indigo', title: 'AI teacher, any time', text: 'Ask doubts in Malayalam or English and get patient, step-by-step explanations at your class level, with everyday examples from Kerala.' },
-  { icon: 'book', tint: 'tint-teal', title: 'Your syllabus, your class', text: 'Lessons follow your board, academic year, class and subject, so you learn exactly what your school teaches.' },
-  { icon: 'shield', tint: 'tint-sky', title: 'Answers from your lessons', text: 'The AI teacher answers from approved lesson text first and clearly marks when an answer is only a general explanation.' },
-  { icon: 'bolt', tint: 'tint-amber', title: 'Chapter quizzes', text: 'Short quizzes after each chapter, marked instantly with explanations so mistakes turn into learning.' },
-  { icon: 'trophy', tint: 'tint-rose', title: 'XP, badges and streaks', text: 'Earn XP for real learning, level up, keep a daily streak and collect badges. Learning feels like a game.' },
-  { icon: 'grad', tint: 'tint-lime', title: 'Parents and teachers see progress', text: 'Parents follow progress and control consent. Teachers create classrooms and see which chapters need attention.' },
+  { icon: 'sparkles', tint: 'tint-indigo', title: 'AI-Powered Personal Teacher', text: 'Ask any doubt in Malayalam or English and get patient, step-by-step explanations at your class level.' },
+  { icon: 'target', tint: 'tint-teal', title: 'Personalized Learning', text: 'Lessons follow your board, class and language, so every chapter feels made for you.' },
+  { icon: 'bolt', tint: 'tint-amber', title: 'Interactive Quizzes', text: 'Short chapter quizzes with instant feedback that turns every mistake into progress.' },
+  { icon: 'chart', tint: 'tint-sky', title: 'Progress Tracking', text: 'See what you have learned, what is next and where a little more practice will help.' },
+  { icon: 'trophy', tint: 'tint-rose', title: 'Gamified Learning', text: 'Earn XP, unlock badges and keep a daily streak for real effort, not just screen time.' },
+  { icon: 'globe', tint: 'tint-lime', title: 'Learn Anytime, Anywhere', text: 'Study at your own pace on any device, day or night, in the language you love.' },
 ]
 
-function Section({ id, eyebrow, title, intro, children, tone, scene }: { id?: string; eyebrow?: string; title: string; intro?: ReactNode; children: ReactNode; tone?: 'soft' | 'space'; scene?: ReactNode }) {
+function Section({ id, eyebrow, title, intro, children, tone, scene, className }: { id?: string; eyebrow?: string; title: string; intro?: ReactNode; children: ReactNode; tone?: 'soft' | 'space'; scene?: ReactNode; className?: string }) {
   return (
-    <section id={id} className={`site-section${scene ? ' with-scene' : ''}${tone ? ` ${tone}` : ''}`}>
+    <section id={id} className={`site-section${className ? ` ${className}` : ''}${scene ? ' with-scene' : ''}${tone ? ` ${tone}` : ''}`}>
       {scene}
       <div className="site-container">
         <header className="section-head">
@@ -48,15 +48,22 @@ function FeatureGrid({ items }: { items: Feature[] }) {
   )
 }
 
-function Steps({ steps }: { steps: { title: string; text: string }[] }) {
+function Steps({ steps, colorful = false }: { steps: { title: string; text: string }[]; colorful?: boolean }) {
   return (
     <ol className="steps-row">
       {steps.map((s, i) => (
-        <li key={s.title} className="card step">
+        <li key={s.title} className={`card step${colorful ? ' step-colorful' : ''}`}>
+          {colorful && <span className="step-sheen" aria-hidden="true" />}
           <span className="step-no">{i + 1}</span>
           <span className={`step-icon ${STEP_TINTS[i % STEP_TINTS.length]}`}><Icon name={STEP_ICONS[i % STEP_ICONS.length]} size={20} /></span>
           <h3>{s.title}</h3>
           <p className="muted small">{s.text}</p>
+          {colorful && (
+            <span className="step-visual" aria-hidden="true">
+              <span className="step-visual-track"><span /></span>
+              <span className="step-visual-spark"><Icon name="star" size={13} /></span>
+            </span>
+          )}
         </li>
       ))}
     </ol>
@@ -68,6 +75,12 @@ function CtaBand() {
     <section className="site-section">
       <div className="site-container">
         <div className="cta-band">
+          <div className="cta-deco" aria-hidden="true">
+            <span className="cta-deco-icon cta-sparkles"><Icon name="sparkles" size={20} /></span>
+            <span className="cta-deco-icon cta-book"><Icon name="book" size={20} /></span>
+            <span className="cta-deco-icon cta-trophy"><Icon name="trophy" size={20} /></span>
+            <span className="cta-deco-icon cta-star"><Icon name="star" size={20} /></span>
+          </div>
           <div>
             <h2>Start learning with Googols today</h2>
             <p>Free to start. Set up your syllabus and class in a minute.</p>
@@ -82,11 +95,75 @@ function CtaBand() {
   )
 }
 
+/** Homepage-only call to action, keeping the shared CtaBand for the other pages. */
+function HomeCta() {
+  return (
+    <section className="site-section">
+      <div className="site-container">
+        <div className="cta-band home-cta">
+          <div className="cta-deco" aria-hidden="true">
+            <span className="cta-deco-icon cta-sparkles"><Icon name="sparkles" size={20} /></span>
+            <span className="cta-deco-icon cta-book"><Icon name="book" size={20} /></span>
+            <span className="cta-deco-icon cta-trophy"><Icon name="trophy" size={20} /></span>
+            <span className="cta-deco-icon cta-star"><Icon name="star" size={20} /></span>
+          </div>
+          <div>
+            <h2>Your Learning Journey Starts Here!</h2>
+            <p>Join us and make every learning moment count.</p>
+          </div>
+          <div className="row">
+            <Link to="/register" className="btn btn-light">Get Started for Free <Icon name="chevron" size={18} /></Link>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}
+
+function AssistantShowcase() {
+  return (
+    <div className="assistant-showcase" aria-hidden="true">
+      <div className="assistant-top">
+        <span className="assistant-avatar"><Icon name="sparkles" size={22} /></span>
+        <div>
+          <strong>Googols AI Teacher</strong>
+          <span className="assistant-status"><i /> Online now</span>
+        </div>
+        <span className="assistant-more">•••</span>
+      </div>
+      <div className="assistant-chat">
+        <div className="chat-bubble student">How do I find the area of a triangle?</div>
+        <div className="chat-bubble ai">
+          Of course! Area = ½ × base × height. Let’s try one together with your lesson example.
+          <span className="chat-source"><Icon name="book" size={12} /> From your lessons</span>
+        </div>
+        <div className="chat-bubble student">ലളിതമായി പറയൂ</div>
+        <div className="chat-bubble ai">
+          Think of it as half of a rectangle. See the highlighted part?
+          <span className="typing"><i /><i /><i /></span>
+        </div>
+      </div>
+      <div className="assistant-suggestions">
+        <span>Explain simply</span>
+        <span>Give an example</span>
+        <span>Test me</span>
+      </div>
+    </div>
+  )
+}
+
 const STUDENT_STEPS = [
   { title: 'Sign up', text: 'Create a free account with your email or Google.' },
   { title: 'Pick your class', text: 'Choose your board, academic year, class and learning language.' },
   { title: 'Learn and ask', text: 'Read lessons and ask the AI teacher whenever you are stuck.' },
   { title: 'Practise and grow', text: 'Take chapter quizzes, earn XP and badges, and keep your streak.' },
+]
+
+const HOME_STEPS = [
+  { title: 'Sign Up', text: 'Create a free account using email or Google.' },
+  { title: 'Pick Your Class', text: 'Choose your board, academic year, class, and learning language.' },
+  { title: 'Learn and Ask', text: 'Read lessons and ask the AI teacher whenever you get stuck.' },
+  { title: 'Practise and Grow', text: 'Take chapter quizzes, earn XP and badges, and maintain your learning streak.' },
 ]
 
 const STEP_ICONS: IconName[] = ['sparkles', 'grad', 'send', 'trophy']
@@ -152,17 +229,17 @@ function LearningIcons({ scene }: { scene: LearningScene }) {
 export function HomePage() {
   return (
     <>
-      <section className="hero hero-space">
+      <section className="hero hero-space home-hero">
         <GalaxyStarfield seed={17} />
         <SpaceScene />
         <div className="site-container hero-grid">
           <div className="hero-copy">
-            <span className="eyebrow"><Icon name="sparkles" size={14} /> AI learning for Kerala students</span>
-            <h1>Learn smarter with your own <span className="grad-text">AI teacher</span></h1>
-            <p className="lead">Googols explains every chapter of your syllabus in Malayalam or English, answers doubts any time, and makes practice fun with quizzes, XP and badges.</p>
+            <span className="eyebrow"><Icon name="sparkles" size={14} /> Your AI learning companion</span>
+            <h1>Learning Made <span className="grad-text">Smarter, Easier</span> &amp; More Fun!</h1>
+            <p className="lead">Your personal AI-powered learning companion. Learn at your own pace, ask questions, practice lessons, and achieve your academic goals.</p>
             <div className="row">
-              <Link to="/register" className="btn btn-primary">Sign up free <Icon name="chevron" size={18} /></Link>
-              <Link to="/how-it-works" className="btn btn-ghost">How it works</Link>
+              <Link to="/register" className="btn btn-primary">Start Learning <Icon name="chevron" size={18} /></Link>
+              <Link to="/how-it-works" className="btn btn-ghost">Explore How It Works</Link>
             </div>
             <ul className="hero-points">
               <li><Icon name="check" size={16} /> Follows your syllabus and class</li>
@@ -174,7 +251,7 @@ export function HomePage() {
         </div>
       </section>
 
-      <section className="trust">
+      <section className="trust home-trust">
         <div className="site-container trust-row">
           <span><Icon name="book" size={18} /> Kerala SCERT syllabus</span>
           <span><Icon name="globe" size={18} /> Malayalam and English</span>
@@ -183,24 +260,35 @@ export function HomePage() {
         </div>
       </section>
 
-      <Section eyebrow="Features" title="Everything a student needs to learn well" intro="One place to read lessons, clear doubts, practise and track progress." tone="space" scene={<><GalaxyStarfield seed={43} /><FeatureSpaceScene /></>}>
+      <Section className="home-features" eyebrow="Why Googols" title="Why Choose Our Platform?" intro="Everything you need to learn with confidence, all in one friendly place." tone="space" scene={<><GalaxyStarfield seed={43} /><FeatureSpaceScene /></>}>
         <FeatureGrid items={FEATURES} />
         <p style={{ textAlign: 'center', marginTop: 'var(--space-5)' }}><Link to="/features" className="btn btn-ghost">See all features <Icon name="chevron" size={16} /></Link></p>
       </Section>
 
-      <Section eyebrow="How it works" title="Start in four simple steps" tone="soft" scene={<LearningIcons scene="steps" />}>
-        <Steps steps={STUDENT_STEPS} />
+      <Section id="how-it-works" className="home-steps" eyebrow="How it works" title="How It Works – Four Simple Steps" intro="A clear path from signing up to celebrating every small win." tone="soft" scene={<LearningIcons scene="steps" />}>
+        <Steps steps={HOME_STEPS} colorful />
       </Section>
 
-      <Section eyebrow="For everyone" title="Built for students, parents and teachers" scene={<LearningIcons scene="audience" />}>
+      <Section className="home-audience" eyebrow="For everyone" title="Built for Everyone" intro="One platform, designed around the way students, parents and teachers learn together." scene={<LearningIcons scene="audience" />}>
         <div className="audience-grid">
-          <Audience icon="grad" tint="tint-indigo" title="Students" points={['Lessons for your exact class', 'AI teacher for doubts, day or night', 'Quizzes, XP, badges and streaks']} />
-          <Audience icon="shield" tint="tint-teal" title="Parents" points={['Link your child with a one-time code', 'Give or withdraw consent any time', 'See lessons done, streaks and rewards']} />
-          <Audience icon="layers" tint="tint-amber" title="Teachers" points={['Create classrooms with a join code', 'See each student\'s progress', 'Spot the chapters that need attention']} />
+          <Audience icon="grad" tint="tint-indigo" title="Students" visual={['book', 'star', 'trophy']} points={['Lessons for your exact class', 'AI teacher for doubts, day or night', 'Quizzes, XP, badges and streaks']} />
+          <Audience icon="shield" tint="tint-teal" title="Parents" visual={['shield', 'check', 'users']} points={['Link your child with a one-time code', 'Give or withdraw consent anytime', 'See lessons completed, streaks, and rewards']} />
+          <Audience icon="layers" tint="tint-amber" title="Teachers" visual={['book', 'school', 'chart']} points={['Create classrooms with a join code', 'See each student\'s progress', 'Spot chapters that need attention']} />
         </div>
       </Section>
 
-      <Section eyebrow="Safety first" title="A safe place for children to learn" tone="soft" scene={<LearningIcons scene="safety" />}>
+      <Section className="home-assistant" eyebrow="AI learning assistant" title="Never Get Stuck While Learning Again!" intro="Ask in Malayalam or English, get a clear explanation from your lessons, and keep going with confidence.">
+        <>
+          <div className="assistant-points">
+            <div><span className="assistant-point-icon tint-indigo"><Icon name="sparkles" size={18} /></span><span><strong>Patient answers</strong><small>Step by step, at your class level</small></span></div>
+            <div><span className="assistant-point-icon tint-teal"><Icon name="book" size={18} /></span><span><strong>From your lessons</strong><small>Clear sources, no invented quotes</small></span></div>
+            <div><span className="assistant-point-icon tint-amber"><Icon name="globe" size={18} /></span><span><strong>Your language</strong><small>Switch between Malayalam and English</small></span></div>
+          </div>
+          <AssistantShowcase />
+        </>
+      </Section>
+
+      <Section className="home-safety" eyebrow="Safety first" title="A safe place for children to learn" tone="soft" scene={<LearningIcons scene="safety" />}>
         <div className="safety-grid">
           {[
             ['Parental consent', 'Under-18 students use the AI teacher only after a parent agrees.'],
@@ -213,7 +301,7 @@ export function HomePage() {
         </div>
       </Section>
 
-      <Section eyebrow="Questions" title="Frequently asked questions">
+      <Section className="home-faq" eyebrow="Questions" title="Frequently asked questions">
         <div className="faq">
           {[
             ['Is Googols free?', 'Yes. You can learn, take quizzes and use the AI teacher for free every day. Premium adds more AI teacher questions per day.'],
@@ -227,7 +315,7 @@ export function HomePage() {
         </div>
       </Section>
 
-      <CtaBand />
+      <HomeCta />
     </>
   )
 }
@@ -256,32 +344,61 @@ function FeatureSpaceScene() {
   )
 }
 
-/** Illustration of the app built from real UI pieces, floating in the space scene. */
+/** Playful student + AI companion illustration built from lightweight CSS art. */
 function HeroMock() {
   return (
     <div className="hero-mock" aria-hidden="true">
-      <div className="mock-card mock-main">
-        <div className="row-between">
-          <div className="row"><span className="teacher-dot"><Icon name="sparkles" size={18} /></span><strong>AI Teacher</strong></div>
-          <span className="badge badge-success">Online</span>
+      <span className="hero-glow hero-glow-one" />
+      <span className="hero-glow hero-glow-two" />
+      <span className="hero-spark hero-spark-one"><Icon name="sparkles" size={18} /></span>
+      <span className="hero-spark hero-spark-two"><Icon name="star" size={16} /></span>
+
+      <div className="student-scene">
+        <div className="student-head">
+          <span className="student-hair" />
+          <span className="student-face"><i /><i /><b /></span>
         </div>
-        <div className="mock-bubble user">What is photosynthesis?</div>
-        <div className="mock-bubble ai">
-          Green plants make their own food using <strong>sunlight</strong>, water and carbon dioxide. Chlorophyll in the leaves traps the light, and oxygen is released. 🌿
-          <span className="badge badge-success" style={{ marginTop: 8 }}><Icon name="book" size={12} /> From your lessons</span>
-        </div>
-        <div className="mock-bubble user">ലളിതമായി പറയൂ</div>
+        <div className="student-body"><Icon name="grad" size={20} /></div>
+        <span className="student-arm student-arm-left" />
+        <span className="student-arm student-arm-right" />
       </div>
-      <div className="mock-card mock-xp"><Icon name="star" size={18} /> <strong>+45 XP</strong><span className="small muted">Quiz: 100%</span></div>
-      <div className="mock-card mock-streak"><Icon name="flame" size={18} /> <strong>7-day streak</strong></div>
+
+      <div className="hero-desk">
+        <div className="laptop">
+          <div className="laptop-screen">
+            <div className="lesson-line lesson-title"><Icon name="book" size={13} /> Science chapter</div>
+            <div className="lesson-line" />
+            <div className="lesson-line short" />
+            <div className="lesson-pills"><span /><span /><span /></div>
+          </div>
+          <div className="laptop-base"><span /></div>
+        </div>
+      </div>
+
+      <div className="robot-friend">
+        <span className="robot-antenna" />
+        <div className="robot-head"><span className="robot-eye" /><span className="robot-eye" /><span className="robot-smile" /></div>
+        <div className="robot-body"><Icon name="sparkles" size={17} /></div>
+      </div>
+
+      <span className="hero-chip hero-chip-book"><Icon name="book" size={18} /></span>
+      <span className="hero-chip hero-chip-trophy"><Icon name="trophy" size={18} /></span>
+      <span className="hero-chip hero-chip-pen"><Icon name="pen" size={18} /></span>
+      <div className="hero-achievement"><Icon name="star" size={16} /><strong>+45 XP</strong><span>Chapter complete</span></div>
+      <div className="hero-streak"><Icon name="flame" size={16} /><strong>7-day streak</strong></div>
     </div>
   )
 }
 
-function Audience({ icon, tint, title, points }: { icon: IconName; tint: string; title: string; points: string[] }) {
+function Audience({ icon, tint, title, points, visual }: { icon: IconName; tint: string; title: string; points: string[]; visual: IconName[] }) {
   return (
     <article className="card audience">
       <span className={`icon-tile lg ${tint}`}><Icon name={icon} /></span>
+      <span className="audience-visual" aria-hidden="true">
+        {visual.map((name, i) => (
+          <span key={name} className={`audience-visual-icon audience-visual-${i + 1}`}><Icon name={name} size={15} /></span>
+        ))}
+      </span>
       <h3>{title}</h3>
       <ul>{points.map(p => <li key={p}><Icon name="check" size={16} /> {p}</li>)}</ul>
     </article>
