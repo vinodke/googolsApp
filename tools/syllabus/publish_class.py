@@ -11,7 +11,7 @@ Writes a rollback file before changing anything. One transaction.
 
 ~/w/out/<key>/ holds pic-N.jpg, poster.jpg, body.md (compose_lesson.py) and vid-1.mp4, vid-1.jpg (make_video.py);
 ~/w/out/lessons/<key>.json the lessons. key: ml-MAL-NN (both mediums), en-ENG-NN (both mediums, matched by title),
-<medium>-MATHS-NN, <medium>-ICT-NN.
+<medium>-MATHS-NN, <medium>-ICT-NN, <medium>-EVS-NN.
 """
 import datetime, json, os, random, shutil, sys, uuid, zlib
 from publish_drafts import chunk
@@ -62,7 +62,7 @@ def main():
                    FROM curriculum.Subjects s JOIN curriculum.AcademicClasses k ON k.Id = s.ClassId
                    JOIN curriculum.Curricula c ON c.Id = k.CurriculumId JOIN curriculum.CurriculumBoards b ON b.Id = c.BoardId
                    JOIN curriculum.Chapters h ON h.SubjectId = s.Id
-                   WHERE b.Code = 'KL-SCERT' AND k.GradeNumber = %s AND s.Code IN ('MAL','ENG','MATHS','ICT')
+                   WHERE b.Code = 'KL-SCERT' AND k.GradeNumber = %s AND s.Code IN ('MAL','ENG','MATHS','ICT','EVS')
                    ORDER BY s.MediumLanguage, s.Sequence, h.Sequence""", (GRADE,))
     chapters = cur.fetchall()
     plan, missing = [], []

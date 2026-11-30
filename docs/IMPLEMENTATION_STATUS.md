@@ -182,3 +182,10 @@ All Class 1 KL-SCERT lessons (Malayalam 16, English 7, Maths 11, ICT 15; both me
 - API: `GET /api/v1/learning/lessons/{id}/videos/vid-N` (same access rules as pictures, range requests). Frontend plays it with a native `<video>` player.
 - Narration used the `icoon-ai` AI Services resource (eastus2). AI motion clips (Sora) are supported by `make_video.py` (`clips/sec-N.mp4`) but not used for Class 2; planned for higher classes where motion explains the idea.
 - Published 82 lessons (both mediums), 410 questions, 788 AI-teacher chunks. Rollback files: blob `deploy/rollbacks/class2_publish_rollback_*.json`.
+
+## Class 3 picture lessons, lesson videos and AI motion clips (30 Nov 2026) - published live
+- 85 hand-written Class 3 lessons (`tools/syllabus/class3/lessons`): Malayalam 6, English 5, Maths 12 + 12, EVS 8 + 8, ICT 17 + 17 (en + ml); titles as printed in the SCERT textbooks. Textbook rhymes are replaced by original rhymes.
+- Pictures: 48 text-free gpt-image-2 grids (ml Maths/EVS/ICT reuse the en grids). Two grids came back empty (0 bytes) and were redrawn; `compose_all.sh` reports such lessons as FAILED.
+- AI motion clips: 10 five-second Kling V3 Pro image-to-video clips (Azure AI Foundry, fal provider, `icoon-ai`; `gen_clip.py`, `class3/clips.txt`, `make_clips.sh`) animate one lesson picture each (seed germinating, butterfly life cycle, water filter, sunset, weaver birds, zebra crossing, marbles, measuring jars, rain and frog, flying house). `make_video.py` places `clips/sec-N.mp4` after section N with a blurred fill to 1280x720. Sora 2 on Azure is retired.
+- `publish_class.py` now includes EVS (`<medium>-EVS-NN`).
+- Published 96 lessons (both mediums) with videos, 482 questions, 926 AI-teacher chunks. Rollback files: blob `deploy/rollbacks/class3_publish_rollback_*.json`.
