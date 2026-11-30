@@ -1,7 +1,7 @@
 import { Link } from 'react-router'
 import './home.css'
 
-/** Photos are AI-generated illustrations (no real children are pictured); see the note at the foot of the page. */
+/** Photos are AI-generated illustrations of places and adults; see the note at the foot of the page. */
 const PHOTO = {
   hero: '/images/home/hero.jpg',
   classroom: '/images/home/classroom.jpg',
@@ -34,13 +34,13 @@ const DIFFERENT = [
 
 const AUDIENCES = [
   {
-    photo: PHOTO.young, alt: 'A young boy with headphones laughing at a lesson video on a phone',
+    photo: PHOTO.young, alt: 'A study table with a lesson video playing on a phone, headphones and a slate',
     who: 'For students', title: 'Understand it, then remember it',
     points: ['Lessons for your exact class and medium', 'Narrated videos you can replay as often as you like', 'An AI teacher for doubts, day or night', 'Quizzes, XP, badges and a daily streak'],
     cta: { to: '/register', label: 'Start learning free' },
   },
   {
-    photo: PHOTO.family, alt: 'A mother smiling as her son shows her his progress on a phone',
+    photo: PHOTO.family, alt: 'A mother smiling at her child’s learning progress on her phone',
     who: 'For parents', title: 'Stay close to your child’s learning',
     points: ['Link your account with a one-time code', 'Give or withdraw consent for AI features', 'See lessons completed, streaks and rewards', 'No ads, and personal data is never sold'],
     cta: { to: '/parent/link', label: 'Link your child' },
@@ -65,7 +65,7 @@ export function HomePage() {
   return (
     <div className="hp">
       <section className="hp-hero">
-        <img className="hp-hero-photo" src={PHOTO.hero} alt="A schoolgirl in uniform studying with a tablet on the veranda of a Kerala home" fetchPriority="high" width={1536} height={1024} />
+        <img className="hp-hero-photo" src={PHOTO.hero} alt="A study desk with a tablet lesson and textbooks on the veranda of a Kerala home" fetchPriority="high" width={1536} height={1024} />
         <div className="hp-hero-shade" aria-hidden="true" />
         <div className="site-container hp-hero-inner">
           <p className="hp-kicker">AI learning for Kerala school students</p>
@@ -91,7 +91,7 @@ export function HomePage() {
       <section id="what-you-get" className="hp-section">
         <div className="site-container hp-split">
           <div className="hp-split-photo">
-            <img src={PHOTO.classroom} alt="Children in a Kerala classroom raising their hands as their teacher shows a lesson on a screen" loading="lazy" width={1536} height={1024} />
+            <img src={PHOTO.classroom} alt="A sunlit Kerala classroom with wooden benches and a lesson on the screen" loading="lazy" width={1536} height={1024} />
           </div>
           <div>
             <p className="hp-label">What you get</p>
@@ -190,7 +190,7 @@ export function HomePage() {
         </div>
       </section>
 
-      <p className="site-container hp-note">Photographs on this page are AI-generated illustrations and do not show real students.</p>
+      <p className="site-container hp-note">Photographs on this page are AI-generated illustrations.</p>
     </div>
   )
 }
