@@ -17,9 +17,10 @@ const FEATURES: Feature[] = [
   { icon: 'grad', tint: 'tint-lime', title: 'Parents and teachers see progress', text: 'Parents follow progress and control consent. Teachers create classrooms and see which chapters need attention.' },
 ]
 
-function Section({ id, eyebrow, title, intro, children, tone }: { id?: string; eyebrow?: string; title: string; intro?: ReactNode; children: ReactNode; tone?: 'soft' }) {
+function Section({ id, eyebrow, title, intro, children, tone, scene }: { id?: string; eyebrow?: string; title: string; intro?: ReactNode; children: ReactNode; tone?: 'soft' | 'space'; scene?: ReactNode }) {
   return (
-    <section id={id} className={`site-section${tone === 'soft' ? ' soft' : ''}`}>
+    <section id={id} className={`site-section${tone ? ` ${tone}` : ''}`}>
+      {scene}
       <div className="site-container">
         <header className="section-head">
           {eyebrow && <span className="eyebrow">{eyebrow}</span>}
@@ -86,12 +87,23 @@ const STUDENT_STEPS = [
   { title: 'Practise and grow', text: 'Take chapter quizzes, earn XP and badges, and keep your streak.' },
 ]
 
+/** Space illustrations used in the homepage hero. */
+const SPACE = {
+  jupiter: '/images/space/jupiter.png',
+  moon: '/images/space/moon-kids.png',
+  rocket: '/images/space/rocket-kids.png',
+  satellite: '/images/space/satellite.png',
+  saturn: '/images/space/saturn.png',
+  stars: '/images/space/star-kids.png',
+} as const
+
 // ---------- Home
 
 export function HomePage() {
   return (
     <>
-      <section className="hero">
+      <section className="hero hero-space">
+        <SpaceScene />
         <div className="site-container hero-grid">
           <div className="hero-copy">
             <span className="eyebrow"><Icon name="sparkles" size={14} /> AI learning for Kerala students</span>
@@ -120,7 +132,7 @@ export function HomePage() {
         </div>
       </section>
 
-      <Section eyebrow="Features" title="Everything a student needs to learn well" intro="One place to read lessons, clear doubts, practise and track progress.">
+      <Section eyebrow="Features" title="Everything a student needs to learn well" intro="One place to read lessons, clear doubts, practise and track progress." tone="space" scene={<FeatureSpaceScene />}>
         <FeatureGrid items={FEATURES} />
         <p style={{ textAlign: 'center', marginTop: 'var(--space-5)' }}><Link to="/features" className="btn btn-ghost">See all features <Icon name="chevron" size={16} /></Link></p>
       </Section>
@@ -169,7 +181,29 @@ export function HomePage() {
   )
 }
 
-/** Illustration of the app built from real UI pieces (no screenshots or stock images). */
+/** Decorative space artwork, positioned to match the supplied home-page mock-up. */
+function SpaceScene() {
+  return (
+    <div className="space-scene" aria-hidden="true">
+      <img className="space-deco space-moon" src={SPACE.moon} alt="" />
+      <img className="space-deco space-jupiter" src={SPACE.jupiter} alt="" />
+      <img className="space-deco space-satellite" src={SPACE.satellite} alt="" />
+      <img className="space-deco space-stars" src={SPACE.stars} alt="" />
+    </div>
+  )
+}
+
+/** Saturn and rocket grouped in the dark Features section. */
+function FeatureSpaceScene() {
+  return (
+    <div className="feature-space-scene" aria-hidden="true">
+      <img className="feature-space-icon feature-space-saturn" src={SPACE.saturn} alt="" />
+      <img className="feature-space-icon feature-space-rocket" src={SPACE.rocket} alt="" />
+    </div>
+  )
+}
+
+/** Illustration of the app built from real UI pieces, floating in the space scene. */
 function HeroMock() {
   return (
     <div className="hero-mock" aria-hidden="true">

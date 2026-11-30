@@ -30,6 +30,29 @@
 .hero-points li { display: inline-flex; gap: 6px; align-items: center; }
 .hero-points .icon { color: var(--color-success); }
 
+/* Space-themed home hero. Artwork positions mirror the supplied mock-up. */
+.hero-space {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--g-indigo-900), rgb(11 15 36 / 0.96) 60%, var(--g-indigo-700));
+}
+.hero-space .site-container { position: relative; z-index: 2; }
+.hero-space .eyebrow { background: rgb(255 255 255 / 0.12); color: var(--g-violet-100); }
+.hero-space h1 { color: rgb(255 255 255 / 0.98); }
+.hero-space .grad-text { background: linear-gradient(90deg, var(--g-violet-100), var(--g-cyan-500)); -webkit-background-clip: text; background-clip: text; }
+.hero-space .lead, .hero-space .hero-points { color: rgb(226 232 255 / 0.82); }
+.hero-space .hero-points .icon { color: var(--tint-lime-fg); }
+.hero-space .btn-ghost { color: rgb(255 255 255 / 0.92); border-color: rgb(255 255 255 / 0.28); background: rgb(255 255 255 / 0.08); }
+.hero-space .btn-ghost:hover { background: rgb(255 255 255 / 0.16); }
+
+.space-scene { position: absolute; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+.space-deco { position: absolute; display: block; height: auto; }
+.space-moon { left: 0.4%; top: 3.7%; width: clamp(72px, 11.4vw, 180px); }
+.space-jupiter { right: 4%; top: 6%; width: clamp(80px, 9.9vw, 170px); }
+.space-satellite { left: 45.2%; top: 65.8%; width: clamp(56px, 7.4vw, 130px); }
+.space-stars { left: 84.4%; top: 67.9%; width: clamp(36px, 4.5vw, 108px); }
+
 .hero-mock { position: relative; min-height: 420px; }
 .mock-card { position: absolute; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); box-shadow: var(--shadow-float); padding: var(--space-4); }
 .mock-main { inset: 20px 20px auto 30px; display: flex; flex-direction: column; gap: var(--space-3); }
@@ -52,6 +75,37 @@
 /* Sections */
 .site-section { padding: var(--space-8) 0; }
 .site-section.soft { background: linear-gradient(180deg, transparent, var(--color-highlight) 30%, var(--color-highlight) 70%, transparent); }
+.site-section.space {
+  position: relative; isolation: isolate; overflow: hidden;
+  background: linear-gradient(135deg, var(--g-indigo-900), rgb(11 15 36 / 0.96) 60%, var(--g-indigo-700));
+}
+.site-section.space::before,
+.site-section.space::after {
+  content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background-image:
+    radial-gradient(circle, rgb(255 255 255 / 0.95) 1px, transparent 1.6px),
+    radial-gradient(circle, rgb(199 210 254 / 0.8) 1px, transparent 1.6px);
+  animation: star-blink 2.8s ease-in-out infinite alternate;
+}
+.site-section.space::before { background-size: 110px 110px, 170px 170px; }
+.site-section.space::after { background-position: 45px 60px, 90px 20px; background-size: 140px 140px, 210px 210px; animation-delay: 1.3s; animation-duration: 3.4s; opacity: 0.6; }
+@keyframes star-blink { from { opacity: 0.2; } to { opacity: 0.9; } }
+@media (prefers-reduced-motion: reduce) {
+  .site-section.space::before, .site-section.space::after { animation: none; opacity: 0.55; }
+}
+.site-section.space .site-container { position: relative; z-index: 2; }
+.feature-space-scene { position: absolute; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }
+.feature-space-icon { position: absolute; display: block; height: auto; filter: drop-shadow(0 10px 18px rgb(0 0 0 / 0.35)); }
+.feature-space-saturn { left: 2%; top: 50%; width: clamp(72px, 8vw, 200px); transform: translateY(-50%); }
+.feature-space-rocket { right: 2%; top: 50%; width: clamp(72px, 8vw, 200px); transform: translateY(-50%); }
+.site-section.space .eyebrow { background: rgb(255 255 255 / 0.12); color: var(--g-violet-100); }
+.site-section.space .section-head h2 { color: rgb(255 255 255 / 0.98); }
+.site-section.space .section-head p { color: rgb(226 232 255 / 0.82); }
+.site-section.space .card.feature { background: rgb(255 255 255 / 0.08); border-color: rgb(255 255 255 / 0.14); }
+.site-section.space .feature h3 { color: rgb(255 255 255 / 0.96); }
+.site-section.space .feature p { color: rgb(226 232 255 / 0.78); }
+.site-section.space .btn-ghost { color: rgb(255 255 255 / 0.92); border-color: rgb(255 255 255 / 0.28); background: rgb(255 255 255 / 0.08); }
+.site-section.space .btn-ghost:hover { background: rgb(255 255 255 / 0.16); }
 .section-head { text-align: center; max-width: 680px; margin: 0 auto var(--space-6); display: grid; justify-items: center; gap: var(--space-3); }
 .section-head h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); margin: 0; letter-spacing: -0.02em; }
 .section-head p { margin: 0; font-size: 1.05rem; }
@@ -110,6 +164,11 @@
 @media (max-width: 980px) {
   .hero-grid { grid-template-columns: 1fr; gap: var(--space-6); }
   .hero-mock { min-height: 380px; max-width: 520px; width: 100%; margin: 0 auto; }
+  .space-moon { width: clamp(56px, 11vw, 110px); }
+  .space-jupiter { width: clamp(60px, 10vw, 120px); }
+  .space-satellite { left: 34%; width: clamp(44px, 7vw, 76px); }
+  .space-stars { width: clamp(32px, 5vw, 54px); }
+  .feature-space-saturn, .feature-space-rocket { width: clamp(64px, 10vw, 120px); }
   .feature-grid, .audience-grid, .about-grid { grid-template-columns: 1fr 1fr; }
   .steps-row, .flow { grid-template-columns: 1fr 1fr; }
   .contact-grid { grid-template-columns: 1fr; }
@@ -128,5 +187,10 @@
   .feature-grid, .audience-grid, .about-grid, .steps-row, .flow, .safety-grid, .values, .feature-detail, .grid-2-even { grid-template-columns: 1fr; }
   .site-footer-inner { grid-template-columns: 1fr 1fr; }
   .hero { padding-top: var(--space-5); }
+  .space-moon { left: 0; top: 1%; width: clamp(46px, 13vw, 72px); }
+  .space-jupiter { right: 0; top: 1%; width: clamp(48px, 13vw, 76px); }
+  .space-satellite { left: 30%; top: 45%; width: clamp(38px, 9vw, 58px); }
+  .space-stars { left: auto; right: 3%; top: auto; bottom: 5%; width: clamp(30px, 8vw, 46px); }
+  .feature-space-saturn, .feature-space-rocket { width: clamp(56px, 14vw, 92px); }
   .cta-band { padding: var(--space-5); }
 }
