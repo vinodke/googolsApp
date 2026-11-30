@@ -63,7 +63,7 @@ const FAQ = [
 
 export function HomePage() {
   return (
-    <div className="hp">
+    <div className="hp-page">
       <section className="hp-hero">
         <img className="hp-hero-photo" src={PHOTO.hero} alt="A study desk with a tablet lesson and textbooks on the veranda of a Kerala home" fetchPriority="high" width={1536} height={1024} />
         <div className="hp-hero-shade" aria-hidden="true" />
