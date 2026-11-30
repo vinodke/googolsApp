@@ -20,7 +20,7 @@ const FEATURES: Feature[] = [
 
 function Section({ id, eyebrow, title, intro, children, tone, scene }: { id?: string; eyebrow?: string; title: string; intro?: ReactNode; children: ReactNode; tone?: 'soft' | 'space'; scene?: ReactNode }) {
   return (
-    <section id={id} className={`site-section${tone ? ` ${tone}` : ''}`}>
+    <section id={id} className={`site-section${scene ? ' with-scene' : ''}${tone ? ` ${tone}` : ''}`}>
       {scene}
       <div className="site-container">
         <header className="section-head">
@@ -102,21 +102,45 @@ const SPACE = {
   stars: '/images/space/star-kids.png',
 } as const
 
-const LEARNING_ICONS = [
-  { name: 'book', className: 'learn-book' },
-  { name: 'grad', className: 'learn-grad' },
-  { name: 'pen', className: 'learn-pen' },
-  { name: 'trophy', className: 'learn-trophy' },
-  { name: 'target', className: 'learn-target' },
-  { name: 'clipboard', className: 'learn-clipboard' },
-] as const
+type LearningScene = 'hero' | 'features' | 'steps' | 'audience' | 'safety'
+type LearningIcon = { name: IconName; className: string }
 
-/** Small learning-themed decorations drifting behind the space artwork. */
-function LearningIcons({ scene }: { scene: 'hero' | 'features' }) {
-  const icons = scene === 'hero' ? LEARNING_ICONS.slice(0, 3) : LEARNING_ICONS.slice(3)
+const LEARNING_ICONS: Record<LearningScene, readonly LearningIcon[]> = {
+  hero: [
+    { name: 'book', className: 'learn-book' },
+    { name: 'grad', className: 'learn-grad' },
+    { name: 'pen', className: 'learn-pen' },
+  ],
+  features: [
+    { name: 'trophy', className: 'learn-trophy' },
+    { name: 'target', className: 'learn-target' },
+    { name: 'clipboard', className: 'learn-clipboard' },
+  ],
+  steps: [
+    { name: 'sparkles', className: 'learn-steps-sparkles' },
+    { name: 'school', className: 'learn-steps-school' },
+    { name: 'chart', className: 'learn-steps-chart' },
+    { name: 'clock', className: 'learn-steps-clock' },
+  ],
+  audience: [
+    { name: 'users', className: 'learn-audience-users' },
+    { name: 'shield', className: 'learn-audience-shield' },
+    { name: 'star', className: 'learn-audience-star' },
+    { name: 'globe', className: 'learn-audience-globe' },
+  ],
+  safety: [
+    { name: 'shield', className: 'learn-safety-shield' },
+    { name: 'check', className: 'learn-safety-check' },
+    { name: 'star', className: 'learn-safety-star' },
+    { name: 'users', className: 'learn-safety-users' },
+  ],
+}
+
+/** Small learning-themed decorations drifting behind the page content. */
+function LearningIcons({ scene }: { scene: LearningScene }) {
   return (
     <div className={`learning-icons learning-icons-${scene}`} aria-hidden="true">
-      {icons.map(({ name, className }) => (
+      {LEARNING_ICONS[scene].map(({ name, className }) => (
         <span key={className} className={`learning-deco ${className}`}><Icon name={name} size={22} /></span>
       ))}
     </div>
@@ -164,11 +188,11 @@ export function HomePage() {
         <p style={{ textAlign: 'center', marginTop: 'var(--space-5)' }}><Link to="/features" className="btn btn-ghost">See all features <Icon name="chevron" size={16} /></Link></p>
       </Section>
 
-      <Section eyebrow="How it works" title="Start in four simple steps" tone="soft">
+      <Section eyebrow="How it works" title="Start in four simple steps" tone="soft" scene={<LearningIcons scene="steps" />}>
         <Steps steps={STUDENT_STEPS} />
       </Section>
 
-      <Section eyebrow="For everyone" title="Built for students, parents and teachers">
+      <Section eyebrow="For everyone" title="Built for students, parents and teachers" scene={<LearningIcons scene="audience" />}>
         <div className="audience-grid">
           <Audience icon="grad" tint="tint-indigo" title="Students" points={['Lessons for your exact class', 'AI teacher for doubts, day or night', 'Quizzes, XP, badges and streaks']} />
           <Audience icon="shield" tint="tint-teal" title="Parents" points={['Link your child with a one-time code', 'Give or withdraw consent any time', 'See lessons done, streaks and rewards']} />
@@ -176,7 +200,7 @@ export function HomePage() {
         </div>
       </Section>
 
-      <Section eyebrow="Safety first" title="A safe place for children to learn" tone="soft">
+      <Section eyebrow="Safety first" title="A safe place for children to learn" tone="soft" scene={<LearningIcons scene="safety" />}>
         <div className="safety-grid">
           {[
             ['Parental consent', 'Under-18 students use the AI teacher only after a parent agrees.'],
