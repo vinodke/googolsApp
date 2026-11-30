@@ -1,0 +1,157 @@
+{
+ "key": "en-EVS-07",
+ "grade": 3,
+ "subject": "Environmental Science",
+ "chapter_no": 7,
+ "lang": "en",
+ "title": "Water and Soil",
+ "subtitle": "Rain, water sources and the soil beneath us",
+ "hero_picture": "Monsoon rain falling over a green Kerala village with a pond, a well and paddy fields, children running home under umbrellas, dark clouds and a rainbow beginning to appear.",
+ "sections": [
+  {
+   "heading": "When the Rain Comes",
+   "text": [
+    "Kuttan and his friends were playing. The sky darkened and the rain came.",
+    "Little rain, then mighty rain! After the rain, the soil gets wet and new shoots come.",
+    "In Keralam, we get heavy rain in June and July."
+   ],
+   "points": [
+    "Pitter-patter rain",
+    "Changes after the rain",
+    "Rainy months"
+   ],
+   "caption": "The rain is here",
+   "picture": "A simple home-made rain gauge: a glass bottle with a funnel on top and a ruler tied to its side, standing in an open courtyard in the rain, a child noting the level in a notebook."
+  },
+  {
+   "heading": "Measure the Rain",
+   "text": [
+    "We can make a rain gauge with a bottle, a funnel and a scale.",
+    "Keep it in an open place and note the water level each day.",
+    "Find the day with the highest and the lowest rainfall."
+   ],
+   "points": [
+    "A home-made rain gauge",
+    "Note it daily",
+    "Compare the days"
+   ],
+   "caption": "A rain gauge",
+   "picture": "Many water sources in a Kerala village: an open well with a pulley, a pond with lotus flowers, a river, a stream and a hand pump, people collecting water."
+  },
+  {
+   "heading": "Water for Life",
+   "text": [
+    "We get water from wells, ponds, rivers and borewells.",
+    "People, animals and plants all need water.",
+    "Do not waste water. Close the taps properly."
+   ],
+   "points": [
+    "Sources of water",
+    "Everyone needs water",
+    "Save every drop"
+   ],
+   "caption": "Water sources around us",
+   "picture": "Three coconut shells stacked over a glass, filled with gravel, sand and charcoal, muddy water being poured at the top and clear water dripping into the glass below."
+  },
+  {
+   "heading": "Clean Water",
+   "text": [
+    "Rainwater seeps into the soil and becomes groundwater. The soil filters it.",
+    "We can clean muddy water with gravel, sand and charcoal in coconut shells.",
+    "Always drink boiled, clean water."
+   ],
+   "points": [
+    "Soil filters water",
+    "A coconut-shell filter",
+    "Drink clean water"
+   ],
+   "caption": "Turning muddy water clear",
+   "picture": "A cut-away view of soil under a garden: earthworms, ants, roots, small stones and water drops in the soil, plants growing above, a child holding a handful of soil."
+  },
+  {
+   "heading": "Our Soil",
+   "text": [
+    "Soil is a home for earthworms, ants and lakhs of creatures.",
+    "Plants take water and minerals from the soil. There is water inside soil too.",
+    "Soils differ in colour and grain. We must protect the soil from pollution."
+   ],
+   "points": [
+    "Life in the soil",
+    "Soil holds water",
+    "Protect the soil"
+   ],
+   "caption": "The soil is alive",
+   "picture": "Children making clay models of pots, animals and fruits on a school verandah, with heaps of red, brown and black soil in bowls to compare."
+  }
+ ],
+ "rhyme": [
+  "Pitter patter, rain comes down,",
+  "Filling wells in every town,",
+  "Soil drinks water, seeds will grow,",
+  "Save each drop and let it flow!"
+ ],
+ "activity": "Make a rain gauge at home with an adult's help. Record the rainfall for one week in your diary.",
+ "talk": [
+  "Where does your family get water from?",
+  "How can we stop wasting water?",
+  "Which creatures live inside the soil?"
+ ],
+ "summary": "Rain fills our wells, ponds and rivers. We can measure rain with a rain gauge. All living things need water, so we must not waste it. Soil filters water and is home to many creatures; let us protect it.",
+ "questions": [
+  {
+   "prompt": "What do we use to measure rainfall?",
+   "options": [
+    "Rain gauge",
+    "Thermometer",
+    "Clock",
+    "Compass"
+   ],
+   "correct_index": 0,
+   "explanation": "A rain gauge collects and measures rainwater."
+  },
+  {
+   "prompt": "Which helps to clean muddy water in the filter?",
+   "options": [
+    "Sand and charcoal",
+    "Sugar",
+    "Salt",
+    "Oil"
+   ],
+   "correct_index": 0,
+   "explanation": "Gravel, sand and charcoal trap the dirt."
+  },
+  {
+   "prompt": "Rainwater that seeps into the soil becomes —",
+   "options": [
+    "Groundwater",
+    "Sea water",
+    "Ice",
+    "Steam"
+   ],
+   "correct_index": 0,
+   "explanation": "It filters down and becomes groundwater."
+  },
+  {
+   "prompt": "Which creature lives in the soil?",
+   "options": [
+    "Earthworm",
+    "Eagle",
+    "Fish",
+    "Parrot"
+   ],
+   "correct_index": 0,
+   "explanation": "Earthworms live and move inside the soil."
+  },
+  {
+   "prompt": "How can we save water?",
+   "options": [
+    "Close taps properly",
+    "Leave taps open",
+    "Wash roads",
+    "Throw waste in rivers"
+   ],
+   "correct_index": 0,
+   "explanation": "Never leave taps open carelessly."
+  }
+ ]
+}

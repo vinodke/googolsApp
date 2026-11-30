@@ -1,0 +1,157 @@
+{
+ "key": "en-EVS-02",
+ "grade": 3,
+ "subject": "Environmental Science",
+ "chapter_no": 2,
+ "lang": "en",
+ "title": "Living Safely",
+ "subtitle": "Health, safe roads and first aid",
+ "hero_picture": "Kerala schoolchildren walking safely in a line on the right side of a road with a footpath, a zebra crossing ahead, traffic lights, a school bus stopping, a policeman guiding them.",
+ "sections": [
+  {
+   "heading": "Play and Be Healthy",
+   "text": [
+    "Kuttan's teacher came with a new finger-dance game.",
+    "Active group games improve physical fitness.",
+    "Healthy food, games and enough sleep keep body and mind healthy."
+   ],
+   "points": [
+    "Group games",
+    "Physical fitness",
+    "Food, play, sleep"
+   ],
+   "caption": "Games keep us healthy",
+   "picture": "Children playing active group games on a school ground: kabaddi, running and a finger-dance song with the teacher, everyone laughing and healthy."
+  },
+  {
+   "heading": "Climate and Clothes",
+   "text": [
+    "People wear clothes to suit the weather.",
+    "Cotton absorbs sweat, so it is good in hot weather.",
+    "Woollen clothes keep us warm; raincoats keep us dry."
+   ],
+   "points": [
+    "Cotton for heat",
+    "Wool for cold",
+    "Raincoat for rain"
+   ],
+   "caption": "Clothes for every season",
+   "picture": "Clothes for different weather: a child in a cotton shirt in hot sunshine, a child in a woollen sweater in cold misty hills, a child in a raincoat in rain."
+  },
+  {
+   "heading": "Safe on the Road",
+   "text": [
+    "Walk on the right side of the road, or on the footpath.",
+    "Cross only at zebra lines. Watch the traffic signal: red stop, yellow ready, green go.",
+    "Never jump into or out of a moving vehicle."
+   ],
+   "points": [
+    "Walk on the right",
+    "Zebra crossing and signals",
+    "Wait for vehicles to stop"
+   ],
+   "caption": "Road safety",
+   "picture": "A road safety scene: children walking on the right side facing traffic, crossing on zebra lines, traffic signal showing red, yellow and green lights."
+  },
+  {
+   "heading": "First Aid",
+   "text": [
+    "Kuttan fell and hurt his knee. Mother washed the wound and bandaged it.",
+    "For bruises, place a cold cloth or an ice pack.",
+    "A first aid box has cotton, bandage, scissors, soap, pins and tweezers."
+   ],
+   "points": [
+    "Clean the wound",
+    "Cold pack for bruises",
+    "The first aid box"
+   ],
+   "caption": "Mother gives first aid",
+   "picture": "A mother giving first aid at home: washing a small wound on a boy's knee with clean water, applying a bandage, a first aid box with cotton, scissors and tweezers open beside."
+  },
+  {
+   "heading": "Please Don't!",
+   "text": [
+    "Don't rub your eyes if dust falls in. Wash with clean water.",
+    "If a bee stings, remove the sting carefully and see a doctor.",
+    "Don't lift an injured person suddenly; call for help."
+   ],
+   "points": [
+    "Wash eyes, don't rub",
+    "Bee sting care",
+    "Get an adult's help"
+   ],
+   "caption": "Safety tips from the doctor",
+   "picture": "A doctor from the Primary Health Centre talking to children in a classroom about safety: not rubbing eyes, avoiding sharp objects, keeping away from snakes and bees."
+  }
+ ],
+ "rhyme": [
+  "Look to the right, look to the left,",
+  "Cross on the zebra, that's the best,",
+  "Red means stop and green means go,",
+  "Safety first wherever you go!"
+ ],
+ "activity": "Draw five traffic signs you see near your school or home and write what each one means.",
+ "talk": [
+  "Which side of the road should we walk on?",
+  "What should be in a first aid box?",
+  "What clothes do you wear in the rainy season?"
+ ],
+ "summary": "Games, good food and sleep keep us healthy. Wear clothes that suit the weather. Follow traffic rules: walk on the right, cross at zebra lines, obey signals. Learn simple first aid and get an adult's help when someone is hurt.",
+ "questions": [
+  {
+   "prompt": "Which side of the road should we walk on?",
+   "options": [
+    "Right side",
+    "Left side",
+    "Middle",
+    "Anywhere"
+   ],
+   "correct_index": 0,
+   "explanation": "We can then see vehicles coming towards us."
+  },
+  {
+   "prompt": "Where should we cross the road?",
+   "options": [
+    "At zebra lines",
+    "Anywhere",
+    "Behind a bus",
+    "At a bend"
+   ],
+   "correct_index": 0,
+   "explanation": "Zebra lines are for pedestrians."
+  },
+  {
+   "prompt": "A red traffic light means —",
+   "options": [
+    "Stop",
+    "Go",
+    "Run",
+    "Get ready"
+   ],
+   "correct_index": 0,
+   "explanation": "Red means stop."
+  },
+  {
+   "prompt": "What do we use first for a bruise?",
+   "options": [
+    "A cold cloth or ice pack",
+    "Hot water",
+    "Toothpaste",
+    "Oil"
+   ],
+   "correct_index": 0,
+   "explanation": "Cold reduces swelling."
+  },
+  {
+   "prompt": "Which cloth absorbs sweat well?",
+   "options": [
+    "Cotton",
+    "Polyester",
+    "Plastic",
+    "Rubber"
+   ],
+   "correct_index": 0,
+   "explanation": "Cotton absorbs more water."
+  }
+ ]
+}

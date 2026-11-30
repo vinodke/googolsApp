@@ -1,0 +1,157 @@
+{
+ "key": "en-MATHS-12",
+ "grade": 3,
+ "subject": "Mathematics",
+ "chapter_no": 12,
+ "lang": "en",
+ "title": "Adding... and Adding Again",
+ "subtitle": "Repeated addition and multiplication",
+ "hero_picture": "A village festival ground at Nanmamukku with a stage, festive flags, rows of chairs, a balloon seller with bunches of balloons and children in a leaping contest.",
+ "sections": [
+  {
+   "heading": "The Leaping Contest",
+   "text": [
+    "At the village fest, Anu jumps on every second rectangle: 2, 4, 6, 8...",
+    "Allen jumps on every third: 3, 6, 9, 12...",
+    "Jumping in equal steps is adding the same number again and again."
+   ],
+   "points": [
+    "Equal jumps",
+    "Count in 2s and 3s",
+    "Adding again"
+   ],
+   "caption": "Leaping in equal steps",
+   "picture": "Two children jumping on a row of painted rectangles, one jumping on every second rectangle and one on every third, others counting the jumps."
+  },
+  {
+   "heading": "Lunch Time",
+   "text": [
+    "Each table has 4 banana leaves. There are 5 tables.",
+    "4 + 4 + 4 + 4 + 4 = 20 leaves.",
+    "We can write this as 5 × 4 = 20."
+   ],
+   "points": [
+    "Same number on each table",
+    "Repeated addition",
+    "Multiplication sign ×"
+   ],
+   "caption": "Leaves for lunch",
+   "picture": "A festival lunch: long tables each with the same number of banana-leaf plates, children counting leaves table by table."
+  },
+  {
+   "heading": "Balloons",
+   "text": [
+    "Balloons are tied in bunches of 3.",
+    "6 bunches: 6 × 3 = 18 balloons.",
+    "Make a table of bunches and balloons."
+   ],
+   "points": [
+    "Bunches of 3",
+    "Times table of 3",
+    "Make a table"
+   ],
+   "caption": "Bunches of balloons",
+   "picture": "Bunches of balloons tied in threes of the same colour, held by a smiling balloon seller, children counting bunches."
+  },
+  {
+   "heading": "Soap Packets",
+   "text": [
+    "The Kudumbashree stall packs 4 soap bars in each packet.",
+    "For 5 packets they need 5 × 4 = 20 bars.",
+    "4 bars cost 50 rupees, so 5 packets cost 250 rupees."
+   ],
+   "points": [
+    "Groups of 4",
+    "Multiply to find the total",
+    "Price of packets"
+   ],
+   "caption": "The soap stall",
+   "picture": "A Kudumbashree stall packing soap bars, four bars in each packet, five packets on the counter, women and children helping."
+  },
+  {
+   "heading": "Add or Multiply?",
+   "text": [
+    "Seven winners each get 4 seedlings: 7 × 4 = 28 seedlings.",
+    "2 + 2 = 4 and 2 × 2 = 4 — the same answer!",
+    "In a cricket over, a bowler bowls 6 balls; in 20 overs, 20 × 6 = 120 balls."
+   ],
+   "points": [
+    "Prize seedlings",
+    "Same answer puzzle",
+    "Cricket overs"
+   ],
+   "caption": "Prize distribution",
+   "picture": "Prize distribution on a stage: each winner gets four vegetable seedlings in pots, seven winners standing in a row."
+  }
+ ],
+ "rhyme": [
+  "Two and two and two again,",
+  "Adding twos is easy then,",
+  "Groups of the same, line them neat,",
+  "Multiply — a quicker feat!"
+ ],
+ "activity": "Find things at home that come in equal groups (eggs in a tray, legs of chairs). Write a multiplication for each.",
+ "talk": [
+  "How many leaves are on 3 tables with 4 leaves each?",
+  "What is 5 × 2?",
+  "Can you find two numbers whose sum and product are the same?"
+ ],
+ "summary": "Adding the same number again and again is called multiplication. 5 groups of 4 is written 5 × 4 = 20. Multiplication helps us count equal groups quickly.",
+ "questions": [
+  {
+   "prompt": "4 + 4 + 4 + 4 + 4 = ?",
+   "options": [
+    "20",
+    "16",
+    "24",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "Five 4s make 20."
+  },
+  {
+   "prompt": "5 × 4 is the same as —",
+   "options": [
+    "4 + 4 + 4 + 4 + 4",
+    "5 + 4",
+    "4 + 5 + 4",
+    "5 − 4"
+   ],
+   "correct_index": 0,
+   "explanation": "5 groups of 4."
+  },
+  {
+   "prompt": "6 bunches of 3 balloons = ?",
+   "options": [
+    "18",
+    "9",
+    "12",
+    "21"
+   ],
+   "correct_index": 0,
+   "explanation": "6 × 3 = 18."
+  },
+  {
+   "prompt": "7 winners, 4 seedlings each = ?",
+   "options": [
+    "28",
+    "11",
+    "24",
+    "32"
+   ],
+   "correct_index": 0,
+   "explanation": "7 × 4 = 28."
+  },
+  {
+   "prompt": "Which gives the same answer when added and multiplied?",
+   "options": [
+    "2 and 2",
+    "2 and 3",
+    "1 and 3",
+    "3 and 4"
+   ],
+   "correct_index": 0,
+   "explanation": "2 + 2 = 4 and 2 × 2 = 4."
+  }
+ ]
+}

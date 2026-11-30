@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-10",
+ "grade": 3,
+ "subject": "ICT",
+ "chapter_no": 10,
+ "lang": "en",
+ "title": "Let's Watch the Time",
+ "subtitle": "Setting the time on a clock",
+ "hero_picture": "A girl asking her mother the time, a big wall clock without numerals in a Kerala home, a computer screen showing a clock game.",
+ "sections": [
+  {
+   "heading": "What's the Time?",
+   "text": [
+    "'The small needle is at 8 and the long one at 1.'",
+    "The small hand shows hours; the long hand shows minutes.",
+    "Shouldn't we learn to tell the time?"
+   ],
+   "points": [
+    "Small hand: hours",
+    "Long hand: minutes",
+    "Tell the time"
+   ],
+   "caption": "Reading the clock",
+   "picture": "A mother pointing at a wall clock where the short hand is near 8 and the long hand near 1, a girl in school uniform ready to leave."
+  },
+  {
+   "heading": "The Clock Game",
+   "text": [
+    "Open GCompris, Measures, Clock.",
+    "Set the time by moving the hands of the clock.",
+    "After setting the time, click OK."
+   ],
+   "points": [
+    "GCompris Clock",
+    "Move the hands",
+    "Click OK"
+   ],
+   "caption": "Setting time on the computer",
+   "picture": "A child at a computer moving the hands of a big clock on the screen in a clock game (clock face without digits), a green OK button."
+  },
+  {
+   "heading": "Make a Clock",
+   "text": [
+    "Make a clock with a paper plate and paper hands.",
+    "Show different times to your friends.",
+    "Ask them to read the time."
+   ],
+   "points": [
+    "Paper plate clock",
+    "Show times",
+    "Read together"
+   ],
+   "caption": "A paper clock",
+   "picture": "A paper plate clock with movable paper hands made by children, held up proudly in a classroom."
+  },
+  {
+   "heading": "Time for Everything",
+   "text": [
+    "We wake up, study, play and sleep at set times.",
+    "Being on time is a good habit.",
+    "Play all the levels of the clock game."
+   ],
+   "points": [
+    "Daily routine",
+    "Be on time",
+    "All levels"
+   ],
+   "caption": "Our daily times",
+   "picture": "A daily routine scene: waking up at sunrise, school in the day, play in the evening, sleep at night, each with a small clock (no digits)."
+  }
+ ],
+ "rhyme": [
+  "Tick tock, the hands go round,",
+  "Small for hours, long all around,",
+  "Set the time and click OK,",
+  "Be on time every day!"
+ ],
+ "activity": "Write your daily timetable with the times you wake up, eat, study, play and sleep.",
+ "talk": [
+  "Which hand shows the hour?",
+  "How do you set the time in the game?",
+  "Why is being on time important?"
+ ],
+ "summary": "The short hand of a clock shows the hours and the long hand shows the minutes. In the GCompris Clock game, we move the hands to set the time and click OK.",
+ "questions": [
+  {
+   "prompt": "Which hand shows the hours?",
+   "options": [
+    "The short hand",
+    "The long hand",
+    "The second hand",
+    "None"
+   ],
+   "correct_index": 0,
+   "explanation": "The short hand shows hours."
+  },
+  {
+   "prompt": "The Clock game is in GCompris —",
+   "options": [
+    "Measures",
+    "Music",
+    "Colours",
+    "Maps"
+   ],
+   "correct_index": 0,
+   "explanation": "It is under Measures."
+  },
+  {
+   "prompt": "After setting the time, we click —",
+   "options": [
+    "OK",
+    "Close",
+    "Delete",
+    "Print"
+   ],
+   "correct_index": 0,
+   "explanation": "Click OK to check."
+  },
+  {
+   "prompt": "The long hand shows —",
+   "options": [
+    "Minutes",
+    "Hours",
+    "Days",
+    "Months"
+   ],
+   "correct_index": 0,
+   "explanation": "The long hand shows minutes."
+  },
+  {
+   "prompt": "Being on time is a —",
+   "options": [
+    "Good habit",
+    "Bad habit",
+    "Game",
+    "Song"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a good habit."
+  }
+ ]
+}

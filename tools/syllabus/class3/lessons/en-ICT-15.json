@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-15",
+ "grade": 3,
+ "subject": "ICT",
+ "chapter_no": 15,
+ "lang": "en",
+ "title": "We can also Draw",
+ "subtitle": "Drawing with Tux Paint",
+ "hero_picture": "A big beautiful garden with green grass, small flowers, tall trees and shrubs with yellow and red flowers, butterflies and birds, a child drawing it on a computer.",
+ "sections": [
+  {
+   "heading": "A Big Garden",
+   "text": [
+    "It is a big garden with grass like green silk.",
+    "Tall trees and shrubs have yellow and red flowers.",
+    "Butterflies fly around and birds eat fruits."
+   ],
+   "points": [
+    "Imagine the garden",
+    "Colours of nature",
+    "Butterflies and birds"
+   ],
+   "caption": "Picture of a garden",
+   "picture": "The garden scene: grass like green silk, flowering shrubs, butterflies around flowers, birds eating fruits on a tree, a humming beetle."
+  },
+  {
+   "heading": "Open Tux Paint",
+   "text": [
+    "Tux Paint is a drawing program.",
+    "Pick a colour and a brush shape to draw.",
+    "Click Stamp to add birds, trees and flowers."
+   ],
+   "points": [
+    "Tux Paint",
+    "Colour and brush",
+    "Stamps"
+   ],
+   "caption": "Tux Paint tools",
+   "picture": "A child using a drawing program on a computer with a brush, colour palette and stamps of birds and trees (no text on screen)."
+  },
+  {
+   "heading": "Shapes and Colours",
+   "text": [
+    "Draw shapes and fill them with colours.",
+    "Choose the colour you need from the palette.",
+    "Practise with other tools too."
+   ],
+   "points": [
+    "Shapes",
+    "Fill colour",
+    "Try tools"
+   ],
+   "caption": "Drawing shapes",
+   "picture": "A computer drawing showing shapes filled with colours and stamped pictures of a marigold, a bird and a tree."
+  },
+  {
+   "heading": "Your Own Picture",
+   "text": [
+    "Use the tools to draw from your imagination.",
+    "Save your picture.",
+    "Show it to your friends and teacher."
+   ],
+   "points": [
+    "Imagine and draw",
+    "Save",
+    "Share"
+   ],
+   "caption": "Our garden pictures",
+   "picture": "Children proudly showing their printed computer drawings of gardens on the classroom wall."
+  }
+ ],
+ "rhyme": [
+  "Click the brush and pick a hue,",
+  "Stamp a bird and a flower too,",
+  "Draw a garden green and bright,",
+  "Tux Paint makes our pictures right!"
+ ],
+ "activity": "Draw your dream garden in Tux Paint (or on paper). Add at least three stamps or drawings of birds and flowers.",
+ "talk": [
+  "What can you add with the Stamp tool?",
+  "How do you choose a colour?",
+  "What will you draw next?"
+ ],
+ "summary": "Tux Paint is a drawing program. We pick colours and brushes, draw shapes, add stamps of birds and trees, and make pictures from our imagination.",
+ "questions": [
+  {
+   "prompt": "Tux Paint is used for —",
+   "options": [
+    "Drawing",
+    "Calculating",
+    "Typing letters only",
+    "Playing music"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a drawing program."
+  },
+  {
+   "prompt": "To add a bird picture quickly, use —",
+   "options": [
+    "Stamp",
+    "Eraser",
+    "Undo",
+    "Quit"
+   ],
+   "correct_index": 0,
+   "explanation": "The Stamp tool adds pictures."
+  },
+  {
+   "prompt": "We choose colours from the —",
+   "options": [
+    "Palette",
+    "Keyboard",
+    "Speaker",
+    "Printer"
+   ],
+   "correct_index": 0,
+   "explanation": "The colour palette."
+  },
+  {
+   "prompt": "To keep our picture, we —",
+   "options": [
+    "Save it",
+    "Delete it",
+    "Close without saving",
+    "Shut down"
+   ],
+   "correct_index": 0,
+   "explanation": "Saving keeps the picture."
+  },
+  {
+   "prompt": "Who is the mascot of Tux Paint?",
+   "options": [
+    "Tux the penguin",
+    "A cat",
+    "A dog",
+    "A robot"
+   ],
+   "correct_index": 0,
+   "explanation": "Tux the penguin."
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-06",
+ "grade": 3,
+ "subject": "ICT",
+ "chapter_no": 6,
+ "lang": "en",
+ "title": "Let's Arrange",
+ "subtitle": "Putting things in order",
+ "hero_picture": "A messy room being tidied by children: toys into a box, books on a shelf, clothes folded, a computer on a desk showing a sliding block puzzle.",
+ "sections": [
+  {
+   "heading": "Everything in its Place",
+   "text": [
+    "Let us arrange everything properly.",
+    "Books go on the shelf and toys in the box.",
+    "A tidy room helps us find things easily."
+   ],
+   "points": [
+    "Tidy up",
+    "Each thing in its place",
+    "Easy to find"
+   ],
+   "caption": "Tidying the room",
+   "picture": "Children arranging books on a shelf by size and toys in a basket, a neat room after tidying."
+  },
+  {
+   "heading": "The Fifteen Game",
+   "text": [
+    "Open GCompris, Logic, The fifteen game.",
+    "Move a block into the empty space.",
+    "Slide the blocks until they are in the right order."
+   ],
+   "points": [
+    "GCompris",
+    "Move into the empty space",
+    "Get the right order"
+   ],
+   "caption": "The fifteen game",
+   "picture": "A child at a computer playing a sliding number puzzle (fifteen game) with coloured square blocks and one empty space (no digits)."
+  },
+  {
+   "heading": "Think Before You Slide",
+   "text": [
+    "Each move changes the order.",
+    "Plan a few moves ahead.",
+    "Try again if you get stuck."
+   ],
+   "points": [
+    "Plan moves",
+    "Be patient",
+    "Try again"
+   ],
+   "caption": "Sliding puzzle",
+   "picture": "A wooden sliding puzzle board on a table with coloured tiles and one empty slot, two children taking turns sliding tiles."
+  },
+  {
+   "heading": "Order by Size",
+   "text": [
+    "We can arrange things from small to big.",
+    "Or from short to long.",
+    "Arranging in order is a useful skill."
+   ],
+   "points": [
+    "Small to big",
+    "Short to long",
+    "Useful skill"
+   ],
+   "caption": "Arranging by size",
+   "picture": "Things arranged in order of size: five toy elephants from smallest to biggest, and pencils from shortest to longest."
+  }
+ ],
+ "rhyme": [
+  "Books on the shelf, toys in the box,",
+  "Shoes in a row, and folded socks,",
+  "Slide the blocks and set them right,",
+  "Order makes our world so bright!"
+ ],
+ "activity": "Arrange five things at home from the smallest to the biggest. Then arrange them from the lightest to the heaviest.",
+ "talk": [
+  "Why should we keep things in their place?",
+  "What do you do in the fifteen game?",
+  "Can you arrange your pencils by length?"
+ ],
+ "summary": "Arranging things in order makes life easier. In the fifteen game, we slide blocks into the empty space to arrange them in the right order. We can also arrange things by size.",
+ "questions": [
+  {
+   "prompt": "In the fifteen game, we move a block into —",
+   "options": [
+    "The empty space",
+    "The bin",
+    "Another game",
+    "The keyboard"
+   ],
+   "correct_index": 0,
+   "explanation": "Blocks slide into the empty space."
+  },
+  {
+   "prompt": "The fifteen game is in —",
+   "options": [
+    "GCompris, Logic",
+    "Calculator",
+    "Camera",
+    "Music player"
+   ],
+   "correct_index": 0,
+   "explanation": "It is in GCompris Logic."
+  },
+  {
+   "prompt": "A tidy room helps us —",
+   "options": [
+    "Find things easily",
+    "Lose things",
+    "Sleep less",
+    "Break things"
+   ],
+   "correct_index": 0,
+   "explanation": "Everything is easy to find."
+  },
+  {
+   "prompt": "Arranging from smallest to biggest is ordering by —",
+   "options": [
+    "Size",
+    "Colour",
+    "Smell",
+    "Sound"
+   ],
+   "correct_index": 0,
+   "explanation": "We compare sizes."
+  },
+  {
+   "prompt": "If you get stuck in a puzzle, you should —",
+   "options": [
+    "Try again",
+    "Give up",
+    "Shout",
+    "Switch off"
+   ],
+   "correct_index": 0,
+   "explanation": "Patience helps."
+  }
+ ]
+}

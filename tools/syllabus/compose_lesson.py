@@ -52,7 +52,10 @@ def fit(draw, text, width, max_lines, size, weight="Bold", body=False, min_size=
             return f, lines
         size -= 2
     f = font(min_size, weight, body)
-    return f, wrap(draw, text, f, width)[:max_lines]
+    lines = wrap(draw, text, f, width)
+    if len(lines) > max_lines and max_lines >= 3:
+        print(f"warning: text cut to {max_lines} lines: {text[:40]}...", file=sys.stderr)
+    return f, lines[:max_lines]
 
 
 def split_grid(grid, cols=3, rows=2):
@@ -208,6 +211,8 @@ def poster(L, pics, path, W=2400, H=1600):
     mf, ml = fit(d, L["summary"], W - margin - 330 - lx, 1, 44, "Bold", body=True, min_size=34)
     if len(wrap(d, L["summary"], mf, W - margin - 330 - lx)) > 1:
         mf, ml = fit(d, L["summary"], W - margin - 330 - lx, 2, 42, "Bold", body=True, min_size=28)
+        if len(wrap(d, L["summary"], mf, W - margin - 330 - lx)) > 2:   # long summary: 3 smaller lines, never cut off
+            mf, ml = fit(d, L["summary"], W - margin - 330 - lx, 3, 32, "Bold", body=True, min_size=22)
     my = (sy + H - 40) // 2 - (len(ml) - 1) * mf.size * 0.65
     for k, line in enumerate(ml):
         d.text((lx + 36, my + k * mf.size * 1.3), line, font=mf, fill=INK, anchor="lm")

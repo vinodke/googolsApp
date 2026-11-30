@@ -1,0 +1,157 @@
+{
+ "key": "ml-EVS-03",
+ "grade": 3,
+ "subject": "പരിസരപഠനം",
+ "chapter_no": 3,
+ "lang": "ml",
+ "title": "നാം ജീവിക്കുന്ന ലോകം",
+ "subtitle": "ഭൂമി, ആകാശം, ഇന്ത്യ, കേരളം",
+ "hero_picture": "The round blue and green Earth seen from space with white clouds, the bright Sun on one side and the Moon nearby, a classroom globe and two curious children in the corner.",
+ "sections": [
+  {
+   "heading": "ഭൂമി പരന്നതാണോ?",
+   "text": [
+    "ഭൂമി പരന്നതാണെന്ന് സായൻ; അല്ലെന്ന് സമത.",
+    "വലിയൊരു പന്തിൽനിന്ന് മുറിച്ചെടുത്ത കുഞ്ഞുചതുരം പരന്നതായി തോന്നും; പക്ഷേ പന്ത് ഉരുണ്ടതാണ്.",
+    "ഭൂമി പന്തുപോലെ ഉരുണ്ടതാണ്. ചെറിയൊരു ഭാഗം മാത്രം കാണുന്നതിനാൽ പരന്നതായി തോന്നുന്നു."
+   ],
+   "points": [
+    "ഭൂമി ഉരുണ്ടത്",
+    "ചെറിയ ഭാഗമേ കാണൂ",
+    "പന്തുപരീക്ഷണം"
+   ],
+   "caption": "ഉരുണ്ടതോ പരന്നതോ?",
+   "picture": "Two children debating in a classroom whether the Earth is flat or round, a teacher smiling and holding a plastic ball with a small square marked on it."
+  },
+  {
+   "heading": "ഗ്ലോബ്",
+   "text": [
+    "ഭൂമിയുടെ ചെറിയൊരു മാതൃകയാണ് ഗ്ലോബ്.",
+    "ഗ്ലോബിൽ ഏറെയും നീലനിറം; നീല ജലത്തെ — കടലുകളെയും സമുദ്രങ്ങളെയും — കാണിക്കുന്നു.",
+    "ഓരോ രാജ്യവും വെവ്വേറെ നിറത്തിൽ."
+   ],
+   "points": [
+    "ഭൂമിയുടെ മാതൃക",
+    "നീല — ജലം",
+    "രാജ്യങ്ങൾ നിറങ്ങളിൽ"
+   ],
+   "caption": "ഗ്ലോബ് നിരീക്ഷിക്കാം",
+   "picture": "A classroom globe on a stand showing blue oceans and coloured land, children pointing at it, a picture of the round Earth from space on the wall."
+  },
+  {
+   "heading": "സൂര്യനും ചന്ദ്രനും നക്ഷത്രങ്ങളും",
+   "text": [
+    "ആകാശം നമുക്കു ചുറ്റുമുണ്ട്; സൂര്യനും മേഘങ്ങളും ചന്ദ്രനും നക്ഷത്രങ്ങളും കാണാം.",
+    "പകലും നക്ഷത്രങ്ങളുണ്ട്; സൂര്യന്റെ തിളക്കം അവയെ മറയ്ക്കുന്നു.",
+    "ചന്ദ്രന് സ്വന്തം പ്രകാശമില്ല; സൂര്യപ്രകാശം പ്രതിഫലിപ്പിക്കുന്നു."
+   ],
+   "points": [
+    "പകൽ നക്ഷത്രങ്ങൾ മറയുന്നു",
+    "നിലാവ് സൂര്യപ്രകാശം",
+    "സൂര്യൻ വളരെ വലുത്"
+   ],
+   "caption": "ആകാശക്കാഴ്ചകൾ",
+   "picture": "A sky scene split into day and night: the bright Sun in a blue sky by day, and the Moon and many twinkling stars at night over Kerala coconut palms."
+  },
+  {
+   "heading": "ഇന്ത്യ — നമ്മുടെ രാജ്യം",
+   "text": [
+    "ഒരു പ്രദേശത്തിന്റെ ആകൃതി കടലാസിൽ വരച്ചതാണ് ഭൂപടം.",
+    "കുങ്കുമം, വെള്ള, പച്ച നിറങ്ങളും അശോകചക്രവുമുള്ളതാണ് ദേശീയപതാക.",
+    "കടുവ ദേശീയമൃഗം; മയിൽ ദേശീയപക്ഷി."
+   ],
+   "points": [
+    "ഭൂപടം",
+    "ദേശീയപതാക",
+    "ദേശീയചിഹ്നങ്ങൾ"
+   ],
+   "caption": "നമ്മുടെ ഇന്ത്യ",
+   "picture": "A clear outline map of India in one colour with the Indian national flag, a peacock and a tiger beside it, children looking at it (no text or labels)."
+  },
+  {
+   "heading": "നമ്മുടെ കേരളം",
+   "text": [
+    "മലയാളം സംസാരിക്കുന്നവരുടെ നാടായി കേരളം രൂപീകരിച്ചു; കേരളപ്പിറവി നവംബർ 1.",
+    "കേരളത്തിൽ 14 ജില്ലകൾ.",
+    "മലനാട്, ഇടനാട്, തീരപ്രദേശം എന്നീ മൂന്നു പ്രകൃതിവിഭാഗങ്ങൾ."
+   ],
+   "points": [
+    "കേരളപ്പിറവി",
+    "14 ജില്ലകൾ",
+    "മലനാട്, ഇടനാട്, തീരദേശം"
+   ],
+   "caption": "കേരളത്തിന്റെ ഭൂപ്രകൃതി",
+   "picture": "Kerala's three natural regions from mountains to sea: high ranges with tea and coffee estates, midlands with coconut and rubber, and coastal areas with fishing boats and backwaters."
+  }
+ ],
+ "rhyme": [
+  "ഭൂമി ഉരുണ്ടൊരു പന്തുപോലെ,",
+  "ആകാശം ചുറ്റും കുടപോലെ,",
+  "പകലിൽ സൂര്യൻ, രാവിൽ ചന്ദ്രൻ,",
+  "പച്ചപ്പുതച്ചൊരു കേരളം!"
+ ],
+ "activity": "കേരളത്തിന്റെ ഭൂപടം വരച്ച് നിന്റെ ജില്ലയ്ക്ക് നിറം നൽകൂ. അയൽജില്ലകളുടെ പേരുകൾ എഴുതൂ.",
+ "talk": [
+  "ഭൂമി നമുക്ക് പരന്നതായി തോന്നുന്നത് എന്തുകൊണ്ട്?",
+  "പകൽ നക്ഷത്രങ്ങളെ കാണാത്തത് എന്തുകൊണ്ട്?",
+  "നീ കേരളത്തിലെ ഏതു പ്രകൃതിവിഭാഗത്തിലാണ് താമസിക്കുന്നത്?"
+ ],
+ "summary": "ഭൂമി ഉരുണ്ടതാണ്; ഗ്ലോബ് അതിന്റെ മാതൃക, നീല ജലം. സൂര്യൻ ആകാശത്തെ പ്രകാശിപ്പിക്കുന്നു; ചന്ദ്രൻ സൂര്യപ്രകാശം പ്രതിഫലിപ്പിക്കുന്നു. ഇന്ത്യ നമ്മുടെ രാജ്യം. കേരളത്തിൽ 14 ജില്ലകളും മൂന്നു പ്രകൃതിവിഭാഗങ്ങളുമുണ്ട്.",
+ "questions": [
+  {
+   "prompt": "ഭൂമിയുടെ ആകൃതി?",
+   "options": [
+    "പന്തുപോലെ ഉരുണ്ടത്",
+    "പ്ലേറ്റുപോലെ പരന്നത്",
+    "ചതുരം",
+    "ത്രികോണം"
+   ],
+   "correct_index": 0,
+   "explanation": "ഭൂമി ഉരുണ്ടതാണ്."
+  },
+  {
+   "prompt": "ഗ്ലോബിൽ നീലനിറം കാണിക്കുന്നത്?",
+   "options": [
+    "ജലം",
+    "കാട്",
+    "മരുഭൂമി",
+    "പർവതം"
+   ],
+   "correct_index": 0,
+   "explanation": "നീല കടലുകളും സമുദ്രങ്ങളും."
+  },
+  {
+   "prompt": "ചന്ദ്രൻ പ്രകാശിക്കുന്നത്?",
+   "options": [
+    "സൂര്യപ്രകാശം പ്രതിഫലിപ്പിച്ച്",
+    "സ്വന്തം പ്രകാശംകൊണ്ട്",
+    "നക്ഷത്രങ്ങളുടെ വെളിച്ചംകൊണ്ട്",
+    "കത്തുന്നതുകൊണ്ട്"
+   ],
+   "correct_index": 0,
+   "explanation": "ചന്ദ്രന് സ്വന്തം പ്രകാശമില്ല."
+  },
+  {
+   "prompt": "നമ്മുടെ ദേശീയമൃഗം?",
+   "options": [
+    "കടുവ",
+    "ആന",
+    "സിംഹം",
+    "മയിൽ"
+   ],
+   "correct_index": 0,
+   "explanation": "കടുവയാണ് ദേശീയമൃഗം."
+  },
+  {
+   "prompt": "കേരളത്തിൽ എത്ര ജില്ലകൾ?",
+   "options": [
+    "14",
+    "10",
+    "20",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "കേരളത്തിൽ 14 ജില്ലകൾ."
+  }
+ ]
+}

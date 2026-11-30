@@ -1,0 +1,157 @@
+{
+ "key": "en-MATHS-03",
+ "grade": 3,
+ "subject": "Mathematics",
+ "chapter_no": 3,
+ "lang": "en",
+ "title": "Adding Again and Again",
+ "subtitle": "Multiplication facts and stories",
+ "hero_picture": "A birthday in a Kerala classroom: a girl Meenu serving payasam in small cups arranged on trays, classmates sitting happily, balloons on the wall.",
+ "sections": [
+  {
+   "heading": "Sharing Sweetness",
+   "text": [
+    "Meenu brought payasam in 4 trays with 7 cups in each tray.",
+    "7 + 7 + 7 + 7 = 28, or 4 × 7 = 28 cups.",
+    "28 children can be served!"
+   ],
+   "points": [
+    "Trays of 7",
+    "4 × 7 = 28",
+    "Count rows quickly"
+   ],
+   "caption": "Payasam for everyone",
+   "picture": "Trays of payasam cups, each tray with 7 cups in neat rows, four trays on a table, children counting cups row by row."
+  },
+  {
+   "heading": "Songs of Weeks",
+   "text": [
+    "Seven days make a week.",
+    "In 3 weeks there are 3 × 7 = 21 days.",
+    "Say the table of 7 like a song!"
+   ],
+   "points": [
+    "7 days a week",
+    "3 weeks = 21 days",
+    "Tables as songs"
+   ],
+   "caption": "Weeks and days",
+   "picture": "A Kudumbashree umbrella-making unit: women attaching ribs to umbrellas, bundles of 8 ribs per umbrella, colourful umbrellas drying."
+  },
+  {
+   "heading": "Umbrellas and Samosas",
+   "text": [
+    "Each umbrella needs 8 ribs. 11 umbrellas need 11 × 8 = 88 ribs.",
+    "A samosa costs 9 rupees. 8 samosas cost 8 × 9 = 72 rupees.",
+    "Multiplication helps in shops and work."
+   ],
+   "points": [
+    "Ribs for umbrellas",
+    "Price of samosas",
+    "Maths at work"
+   ],
+   "caption": "Thanal Kudumbashree",
+   "picture": "A father and son buying samosas at a tea shop, the shopkeeper putting 8 samosas in a paper bag, coins in the boy's hand."
+  },
+  {
+   "heading": "Switch on the Lights!",
+   "text": [
+    "In Meenu's project, each switch shows a multiplication.",
+    "Find the product and light the matching bulb.",
+    "6 × 6 = 36, 9 × 5 = 45."
+   ],
+   "points": [
+    "Find the product",
+    "Match the answer",
+    "Practise tables"
+   ],
+   "caption": "The math fair project",
+   "picture": "A math fair project: a board with switches and bulbs connected by coloured wires, children matching each switch to a glowing bulb."
+  },
+  {
+   "heading": "Big Multiplications",
+   "text": [
+    "A dozen bangles cost 25 rupees; 2 dozen cost 50 rupees.",
+    "One tier of a stadium seats 99 people.",
+    "6 books at 100 rupees each cost 600 rupees."
+   ],
+   "points": [
+    "Dozens",
+    "Multiply by 100",
+    "Story sums"
+   ],
+   "caption": "Math fair problems",
+   "picture": "A football stadium with tiers of seats filled with people, rows and tiers shown neatly, a match going on below."
+  }
+ ],
+ "rhyme": [
+  "Seven, fourteen, twenty-one,",
+  "Multiplying is so much fun,",
+  "Trays and cups and umbrella ribs,",
+  "Count them fast with tables' tips!"
+ ],
+ "activity": "Write the multiplication tables of 2, 5 and 10 and colour the answers that end in 0.",
+ "talk": [
+  "How many cups are in 4 trays of 7?",
+  "How many days are in 2 weeks?",
+  "What is 6 × 6?"
+ ],
+ "summary": "Multiplication is quick repeated addition. 4 trays of 7 cups is 4 × 7 = 28. Multiplication tables help us solve problems with umbrellas, samosas, bangles and stadium seats.",
+ "questions": [
+  {
+   "prompt": "4 × 7 = ?",
+   "options": [
+    "28",
+    "24",
+    "32",
+    "11"
+   ],
+   "correct_index": 0,
+   "explanation": "7 + 7 + 7 + 7 = 28."
+  },
+  {
+   "prompt": "3 weeks have how many days?",
+   "options": [
+    "21",
+    "14",
+    "28",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "3 × 7 = 21."
+  },
+  {
+   "prompt": "8 samosas at 9 rupees each cost —",
+   "options": [
+    "72 rupees",
+    "17 rupees",
+    "81 rupees",
+    "64 rupees"
+   ],
+   "correct_index": 0,
+   "explanation": "8 × 9 = 72."
+  },
+  {
+   "prompt": "6 × 6 = ?",
+   "options": [
+    "36",
+    "12",
+    "30",
+    "42"
+   ],
+   "correct_index": 0,
+   "explanation": "Six sixes are 36."
+  },
+  {
+   "prompt": "6 books at 100 rupees each cost —",
+   "options": [
+    "600 rupees",
+    "106 rupees",
+    "60 rupees",
+    "160 rupees"
+   ],
+   "correct_index": 0,
+   "explanation": "6 × 100 = 600."
+  }
+ ]
+}

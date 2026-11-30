@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-17",
+ "grade": 3,
+ "subject": "ICT",
+ "chapter_no": 17,
+ "lang": "en",
+ "title": "Hanoi's Tower",
+ "subtitle": "A puzzle of moving discs",
+ "hero_picture": "Three wooden pegs on a board with a tower of discs of decreasing size on the first peg, a child thinking, a computer showing the same puzzle.",
+ "sections": [
+  {
+   "heading": "Small on Big",
+   "text": [
+    "The small stone must be placed on top of the big one.",
+    "Big things at the bottom make a steady tower.",
+    "Let's arrange discs of different sizes one on top of another."
+   ],
+   "points": [
+    "Small on big",
+    "Steady tower",
+    "Different sizes"
+   ],
+   "caption": "Stacking stones",
+   "picture": "Big and small stones stacked with the small stone on top of the big one by a stream, a child arranging them."
+  },
+  {
+   "heading": "The Tower of Hanoi",
+   "text": [
+    "Open GCompris, Logic, The Tower of Hanoi.",
+    "Move the discs from the first peg to the third peg.",
+    "Use the middle peg to help."
+   ],
+   "points": [
+    "GCompris Logic",
+    "First peg to third",
+    "Middle peg helps"
+   ],
+   "caption": "The puzzle",
+   "picture": "A wooden Tower of Hanoi puzzle with three pegs and five colourful discs from biggest at the bottom to smallest on top."
+  },
+  {
+   "heading": "The Rules",
+   "text": [
+    "Move only one disc at a time.",
+    "Never put a big disc on a smaller one.",
+    "Plan your moves carefully."
+   ],
+   "points": [
+    "One disc at a time",
+    "No big on small",
+    "Plan ahead"
+   ],
+   "caption": "Rules of the game",
+   "picture": "A child at a computer moving discs between three pegs in a Tower of Hanoi game, never putting a big disc on a small one."
+  },
+  {
+   "heading": "Solved!",
+   "text": [
+    "All discs are on the third peg in the right order.",
+    "Try with more discs in the next level.",
+    "Puzzles make our minds strong."
+   ],
+   "points": [
+    "Puzzle solved",
+    "More discs",
+    "Strong mind"
+   ],
+   "caption": "The tower is moved",
+   "picture": "All discs moved to the third peg in the right order, the child raising arms in victory, stars on the screen."
+  }
+ ],
+ "rhyme": [
+  "One disc moves, then one more,",
+  "Big below and small on top, for sure,",
+  "Peg to peg, think it through,",
+  "Hanoi's Tower is fun to do!"
+ ],
+ "activity": "Make a Tower of Hanoi with three coins of different sizes and three paper circles as pegs. Solve it and count your moves.",
+ "talk": [
+  "Why must the small disc be on top?",
+  "How many discs can you move at a time?",
+  "Which peg helps you the most?"
+ ],
+ "summary": "In the Tower of Hanoi, we move discs from the first peg to the third, one at a time, never putting a bigger disc on a smaller one. Careful planning solves the puzzle.",
+ "questions": [
+  {
+   "prompt": "In the Tower of Hanoi, we move discs —",
+   "options": [
+    "One at a time",
+    "All together",
+    "Two at a time",
+    "Never"
+   ],
+   "correct_index": 0,
+   "explanation": "Only one disc moves at a time."
+  },
+  {
+   "prompt": "Which is not allowed?",
+   "options": [
+    "Big disc on a small disc",
+    "Small disc on a big disc",
+    "Using the middle peg",
+    "Planning"
+   ],
+   "correct_index": 0,
+   "explanation": "A big disc can never go on a smaller one."
+  },
+  {
+   "prompt": "The discs must go to the —",
+   "options": [
+    "Third peg",
+    "Floor",
+    "First peg",
+    "Box"
+   ],
+   "correct_index": 0,
+   "explanation": "Move them to the third peg."
+  },
+  {
+   "prompt": "The Tower of Hanoi game is in GCompris —",
+   "options": [
+    "Logic",
+    "Music",
+    "Colours",
+    "Measures"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a Logic activity."
+  },
+  {
+   "prompt": "This puzzle trains us to —",
+   "options": [
+    "Plan",
+    "Sleep",
+    "Shout",
+    "Eat"
+   ],
+   "correct_index": 0,
+   "explanation": "Planning moves solves it."
+  }
+ ]
+}

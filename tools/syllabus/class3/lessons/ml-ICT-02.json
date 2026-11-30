@@ -1,0 +1,142 @@
+{
+ "key": "ml-ICT-02",
+ "grade": 3,
+ "subject": "വിവരവിനിമയ സാങ്കേതികവിദ്യ",
+ "chapter_no": 2,
+ "lang": "ml",
+ "title": "ജീവനുണ്ടോ?",
+ "subtitle": "ജീവനുള്ളവയും ജീവനില്ലാത്തവയും",
+ "hero_picture": "A child planting a sapling in a school garden with a friendly robot asking 'is it alive?', plants, birds, stones and toys around.",
+ "sections": [
+  {
+   "heading": "ചെടിക്ക് ജീവനുണ്ടോ?",
+   "text": [
+    "ചെടിക്ക് ജീവനുണ്ടോ എന്ന് റോബോയ്ക്ക് സംശയം.",
+    "ചെടി വളരുന്നു, വെള്ളവും വായുവും വേണം, പുതിയ ചെടികളുണ്ടാകുന്നു.",
+    "അതിനാൽ ചെടി ജീവനുള്ളതാണ്."
+   ],
+   "points": [
+    "റോബോയുടെ സംശയം",
+    "ചെടി വളരുന്നു",
+    "ചെടിക്ക് ജീവനുണ്ട്"
+   ],
+   "caption": "റോബോയുടെ ചോദ്യം",
+   "picture": "A mix of living and non-living things on a table and garden: a plant, a cat, a fish in a bowl, a stone, a ball, a pencil and a toy car."
+  },
+  {
+   "heading": "ജീവനുള്ളവയും ഇല്ലാത്തവയും",
+   "text": [
+    "ജീവനുള്ളവ ശ്വസിക്കുന്നു, ആഹാരം കഴിക്കുന്നു, വളരുന്നു.",
+    "കല്ല്, കസേര പോലുള്ളവ വളരുന്നില്ല.",
+    "ചുറ്റുമുള്ളവ തരംതിരിക്കാം."
+   ],
+   "points": [
+    "ജീവനുള്ളവ വളരും",
+    "ജീവനില്ലാത്തവ വളരില്ല",
+    "തരംതിരിക്കാം"
+   ],
+   "caption": "രണ്ടു കൂട്ടം",
+   "picture": "Two groups drawn on a board: living things like a bird, a tree and a child on one side, non-living things like a chair, a book and a stone on the other."
+  },
+  {
+   "heading": "തരംതിരിക്കൽക്കളി",
+   "text": [
+    "കമ്പ്യൂട്ടറിൽ വൊക്കാബുലറി പ്രവർത്തനം തുറക്കാം.",
+    "ജീവനുള്ളവയെ വലത്തും മറ്റുള്ളവയെ ഇടത്തും വയ്ക്കാം.",
+    "തരംതിരിച്ചശേഷം OK ക്ലിക്ക് ചെയ്യാം."
+   ],
+   "points": [
+    "വലിച്ചിടാം",
+    "വലത് — ജീവനുള്ളവ",
+    "OK ക്ലിക്ക്"
+   ],
+   "caption": "കമ്പ്യൂട്ടറിൽ തരംതിരിക്കാം",
+   "picture": "A child at a computer dragging pictures of living things to the right and objects to the left in a sorting game, a robot cheering."
+  },
+  {
+   "heading": "തണൽ നടാം",
+   "text": [
+    "ഒരു തൈ നടുമ്പോൾ ഒരു തണലും നടുന്നു.",
+    "ജീവനുള്ളവയ്ക്ക് പരിചരണം വേണം.",
+    "ദിവസവും ചെടികൾ നനയ്ക്കാം."
+   ],
+   "points": [
+    "മരം നടാം",
+    "ജീവികളെ പരിചരിക്കാം",
+    "ദിവസവും നനയ്ക്കാം"
+   ],
+   "caption": "തൈ വളരുന്നു",
+   "picture": "A seedling growing taller day by day in a pot shown in four stages, with a watering can, showing that living things grow."
+  }
+ ],
+ "rhyme": [
+  "കിളി പറക്കും, മരം വളരും,",
+  "കല്ലിനോ ജീവനില്ല,",
+  "ജീവനുള്ളവയ്ക്ക് സ്നേഹം വേണം,",
+  "വെള്ളവും ആഹാരവും വായുവും!"
+ ],
+ "activity": "വീട്ടിൽ കാണുന്ന ജീവനുള്ള പത്തും ജീവനില്ലാത്ത പത്തും വസ്തുക്കളുടെ പട്ടിക തയ്യാറാക്കൂ.",
+ "talk": [
+  "ചെടിക്ക് ജീവനുണ്ടെന്ന് എങ്ങനെ അറിയാം?",
+  "കാർ ജീവനുള്ളതോ? എന്തുകൊണ്ട്?",
+  "ജീവനുള്ളവയ്ക്ക് എന്തെല്ലാം വേണം?"
+ ],
+ "summary": "ജീവനുള്ളവ വളരുന്നു, ശ്വസിക്കുന്നു, ആഹാരവും വെള്ളവും വേണം. ജീവനില്ലാത്തവയ്ക്ക് ഇതൊന്നുമില്ല. കമ്പ്യൂട്ടർകളിയിൽ ജീവനുള്ളവയെ വലത്തും മറ്റുള്ളവയെ ഇടത്തും വച്ച് OK ക്ലിക്ക് ചെയ്യാം.",
+ "questions": [
+  {
+   "prompt": "ജീവനുള്ളത് ഏത്?",
+   "options": [
+    "ചെടി",
+    "കല്ല്",
+    "കസേര",
+    "പെൻസിൽ"
+   ],
+   "correct_index": 0,
+   "explanation": "ചെടി വളരുന്നു, വെള്ളം വേണം."
+  },
+  {
+   "prompt": "ജീവനില്ലാത്തത് ഏത്?",
+   "options": [
+    "പന്ത്",
+    "പൂച്ച",
+    "മീൻ",
+    "മരം"
+   ],
+   "correct_index": 0,
+   "explanation": "പന്ത് വളരുന്നില്ല, ശ്വസിക്കുന്നില്ല."
+  },
+  {
+   "prompt": "കളിയിൽ ജീവനുള്ളവ വയ്ക്കേണ്ടത്?",
+   "options": [
+    "വലത്ത്",
+    "ഇടത്ത്",
+    "മുകളിൽ",
+    "താഴെ"
+   ],
+   "correct_index": 0,
+   "explanation": "ജീവനുള്ളവ വലതുവശത്ത്."
+  },
+  {
+   "prompt": "ജീവനുള്ളവ —",
+   "options": [
+    "വളരുന്നു",
+    "ഒരിക്കലും മാറുന്നില്ല",
+    "ആഹാരം വേണ്ട",
+    "പ്ലാസ്റ്റിക്കുകൊണ്ടുള്ളവ"
+   ],
+   "correct_index": 0,
+   "explanation": "എല്ലാ ജീവികളും വളരുന്നു."
+  },
+  {
+   "prompt": "തരംതിരിച്ചശേഷം ക്ലിക്ക് ചെയ്യേണ്ടത്?",
+   "options": [
+    "OK",
+    "Close",
+    "Delete",
+    "Off"
+   ],
+   "correct_index": 0,
+   "explanation": "OK ക്ലിക്ക് ചെയ്ത് പരിശോധിക്കാം."
+  }
+ ]
+}

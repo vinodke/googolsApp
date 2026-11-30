@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-14",
+ "grade": 3,
+ "subject": "ICT",
+ "chapter_no": 14,
+ "lang": "en",
+ "title": "Ammu's Journey",
+ "subtitle": "Crossing the road safely",
+ "hero_picture": "Two school children, Ammu and Appu, standing at a zebra crossing on a busy road with traffic lights, a crossing guard helping, their house across the road.",
+ "sections": [
+  {
+   "heading": "Going Home",
+   "text": [
+    "Ammu and Appu are returning from school.",
+    "Their house is on the other side of the road.",
+    "How can they cross the road safely?"
+   ],
+   "points": [
+    "After school",
+    "House across the road",
+    "Cross safely"
+   ],
+   "caption": "Ammu and Appu",
+   "picture": "Ammu and Appu waiting at the roadside, looking right and left before crossing on the zebra lines, vehicles stopped at a red light."
+  },
+  {
+   "heading": "Road Rules",
+   "text": [
+    "Cross only at the zebra crossing.",
+    "Look right, look left, and right again.",
+    "Wait for the green signal for walkers."
+   ],
+   "points": [
+    "Zebra crossing",
+    "Look both ways",
+    "Wait for the signal"
+   ],
+   "caption": "Safe crossing",
+   "picture": "A computer traffic game screen with a little character crossing roads and meeting friends along the way, cars and signals (no text)."
+  },
+  {
+   "heading": "The Traffic Game",
+   "text": [
+    "Open the Traffic game in Playbox.",
+    "Move carefully and avoid the vehicles.",
+    "Meet all 10 friends waiting on the way to finish."
+   ],
+   "points": [
+    "Playbox Traffic game",
+    "Avoid vehicles",
+    "Meet 10 friends"
+   ],
+   "caption": "Playing the traffic game",
+   "picture": "A busy road with a butterfly-shaped route game: the child moves step by step, waiting for gaps between vehicles."
+  },
+  {
+   "heading": "Home Safely",
+   "text": [
+    "Patience keeps us safe on the road.",
+    "Never run across the road.",
+    "Ammu and Appu reached home safely!"
+   ],
+   "points": [
+    "Be patient",
+    "Never run",
+    "Safe at home"
+   ],
+   "caption": "Safe at home",
+   "picture": "The children reaching home safely and waving to their parents at the gate, a calm street behind them."
+  }
+ ],
+ "rhyme": [
+  "Stop and look, then look again,",
+  "Cross the road on zebra lanes,",
+  "Wait for green and walk, don't run,",
+  "Safely home, the journey's done!"
+ ],
+ "activity": "Draw a road with a zebra crossing and traffic lights. Write three road safety rules under it.",
+ "talk": [
+  "Where should we cross the road?",
+  "Why must we look both ways?",
+  "How many friends must you meet in the traffic game?"
+ ],
+ "summary": "We cross the road only at the zebra crossing after looking both ways and waiting for the signal. In the Traffic game, we move carefully, avoid vehicles and meet friends on the way.",
+ "questions": [
+  {
+   "prompt": "Where should we cross the road?",
+   "options": [
+    "At the zebra crossing",
+    "Anywhere",
+    "Between parked cars",
+    "At a bend"
+   ],
+   "correct_index": 0,
+   "explanation": "Zebra crossings are for walkers."
+  },
+  {
+   "prompt": "Before crossing, we should —",
+   "options": [
+    "Look both ways",
+    "Run fast",
+    "Close our eyes",
+    "Play"
+   ],
+   "correct_index": 0,
+   "explanation": "Look right and left."
+  },
+  {
+   "prompt": "The Traffic game is in —",
+   "options": [
+    "Playbox",
+    "Calculator",
+    "Text editor",
+    "Music player"
+   ],
+   "correct_index": 0,
+   "explanation": "Open it from Playbox."
+  },
+  {
+   "prompt": "To finish the game, we must meet —",
+   "options": [
+    "10 friends",
+    "2 friends",
+    "No one",
+    "100 friends"
+   ],
+   "correct_index": 0,
+   "explanation": "Meet 10 friends waiting on the way."
+  },
+  {
+   "prompt": "On the road we should never —",
+   "options": [
+    "Run across",
+    "Wait",
+    "Look",
+    "Hold hands"
+   ],
+   "correct_index": 0,
+   "explanation": "Running across is dangerous."
+  }
+ ]
+}

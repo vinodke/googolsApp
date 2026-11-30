@@ -1,0 +1,157 @@
+{
+ "key": "ml-MATHS-08",
+ "grade": 3,
+ "subject": "ഗണിതം",
+ "chapter_no": 8,
+ "lang": "ml",
+ "title": "സംഖ്യകൾ കൂട്ടുകാർ",
+ "subtitle": "1000 വരെ — നൂറും പത്തും ഒന്നും",
+ "hero_picture": "A cheerful school store with pencils, notebooks and erasers, a girl Minha and her father packing pencils into packets and boxes, a big 1-to-100 number chart drawn as coloured cells without digits.",
+ "sections": [
+  {
+   "heading": "പെൻസിൽ പാക്കറ്റുകൾ",
+   "text": [
+    "മിൻഹയുടെ ഉപ്പയ്ക്ക് ഒരു പെൻസിൽക്കമ്പനിയുണ്ട്.",
+    "10 പെൻസിൽ ഒരു പാക്കറ്റ്; 10 പാക്കറ്റ് ഒരു പെട്ടി — 100 പെൻസിൽ.",
+    "പത്തു പെട്ടിയിൽ 1000 പെൻസിൽ."
+   ],
+   "points": [
+    "10 ഒന്ന് = 1 പത്ത്",
+    "10 പത്ത് = 1 നൂറ്",
+    "10 നൂറ് = 1 ആയിരം"
+   ],
+   "caption": "പെൻസിൽ പായ്ക്ക് ചെയ്യാം",
+   "picture": "Pencils in groups: 10 pencils tied as one packet, 10 packets put into one box, a big box with 100 pencils, children counting them."
+  },
+  {
+   "heading": "നൂറും പത്തും ഒന്നും",
+   "text": [
+    "870 പെൻസിൽ = 100 വീതമുള്ള 8 പെട്ടിയും 10 വീതമുള്ള 7 പാക്കറ്റും.",
+    "456-ൽ 4 നൂറിന്റെ സ്ഥാനത്ത്, 5 പത്തിന്റെ സ്ഥാനത്ത്, 6 ഒന്നിന്റെ സ്ഥാനത്ത്.",
+    "അബാക്കസിൽ മുത്തുകൾകൊണ്ട് നൂറും പത്തും ഒന്നും കാണിക്കാം."
+   ],
+   "points": [
+    "സ്ഥാനവില",
+    "അബാക്കസ് വായിക്കാം",
+    "നൂറുകളായി പിരിക്കാം"
+   ],
+   "caption": "അബാക്കസ്",
+   "picture": "Two cloth bags each holding five boxes of pencils on a shop counter, a shopkeeper and a girl, showing a thousand pencils in total."
+  },
+  {
+   "heading": "പണക്കാര്യം",
+   "text": [
+    "6 നോട്ടുകൾകൊണ്ട് 800 രൂപ ബാങ്കിൽ നിക്ഷേപിച്ചു.",
+    "ഏതെല്ലാം നോട്ടുകളാകാം? പല വഴികൾ നോക്കാം!",
+    "456 രൂപ = 4 നൂറുരൂപനോട്ട്, 5 പത്തുരൂപനോട്ട്, 6 ഒരുരൂപനാണയം."
+   ],
+   "points": [
+    "നോട്ടുകളും നാണയങ്ങളും",
+    "ബാങ്ക് ചലാൻ",
+    "പലവിധത്തിൽ കൊടുക്കാം"
+   ],
+   "caption": "ബാങ്കിൽ",
+   "picture": "An abacus with three rods for hundreds, tens and ones with coloured beads, a girl moving beads, a piggy bank and coins beside it."
+  },
+  {
+   "heading": "സംഖ്യകൾ ക്രമത്തിൽ",
+   "text": [
+    "ആരോഗ്യസർവേക്കാർ വീട്ടുനമ്പർ ക്രമത്തിൽ സന്ദർശിക്കുന്നു: 296, 297, 298, 299, 300.",
+    "999 കഴിഞ്ഞാൽ 1000.",
+    "150, 250, 350, ... എന്നിങ്ങനെ മുന്നോട്ടും 990, 980, 970, ... എന്നിങ്ങനെ പിന്നോട്ടും എണ്ണാം."
+   ],
+   "points": [
+    "അടുത്ത സംഖ്യകൾ",
+    "ചാടിച്ചാടി എണ്ണാം",
+    "1000 വരെ"
+   ],
+   "caption": "വീട്ടുനമ്പറുകൾ ക്രമത്തിൽ",
+   "picture": "Indian currency notes of 500, 200 and 100 rupees and coins on a table at a bank counter, a father filling a pay-in slip, his daughter watching."
+  },
+  {
+   "heading": "വലുതും ചെറുതും",
+   "text": [
+    "സംഖ്യകൾ താരതമ്യം ചെയ്യുമ്പോൾ ആദ്യം നൂറിന്റെ സ്ഥാനം നോക്കാം.",
+    "കേരളത്തിലെ പുഴകളുടെ നീളം ക്രമത്തിലാക്കാം.",
+    "സംഖ്യാകടങ്കഥകൾ ഉണ്ടാക്കാം: അക്കങ്ങളുടെ തുക 15 ആയ മൂന്നക്കസംഖ്യ!"
+   ],
+   "points": [
+    "താരതമ്യം",
+    "ക്രമപ്പെടുത്താം",
+    "സംഖ്യാകടങ്കഥ"
+   ],
+   "caption": "ഏതാണ് വലുത്?",
+   "picture": "A row of village houses on a lane with house number plates as plain coloured boards, health workers with a clipboard visiting them in order."
+  }
+ ],
+ "rhyme": [
+  "പത്തൊന്നു ചേർന്നാൽ ഒരു പത്ത്,",
+  "പത്തുപത്ത് ചേർന്നാൽ ഒരു നൂറ്,",
+  "പത്തു നൂറു നിരന്നുനിന്നാൽ,",
+  "ആയിരമെന്നൊരു കൂട്ടുകാരൻ!"
+ ],
+ "activity": "ഈർക്കിലും മുത്തുകളും (അല്ലെങ്കിൽ കുരുക്കൾ) കൊണ്ട് അബാക്കസ് ഉണ്ടാക്കി നിന്റെ വീട്ടുനമ്പർ അതിൽ കാണിക്കൂ.",
+ "talk": [
+  "100-ൽ എത്ര പത്തുകളുണ്ട്?",
+  "999 കഴിഞ്ഞാൽ ഏതു സംഖ്യ?",
+  "500 രൂപ എത്ര വിധത്തിൽ നോട്ടുകളായി കൊടുക്കാം?"
+ ],
+ "summary": "10 ഒന്ന് ചേർന്നാൽ ഒരു പത്ത്, 10 പത്ത് ചേർന്നാൽ ഒരു നൂറ്, 10 നൂറ് ചേർന്നാൽ ഒരു ആയിരം. ഓരോ അക്കത്തിനും സ്ഥാനവിലയുണ്ട്. 1000 വരെയുള്ള സംഖ്യകൾ എണ്ണാനും താരതമ്യം ചെയ്യാനും ക്രമപ്പെടുത്താനും പഠിച്ചു.",
+ "questions": [
+  {
+   "prompt": "10 പെൻസിൽ വീതമുള്ള 10 പാക്കറ്റിൽ ആകെ?",
+   "options": [
+    "100",
+    "10",
+    "1000",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "10 × 10 = 100."
+  },
+  {
+   "prompt": "456-ൽ 5 സൂചിപ്പിക്കുന്നത്?",
+   "options": [
+    "5 പത്ത്",
+    "5 ഒന്ന്",
+    "5 നൂറ്",
+    "5 ആയിരം"
+   ],
+   "correct_index": 0,
+   "explanation": "5 പത്തിന്റെ സ്ഥാനത്താണ്."
+  },
+  {
+   "prompt": "299 കഴിഞ്ഞാൽ?",
+   "options": [
+    "300",
+    "290",
+    "2910",
+    "209"
+   ],
+   "correct_index": 0,
+   "explanation": "299 + 1 = 300."
+  },
+  {
+   "prompt": "8 നൂറും 7 പത്തും ചേർന്നാൽ?",
+   "options": [
+    "870",
+    "807",
+    "78",
+    "8700"
+   ],
+   "correct_index": 0,
+   "explanation": "800 + 70 = 870."
+  },
+  {
+   "prompt": "ഏറ്റവും വലുത്?",
+   "options": [
+    "950",
+    "905",
+    "590",
+    "509"
+   ],
+   "correct_index": 0,
+   "explanation": "950-ൽ 9 നൂറും 5 പത്തും."
+  }
+ ]
+}

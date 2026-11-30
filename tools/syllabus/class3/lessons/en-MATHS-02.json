@@ -1,0 +1,157 @@
+{
+ "key": "en-MATHS-02",
+ "grade": 3,
+ "subject": "Mathematics",
+ "chapter_no": 2,
+ "lang": "en",
+ "title": "Tick... Tick... Tick...",
+ "subtitle": "Time and the calendar",
+ "hero_picture": "A colourful circus tent with a big round clock on its front without numerals, children and families arriving for the show, flags and balloons.",
+ "sections": [
+  {
+   "heading": "To the Circus",
+   "text": [
+    "The circus shows start at fixed times every day.",
+    "There are special shows on holidays.",
+    "We read the time on a clock to reach on time."
+   ],
+   "points": [
+    "Show times",
+    "Weekdays and holidays",
+    "Be on time"
+   ],
+   "caption": "Circus show times",
+   "picture": "A girl's daily routine shown as small scenes around a big clock face without digits: waking up, brushing teeth, breakfast, going to school, playing, sleeping."
+  },
+  {
+   "heading": "Our Day",
+   "text": [
+    "We wake up, brush, eat, go to school, play and sleep at different times.",
+    "Make a timetable of your day.",
+    "Good habits at the right time keep us healthy."
+   ],
+   "points": [
+    "Daily activities",
+    "A timetable",
+    "Right time, right habit"
+   ],
+   "caption": "My daily routine",
+   "picture": "A girl named Tanvi and her mother at a breakfast table looking at a wall clock, a school bag ready by the door, morning sunlight."
+  },
+  {
+   "heading": "Reading the Clock",
+   "text": [
+    "The short hand is the hour hand. The long hand is the minute hand.",
+    "When the minute hand is at 12, it is 'o'clock'.",
+    "When the hour hand is past 6 and the minute hand is at 3, it is 15 past 6."
+   ],
+   "points": [
+    "Hour hand: short",
+    "Minute hand: long",
+    "'o'clock' and 'past'"
+   ],
+   "caption": "Hands of the clock",
+   "picture": "Tanvi arriving at her grandmother's Kerala house, the grandmother hugging her, a big wall clock in the verandah."
+  },
+  {
+   "heading": "A Day with Grandma",
+   "text": [
+    "Tanvi started early so she would not be late.",
+    "She reached grandma's house in the morning and went to the park in the evening.",
+    "She came back when the minute hand was at 9 and the hour hand near 7."
+   ],
+   "points": [
+    "Starting time",
+    "Reaching time",
+    "Time taken"
+   ],
+   "caption": "Visiting grandma",
+   "picture": "Tanvi at a park in the evening with a sunset, a large garden clock on the grass with the minute hand at the quarter mark (no digits)."
+  },
+  {
+   "heading": "The Calendar",
+   "text": [
+    "A calendar shows days, weeks and months.",
+    "There are 7 days in a week and 12 months in a year.",
+    "Aditya-L1, ISRO's spacecraft to study the Sun, was launched on 2 September 2023."
+   ],
+   "points": [
+    "7 days a week",
+    "12 months a year",
+    "Mark special days"
+   ],
+   "caption": "Our calendar",
+   "picture": "A big wall calendar with a month grid of coloured boxes (no numbers), children marking birthdays with stickers, a rocket picture beside it."
+  }
+ ],
+ "rhyme": [
+  "Tick, tock, the clock goes round,",
+  "Short hand hours, long hand bound,",
+  "Seven days make up a week,",
+  "Twelve months a year — now take a peek!"
+ ],
+ "activity": "Make a paper clock with movable hands. Show the times you wake up, go to school and go to bed.",
+ "talk": [
+  "What time do you wake up?",
+  "Which hand of the clock is longer?",
+  "How many days are there in a week?"
+ ],
+ "summary": "A clock has an hour hand (short) and a minute hand (long). We read times like 'o'clock' and '15 past'. A calendar shows days, weeks and months: 7 days make a week and 12 months make a year.",
+ "questions": [
+  {
+   "prompt": "Which hand shows the hour?",
+   "options": [
+    "The short hand",
+    "The long hand",
+    "Both",
+    "None"
+   ],
+   "correct_index": 0,
+   "explanation": "The short hand is the hour hand."
+  },
+  {
+   "prompt": "If the minute hand is at 12 and the hour hand at 7, it is —",
+   "options": [
+    "7 o'clock",
+    "12 o'clock",
+    "7:30",
+    "6 o'clock"
+   ],
+   "correct_index": 0,
+   "explanation": "Minute hand at 12 means o'clock."
+  },
+  {
+   "prompt": "How many days are in a week?",
+   "options": [
+    "7",
+    "5",
+    "10",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "A week has 7 days."
+  },
+  {
+   "prompt": "How many months are in a year?",
+   "options": [
+    "12",
+    "10",
+    "7",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "A year has 12 months."
+  },
+  {
+   "prompt": "Aditya-L1 was sent to study —",
+   "options": [
+    "The Sun",
+    "The Moon",
+    "Mars",
+    "The sea"
+   ],
+   "correct_index": 0,
+   "explanation": "It studies the Sun."
+  }
+ ]
+}

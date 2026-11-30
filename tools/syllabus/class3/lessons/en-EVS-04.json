@@ -1,0 +1,157 @@
+{
+ "key": "en-EVS-04",
+ "grade": 3,
+ "subject": "Environmental Science",
+ "chapter_no": 4,
+ "lang": "en",
+ "title": "Home and Nest",
+ "subtitle": "Nests of creatures and houses of people",
+ "hero_picture": "A big tree with many homes: hanging weaver bird nests, a crow's nest, a beehive and an anthill at its foot; a Kerala house with a tiled roof nearby and a family in front.",
+ "sections": [
+  {
+   "heading": "The Weaver Birds' Nest",
+   "text": [
+    "Two weaver birds wished to build a nest before the rains.",
+    "The male bird wove a beautiful nest with fibres from paddy and coconut leaves.",
+    "Nests keep eggs and chicks safe."
+   ],
+   "points": [
+    "Weaver birds (Attakkuruvi)",
+    "Fibres from paddy and coconut leaves",
+    "A safe home for chicks"
+   ],
+   "caption": "The weaver birds' hanging nest",
+   "picture": "A pair of weaver birds weaving a beautiful hanging nest from paddy and coconut-leaf fibres on a branch over a green paddy field before the rainy season."
+  },
+  {
+   "heading": "Many Kinds of Nests",
+   "text": [
+    "Nests of different birds are different.",
+    "The lapwing lays eggs on the bare ground.",
+    "The koel does not build a nest; it lays eggs in the crow's nest!"
+   ],
+   "points": [
+    "Different nests",
+    "Lapwing on the ground",
+    "Koel uses the crow's nest"
+   ],
+   "caption": "Birds and their nests",
+   "picture": "Different nests: a crow's twig nest in a tree, a lapwing's eggs on the bare ground, a hen sitting on eggs, a koel near a crow's nest, a sparrow nest under a roof."
+  },
+  {
+   "heading": "Homes of Small Creatures",
+   "text": [
+    "Ants and termites make homes of soil.",
+    "Honey bees make a beehive; the potter wasp makes a mud pot.",
+    "Spiders weave webs of different patterns."
+   ],
+   "points": [
+    "Anthills and termite mounds",
+    "Beehive and wasp nest",
+    "Spider webs"
+   ],
+   "caption": "Tiny builders",
+   "picture": "Homes of small creatures: an anthill and a termite mound of soil, a honeycomb beehive, a potter wasp's mud nest and a spider web with dew drops."
+  },
+  {
+   "heading": "Our Houses",
+   "text": [
+    "We build houses to live safely, away from rain and sun.",
+    "Houses are built with bricks, stone, wood, cement and tiles. Many workers help.",
+    "Flats, houses on pillars, igloos and glass houses suit different places and climates."
+   ],
+   "points": [
+    "Why we need houses",
+    "Materials and workers",
+    "Houses for every climate"
+   ],
+   "caption": "Houses of many kinds",
+   "picture": "Many kinds of houses: a tiled Kerala house, a tall flat, a house on pillars near water, an igloo of ice, a glass house and a hut; workers building a new house with bricks."
+  },
+  {
+   "heading": "Public Institutions",
+   "text": [
+    "Hospitals, schools, post offices, libraries and village offices serve everyone.",
+    "When Meera had a fever, she went to the hospital.",
+    "Household chores should be shared by all family members."
+   ],
+   "points": [
+    "Institutions serve us",
+    "Visit one and ask questions",
+    "Share the work at home"
+   ],
+   "caption": "Places that help us",
+   "picture": "Public institutions that serve us: a hospital with a doctor, a post office, a library, a village office and a school, a family visiting them."
+  }
+ ],
+ "rhyme": [
+  "A bird weaves a nest up high,",
+  "Bees build hives where flowers lie,",
+  "Ants make hills and we build homes,",
+  "A safe place for all to roam!"
+ ],
+ "activity": "Find three nests or homes of creatures near your house (birds, ants, spiders). Draw them and write what they are made of.",
+ "talk": [
+  "Why do birds build nests?",
+  "Which bird lays eggs in another bird's nest?",
+  "Which public institution have you visited?"
+ ],
+ "summary": "Birds and small creatures build nests and homes in many ways. People build houses to live safely; houses differ by climate and place. Public institutions like hospitals and schools serve us all.",
+ "questions": [
+  {
+   "prompt": "Which bird weaves a hanging nest?",
+   "options": [
+    "Weaver bird",
+    "Crow",
+    "Lapwing",
+    "Hen"
+   ],
+   "correct_index": 0,
+   "explanation": "Weaver birds weave beautiful hanging nests."
+  },
+  {
+   "prompt": "Which bird lays eggs in the crow's nest?",
+   "options": [
+    "Koel",
+    "Sparrow",
+    "Parrot",
+    "Eagle"
+   ],
+   "correct_index": 0,
+   "explanation": "The koel does not build its own nest."
+  },
+  {
+   "prompt": "Termites build their homes with —",
+   "options": [
+    "Soil",
+    "Glass",
+    "Paper",
+    "Iron"
+   ],
+   "correct_index": 0,
+   "explanation": "Termite mounds are made of soil."
+  },
+  {
+   "prompt": "An igloo is made of —",
+   "options": [
+    "Ice",
+    "Wood",
+    "Bricks",
+    "Leaves"
+   ],
+   "correct_index": 0,
+   "explanation": "Igloos are built from blocks of ice."
+  },
+  {
+   "prompt": "Where do we go when we have a fever?",
+   "options": [
+    "Hospital",
+    "Post office",
+    "Library",
+    "Bank"
+   ],
+   "correct_index": 0,
+   "explanation": "Hospitals give care to the sick."
+  }
+ ]
+}

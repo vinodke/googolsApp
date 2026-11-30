@@ -1,0 +1,157 @@
+{
+ "key": "en-MATHS-01",
+ "grade": 3,
+ "subject": "Mathematics",
+ "chapter_no": 1,
+ "lang": "en",
+ "title": "Add or Subtract?",
+ "subtitle": "Using addition and subtraction to solve problems",
+ "hero_picture": "A classroom bead game: each child brought a bowl of 100 colourful beads, a big abacus on the teacher's table, children counting and removing beads happily.",
+ "sections": [
+  {
+   "heading": "Counting Beads",
+   "text": [
+    "Each child brought 100 beads for the game.",
+    "Beads from 10 children make 10 hundreds = 1000 beads.",
+    "If the teacher removes 1 bead from 1000, 999 are left."
+   ],
+   "points": [
+    "100 in each bowl",
+    "10 hundreds = 1000",
+    "1000 − 1 = 999"
+   ],
+   "caption": "The bead game",
+   "picture": "Bowls of beads, 100 beads in each, lined up on a table, a teacher removing a single bead from one bowl while children watch."
+  },
+  {
+   "heading": "When the Place Changes",
+   "text": [
+    "On the abacus, 231 has 2 hundreds, 3 tens and 1 one.",
+    "Move a bead and the number changes.",
+    "948 to 849: hundreds one less, ones one more."
+   ],
+   "points": [
+    "Read the abacus",
+    "Change one bead",
+    "Spot the difference"
+   ],
+   "caption": "Changing beads on the abacus",
+   "picture": "A three-rod abacus with beads on hundreds, tens and ones, a child sliding beads to change the number, the teacher pointing."
+  },
+  {
+   "heading": "What's Left?",
+   "text": [
+    "The teacher had 578 rupees. She paid 465 rupees for beads.",
+    "578 − 465 = 113 rupees left.",
+    "Subtract ones, tens and hundreds in order."
+   ],
+   "points": [
+    "Subtract to find what is left",
+    "Place by place",
+    "Check by adding back"
+   ],
+   "caption": "At the school store",
+   "picture": "A school store counter where a teacher pays with hundred-rupee notes, ten-rupee notes and coins for a bag of beads, change being returned."
+  },
+  {
+   "heading": "Add or Subtract?",
+   "text": [
+    "The society got 642 rupees in two days; 253 on the first day.",
+    "On the second day: 642 − 253 = 389 rupees.",
+    "Read the question carefully to decide: add or subtract?"
+   ],
+   "points": [
+    "Read carefully",
+    "Total? Add",
+    "Part missing? Subtract"
+   ],
+   "caption": "Which operation?",
+   "picture": "A family car trip to a town with a meter on the dashboard showing changing numbers as plain dials, green fields passing by the window."
+  },
+  {
+   "heading": "On the Road",
+   "text": [
+    "On a trip, the meter showed 845 kilometres at the start.",
+    "After 19 kilometres it showed 864.",
+    "We can add the distance travelled to find the new reading."
+   ],
+   "points": [
+    "Meter readings",
+    "Add the distance",
+    "Real-life maths"
+   ],
+   "caption": "A trip to Madakara",
+   "picture": "A queen bee looking for her hive through a maze of honeycomb cells, number paths shown only as coloured cells."
+  }
+ ],
+ "rhyme": [
+  "If you put more, then you add,",
+  "If you take away, don't be sad,",
+  "Read the question, think it through,",
+  "Add or subtract — you'll know what to do!"
+ ],
+ "activity": "Look at prices on a shop bill at home. Find the total, and how much change you get from 500 rupees.",
+ "talk": [
+  "What is 1000 − 1?",
+  "How do you know whether to add or subtract?",
+  "What changes on the abacus when you add 1 to 199?"
+ ],
+ "summary": "We add to find the total and subtract to find what is left or what is missing. We work place by place: ones, tens and hundreds. Reading a problem carefully tells us whether to add or subtract.",
+ "questions": [
+  {
+   "prompt": "1000 − 1 = ?",
+   "options": [
+    "999",
+    "990",
+    "900",
+    "1001"
+   ],
+   "correct_index": 0,
+   "explanation": "One less than 1000 is 999."
+  },
+  {
+   "prompt": "578 − 465 = ?",
+   "options": [
+    "113",
+    "103",
+    "123",
+    "213"
+   ],
+   "correct_index": 0,
+   "explanation": "5−4=1, 7−6=1, 8−5=3."
+  },
+  {
+   "prompt": "642 − 253 = ?",
+   "options": [
+    "389",
+    "399",
+    "489",
+    "411"
+   ],
+   "correct_index": 0,
+   "explanation": "642 − 253 = 389."
+  },
+  {
+   "prompt": "845 + 19 = ?",
+   "options": [
+    "864",
+    "854",
+    "874",
+    "835"
+   ],
+   "correct_index": 0,
+   "explanation": "845 + 19 = 864."
+  },
+  {
+   "prompt": "To find what is left, we —",
+   "options": [
+    "Subtract",
+    "Add",
+    "Multiply",
+    "Skip"
+   ],
+   "correct_index": 0,
+   "explanation": "Taking away means subtraction."
+  }
+ ]
+}

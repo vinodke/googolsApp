@@ -1,0 +1,157 @@
+{
+ "key": "en-MATHS-08",
+ "grade": 3,
+ "subject": "Mathematics",
+ "chapter_no": 8,
+ "lang": "en",
+ "title": "Numbers are Our Friends",
+ "subtitle": "Hundreds, tens and ones up to 1000",
+ "hero_picture": "A cheerful school store with pencils, notebooks and erasers, a girl Minha and her father packing pencils into packets and boxes, a big 1-to-100 number chart drawn as coloured cells without digits.",
+ "sections": [
+  {
+   "heading": "Pencils in Packets",
+   "text": [
+    "Minha's father has a pencil company.",
+    "10 pencils make a packet. 10 packets make a box of 100 pencils.",
+    "Ten boxes make 1000 pencils."
+   ],
+   "points": [
+    "10 ones = 1 ten",
+    "10 tens = 1 hundred",
+    "10 hundreds = 1 thousand"
+   ],
+   "caption": "Packing pencils",
+   "picture": "Pencils in groups: 10 pencils tied as one packet, 10 packets put into one box, a big box with 100 pencils, children counting them."
+  },
+  {
+   "heading": "Hundreds, Tens and Ones",
+   "text": [
+    "870 pencils = 8 boxes of 100 and 7 packets of 10.",
+    "In 456, 4 is in hundreds, 5 in tens and 6 in ones.",
+    "An abacus shows hundreds, tens and ones with beads."
+   ],
+   "points": [
+    "Place value",
+    "Read the abacus",
+    "Split into hundreds"
+   ],
+   "caption": "Using an abacus",
+   "picture": "Two cloth bags each holding five boxes of pencils on a shop counter, a shopkeeper and a girl, showing a thousand pencils in total."
+  },
+  {
+   "heading": "Money Matters",
+   "text": [
+    "Minha's father deposited 800 rupees using 6 notes.",
+    "He gave two 200 rupee notes and four 100 rupee notes? Try other ways!",
+    "456 rupees = 4 hundred-rupee notes, 5 ten-rupee notes and 6 one-rupee coins."
+   ],
+   "points": [
+    "Notes and coins",
+    "Bank pay-in slip",
+    "Many ways to pay"
+   ],
+   "caption": "At the bank",
+   "picture": "An abacus with three rods for hundreds, tens and ones with coloured beads, a girl moving beads, a piggy bank and coins beside it."
+  },
+  {
+   "heading": "Numbers in Order",
+   "text": [
+    "Health workers visit houses in order: 296, 297, 298, 299, 300.",
+    "After 999 comes 1000.",
+    "We can count on: 150, 250, 350, ... and back: 990, 980, 970, ..."
+   ],
+   "points": [
+    "Next numbers",
+    "Counting in steps",
+    "Up to 1000"
+   ],
+   "caption": "House numbers in order",
+   "picture": "Indian currency notes of 500, 200 and 100 rupees and coins on a table at a bank counter, a father filling a pay-in slip, his daughter watching."
+  },
+  {
+   "heading": "Big and Small",
+   "text": [
+    "Compare numbers by looking at the hundreds first.",
+    "The rivers of Kerala have different lengths; we can order them.",
+    "Make number riddles: a three-digit number whose digits add to 15!"
+   ],
+   "points": [
+    "Compare numbers",
+    "Order them",
+    "Number riddles"
+   ],
+   "caption": "Which is bigger?",
+   "picture": "A row of village houses on a lane with house number plates as plain coloured boards, health workers with a clipboard visiting them in order."
+  }
+ ],
+ "rhyme": [
+  "Ten ones make a ten, hooray!",
+  "Ten tens make a hundred today,",
+  "Ten hundreds stand in a line,",
+  "A thousand friends, oh how fine!"
+ ],
+ "activity": "Make an abacus with sticks and beads (or seeds). Show your house number on it.",
+ "talk": [
+  "How many tens are there in 100?",
+  "What number comes after 999?",
+  "In how many ways can you make 500 rupees with notes?"
+ ],
+ "summary": "10 ones make a ten, 10 tens make a hundred and 10 hundreds make a thousand. Each digit has a place value: hundreds, tens and ones. We can count, compare and order numbers up to 1000.",
+ "questions": [
+  {
+   "prompt": "How many pencils in a box of 10 packets of 10?",
+   "options": [
+    "100",
+    "10",
+    "1000",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "10 × 10 = 100."
+  },
+  {
+   "prompt": "In 456, the digit 5 stands for —",
+   "options": [
+    "5 tens",
+    "5 ones",
+    "5 hundreds",
+    "5 thousands"
+   ],
+   "correct_index": 0,
+   "explanation": "5 is in the tens place."
+  },
+  {
+   "prompt": "What comes after 299?",
+   "options": [
+    "300",
+    "290",
+    "2910",
+    "209"
+   ],
+   "correct_index": 0,
+   "explanation": "299 + 1 = 300."
+  },
+  {
+   "prompt": "8 hundreds and 7 tens make —",
+   "options": [
+    "870",
+    "807",
+    "78",
+    "8700"
+   ],
+   "correct_index": 0,
+   "explanation": "800 + 70 = 870."
+  },
+  {
+   "prompt": "Which is the biggest?",
+   "options": [
+    "950",
+    "905",
+    "590",
+    "509"
+   ],
+   "correct_index": 0,
+   "explanation": "950 has 9 hundreds and 5 tens."
+  }
+ ]
+}

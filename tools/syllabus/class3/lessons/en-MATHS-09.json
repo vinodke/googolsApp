@@ -1,0 +1,157 @@
+{
+ "key": "en-MATHS-09",
+ "grade": 3,
+ "subject": "Mathematics",
+ "chapter_no": 9,
+ "lang": "en",
+ "title": "Thousands and Thousands",
+ "subtitle": "Adding and subtracting big numbers at the forest sports fest",
+ "hero_picture": "A sports fest in Poomala forest: animal athletes with chest numbers, an elephant announcer, a giraffe, a bear, a donkey and a parrot, a stage with prizes and flags.",
+ "sections": [
+  {
+   "heading": "Sports Fest in the Forest",
+   "text": [
+    "Welcome to the sports fest at Poomala forest!",
+    "The athletes got chest numbers in order: 101, 102, 103, ...",
+    "Kuttan elephant announced the manchadi-seed collection results."
+   ],
+   "points": [
+    "Numbers in order",
+    "Read big numbers",
+    "Make a table"
+   ],
+   "caption": "The forest sports fest",
+   "picture": "Animal athletes lining up with chest number cards shown as plain coloured bibs, a rabbit handing out the bibs from a big box."
+  },
+  {
+   "heading": "The Eating Contest",
+   "text": [
+    "Mallan elephant made 20 bundles of 100 sugar canes each.",
+    "20 hundreds = 2000 sugar canes!",
+    "If 3 animals share 900 canes equally, each gets 300."
+   ],
+   "points": [
+    "Bundles of 100",
+    "20 hundreds = 2000",
+    "Sharing big numbers"
+   ],
+   "caption": "Bundles of sugar cane",
+   "picture": "An eating contest: an elephant making bundles of sugar canes tied in hundreds, a giraffe, a bear and a donkey waiting eagerly at a table."
+  },
+  {
+   "heading": "Adding Big Numbers",
+   "text": [
+    "Add hundreds to hundreds, tens to tens and ones to ones.",
+    "345 + 230 = 575.",
+    "When the ones add up to 10 or more, carry a ten."
+   ],
+   "points": [
+    "Add by place",
+    "Carry over",
+    "Check your answer"
+   ],
+   "caption": "Adding in the water contest",
+   "picture": "A water-drinking contest with big barrels of 30, 20 and 10 litres of water shown as three sizes, animals drinking from mugs, a tally board without text."
+  },
+  {
+   "heading": "Subtracting Big Numbers",
+   "text": [
+    "A gift coupon worth 900 rupees; a toy costs 450.",
+    "900 − 450 = 450 rupees left.",
+    "Subtract ones, then tens, then hundreds."
+   ],
+   "points": [
+    "Take away by place",
+    "Borrow a ten",
+    "Money left"
+   ],
+   "caption": "Shopping with coupons",
+   "picture": "A big abacus with beads on hundreds, tens and ones rods, forest animals forming the largest and smallest three-digit numbers with the beads."
+  },
+  {
+   "heading": "Number Fun",
+   "text": [
+    "The sum of two consecutive numbers is always odd: 5 + 6 = 11.",
+    "With digits 3, 7 and 1, the largest number is 731, the smallest is 137.",
+    "Find patterns: 396, 397, 398, ..."
+   ],
+   "points": [
+    "Odd and even sums",
+    "Largest and smallest",
+    "Patterns"
+   ],
+   "caption": "Playing with digits",
+   "picture": "Animals at a gift counter choosing three gifts with coupons, prices shown only as stacks of coins and notes, a kangaroo shopkeeper."
+  }
+ ],
+ "rhyme": [
+  "Hundreds here and hundreds there,",
+  "Add them up with lots of care,",
+  "Ones with ones and tens with tens,",
+  "Maths is fun with forest friends!"
+ ],
+ "activity": "Using the digits of your birth date, write the largest and the smallest three-digit numbers. Find their sum and difference.",
+ "talk": [
+  "How many hundreds make one thousand?",
+  "What do we do when the ones add to more than 9?",
+  "What is the largest three-digit number?"
+ ],
+ "summary": "We read, write and order numbers in hundreds and thousands. We add and subtract big numbers place by place, carrying or borrowing tens. Digits can be arranged to make the largest and smallest numbers.",
+ "questions": [
+  {
+   "prompt": "20 bundles of 100 canes make —",
+   "options": [
+    "2000",
+    "200",
+    "120",
+    "1200"
+   ],
+   "correct_index": 0,
+   "explanation": "20 × 100 = 2000."
+  },
+  {
+   "prompt": "345 + 230 = ?",
+   "options": [
+    "575",
+    "565",
+    "585",
+    "675"
+   ],
+   "correct_index": 0,
+   "explanation": "Hundreds 5, tens 7, ones 5."
+  },
+  {
+   "prompt": "900 − 450 = ?",
+   "options": [
+    "450",
+    "550",
+    "350",
+    "500"
+   ],
+   "correct_index": 0,
+   "explanation": "Half of 900 is 450."
+  },
+  {
+   "prompt": "Largest number from digits 3, 7, 1?",
+   "options": [
+    "731",
+    "137",
+    "713",
+    "371"
+   ],
+   "correct_index": 0,
+   "explanation": "Put the biggest digit first."
+  },
+  {
+   "prompt": "5 + 6 = 11. The sum of two consecutive numbers is —",
+   "options": [
+    "Odd",
+    "Even",
+    "Zero",
+    "Ten"
+   ],
+   "correct_index": 0,
+   "explanation": "Consecutive numbers always give an odd sum."
+  }
+ ]
+}

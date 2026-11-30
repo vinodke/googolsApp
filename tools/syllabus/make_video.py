@@ -149,9 +149,10 @@ def segment(png, mp3, seconds, out, zoom_in=True):
 
 def clip_segment(src, out):
     """An AI motion clip brought to the same size/format as the slides (its own sound is replaced by silence)."""
+    fc = ("[0:v]split[a][b];[a]scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,boxblur=24:2[bg];"
+          "[b]scale=1280:720:force_original_aspect_ratio=decrease[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,fps=25,format=yuv420p[v]")
     run("-i", src, "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-shortest",
-        "-vf", "scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2:color=0x0b0f24,fps=25,format=yuv420p",
-        "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "26", "-c:a", "aac", "-b:a", "64k",
+        "-filter_complex", fc, "-map", "[v]", "-map", "1:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "26", "-c:a", "aac", "-b:a", "64k",
         "-ar", "24000", "-ac", "1", out)
 
 

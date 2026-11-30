@@ -1,0 +1,157 @@
+{
+ "key": "en-ENG-05",
+ "grade": 3,
+ "subject": "English",
+ "chapter_no": 5,
+ "lang": "ml",
+ "title": "In Harmony",
+ "subtitle": "Rocky the puppy and the caring crow",
+ "hero_picture": "A cute brown puppy resting under a big shady tree in a green Kerala garden, bees buzzing, a crow on a branch watching, a squirrel peeping from the leaves.",
+ "sections": [
+  {
+   "heading": "Rocky, the Puppy",
+   "text": [
+    "Rocky the puppy rested under a tree after a yummy meal.",
+    "Bees buzzed around his head.",
+    "A crow was watching him from the tree."
+   ],
+   "points": [
+    "A sleepy puppy",
+    "Buzzing bees",
+    "The watching crow"
+   ],
+   "caption": "Rocky under the tree",
+   "picture": "A sleepy brown puppy lying under a tree with bees buzzing around his head, a black crow sitting on a branch above with her nest of chicks."
+  },
+  {
+   "heading": "The Caring Crow",
+   "text": [
+    "Rocky tried to climb the tree.",
+    "The crow's chicks were in a nest on that tree.",
+    "She was afraid and circled around Rocky."
+   ],
+   "points": [
+    "A mother crow",
+    "Chicks in the nest",
+    "Protecting her babies"
+   ],
+   "caption": "The crow guards her nest",
+   "picture": "A mother crow flying around a puppy standing on its hind legs at a tree trunk, a nest with small chicks in the branches above, a cat escaping down the tree."
+  },
+  {
+   "heading": "The Hungry Crow",
+   "text": [
+    "Rocky found a bone and chewed it happily.",
+    "The hungry crow snatched the bone and flew away.",
+    "Rocky barked and jumped. Slowly, he calmed down."
+   ],
+   "points": [
+    "A yummy bone",
+    "The crow snatches it",
+    "Rocky calms down"
+   ],
+   "caption": "The crow takes the bone",
+   "picture": "A black crow flying away with a bone in its beak, a surprised puppy barking and jumping on the grass, then rolling in mud."
+  },
+  {
+   "heading": "Helping the Helpless",
+   "text": [
+    "A heavy rain came. The branch broke and the nest fell.",
+    "The chicks cried \"Keeyo, keeyo\" in the rain.",
+    "The mother crow was caught under the branch. Rocky pulled it and saved her."
+   ],
+   "points": [
+    "Storm and rain",
+    "Chicks in danger",
+    "Rocky saves the crow"
+   ],
+   "caption": "Rocky saves the crow family",
+   "picture": "In the heavy rain, a brave puppy pulling a fallen branch to free a mother crow, small wet chicks in a fallen nest on the ground, dark clouds above."
+  },
+  {
+   "heading": "The Sun and the Wind",
+   "text": [
+    "The sun and the wind argued: \"Who is stronger?\"",
+    "The wind blew hard, but the man held his shirt tight. The sun shone, and he took it off.",
+    "\"You are stronger in your own way,\" they agreed, and lived in harmony."
+   ],
+   "points": [
+    "Who is stronger?",
+    "Each one is strong in its own way",
+    "Living in harmony"
+   ],
+   "caption": "The sun and the wind become friends",
+   "picture": "A smiling sun and a puffing wind cloud in the sky above a man walking on a road, first holding his shirt tight in the wind, then taking it off in the warm sunshine."
+  }
+ ],
+ "rhyme": [
+  "A seed is happy in the ground,",
+  "A bird is happy flying round,",
+  "Help each other, big or small,",
+  "Then there's happiness for all!"
+ ],
+ "activity": "Watch the birds around your home for one week. Draw them and write their names in a bird-watching diary.",
+ "talk": [
+  "Why did the crow circle around Rocky?",
+  "How did Rocky help the crow?",
+  "What did the sun and the wind learn?"
+ ],
+ "summary": "Rocky and the crow quarrelled, but in the storm Rocky saved the crow and her chicks. Helping each other brings harmony. Everyone is strong in their own way.",
+ "questions": [
+  {
+   "prompt": "Who was Rocky?",
+   "options": [
+    "A puppy",
+    "A crow",
+    "A cat",
+    "A squirrel"
+   ],
+   "correct_index": 0,
+   "explanation": "Rocky was a puppy."
+  },
+  {
+   "prompt": "What did the crow snatch from Rocky?",
+   "options": [
+    "A bone",
+    "A ball",
+    "A shoe",
+    "A biscuit"
+   ],
+   "correct_index": 0,
+   "explanation": "The hungry crow snatched his bone."
+  },
+  {
+   "prompt": "What happened to the nest in the rain?",
+   "options": [
+    "It fell down",
+    "It flew away",
+    "It became bigger",
+    "Nothing"
+   ],
+   "correct_index": 0,
+   "explanation": "The branch broke and the nest fell."
+  },
+  {
+   "prompt": "How did Rocky save the mother crow?",
+   "options": [
+    "He moved the heavy branch",
+    "He barked loudly",
+    "He ran away",
+    "He slept"
+   ],
+   "correct_index": 0,
+   "explanation": "He pulled the branch with all his strength."
+  },
+  {
+   "prompt": "Who made the man take off his shirt?",
+   "options": [
+    "The sun",
+    "The wind",
+    "The rain",
+    "The moon"
+   ],
+   "correct_index": 0,
+   "explanation": "The warm sunshine made him take it off."
+  }
+ ]
+}

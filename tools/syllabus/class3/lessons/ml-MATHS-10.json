@@ -1,0 +1,157 @@
+{
+ "key": "ml-MATHS-10",
+ "grade": 3,
+ "subject": "ഗണിതം",
+ "chapter_no": 10,
+ "lang": "ml",
+ "title": "കൂട്ടുകൂടാം",
+ "subtitle": "ഗണിതോത്സവത്തിലെ കൂട്ടലുകൾ",
+ "hero_picture": "A school math fest at a decorated Kerala school gate with shape patterns on the walls, children with bags and a child in a wheelchair arriving happily, stalls inside.",
+ "sections": [
+  {
+   "heading": "ഗണിതോത്സവത്തിലെ സ്റ്റാളുകൾ",
+   "text": [
+    "ബീബിയും കൂട്ടുകാരും ഗണിതോത്സവത്തിന് സ്റ്റാളുകൾ ഒരുക്കി.",
+    "പെട്ടിയിൽനിന്ന് രണ്ടു കാർഡെടുക്കാം; തുക കണ്ട് പൂവിന് നിറം നൽകാം.",
+    "രണ്ടു കൂട്ടങ്ങൾ ഒന്നിച്ചു ചേർക്കുന്നതാണ് കൂട്ടൽ."
+   ],
+   "points": [
+    "രണ്ടു കാർഡ്",
+    "തുക കാണാം",
+    "കൂട്ടിച്ചേർക്കാം"
+   ],
+   "caption": "സ്റ്റാൾ 1: കൂട്ടി നിറം നൽകാം",
+   "picture": "A math-fest stall with number cards in a box and paper flowers; children picking two cards and colouring a flower when the sum matches."
+  },
+  {
+   "heading": "100 ആകുന്ന ജോടികൾ",
+   "text": [
+    "49 + 51 = 100, 48 + 52 = 100.",
+    "ഒരു സംഖ്യ 1 കുറയുമ്പോൾ മറ്റേത് 1 കൂടുന്നു.",
+    "തുക 100 ആകുന്ന എല്ലാ ജോടികളും കണ്ടെത്താമോ?"
+   ],
+   "points": [
+    "100-ന്റെ ജോടികൾ",
+    "ഒന്നു കുറയും, ഒന്നു കൂടും",
+    "പാറ്റേൺ കണ്ടെത്താം"
+   ],
+   "caption": "100 ഉണ്ടാക്കാം",
+   "picture": "Pairs of children holding cards that make 100 together, standing in a line on the school ground, smiling."
+  },
+  {
+   "heading": "മേളയിലെ ഷോപ്പിങ്",
+   "text": [
+    "ഫ്രോക്കിന് 260 രൂപ, ഷർട്ടിന് 230 രൂപ.",
+    "260 + 230 = 490. 500 രൂപകൊണ്ട് രണ്ടും വാങ്ങാം!",
+    "10 രൂപ ബാക്കി."
+   ],
+   "points": [
+    "വിലകൾ കൂട്ടാം",
+    "കൈയിലെ പണവുമായി താരതമ്യം",
+    "ബാക്കി"
+   ],
+   "caption": "തുണിക്കട",
+   "picture": "A cloth shop stall with two colourful dresses and a girl counting money from her purse to buy them."
+  },
+  {
+   "heading": "സംഖ്യകളുടെ ഭംഗി",
+   "text": [
+    "തന്നിരിക്കുന്ന അക്കങ്ങൾ ഒരിക്കൽ മാത്രം ഉപയോഗിച്ച് സംഖ്യകൾ ഉണ്ടാക്കാം.",
+    "ഏറ്റവും വലുതും ചെറുതും കണ്ടെത്തി കൂട്ടാം.",
+    "മാന്ത്രികചതുരത്തിൽ ഓരോ വരിയുടെയും നിരയുടെയും മൂലയിൽനിന്ന് മൂലയിലേക്കുള്ളതിന്റെയും തുക തുല്യം."
+   ],
+   "points": [
+    "അക്കക്കളി",
+    "വലുത് + ചെറുത്",
+    "മാന്ത്രികചതുരം"
+   ],
+   "caption": "സംഖ്യകളുടെ അദ്ഭുതലോകം",
+   "picture": "A magic square game on a big board: 3×3 coloured cells with counters, children arranging them so every row looks balanced (no digits)."
+  },
+  {
+   "heading": "മനക്കണക്ക്",
+   "text": [
+    "199-നോട് 1 കൂട്ടിയാൽ 200.",
+    "99 കൂട്ടാൻ 100 കൂട്ടി 1 കുറച്ചാൽ മതി.",
+    "മനസ്സിൽ കൂട്ടി ശീലിക്കാം!"
+   ],
+   "points": [
+    "വേഗത്തിൽ കൂട്ടാം",
+    "100 ഉപയോഗിക്കാം",
+    "അബാക്കസിൽ പരിശോധിക്കാം"
+   ],
+   "caption": "വേഗക്കണക്ക്",
+   "picture": "Water tanks supplying drinking water at the fest for four days, shown as tanks of different fill levels, children filling bottles."
+  }
+ ],
+ "rhyme": [
+  "കൂട്ടങ്ങൾ ചേർത്ത് എണ്ണീടാം,",
+  "വലുതും ചെറുതും കൂട്ടീടാം,",
+  "നൂറിൻ ജോടികൾ കൈകോർത്താൽ,",
+  "കൂട്ടുകൂടാൻ എന്തു രസം!"
+ ],
+ "activity": "തുക 100 ആകുന്ന പത്തു ജോടി സംഖ്യകൾ എഴുതൂ. രണ്ടും ഇരട്ടസംഖ്യയായ ജോടികൾക്ക് നിറം നൽകൂ.",
+ "talk": [
+  "50 + 50 എത്ര?",
+  "99 വേഗത്തിൽ കൂട്ടുന്നത് എങ്ങനെ?",
+  "മാന്ത്രികചതുരത്തിന്റെ പ്രത്യേകത എന്ത്?"
+ ],
+ "summary": "കൂട്ടങ്ങൾ ഒന്നിച്ചു ചേർക്കുന്നതാണ് കൂട്ടൽ. 100 ആകുന്ന ജോടികൾ കണ്ടെത്തി, ഷോപ്പിങ്ങിൽ വിലകൾ കൂട്ടി, അക്കങ്ങളും മാന്ത്രികചതുരങ്ങളുമായി കളിച്ചു, മനക്കണക്ക് ശീലിച്ചു.",
+ "questions": [
+  {
+   "prompt": "49 + 51 = ?",
+   "options": [
+    "100",
+    "90",
+    "110",
+    "99"
+   ],
+   "correct_index": 0,
+   "explanation": "49 + 51 = 100."
+  },
+  {
+   "prompt": "260 + 230 = ?",
+   "options": [
+    "490",
+    "480",
+    "500",
+    "590"
+   ],
+   "correct_index": 0,
+   "explanation": "200 + 200 = 400, 60 + 30 = 90."
+  },
+  {
+   "prompt": "199 + 1 = ?",
+   "options": [
+    "200",
+    "190",
+    "1991",
+    "201"
+   ],
+   "correct_index": 0,
+   "explanation": "199-നെക്കാൾ ഒന്ന് കൂടുതൽ 200."
+  },
+  {
+   "prompt": "48 + __ = 100 ആണെങ്കിൽ ഒഴിഞ്ഞ സംഖ്യ?",
+   "options": [
+    "52",
+    "42",
+    "62",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "48 + 52 = 100."
+  },
+  {
+   "prompt": "99 വേഗത്തിൽ കൂട്ടാൻ 100 കൂട്ടിയിട്ട് —",
+   "options": [
+    "1 കുറയ്ക്കാം",
+    "1 കൂട്ടാം",
+    "10 കുറയ്ക്കാം",
+    "9 കൂട്ടാം"
+   ],
+   "correct_index": 0,
+   "explanation": "99 = 100 − 1."
+  }
+ ]
+}

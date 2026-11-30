@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-11",
+ "grade": 3,
+ "subject": "ICT",
+ "chapter_no": 11,
+ "lang": "en",
+ "title": "Play with Tux",
+ "subtitle": "The bar game — think before you play",
+ "hero_picture": "A child and a friendly penguin Tux playing a ball game together on a computer screen, the child smiling at the monitor.",
+ "sections": [
+  {
+   "heading": "A Ball Game with Tux",
+   "text": [
+    "Let us play a ball game with Tux.",
+    "We take turns putting balls into the holes.",
+    "Be careful not to drop the ball in the last hole!"
+   ],
+   "points": [
+    "Take turns",
+    "Put balls in holes",
+    "Avoid the last hole"
+   ],
+   "caption": "Playing with Tux",
+   "picture": "A row of holes in a board with coloured balls, a child and a penguin taking turns putting balls in, the last hole marked in red."
+  },
+  {
+   "heading": "Choose the Number of Balls",
+   "text": [
+    "Open GCompris, Bargame (against Tux).",
+    "Click to decide how many balls to put, then click OK.",
+    "Did you notice the colour of Tux's ball?"
+   ],
+   "points": [
+    "GCompris Bargame",
+    "Choose 1, 2 or 3",
+    "Click OK"
+   ],
+   "caption": "How many balls?",
+   "picture": "A child clicking to choose how many balls to put in the bar game on a computer screen, Tux waiting for his turn."
+  },
+  {
+   "heading": "Points and Levels",
+   "text": [
+    "Points can be seen on the screen.",
+    "Plan your turns to make Tux reach the last hole.",
+    "Play all the levels."
+   ],
+   "points": [
+    "Watch the score",
+    "Plan ahead",
+    "All levels"
+   ],
+   "caption": "Scoring points",
+   "picture": "The score shown as stars and the penguin's ball in a different colour from the child's ball on the screen."
+  },
+  {
+   "heading": "Play with a Friend",
+   "text": [
+    "Two of you can play 'Bargame with friend'.",
+    "Take turns politely.",
+    "Win or lose, enjoy the game!"
+   ],
+   "points": [
+    "Two players",
+    "Take turns",
+    "Good sportsmanship"
+   ],
+   "caption": "Playing with a friend",
+   "picture": "Two friends playing the bar game together on one computer, taking turns and laughing."
+  }
+ ],
+ "rhyme": [
+  "One ball, two balls, three balls in,",
+  "Think before, and you will win,",
+  "Tux is clever, so are we,",
+  "Take your turn and wait and see!"
+ ],
+ "activity": "Play the bar game with coins or stones on paper with a family member. Write down who won each time.",
+ "talk": [
+  "Why should we avoid the last hole?",
+  "How do you choose the number of balls?",
+  "How should we behave when we lose a game?"
+ ],
+ "summary": "In the GCompris Bargame, we take turns with Tux putting balls in holes and try not to drop the last ball. Planning helps us win. We can also play with a friend.",
+ "questions": [
+  {
+   "prompt": "In the bar game, we must avoid the —",
+   "options": [
+    "Last hole",
+    "First hole",
+    "Middle hole",
+    "Mouse"
+   ],
+   "correct_index": 0,
+   "explanation": "Don't drop the ball in the last hole."
+  },
+  {
+   "prompt": "We play the bar game against —",
+   "options": [
+    "Tux",
+    "A cat",
+    "A teacher",
+    "A robot dog"
+   ],
+   "correct_index": 0,
+   "explanation": "We play against Tux."
+  },
+  {
+   "prompt": "After choosing the balls, we click —",
+   "options": [
+    "OK",
+    "Delete",
+    "Close",
+    "Print"
+   ],
+   "correct_index": 0,
+   "explanation": "Click OK."
+  },
+  {
+   "prompt": "The game teaches us to —",
+   "options": [
+    "Plan ahead",
+    "Sleep",
+    "Shout",
+    "Run"
+   ],
+   "correct_index": 0,
+   "explanation": "Planning helps us win."
+  },
+  {
+   "prompt": "When we lose a game, we should —",
+   "options": [
+    "Smile and try again",
+    "Get angry",
+    "Break the mouse",
+    "Cry loudly"
+   ],
+   "correct_index": 0,
+   "explanation": "Good sportsmanship matters."
+  }
+ ]
+}

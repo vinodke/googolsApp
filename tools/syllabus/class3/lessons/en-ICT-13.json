@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-13",
+ "grade": 3,
+ "subject": "ICT",
+ "chapter_no": 13,
+ "lang": "en",
+ "title": "Let's Measure Weight",
+ "subtitle": "Balancing the scales",
+ "hero_picture": "A friendly robot standing low on one side of a seesaw while a heavy box is on the other side, children laughing, a computer showing a balance game.",
+ "sections": [
+  {
+   "heading": "Why is Robo Down?",
+   "text": [
+    "Robo is standing down on the seesaw. 'Oh! Bring it down...'",
+    "The heavier side goes down; the lighter side goes up.",
+    "A balance compares weights."
+   ],
+   "points": [
+    "Heavier goes down",
+    "Lighter goes up",
+    "Compare weights"
+   ],
+   "caption": "Robo on the seesaw",
+   "picture": "A seesaw in a park tilted down on the heavier side, a small robot lifted up on the lighter side, children watching."
+  },
+  {
+   "heading": "Balance the Scales",
+   "text": [
+    "Open GCompris, Measures, Balance the scales.",
+    "Put weight blocks on the pans until both sides are level.",
+    "Blocks can be placed on both sides."
+   ],
+   "points": [
+    "GCompris balance",
+    "Make it level",
+    "Use both sides"
+   ],
+   "caption": "Balancing on the computer",
+   "picture": "A computer screen with a balance scale game: weights being placed on both pans until they are level, a child dragging blocks."
+  },
+  {
+   "heading": "Weight of the Gift Box",
+   "text": [
+    "When the scale is level, both sides weigh the same.",
+    "Add up the blocks to find the weight of the gift box.",
+    "Play all the levels."
+   ],
+   "points": [
+    "Level means equal",
+    "Add the blocks",
+    "All levels"
+   ],
+   "caption": "Finding the weight",
+   "picture": "A real two-pan balance on a table with a gift box on one side and weight blocks on the other side, perfectly balanced."
+  },
+  {
+   "heading": "Make a Balance",
+   "text": [
+    "Make a hanger balance with a coat hanger and two cups.",
+    "Compare a book, an apple and a ball.",
+    "Which is the heaviest?"
+   ],
+   "points": [
+    "Hanger balance",
+    "Compare things",
+    "Heaviest and lightest"
+   ],
+   "caption": "A home-made balance",
+   "picture": "Children comparing the weights of a book, an apple and a ball using a simple hanger balance made of a coat hanger and cups."
+  }
+ ],
+ "rhyme": [
+  "Up goes light and down goes heavy,",
+  "Add the blocks until it's steady,",
+  "Level pans mean the same,",
+  "Balancing is a clever game!"
+ ],
+ "activity": "Make a hanger balance at home and compare five objects. List them from lightest to heaviest.",
+ "talk": [
+  "Why did Robo go up on the seesaw?",
+  "How do we know when both sides weigh the same?",
+  "Which is heavier, a book or a pencil?"
+ ],
+ "summary": "A balance compares weights: the heavier side goes down. In the GCompris Balance the scales game, we add blocks until both sides are level to find the weight.",
+ "questions": [
+  {
+   "prompt": "On a balance, the heavier side —",
+   "options": [
+    "Goes down",
+    "Goes up",
+    "Stays still",
+    "Disappears"
+   ],
+   "correct_index": 0,
+   "explanation": "The heavier side goes down."
+  },
+  {
+   "prompt": "When the pans are level, the weights are —",
+   "options": [
+    "Equal",
+    "Different",
+    "Zero",
+    "Unknown"
+   ],
+   "correct_index": 0,
+   "explanation": "Level means equal weight."
+  },
+  {
+   "prompt": "Balance the scales is in GCompris —",
+   "options": [
+    "Measures",
+    "Music",
+    "Logic only",
+    "Colours"
+   ],
+   "correct_index": 0,
+   "explanation": "It is under Measures."
+  },
+  {
+   "prompt": "Can blocks be placed on both sides in the game?",
+   "options": [
+    "Yes",
+    "No",
+    "Only left",
+    "Only right"
+   ],
+   "correct_index": 0,
+   "explanation": "Blocks can go on both stacks."
+  },
+  {
+   "prompt": "Which is usually heavier?",
+   "options": [
+    "A book",
+    "A feather",
+    "A leaf",
+    "A paper"
+   ],
+   "correct_index": 0,
+   "explanation": "A book weighs more."
+  }
+ ]
+}

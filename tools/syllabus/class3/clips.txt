@@ -1,0 +1,12 @@
+# AI motion clips (Kling V3 Pro via Foundry, silent, 5 s) placed after a lesson section. One line per clip:
+# <grid key> <section number> <motion prompt>     (ml lessons of the same chapter reuse the clip)
+en-EVS-05 3 A seed in wet sand slowly germinates: a tiny root pushes down and a green shoot rises and unfolds two small leaves.
+en-EVS-06 5 A green caterpillar on a leaf slowly turns into a pupa, which opens as a colourful butterfly that gently flutters away.
+en-EVS-07 4 Muddy brown water is poured slowly into the top coconut shell and clear water drips down drop by drop into the glass below.
+en-EVS-03 3 The bright sun slowly sets behind coconut palms, the sky darkens to night and the moon and twinkling stars appear.
+en-EVS-04 1 Two weaver birds weave a hanging nest, pulling green fibres through with their beaks while the nest gently sways.
+en-EVS-02 3 Children wait at the zebra crossing, the traffic light turns green for walkers and they cross the road together calmly.
+en-MATHS-11 1 Glass marbles roll slowly across the verandah floor and stop at different distances while children watch.
+en-MATHS-05 2 Water is poured slowly from a big bottle into measuring jars, the water level rising smoothly in each jar.
+ml-MAL-01 3 Gentle rain falls in slanting lines, ripples spread in puddles and the frog under the mushroom puffs its throat and croaks.
+en-ENG-01 2 The small wooden house is lifted by a swirling wind and floats higher over fields and a stream, clouds moving past.

@@ -1,0 +1,157 @@
+{
+ "key": "en-EVS-05",
+ "grade": 3,
+ "subject": "Environmental Science",
+ "chapter_no": 5,
+ "lang": "en",
+ "title": "Green Earth",
+ "subtitle": "Herbs, shrubs, trees and vines",
+ "hero_picture": "A green Kerala school biodiversity garden with a big mango tree, hibiscus shrubs, spinach herbs, pumpkin vines on the ground and a pepper vine climbing a tree; children watering plants.",
+ "sections": [
+  {
+   "heading": "Herbs, Shrubs and Trees",
+   "text": [
+    "Plants are of many kinds.",
+    "Herbs like spinach have soft stems. Shrubs like hibiscus have hard stems but are small.",
+    "Trees like the mango tree are very tall with very hard stems."
+   ],
+   "points": [
+    "Herb: soft stem",
+    "Shrub: small, hard stem",
+    "Tree: tall, very hard stem"
+   ],
+   "caption": "Herb, shrub and tree",
+   "picture": "Three kinds of plants side by side: a small soft-stemmed spinach herb, a hibiscus shrub with red flowers, and a tall mango tree with a thick trunk; a girl measuring them with her hand."
+  },
+  {
+   "heading": "Vine Plants",
+   "text": [
+    "Vine plants cannot stand up alone.",
+    "Some spread along the ground, like the pumpkin.",
+    "Some climb up by holding on to support, like the pepper vine."
+   ],
+   "points": [
+    "Creepers spread on the ground",
+    "Climbers hold on to support",
+    "Examples: pumpkin, pepper"
+   ],
+   "caption": "Creepers and climbers",
+   "picture": "Two kinds of vine plants: a pumpkin vine spreading on the ground with yellow flowers, and a pepper vine climbing up a tree trunk, a boy pointing at them."
+  },
+  {
+   "heading": "Life Inside the Seed",
+   "text": [
+    "Plant pea seeds in wet sand in a glass and watch.",
+    "First a tiny root comes out and goes down. Then the shoot comes up.",
+    "Some plants grow from stems, roots or even leaves, like the curry leaf plant."
+   ],
+   "points": [
+    "Seeds germinate",
+    "Root first, then shoot",
+    "Plants also grow from stems, roots, leaves"
+   ],
+   "caption": "A seed germinates",
+   "picture": "A transparent glass filled with wet sand and pea seeds germinating against the glass, showing tiny roots going down and small shoots going up, a magnifying glass beside it."
+  },
+  {
+   "heading": "Parts of a Plant",
+   "text": [
+    "The root fixes the plant in the soil and takes in water.",
+    "The stem carries water and nutrients to the leaves.",
+    "Leaves and flowers come in many shapes and colours. Bees get honey from flowers."
+   ],
+   "points": [
+    "Root: fixes and absorbs",
+    "Stem: carries water",
+    "Leaves and flowers differ"
+   ],
+   "caption": "Roots, stem, leaves and flowers",
+   "picture": "A big labelled-style plant diagram without text: roots in the soil, a stem, green leaves of different shapes and bright flowers, a bee on a flower, arrows of water going up the stem shown by blue lines."
+  },
+  {
+   "heading": "Plants Help Us",
+   "text": [
+    "Plants give us shade, food, fruits and fresh air.",
+    "Birds, bees and butterflies depend on plants.",
+    "It is our duty to keep the earth green by planting and protecting plants."
+   ],
+   "points": [
+    "Shade, food, fresh air",
+    "Homes for creatures",
+    "Plant a sapling"
+   ],
+   "caption": "Let us keep the earth green",
+   "picture": "Children planting and watering saplings in a school garden under shady trees, birds and butterflies around, a happy green earth."
+  }
+ ],
+ "rhyme": [
+  "A herb is soft, a shrub is small,",
+  "A tree is tall, the tallest of all,",
+  "Vines will creep and vines will climb,",
+  "Let's plant more trees, it's planting time!"
+ ],
+ "activity": "Plant a seed in a cup of soil. Water it daily and draw how it grows each week in your Environmental Science Diary.",
+ "talk": [
+  "Name a herb, a shrub and a tree near your house.",
+  "Why can't a vine plant stand up on its own?",
+  "How do plants help birds and bees?"
+ ],
+ "summary": "Plants can be herbs, shrubs, trees or vines. Seeds germinate into new plants. Roots, stems, leaves and flowers do different jobs. Plants help all living things, so let us keep the earth green.",
+ "questions": [
+  {
+   "prompt": "Which plant is a herb?",
+   "options": [
+    "Spinach",
+    "Mango tree",
+    "Coconut tree",
+    "Jackfruit tree"
+   ],
+   "correct_index": 0,
+   "explanation": "Spinach has a soft stem and no deep roots."
+  },
+  {
+   "prompt": "Which part fixes the plant in the soil?",
+   "options": [
+    "Root",
+    "Leaf",
+    "Flower",
+    "Fruit"
+   ],
+   "correct_index": 0,
+   "explanation": "The root holds the plant in the soil."
+  },
+  {
+   "prompt": "Which part carries water to the leaves?",
+   "options": [
+    "Stem",
+    "Flower",
+    "Seed",
+    "Fruit"
+   ],
+   "correct_index": 0,
+   "explanation": "The stem carries water and nutrients up."
+  },
+  {
+   "prompt": "A pepper plant is a —",
+   "options": [
+    "Climber",
+    "Tree",
+    "Herb",
+    "Shrub"
+   ],
+   "correct_index": 0,
+   "explanation": "It climbs by holding on to a support."
+  },
+  {
+   "prompt": "When a seed germinates, what comes out first?",
+   "options": [
+    "Root",
+    "Flower",
+    "Fruit",
+    "Leaf"
+   ],
+   "correct_index": 0,
+   "explanation": "The tiny root comes out first."
+  }
+ ]
+}

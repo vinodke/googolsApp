@@ -1,0 +1,157 @@
+{
+ "key": "en-EVS-01",
+ "grade": 3,
+ "subject": "Environmental Science",
+ "chapter_no": 1,
+ "lang": "en",
+ "title": "Food and Health",
+ "subtitle": "Eat a variety of food and stay healthy",
+ "hero_picture": "A colourful Kerala family meal on banana leaves with rice, sambar, vegetables, fruits, fish and curd, a boy making a vegetable salad, a girl with a glass of water.",
+ "sections": [
+  {
+   "heading": "Many Kinds of Food",
+   "text": [
+    "We eat dishes like rice, sambar, chapathi and avial.",
+    "Food items belong to groups: leafy vegetables, fruits, vegetables, tubers, pulses and cereals.",
+    "Millets like finger millet (ragi) are very nutritious."
+   ],
+   "points": [
+    "Food groups",
+    "Tubers and pulses",
+    "Cereals and millets"
+   ],
+   "caption": "Food groups",
+   "picture": "Six baskets of food groups on a table: leafy vegetables, fruits, vegetables, tubers like tapioca and yam, pulses like green gram, and cereals and millets like rice and finger millet."
+  },
+  {
+   "heading": "Let's Make a Salad",
+   "text": [
+    "Mithra's brother prepares a delicious vegetable salad.",
+    "We can use cucumber, carrot, tomato and onion.",
+    "Eating a variety of food is needed for health and growth."
+   ],
+   "points": [
+    "Fresh vegetables",
+    "Make your own recipe",
+    "Variety is healthy"
+   ],
+   "caption": "A healthy salad",
+   "picture": "A bowl of fresh vegetable salad with cucumber, carrot, tomato and onion slices being prepared by a boy and his sister, fruits beside it."
+  },
+  {
+   "heading": "Cooked and Uncooked",
+   "text": [
+    "Some food is eaten raw, like fruits. Some is cooked, like rice.",
+    "Some, like carrot, can be eaten both ways.",
+    "We cook food to make it soft, tasty and safe."
+   ],
+   "points": [
+    "Raw food",
+    "Cooked food",
+    "Both"
+   ],
+   "caption": "Cooked and raw food",
+   "picture": "Cooked and uncooked foods: a pot of rice and a plate of idli on one side, fresh fruits like Java apple and banana and raw carrots on the other side."
+  },
+  {
+   "heading": "Good Food Habits",
+   "text": [
+    "Chew food well. It makes digestion easy.",
+    "Wash hands before eating. Drink enough water.",
+    "Too much fried food increases body fat. Eat less oily food."
+   ],
+   "points": [
+    "Chew well",
+    "Wash hands, drink water",
+    "Less fried food"
+   ],
+   "caption": "Healthy habits",
+   "picture": "A child eating slowly and chewing well at a clean table after washing hands, fried snacks pushed aside, a glass of water and fruits in front."
+  },
+  {
+   "heading": "Our Vegetable Garden",
+   "text": [
+    "Let us grow spinach, tomato, brinjal and chilli in the school garden.",
+    "Birds spread seeds; papaya and chilli sometimes grow by themselves!",
+    "Creatures help in pest control and seed dispersal."
+   ],
+   "points": [
+    "Grow your own food",
+    "Seeds spread by birds",
+    "A garden for health"
+   ],
+   "caption": "The school vegetable garden",
+   "picture": "A school vegetable garden with spinach, lady's finger, tomato, brinjal, chilli and papaya plants, children harvesting vegetables in baskets."
+  }
+ ],
+ "rhyme": [
+  "Rice and dal and greens so bright,",
+  "Fruits and millets, a healthy bite,",
+  "Chew it well and wash your hands,",
+  "Grow your veggies on garden lands!"
+ ],
+ "activity": "Write what you ate for one week in a 'My Health Card'. Circle the food groups you ate each day.",
+ "talk": [
+  "Which food groups did you eat today?",
+  "Why should we eat less fried food?",
+  "Which vegetables can you grow at home?"
+ ],
+ "summary": "Food items come in groups such as leafy vegetables, fruits, vegetables, tubers, pulses and cereals. Eat a variety of food, chew well, wash hands and eat less oily food. Growing vegetables gives us fresh, healthy food.",
+ "questions": [
+  {
+   "prompt": "Which one is a tuber?",
+   "options": [
+    "Tapioca",
+    "Rice",
+    "Green gram",
+    "Mango"
+   ],
+   "correct_index": 0,
+   "explanation": "Tapioca grows under the soil — it is a tuber."
+  },
+  {
+   "prompt": "Ragi (finger millet) belongs to —",
+   "options": [
+    "Cereals and millets",
+    "Fruits",
+    "Leafy vegetables",
+    "Tubers"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a millet."
+  },
+  {
+   "prompt": "Why should we chew food well?",
+   "options": [
+    "For easy digestion",
+    "To eat faster",
+    "To sleep",
+    "To grow tall"
+   ],
+   "correct_index": 0,
+   "explanation": "Chewing makes digestion easy."
+  },
+  {
+   "prompt": "Too much fried food can —",
+   "options": [
+    "Increase body fat",
+    "Make us stronger",
+    "Clean teeth",
+    "Improve eyesight"
+   ],
+   "correct_index": 0,
+   "explanation": "Excess oil increases body fat."
+  },
+  {
+   "prompt": "Which food is usually eaten raw?",
+   "options": [
+    "Fruits",
+    "Rice",
+    "Sambar",
+    "Chapathi"
+   ],
+   "correct_index": 0,
+   "explanation": "Most fruits are eaten fresh."
+  }
+ ]
+}

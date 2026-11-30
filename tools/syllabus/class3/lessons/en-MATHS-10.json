@@ -1,0 +1,157 @@
+{
+ "key": "en-MATHS-10",
+ "grade": 3,
+ "subject": "Mathematics",
+ "chapter_no": 10,
+ "lang": "en",
+ "title": "Let's Join Together",
+ "subtitle": "Adding numbers at the Math Fest",
+ "hero_picture": "A school math fest at a decorated Kerala school gate with shape patterns on the walls, children with bags and a child in a wheelchair arriving happily, stalls inside.",
+ "sections": [
+  {
+   "heading": "Math-Fest Stalls",
+   "text": [
+    "Bibi and friends set up stalls for the math fest.",
+    "Take two cards from the box. Find the sum and colour the flower.",
+    "Adding is joining two groups together."
+   ],
+   "points": [
+    "Pick two cards",
+    "Find the sum",
+    "Join together"
+   ],
+   "caption": "Stall 1: Add and colour",
+   "picture": "A math-fest stall with number cards in a box and paper flowers; children picking two cards and colouring a flower when the sum matches."
+  },
+  {
+   "heading": "Pairs that Make 100",
+   "text": [
+    "49 + 51 = 100, 48 + 52 = 100.",
+    "When one number goes down by 1, the other goes up by 1.",
+    "Can you find all the pairs that make 100?"
+   ],
+   "points": [
+    "Pairs to 100",
+    "One down, one up",
+    "Find a pattern"
+   ],
+   "caption": "Making 100",
+   "picture": "Pairs of children holding cards that make 100 together, standing in a line on the school ground, smiling."
+  },
+  {
+   "heading": "Shopping at the Fest",
+   "text": [
+    "A frock costs 260 rupees and a shirt 230 rupees.",
+    "260 + 230 = 490. We can buy both with 500 rupees!",
+    "10 rupees will be left."
+   ],
+   "points": [
+    "Add the prices",
+    "Compare with money",
+    "Balance left"
+   ],
+   "caption": "The cloth shop",
+   "picture": "A cloth shop stall with two colourful dresses and a girl counting money from her purse to buy them."
+  },
+  {
+   "heading": "Beauty of Numbers",
+   "text": [
+    "Make numbers with given digits, using each digit once.",
+    "Find the largest and the smallest and add them.",
+    "In a magic square, every row, column and corner line has the same sum."
+   ],
+   "points": [
+    "Digit games",
+    "Largest + smallest",
+    "Magic squares"
+   ],
+   "caption": "Wonderland of numbers",
+   "picture": "A magic square game on a big board: 3×3 coloured cells with counters, children arranging them so every row looks balanced (no digits)."
+  },
+  {
+   "heading": "Mental Maths",
+   "text": [
+    "If 1 is added to 199, it becomes 200.",
+    "Add 99 by adding 100 and taking away 1.",
+    "Practise adding in your head!"
+   ],
+   "points": [
+    "Add quickly",
+    "Use 100s",
+    "Check with an abacus"
+   ],
+   "caption": "Quick sums",
+   "picture": "Water tanks supplying drinking water at the fest for four days, shown as tanks of different fill levels, children filling bottles."
+  }
+ ],
+ "rhyme": [
+  "Join the groups and count them all,",
+  "Big or small, add up the haul,",
+  "Pairs to hundred, side by side,",
+  "Adding fun with friends as guide!"
+ ],
+ "activity": "Write ten pairs of numbers that add up to 100. Colour the pairs that are both even numbers.",
+ "talk": [
+  "What is 50 + 50?",
+  "How can you add 99 quickly?",
+  "What is special about a magic square?"
+ ],
+ "summary": "Adding means joining groups together. We found pairs that make 100, added prices while shopping, played with digits and magic squares, and practised quick mental sums.",
+ "questions": [
+  {
+   "prompt": "49 + 51 = ?",
+   "options": [
+    "100",
+    "90",
+    "110",
+    "99"
+   ],
+   "correct_index": 0,
+   "explanation": "49 + 51 = 100."
+  },
+  {
+   "prompt": "260 + 230 = ?",
+   "options": [
+    "490",
+    "480",
+    "500",
+    "590"
+   ],
+   "correct_index": 0,
+   "explanation": "200 + 200 = 400, 60 + 30 = 90."
+  },
+  {
+   "prompt": "199 + 1 = ?",
+   "options": [
+    "200",
+    "190",
+    "1991",
+    "201"
+   ],
+   "correct_index": 0,
+   "explanation": "One more than 199 is 200."
+  },
+  {
+   "prompt": "If 48 + __ = 100, the missing number is —",
+   "options": [
+    "52",
+    "42",
+    "62",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "48 + 52 = 100."
+  },
+  {
+   "prompt": "To add 99 quickly, we can add 100 and —",
+   "options": [
+    "take away 1",
+    "add 1",
+    "take away 10",
+    "add 9"
+   ],
+   "correct_index": 0,
+   "explanation": "99 = 100 − 1."
+  }
+ ]
+}

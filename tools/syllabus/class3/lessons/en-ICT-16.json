@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-16",
+ "grade": 3,
+ "subject": "ICT",
+ "chapter_no": 16,
+ "lang": "en",
+ "title": "Identify the District",
+ "subtitle": "Kerala's districts and festivals",
+ "hero_picture": "A colourful outline map of Kerala made of 14 differently coloured districts (no labels), surrounded by festival pictures: a boat race, an elephant procession and a theyyam.",
+ "sections": [
+  {
+   "heading": "Festivals of Kerala",
+   "text": [
+    "Kerala has many famous festivals.",
+    "Boat races, temple festivals with elephants, Theyyam and more.",
+    "Each belongs to a district. Find out which!"
+   ],
+   "points": [
+    "Boat race",
+    "Pooram",
+    "Theyyam"
+   ],
+   "caption": "Festival pictures",
+   "picture": "Kerala festivals: a snake boat race on a backwater, elephants with golden caparisons at a temple festival, a theyyam performer, a Kathakali dancer."
+  },
+  {
+   "heading": "Find on the Map",
+   "text": [
+    "Look at the Kerala map with 14 districts.",
+    "Kasaragod is at the north end; Thiruvananthapuram at the south end.",
+    "Find your own district on the map."
+   ],
+   "points": [
+    "14 districts",
+    "North to south",
+    "Your district"
+   ],
+   "caption": "The map of Kerala",
+   "picture": "Children matching festival pictures to places on a big Kerala map on the classroom wall, drawing lines with ribbons."
+  },
+  {
+   "heading": "Open the Map in Tux Paint",
+   "text": [
+    "Open Tux Paint and find the map of Kerala.",
+    "Use the arrow keys to look through the pictures.",
+    "Open the Kerala map."
+   ],
+   "points": [
+    "Tux Paint",
+    "Find the map",
+    "Open it"
+   ],
+   "caption": "Kerala map in Tux Paint",
+   "picture": "A child at a computer using Tux Paint to open a Kerala map and fill districts with different colours (no text)."
+  },
+  {
+   "heading": "Colour the Districts",
+   "text": [
+    "Select a colour and fill a district.",
+    "Give neighbouring districts different colours.",
+    "Now the map is easy to read!"
+   ],
+   "points": [
+    "Fill colours",
+    "Neighbours differ",
+    "Easy to read"
+   ],
+   "caption": "Colouring the map",
+   "picture": "A finished colourful Kerala district map on the screen, neighbouring districts in different colours, children clapping."
+  }
+ ],
+ "rhyme": [
+  "Fourteen districts, side by side,",
+  "From Kasaragod to the southern tide,",
+  "Colour each one, find your home,",
+  "Kerala's map is ours to roam!"
+ ],
+ "activity": "Draw the map of Kerala, colour your district, and write the names of its neighbouring districts.",
+ "talk": [
+  "How many districts does Kerala have?",
+  "Which district is at the north end of Kerala?",
+  "Why do we give neighbouring districts different colours?"
+ ],
+ "summary": "Kerala has 14 districts and many festivals. We found districts on the map, opened the Kerala map in Tux Paint and coloured neighbouring districts with different colours.",
+ "questions": [
+  {
+   "prompt": "How many districts does Kerala have?",
+   "options": [
+    "14",
+    "10",
+    "12",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "Kerala has 14 districts."
+  },
+  {
+   "prompt": "Which district is at the northern end?",
+   "options": [
+    "Kasaragod",
+    "Kollam",
+    "Kottayam",
+    "Thrissur"
+   ],
+   "correct_index": 0,
+   "explanation": "Kasaragod is the northernmost."
+  },
+  {
+   "prompt": "The capital Thiruvananthapuram is at the —",
+   "options": [
+    "Southern end",
+    "Northern end",
+    "Middle",
+    "East"
+   ],
+   "correct_index": 0,
+   "explanation": "It is at the south."
+  },
+  {
+   "prompt": "We coloured the map using —",
+   "options": [
+    "Tux Paint",
+    "A calculator",
+    "A music player",
+    "A clock"
+   ],
+   "correct_index": 0,
+   "explanation": "We used Tux Paint."
+  },
+  {
+   "prompt": "Neighbouring districts get —",
+   "options": [
+    "Different colours",
+    "The same colour",
+    "No colour",
+    "Black only"
+   ],
+   "correct_index": 0,
+   "explanation": "Different colours make borders clear."
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "key": "en-ENG-04",
+ "grade": 3,
+ "subject": "English",
+ "chapter_no": 4,
+ "lang": "ml",
+ "title": "Festive Fun",
+ "subtitle": "Princess Julia's birthday under the sea",
+ "hero_picture": "A sparkling glass palace deep under the blue sea decorated with pearls and gems, a friendly mermaid princess at the door, dolphins, a goldfish, a starfish and jellyfish swimming toward it.",
+ "sections": [
+  {
+   "heading": "The Glass Palace",
+   "text": [
+    "A goldfish saw his friends swimming in one direction.",
+    "A starfish floated, a jellyfish sparkled and dolphins danced.",
+    "Deep in the sea, he saw a glass palace decorated with pearls."
+   ],
+   "points": [
+    "Friends swim together",
+    "A palace of pearls",
+    "Where are they going?"
+   ],
+   "caption": "A palace under the sea",
+   "picture": "A little orange goldfish following dolphins, a starfish and a glowing jellyfish down to a beautiful glass palace with pearls and gems on the sea floor."
+  },
+  {
+   "heading": "Happy Birthday, Julia!",
+   "text": [
+    "A beautiful mermaid, Princess Julia, came to the door.",
+    "The jellyfish brought lights, whales brought bangles, dolphins brought flowers.",
+    "Julia cut the cake and everyone sang."
+   ],
+   "points": [
+    "Princess Julia",
+    "Gifts from friends",
+    "Cutting the cake"
+   ],
+   "caption": "The birthday party",
+   "picture": "A mermaid princess in a diamond crown cutting a big cake in an underwater hall, sea friends with gifts: glowing lights, flowers, bangles, everyone clapping and singing."
+  },
+  {
+   "heading": "The Feast",
+   "text": [
+    "\"Let's have the feast!\" said the Princess.",
+    "\"So yummy!\" said the starfish. The shark loved the chocolate.",
+    "Suddenly, the dolphin whistled loudly!"
+   ],
+   "points": [
+    "A yummy feast",
+    "Sharing food",
+    "A warning whistle"
+   ],
+   "caption": "A feast under the sea",
+   "picture": "Sea animals enjoying a party feast: a starfish licking a plate, a shark eating chocolate, a jellyfish sipping juice, a dolphin whistling in alarm at the window."
+  },
+  {
+   "heading": "A Threat",
+   "text": [
+    "\"Men are coming to dump plastic waste in the sea!\"",
+    "Many sea animals had died eating plastic.",
+    "The blue whale and the shark swam fast to stop them."
+   ],
+   "points": [
+    "Plastic waste hurts sea life",
+    "Friends act together",
+    "The blue whale helps"
+   ],
+   "caption": "Stop dumping plastic!",
+   "picture": "A boat on the sea surface with plastic bags and bottles being thrown into the water, a big blue whale and a shark swimming up toward it, sad fish near floating plastic."
+  },
+  {
+   "heading": "Forgiveness",
+   "text": [
+    "The men in the boat cried, \"Please don't hurt us. We won't dump waste again!\"",
+    "\"You are polluting our sea,\" said Julia, and let them go.",
+    "The sun shone brightly on the waves."
+   ],
+   "points": [
+    "Saying sorry",
+    "Forgiving",
+    "Keep the sea clean"
+   ],
+   "caption": "A clean, happy sea",
+   "picture": "Two fishermen in a boat folding hands and saying sorry to a mermaid princess, a whale and a crab, the sun shining on clean blue waves, fish jumping happily."
+  }
+ ],
+ "rhyme": [
+  "Happy birthday to you,",
+  "Under the sea so blue,",
+  "Keep our waters clean,",
+  "And bright and green and new!"
+ ],
+ "activity": "Make a poster: 'Say No to Plastic'. Draw the sea and its animals on it.",
+ "talk": [
+  "What gifts did Julia's friends bring?",
+  "Why were the sea animals angry?",
+  "What did the men promise?"
+ ],
+ "summary": "Princess Julia celebrated her birthday with her sea friends. Men dumping plastic were stopped; they said sorry and promised not to pollute the sea again. Keep the sea clean.",
+ "questions": [
+  {
+   "prompt": "Who was Princess Julia?",
+   "options": [
+    "A mermaid",
+    "A dolphin",
+    "A goldfish",
+    "A whale"
+   ],
+   "correct_index": 0,
+   "explanation": "Julia was a beautiful mermaid princess."
+  },
+  {
+   "prompt": "What was the palace made of?",
+   "options": [
+    "Glass",
+    "Wood",
+    "Mud",
+    "Paper"
+   ],
+   "correct_index": 0,
+   "explanation": "It was a glass palace decorated with gems and pearls."
+  },
+  {
+   "prompt": "Who whistled to warn everyone?",
+   "options": [
+    "The dolphin",
+    "The shark",
+    "The crab",
+    "The starfish"
+   ],
+   "correct_index": 0,
+   "explanation": "The dolphin whistled loudly."
+  },
+  {
+   "prompt": "What were the men dumping into the sea?",
+   "options": [
+    "Plastic waste",
+    "Flowers",
+    "Fish food",
+    "Sand"
+   ],
+   "correct_index": 0,
+   "explanation": "Plastic waste harms sea animals."
+  },
+  {
+   "prompt": "Which is the biggest animal in the world?",
+   "options": [
+    "The blue whale",
+    "The shark",
+    "The elephant",
+    "The dolphin"
+   ],
+   "correct_index": 0,
+   "explanation": "The blue whale said so in the story."
+  }
+ ]
+}

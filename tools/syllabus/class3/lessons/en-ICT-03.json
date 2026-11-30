@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-03",
+ "grade": 3,
+ "subject": "ICT",
+ "chapter_no": 3,
+ "lang": "en",
+ "title": "Let's Align the Things",
+ "subtitle": "Finding order and patterns",
+ "hero_picture": "A colourful festoon of paper shapes in a repeating order hung across a classroom, children looking up, a computer on a desk.",
+ "sections": [
+  {
+   "heading": "Order in a Festoon",
+   "text": [
+    "The shapes in the festoon are arranged in an order.",
+    "Triangle, circle, square — and again triangle, circle, square.",
+    "Can you say what comes next?"
+   ],
+   "points": [
+    "Look for the order",
+    "It repeats",
+    "What comes next?"
+   ],
+   "caption": "The festoon pattern",
+   "picture": "A festoon with shapes in order: triangle, circle, square, triangle, circle, square, hanging across a school verandah."
+  },
+  {
+   "heading": "Order in Fruits",
+   "text": [
+    "There is an order in the row of fruits too.",
+    "Find the rule and fill the gap.",
+    "Patterns are everywhere around us."
+   ],
+   "points": [
+    "Find the rule",
+    "Fill the gap",
+    "Patterns around us"
+   ],
+   "caption": "The fruit row",
+   "picture": "A row of fruits in a repeating order on a table: banana, apple, orange, banana, apple, orange, with a gap where the next fruit should go."
+  },
+  {
+   "heading": "Logical Associations",
+   "text": [
+    "Open the Logic section and play Logical Associations.",
+    "Match things that go together, like a cup and a saucer.",
+    "Play all the levels."
+   ],
+   "points": [
+    "Things that go together",
+    "Drag to match",
+    "Play all levels"
+   ],
+   "caption": "Matching on the computer",
+   "picture": "A child at a computer playing a logical associations game, matching pairs of related pictures like a cup and saucer, a key and lock."
+  },
+  {
+   "heading": "Make Your Own Pattern",
+   "text": [
+    "Use beads, leaves or shapes to make a pattern.",
+    "Ask a friend to continue it.",
+    "Thinking in order makes us smart!"
+   ],
+   "points": [
+    "Create a pattern",
+    "Friend continues",
+    "Logical thinking"
+   ],
+   "caption": "Bead patterns",
+   "picture": "Children happily completing patterns with beads on strings and showing their colourful bead patterns."
+  }
+ ],
+ "rhyme": [
+  "Circle, square, triangle, see,",
+  "Again the same, one-two-three,",
+  "Find the rule and you will know,",
+  "What comes next in the row!"
+ ],
+ "activity": "Make a festoon with paper shapes in a pattern of your own and hang it in your room.",
+ "talk": [
+  "What comes after triangle, circle, square?",
+  "What things go together like a cup and saucer?",
+  "Where do you see patterns at home?"
+ ],
+ "summary": "Things can be arranged in an order that repeats. We find the rule to know what comes next. In the computer game, we match things that go together.",
+ "questions": [
+  {
+   "prompt": "Triangle, circle, square, triangle, circle, ... next?",
+   "options": [
+    "Square",
+    "Triangle",
+    "Circle",
+    "Star"
+   ],
+   "correct_index": 0,
+   "explanation": "The pattern repeats triangle, circle, square."
+  },
+  {
+   "prompt": "A cup goes together with a —",
+   "options": [
+    "Saucer",
+    "Shoe",
+    "Tree",
+    "Ball"
+   ],
+   "correct_index": 0,
+   "explanation": "A cup and saucer go together."
+  },
+  {
+   "prompt": "A repeating order is called a —",
+   "options": [
+    "Pattern",
+    "Picture",
+    "Story",
+    "Song"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a pattern."
+  },
+  {
+   "prompt": "To know what comes next, we find the —",
+   "options": [
+    "Rule",
+    "Colour only",
+    "Size only",
+    "Name"
+   ],
+   "correct_index": 0,
+   "explanation": "The rule tells what comes next."
+  },
+  {
+   "prompt": "A key goes with a —",
+   "options": [
+    "Lock",
+    "Pencil",
+    "Plate",
+    "Flower"
+   ],
+   "correct_index": 0,
+   "explanation": "A key opens a lock."
+  }
+ ]
+}

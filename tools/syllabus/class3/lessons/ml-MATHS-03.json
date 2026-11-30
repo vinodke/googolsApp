@@ -1,0 +1,157 @@
+{
+ "key": "ml-MATHS-03",
+ "grade": 3,
+ "subject": "ഗണിതം",
+ "chapter_no": 3,
+ "lang": "ml",
+ "title": "വീണ്ടും വീണ്ടും കൂട്ടുമ്പോൾ",
+ "subtitle": "ഗുണനവും കഥകളും",
+ "hero_picture": "A birthday in a Kerala classroom: a girl Meenu serving payasam in small cups arranged on trays, classmates sitting happily, balloons on the wall.",
+ "sections": [
+  {
+   "heading": "മധുരം പങ്കിടാം",
+   "text": [
+    "7 കപ്പു വീതമുള്ള 4 ട്രേകളിൽ മീനു പായസം കൊണ്ടുവന്നു.",
+    "7 + 7 + 7 + 7 = 28, അതായത് 4 × 7 = 28 കപ്പ്.",
+    "28 കുട്ടികൾക്ക് പായസം കൊടുക്കാം!"
+   ],
+   "points": [
+    "7 വീതം ട്രേ",
+    "4 × 7 = 28",
+    "നിരകളായി വേഗം എണ്ണാം"
+   ],
+   "caption": "എല്ലാവർക്കും പായസം",
+   "picture": "Trays of payasam cups, each tray with 7 cups in neat rows, four trays on a table, children counting cups row by row."
+  },
+  {
+   "heading": "ആഴ്ചകളുടെ പാട്ട്",
+   "text": [
+    "ഏഴു ദിവസം ഒരാഴ്ച.",
+    "3 ആഴ്ചയിൽ 3 × 7 = 21 ദിവസം.",
+    "7-ന്റെ പട്ടിക പാട്ടുപോലെ ചൊല്ലാം!"
+   ],
+   "points": [
+    "ആഴ്ചയിൽ 7 ദിവസം",
+    "3 ആഴ്ച = 21 ദിവസം",
+    "പട്ടിക പാട്ടായി"
+   ],
+   "caption": "ആഴ്ചകളും ദിവസങ്ങളും",
+   "picture": "A Kudumbashree umbrella-making unit: women attaching ribs to umbrellas, bundles of 8 ribs per umbrella, colourful umbrellas drying."
+  },
+  {
+   "heading": "കുടയും സമൂസയും",
+   "text": [
+    "ഒരു കുടയ്ക്ക് 8 കമ്പി; 11 കുടയ്ക്ക് 11 × 8 = 88 കമ്പി.",
+    "ഒരു സമൂസയ്ക്ക് 9 രൂപ; 8 സമൂസയ്ക്ക് 8 × 9 = 72 രൂപ.",
+    "കടയിലും ജോലിയിലും ഗുണനം സഹായിക്കും."
+   ],
+   "points": [
+    "കുടക്കമ്പികൾ",
+    "സമൂസയുടെ വില",
+    "ജോലിയിലെ കണക്ക്"
+   ],
+   "caption": "തണൽ കുടുംബശ്രീ",
+   "picture": "A father and son buying samosas at a tea shop, the shopkeeper putting 8 samosas in a paper bag, coins in the boy's hand."
+  },
+  {
+   "heading": "ബൾബ് തെളിയിക്കാം!",
+   "text": [
+    "മീനുവിന്റെ പ്രോജക്ടിൽ ഓരോ സ്വിച്ചിലും ഒരു ഗുണനം.",
+    "ഗുണനഫലം കണ്ട് അതിനു ചേർന്ന ബൾബ് തെളിയിക്കാം.",
+    "6 × 6 = 36, 9 × 5 = 45."
+   ],
+   "points": [
+    "ഗുണനഫലം കാണാം",
+    "ഉത്തരം ചേർക്കാം",
+    "പട്ടിക ശീലിക്കാം"
+   ],
+   "caption": "ഗണിതമേളയിലെ പ്രോജക്ട്",
+   "picture": "A math fair project: a board with switches and bulbs connected by coloured wires, children matching each switch to a glowing bulb."
+  },
+  {
+   "heading": "വലിയ ഗുണനങ്ങൾ",
+   "text": [
+    "ഒരു ഡസൻ വളയ്ക്ക് 25 രൂപ; 2 ഡസന് 50 രൂപ.",
+    "സ്റ്റേഡിയത്തിന്റെ ഒരു തട്ടിൽ 99 പേർക്ക് ഇരിക്കാം.",
+    "100 രൂപ വീതമുള്ള 6 പുസ്തകത്തിന് 600 രൂപ."
+   ],
+   "points": [
+    "ഡസൻ",
+    "100 കൊണ്ട് ഗുണിക്കാം",
+    "കഥക്കണക്കുകൾ"
+   ],
+   "caption": "ഗണിതമേളയിലെ ചോദ്യങ്ങൾ",
+   "picture": "A football stadium with tiers of seats filled with people, rows and tiers shown neatly, a match going on below."
+  }
+ ],
+ "rhyme": [
+  "ഏഴ്, പതിനാല്, ഇരുപത്തൊന്ന്,",
+  "ഗുണനം എന്തൊരു രസമാണ്,",
+  "ട്രേയും കപ്പും കുടക്കമ്പിയും,",
+  "പട്ടികയറിഞ്ഞാൽ വേഗമെണ്ണാം!"
+ ],
+ "activity": "2, 5, 10 എന്നിവയുടെ ഗുണനപ്പട്ടിക എഴുതി, 0-ൽ അവസാനിക്കുന്ന ഉത്തരങ്ങൾക്ക് നിറം നൽകൂ.",
+ "talk": [
+  "7 കപ്പു വീതമുള്ള 4 ട്രേയിൽ ആകെ എത്ര കപ്പ്?",
+  "2 ആഴ്ചയിൽ എത്ര ദിവസം?",
+  "6 × 6 എത്ര?"
+ ],
+ "summary": "ഗുണനം വേഗത്തിലുള്ള ആവർത്തിച്ച കൂട്ടലാണ്. 7 കപ്പു വീതമുള്ള 4 ട്രേ = 4 × 7 = 28. കുട, സമൂസ, വള, സ്റ്റേഡിയം തുടങ്ങിയ പ്രശ്നങ്ങൾ ഗുണനപ്പട്ടികകൊണ്ട് എളുപ്പം ചെയ്യാം.",
+ "questions": [
+  {
+   "prompt": "4 × 7 = ?",
+   "options": [
+    "28",
+    "24",
+    "32",
+    "11"
+   ],
+   "correct_index": 0,
+   "explanation": "7 + 7 + 7 + 7 = 28."
+  },
+  {
+   "prompt": "3 ആഴ്ചയിൽ എത്ര ദിവസം?",
+   "options": [
+    "21",
+    "14",
+    "28",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "3 × 7 = 21."
+  },
+  {
+   "prompt": "9 രൂപ വീതമുള്ള 8 സമൂസയുടെ വില?",
+   "options": [
+    "72 രൂപ",
+    "17 രൂപ",
+    "81 രൂപ",
+    "64 രൂപ"
+   ],
+   "correct_index": 0,
+   "explanation": "8 × 9 = 72."
+  },
+  {
+   "prompt": "6 × 6 = ?",
+   "options": [
+    "36",
+    "12",
+    "30",
+    "42"
+   ],
+   "correct_index": 0,
+   "explanation": "ആറ് ആറുകൾ 36."
+  },
+  {
+   "prompt": "100 രൂപ വീതമുള്ള 6 പുസ്തകം?",
+   "options": [
+    "600 രൂപ",
+    "106 രൂപ",
+    "60 രൂപ",
+    "160 രൂപ"
+   ],
+   "correct_index": 0,
+   "explanation": "6 × 100 = 600."
+  }
+ ]
+}

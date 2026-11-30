@@ -1,0 +1,157 @@
+{
+ "key": "en-ENG-01",
+ "grade": 3,
+ "subject": "English",
+ "chapter_no": 1,
+ "lang": "ml",
+ "title": "Blooms and Breeze",
+ "subtitle": "Dorothy and the Land of the Winds",
+ "hero_picture": "A small wooden house in the middle of a wide green meadow with a windmill, wind blowing the grass, a little girl in a blue dress playing with a small black dog, dark clouds far away.",
+ "sections": [
+  {
+   "heading": "The Land of the Winds",
+   "text": [
+    "Dorothy lived with her uncle and aunt in a small wooden house.",
+    "The wind never stopped blowing there.",
+    "One cloudy day a storm came. Uncle and Aunt ran to the cellar."
+   ],
+   "points": [
+    "Dorothy and her dog Totto",
+    "A windy meadow",
+    "The family hides in the cellar"
+   ],
+   "caption": "A storm is coming",
+   "picture": "A little girl in a blue dress with her small black dog Totto on a windy meadow, her uncle and aunt running toward a cellar door in the ground, dark storm clouds."
+  },
+  {
+   "heading": "The House Flies!",
+   "text": [
+    "Totto hid under a cot. Dorothy ran in to find him.",
+    "\"Whoo! Whoo!\" The wind lifted the house higher and higher.",
+    "Over the market, over the stream, over the mountains it flew!"
+   ],
+   "points": [
+    "Totto hides",
+    "The wind lifts the house",
+    "Over hills and streams"
+   ],
+   "caption": "The flying house",
+   "picture": "A small wooden house flying high in a swirling windy sky above fields, a stream and mountains, a frightened little girl holding a black dog looking out of the window."
+  },
+  {
+   "heading": "The Munchkins",
+   "text": [
+    "Thud! The house landed in a strange, flowery land.",
+    "Little people with hats and tiny bells came. They were the Munchkins.",
+    "\"You are our hero! Your house landed on the wicked witch. You set us free!\""
+   ],
+   "points": [
+    "A land of flowers",
+    "Munchkins wear bells on hats",
+    "Dorothy sets them free"
+   ],
+   "caption": "Welcome to the land of the Munchkins",
+   "picture": "A colourful land of flowers and blue birds, small friendly people with pointed hats with tiny bells dancing around a girl and her dog, a little wooden house behind them."
+  },
+  {
+   "heading": "No Place Like Home",
+   "text": [
+    "Dorothy wanted to go back home. The Munchkins took her to the Wizard of Oz.",
+    "\"There's no other place like our own home,\" said Dorothy.",
+    "The Wizard waved his wand. The house flew back to her village!"
+   ],
+   "points": [
+    "The Wizard of Oz",
+    "Home is the best place",
+    "Back to the village"
+   ],
+   "caption": "The Wizard helps Dorothy",
+   "picture": "A kind wizard in a green robe waving a sparkling magic wand in a green palace, a girl and her dog stepping into a small wooden house that starts to rise."
+  },
+  {
+   "heading": "Nature Speaks to Me",
+   "text": [
+    "In the poem, the trees, the soft air and the sweet grass all talk to the poet.",
+    "Mountains, thunder and the waves of the sea talk to him too.",
+    "Even the stars and a tiny dewdrop have something to say!"
+   ],
+   "points": [
+    "Listen to nature",
+    "Wind, sea, stars, flowers",
+    "Nature is our teacher"
+   ],
+   "caption": "Nature speaks to us",
+   "picture": "A child sitting on a hill at sunrise listening to nature: tall trees, a gentle breeze, a calm sea in the distance, a dewdrop shining on a flower, birds flying."
+  }
+ ],
+ "rhyme": [
+  "Whoo, whoo, the wind did blow,",
+  "Up went the house, high and low,",
+  "Over the hills and far away,",
+  "But home is where I want to stay!"
+ ],
+ "activity": "Make a paper windmill or a paper cap. Take it outside and see how the wind moves it.",
+ "talk": [
+  "Why did Dorothy run into the house during the storm?",
+  "Who were the Munchkins?",
+  "Why did Dorothy want to go back home?"
+ ],
+ "summary": "A storm carried Dorothy's house to the land of the Munchkins. She set them free and the Wizard of Oz sent her home. There is no place like home. Nature speaks to us if we listen.",
+ "questions": [
+  {
+   "prompt": "Who was Totto?",
+   "options": [
+    "Dorothy's dog",
+    "A Munchkin",
+    "The wizard",
+    "Dorothy's uncle"
+   ],
+   "correct_index": 0,
+   "explanation": "Totto was Dorothy's pet dog."
+  },
+  {
+   "prompt": "Where did the family take shelter from the wind?",
+   "options": [
+    "In the cellar",
+    "On the roof",
+    "Under a tree",
+    "In the market"
+   ],
+   "correct_index": 0,
+   "explanation": "They went down into the cellar."
+  },
+  {
+   "prompt": "What did the Munchkins wear on their hats?",
+   "options": [
+    "Tiny bells",
+    "Feathers",
+    "Flowers",
+    "Stars"
+   ],
+   "correct_index": 0,
+   "explanation": "Their hats had tiny bells."
+  },
+  {
+   "prompt": "Who helped Dorothy go back home?",
+   "options": [
+    "The Wizard of Oz",
+    "The witch",
+    "The Munchkins' king",
+    "Her uncle"
+   ],
+   "correct_index": 0,
+   "explanation": "The Wizard waved his magic wand."
+  },
+  {
+   "prompt": "\"There's no place like ___.\"",
+   "options": [
+    "home",
+    "school",
+    "the market",
+    "the sea"
+   ],
+   "correct_index": 0,
+   "explanation": "Dorothy loved her own home the most."
+  }
+ ]
+}

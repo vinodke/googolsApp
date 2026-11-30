@@ -1,0 +1,157 @@
+{
+ "key": "ml-MATHS-01",
+ "grade": 3,
+ "subject": "ഗണിതം",
+ "chapter_no": 1,
+ "lang": "ml",
+ "title": "കുറയ്ക്കണോ കൂട്ടണോ?",
+ "subtitle": "പ്രശ്നങ്ങൾക്ക് കൂട്ടലും കുറയ്ക്കലും",
+ "hero_picture": "A classroom bead game: each child brought a bowl of 100 colourful beads, a big abacus on the teacher's table, children counting and removing beads happily.",
+ "sections": [
+  {
+   "heading": "മുത്തുകൾ എണ്ണാം",
+   "text": [
+    "ഓരോ കുട്ടിയും കളിക്കായി 100 മുത്ത് കൊണ്ടുവന്നു.",
+    "10 കുട്ടികളുടെ മുത്തുകൾ = 10 നൂറ് = 1000 മുത്ത്.",
+    "1000-ൽനിന്ന് ടീച്ചർ 1 എടുത്താൽ 999 ബാക്കി."
+   ],
+   "points": [
+    "ഓരോ പാത്രത്തിലും 100",
+    "10 നൂറ് = 1000",
+    "1000 − 1 = 999"
+   ],
+   "caption": "മുത്തുകളി",
+   "picture": "Bowls of beads, 100 beads in each, lined up on a table, a teacher removing a single bead from one bowl while children watch."
+  },
+  {
+   "heading": "സ്ഥാനം മാറുമ്പോൾ",
+   "text": [
+    "അബാക്കസിൽ 231-ൽ 2 നൂറ്, 3 പത്ത്, 1 ഒന്ന്.",
+    "ഒരു മുത്ത് നീക്കിയാൽ സംഖ്യ മാറും.",
+    "948 → 849: നൂറ് ഒന്ന് കുറഞ്ഞു, ഒന്ന് ഒന്ന് കൂടി."
+   ],
+   "points": [
+    "അബാക്കസ് വായിക്കാം",
+    "ഒരു മുത്ത് മാറ്റാം",
+    "വ്യത്യാസം കാണാം"
+   ],
+   "caption": "അബാക്കസിലെ മാറ്റം",
+   "picture": "A three-rod abacus with beads on hundreds, tens and ones, a child sliding beads to change the number, the teacher pointing."
+  },
+  {
+   "heading": "ബാക്കി എത്ര?",
+   "text": [
+    "ടീച്ചറുടെ കൈയിൽ 578 രൂപ; മുത്തിന് 465 രൂപ കൊടുത്തു.",
+    "578 − 465 = 113 രൂപ ബാക്കി.",
+    "ഒന്ന്, പത്ത്, നൂറ് എന്ന ക്രമത്തിൽ കുറയ്ക്കാം."
+   ],
+   "points": [
+    "ബാക്കി കാണാൻ കുറയ്ക്കാം",
+    "സ്ഥാനമനുസരിച്ച്",
+    "തിരിച്ചു കൂട്ടി പരിശോധിക്കാം"
+   ],
+   "caption": "സ്കൂൾ സ്റ്റോറിൽ",
+   "picture": "A school store counter where a teacher pays with hundred-rupee notes, ten-rupee notes and coins for a bag of beads, change being returned."
+  },
+  {
+   "heading": "കൂട്ടണോ കുറയ്ക്കണോ?",
+   "text": [
+    "രണ്ടു ദിവസംകൊണ്ട് സൊസൈറ്റിക്ക് 642 രൂപ; ആദ്യദിവസം 253.",
+    "രണ്ടാം ദിവസം: 642 − 253 = 389 രൂപ.",
+    "ചോദ്യം ശ്രദ്ധയോടെ വായിച്ച് കൂട്ടണോ കുറയ്ക്കണോ എന്ന് തീരുമാനിക്കാം."
+   ],
+   "points": [
+    "ശ്രദ്ധയോടെ വായിക്കാം",
+    "ആകെ? കൂട്ടാം",
+    "ഒരു ഭാഗം? കുറയ്ക്കാം"
+   ],
+   "caption": "ഏതു ക്രിയ?",
+   "picture": "A family car trip to a town with a meter on the dashboard showing changing numbers as plain dials, green fields passing by the window."
+  },
+  {
+   "heading": "യാത്രയിൽ",
+   "text": [
+    "യാത്ര തുടങ്ങുമ്പോൾ മീറ്ററിൽ 845 കിലോമീറ്റർ.",
+    "19 കിലോമീറ്റർ കഴിഞ്ഞപ്പോൾ 864.",
+    "യാത്ര ചെയ്ത ദൂരം കൂട്ടി പുതിയ വായന കാണാം."
+   ],
+   "points": [
+    "മീറ്റർ വായന",
+    "ദൂരം കൂട്ടാം",
+    "ജീവിതത്തിലെ കണക്ക്"
+   ],
+   "caption": "മടക്കരയിലേക്കൊരു യാത്ര",
+   "picture": "A queen bee looking for her hive through a maze of honeycomb cells, number paths shown only as coloured cells."
+  }
+ ],
+ "rhyme": [
+  "കൂടുതൽ വച്ചാൽ കൂട്ടീടാം,",
+  "എടുത്തുമാറ്റിയാൽ കുറയ്ക്കാം,",
+  "ചോദ്യം വായിച്ചു ചിന്തിച്ചാൽ,",
+  "ഏതു ക്രിയയെന്നറിയാമേ!"
+ ],
+ "activity": "വീട്ടിലെ ഒരു കടബില്ലിലെ വിലകൾ കൂട്ടി ആകെ കാണൂ; 500 രൂപ കൊടുത്താൽ ബാക്കി എത്ര എന്നും കണ്ടെത്തൂ.",
+ "talk": [
+  "1000 − 1 എത്ര?",
+  "കൂട്ടണോ കുറയ്ക്കണോ എന്ന് എങ്ങനെ അറിയാം?",
+  "199-നോട് 1 കൂട്ടുമ്പോൾ അബാക്കസിൽ എന്തു മാറ്റം?"
+ ],
+ "summary": "ആകെ കാണാൻ കൂട്ടാം; ബാക്കിയോ കുറവോ കാണാൻ കുറയ്ക്കാം. ഒന്ന്, പത്ത്, നൂറ് എന്ന ക്രമത്തിൽ ചെയ്യാം. ചോദ്യം ശ്രദ്ധയോടെ വായിച്ചാൽ ഏതു ക്രിയയെന്ന് മനസ്സിലാകും.",
+ "questions": [
+  {
+   "prompt": "1000 − 1 = ?",
+   "options": [
+    "999",
+    "990",
+    "900",
+    "1001"
+   ],
+   "correct_index": 0,
+   "explanation": "1000-നെക്കാൾ ഒന്ന് കുറവ് 999."
+  },
+  {
+   "prompt": "578 − 465 = ?",
+   "options": [
+    "113",
+    "103",
+    "123",
+    "213"
+   ],
+   "correct_index": 0,
+   "explanation": "5−4=1, 7−6=1, 8−5=3."
+  },
+  {
+   "prompt": "642 − 253 = ?",
+   "options": [
+    "389",
+    "399",
+    "489",
+    "411"
+   ],
+   "correct_index": 0,
+   "explanation": "642 − 253 = 389."
+  },
+  {
+   "prompt": "845 + 19 = ?",
+   "options": [
+    "864",
+    "854",
+    "874",
+    "835"
+   ],
+   "correct_index": 0,
+   "explanation": "845 + 19 = 864."
+  },
+  {
+   "prompt": "ബാക്കി കാണാൻ —",
+   "options": [
+    "കുറയ്ക്കാം",
+    "കൂട്ടാം",
+    "ഗുണിക്കാം",
+    "ഒന്നും വേണ്ട"
+   ],
+   "correct_index": 0,
+   "explanation": "എടുത്തുമാറ്റൽ കുറയ്ക്കലാണ്."
+  }
+ ]
+}

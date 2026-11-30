@@ -1,0 +1,157 @@
+{
+ "key": "en-ENG-03",
+ "grade": 3,
+ "subject": "English",
+ "chapter_no": 3,
+ "lang": "ml",
+ "title": "Tender Touch",
+ "subtitle": "Sasha, Naveen and a new friend",
+ "hero_picture": "A bright Kerala primary classroom, a girl named Sasha opening a tiffin box of unniyappam, children gathering happily, a shy girl with messy hair peeping through the window.",
+ "sections": [
+  {
+   "heading": "A Sunny Morning",
+   "text": [
+    "\"Sasha, it's getting late, dear,\" Mother called.",
+    "Father had made her favourite snack — unniyappam!",
+    "Her friend Naveen waited at the gate."
+   ],
+   "points": [
+    "Getting ready for school",
+    "Father in the kitchen",
+    "Sharing a favourite snack"
+   ],
+   "caption": "Unniyappam for school",
+   "picture": "A father cooking golden unniyappam in a special pan in a Kerala kitchen, a sleepy girl rubbing her eyes and smiling at the smell, mother beside her."
+  },
+  {
+   "heading": "A Girl at the Window",
+   "text": [
+    "At school, Sasha shared unniyappam with everyone.",
+    "A tired girl with torn clothes looked in through the window.",
+    "Sasha offered her a snack, but she ran away."
+   ],
+   "points": [
+    "Sharing with friends",
+    "A shy girl at the window",
+    "She runs away"
+   ],
+   "caption": "Who is at the window?",
+   "picture": "A shy little girl with messy hair and a torn dress peeping through a classroom window, a kind girl inside holding out an unniyappam to her, other children eating happily."
+  },
+  {
+   "heading": "A Lullaby",
+   "text": [
+    "After school, they heard someone singing their teacher's song.",
+    "The girl was cradling her little brother and singing.",
+    "\"You sing beautifully!\" said Naveen."
+   ],
+   "points": [
+    "The friendship song",
+    "The girl sings to her brother",
+    "Kind words"
+   ],
+   "caption": "The girl sings a lullaby",
+   "picture": "A girl sitting under a tree cradling her baby brother and singing, two school children with bags watching and smiling, evening light."
+  },
+  {
+   "heading": "The Gift",
+   "text": [
+    "Sasha gave the girl a picture story book.",
+    "Her name was Kabitha.",
+    "\"Let's tell Anu teacher. She will help her,\" said Sasha."
+   ],
+   "points": [
+    "A gift of a book",
+    "Her name is Kabitha",
+    "Asking the teacher for help"
+   ],
+   "caption": "A book for Kabitha",
+   "picture": "A girl handing a colourful picture story book to another girl who wipes her hands and receives it with a big smile, a boy beside them."
+  },
+  {
+   "heading": "Tears of Joy",
+   "text": [
+    "In the assembly, the headmaster welcomed Kabitha to school.",
+    "Everyone clapped for Sasha and Naveen.",
+    "A tiny tear of joy shone in Kabitha's eyes."
+   ],
+   "points": [
+    "Kabitha joins school",
+    "Kindness is praised",
+    "The best of friends"
+   ],
+   "caption": "Welcome, Kabitha!",
+   "picture": "A school assembly: a girl in a new school uniform smiling on the stage with her parents, the headmaster shaking hands with two children, the teacher hugging her, children clapping."
+  }
+ ],
+ "rhyme": [
+  "Share your snack, share your smile,",
+  "Walk with a friend for a little while,",
+  "A kind word, a helping hand,",
+  "Make friendships strong and grand!"
+ ],
+ "activity": "Do one kind act this week: share a snack, help a friend or read a story to someone. Write about it.",
+ "talk": [
+  "Why did Sasha share her snack?",
+  "How did Sasha and Naveen help Kabitha?",
+  "How did Kabitha feel at the end?"
+ ],
+ "summary": "Sasha and Naveen noticed a girl who could not go to school. With kindness and their teacher's help, Kabitha joined their school. Kindness makes the best friends.",
+ "questions": [
+  {
+   "prompt": "What snack did Father make?",
+   "options": [
+    "Unniyappam",
+    "Idli",
+    "Cake",
+    "Biscuits"
+   ],
+   "correct_index": 0,
+   "explanation": "Sasha's favourite snack was unniyappam."
+  },
+  {
+   "prompt": "What gift did Sasha give the girl?",
+   "options": [
+    "A picture story book",
+    "A doll",
+    "A pen",
+    "A dress"
+   ],
+   "correct_index": 0,
+   "explanation": "She gave her a picture story book."
+  },
+  {
+   "prompt": "What was the girl's name?",
+   "options": [
+    "Kabitha",
+    "Sasha",
+    "Anu",
+    "Julia"
+   ],
+   "correct_index": 0,
+   "explanation": "Her mother called her Kabitha."
+  },
+  {
+   "prompt": "Who did Sasha want to tell about Kabitha?",
+   "options": [
+    "Anu teacher",
+    "The doctor",
+    "The police",
+    "Her cousin"
+   ],
+   "correct_index": 0,
+   "explanation": "She knew Anu teacher would help."
+  },
+  {
+   "prompt": "Why did Kabitha's eyes have tears?",
+   "options": [
+    "She was happy",
+    "She was hurt",
+    "She was angry",
+    "She was sleepy"
+   ],
+   "correct_index": 0,
+   "explanation": "They were tears of joy."
+  }
+ ]
+}

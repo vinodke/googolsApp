@@ -1,0 +1,157 @@
+{
+ "key": "en-EVS-08",
+ "grade": 3,
+ "subject": "Environmental Science",
+ "chapter_no": 8,
+ "lang": "en",
+ "title": "The Power of Cleanliness",
+ "subtitle": "Personal hygiene and a clean environment",
+ "hero_picture": "A bright clean Kerala school with a neat courtyard, colour-coded waste bins, children washing hands with soap at taps, a compost pit and potted plants.",
+ "sections": [
+  {
+   "heading": "The Doctor's Class",
+   "text": [
+    "A doctor took a class on personal hygiene for the students.",
+    "Cleanliness is important for a healthy life.",
+    "Alan wrote down all the doctor's ideas in his notebook."
+   ],
+   "points": [
+    "Hygiene keeps us healthy",
+    "Ask your doubts",
+    "Note down good habits"
+   ],
+   "caption": "Learning about hygiene",
+   "picture": "A doctor talking to schoolchildren in a classroom about personal hygiene, children raising hands to ask questions, a chart of a toothbrush and soap behind (no text)."
+  },
+  {
+   "heading": "Clean Hands",
+   "text": [
+    "Wash hands with soap before and after eating, after using the toilet and after travelling.",
+    "Rub palms, between fingers and under the nails.",
+    "Trim your nails, or the dirt under them may reach your stomach with food."
+   ],
+   "points": [
+    "When to wash hands",
+    "How to wash properly",
+    "Trim the nails"
+   ],
+   "caption": "Washing hands with soap",
+   "picture": "Children washing hands properly with soap and water at a row of school taps: rubbing palms, between fingers and under nails, with clean towels nearby."
+  },
+  {
+   "heading": "Clean Teeth, Clean Body",
+   "text": [
+    "Brush the upper teeth from top to bottom and the lower teeth from bottom to top.",
+    "Clean your tongue too.",
+    "Bathe in clean water. Use your own dry, clean towel."
+   ],
+   "points": [
+    "Brush the right way",
+    "Clean the tongue",
+    "Own clean towel"
+   ],
+   "caption": "Teeth and body",
+   "picture": "A child brushing teeth correctly in front of a mirror, another trimming nails with an elder's help, a clean towel and soap; morning light."
+  },
+  {
+   "heading": "The Fly, the Mosquito and the Rat",
+   "text": [
+    "In a skit, a house fly, a mosquito and a rat boast about spreading diseases.",
+    "They multiply in garbage and stagnant water.",
+    "Remove stagnant water every week — this is called a dry day."
+   ],
+   "points": [
+    "Pests spread diseases",
+    "No stagnant water",
+    "Dry day every week"
+   ],
+   "caption": "Keep the pests away",
+   "picture": "A funny scene of a house fly, a mosquito and a rat meeting near stagnant water and a pile of garbage, while children with brooms are coming to clean it up."
+  },
+  {
+   "heading": "Sorting Our Waste",
+   "text": [
+    "Organic waste like food and vegetable peels decomposes in soil.",
+    "Inorganic waste like plastic does not decompose. Do not burn plastic.",
+    "Make compost from food waste. Sort plastic and give it for recycling."
+   ],
+   "points": [
+    "Organic and inorganic waste",
+    "Compost pit",
+    "Reduce, reuse, recycle"
+   ],
+   "caption": "Clean school, clean earth",
+   "picture": "Children sorting waste into green and blue bins (food waste and plastic), a compost pit with vegetable peels and soil, plastic bottles turned into flower pots."
+  }
+ ],
+ "rhyme": [
+  "Wash your hands, rub-a-dub-dub,",
+  "Brush your teeth, scrub-a-dub-scrub,",
+  "Sort the waste, keep it neat,",
+  "Clean and healthy, from head to feet!"
+ ],
+ "activity": "Make a 'Clean Home' checklist and tick it every day for a week: hands washed, teeth brushed, waste sorted, no stagnant water.",
+ "talk": [
+  "When should we wash our hands with soap?",
+  "Why should we not keep stagnant water around?",
+  "What can we make from food waste?"
+ ],
+ "summary": "Personal hygiene keeps us healthy: wash hands, brush teeth, trim nails and bathe in clean water. Keep surroundings clean, remove stagnant water and sort waste into organic and inorganic. Make compost and avoid burning plastic.",
+ "questions": [
+  {
+   "prompt": "When should we wash hands with soap?",
+   "options": [
+    "Before eating",
+    "Only on Sundays",
+    "Only after bathing",
+    "Never"
+   ],
+   "correct_index": 0,
+   "explanation": "Always wash before and after eating."
+  },
+  {
+   "prompt": "Where do mosquitoes breed?",
+   "options": [
+    "Stagnant water",
+    "Clean dry floor",
+    "Books",
+    "Sunlight"
+   ],
+   "correct_index": 0,
+   "explanation": "Mosquitoes multiply in stagnant water."
+  },
+  {
+   "prompt": "Food waste is —",
+   "options": [
+    "Organic waste",
+    "Inorganic waste",
+    "Plastic",
+    "Metal"
+   ],
+   "correct_index": 0,
+   "explanation": "It decomposes in soil."
+  },
+  {
+   "prompt": "What can we make from food waste?",
+   "options": [
+    "Compost",
+    "Plastic",
+    "Glass",
+    "Soap"
+   ],
+   "correct_index": 0,
+   "explanation": "In a compost pit it becomes manure in a few months."
+  },
+  {
+   "prompt": "Why should we trim our nails?",
+   "options": [
+    "Dirt under nails can reach our stomach",
+    "To look tall",
+    "To run fast",
+    "To sleep well"
+   ],
+   "correct_index": 0,
+   "explanation": "Dirt under nails goes in with food."
+  }
+ ]
+}

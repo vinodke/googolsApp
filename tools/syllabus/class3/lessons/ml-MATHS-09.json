@@ -1,0 +1,157 @@
+{
+ "key": "ml-MATHS-09",
+ "grade": 3,
+ "subject": "ഗണിതം",
+ "chapter_no": 9,
+ "lang": "ml",
+ "title": "ആയിരം... ആയിരം",
+ "subtitle": "കാട്ടിലെ കായികമേളയിൽ വലിയ സംഖ്യകൾ",
+ "hero_picture": "A sports fest in Poomala forest: animal athletes with chest numbers, an elephant announcer, a giraffe, a bear, a donkey and a parrot, a stage with prizes and flags.",
+ "sections": [
+  {
+   "heading": "കാട്ടിലെ കായികമേള",
+   "text": [
+    "പൂമലക്കാട്ടിലെ കായികമേളയിലേക്ക് സ്വാഗതം!",
+    "മത്സരാർഥികൾക്ക് ക്രമത്തിൽ ചെസ്റ്റ് നമ്പർ: 101, 102, 103, ...",
+    "മഞ്ചാടിക്കുരു ശേഖരണഫലം കുട്ടൻ ആന പ്രഖ്യാപിച്ചു."
+   ],
+   "points": [
+    "ക്രമത്തിലുള്ള സംഖ്യകൾ",
+    "വലിയ സംഖ്യകൾ വായിക്കാം",
+    "പട്ടികയാക്കാം"
+   ],
+   "caption": "കാട്ടിലെ കായികമേള",
+   "picture": "Animal athletes lining up with chest number cards shown as plain coloured bibs, a rabbit handing out the bibs from a big box."
+  },
+  {
+   "heading": "തീറ്റമത്സരം",
+   "text": [
+    "മല്ലൻ ആന 100 വീതമുള്ള 20 കരിമ്പുകെട്ടുകൾ ഉണ്ടാക്കി.",
+    "20 നൂറ് = 2000 കരിമ്പ്!",
+    "900 കരിമ്പ് 3 പേർക്ക് തുല്യമായി കൊടുത്താൽ ഓരോരുത്തർക്കും 300."
+   ],
+   "points": [
+    "നൂറിന്റെ കെട്ടുകൾ",
+    "20 നൂറ് = 2000",
+    "വലിയ സംഖ്യകൾ പങ്കിടാം"
+   ],
+   "caption": "കരിമ്പുകെട്ടുകൾ",
+   "picture": "An eating contest: an elephant making bundles of sugar canes tied in hundreds, a giraffe, a bear and a donkey waiting eagerly at a table."
+  },
+  {
+   "heading": "വലിയ സംഖ്യകൾ കൂട്ടാം",
+   "text": [
+    "നൂറിനോട് നൂറ്, പത്തിനോട് പത്ത്, ഒന്നിനോട് ഒന്ന് കൂട്ടാം.",
+    "345 + 230 = 575.",
+    "ഒന്നുകൾ കൂട്ടിയാൽ 10-ഓ അതിലധികമോ ആയാൽ ഒരു പത്ത് മുന്നോട്ടു കൊണ്ടുപോകാം."
+   ],
+   "points": [
+    "സ്ഥാനമനുസരിച്ച് കൂട്ടാം",
+    "കരുതിവയ്ക്കാം",
+    "ഉത്തരം പരിശോധിക്കാം"
+   ],
+   "caption": "വെള്ളംകുടി മത്സരത്തിലെ കൂട്ടൽ",
+   "picture": "A water-drinking contest with big barrels of 30, 20 and 10 litres of water shown as three sizes, animals drinking from mugs, a tally board without text."
+  },
+  {
+   "heading": "വലിയ സംഖ്യകൾ കുറയ്ക്കാം",
+   "text": [
+    "900 രൂപയുടെ സമ്മാനക്കൂപ്പൺ; കളിപ്പാട്ടത്തിന് 450 രൂപ.",
+    "900 − 450 = 450 രൂപ ബാക്കി.",
+    "ആദ്യം ഒന്നുകൾ, പിന്നെ പത്തുകൾ, പിന്നെ നൂറുകൾ കുറയ്ക്കാം."
+   ],
+   "points": [
+    "സ്ഥാനമനുസരിച്ച് കുറയ്ക്കാം",
+    "ഒരു പത്ത് കടമെടുക്കാം",
+    "ബാക്കി പണം"
+   ],
+   "caption": "കൂപ്പണുമായി സമ്മാനം",
+   "picture": "A big abacus with beads on hundreds, tens and ones rods, forest animals forming the largest and smallest three-digit numbers with the beads."
+  },
+  {
+   "heading": "സംഖ്യാവിനോദം",
+   "text": [
+    "തുടർച്ചയായ രണ്ടു സംഖ്യകളുടെ തുക എപ്പോഴും ഒറ്റസംഖ്യ: 5 + 6 = 11.",
+    "3, 7, 1 എന്നീ അക്കങ്ങൾകൊണ്ട് ഏറ്റവും വലുത് 731, ഏറ്റവും ചെറുത് 137.",
+    "പാറ്റേൺ കണ്ടെത്താം: 396, 397, 398, ..."
+   ],
+   "points": [
+    "ഒറ്റയും ഇരട്ടയും",
+    "വലുതും ചെറുതും",
+    "പാറ്റേണുകൾ"
+   ],
+   "caption": "അക്കങ്ങൾകൊണ്ട് കളി",
+   "picture": "Animals at a gift counter choosing three gifts with coupons, prices shown only as stacks of coins and notes, a kangaroo shopkeeper."
+  }
+ ],
+ "rhyme": [
+  "നൂറിവിടേ നൂറവിടേ,",
+  "ശ്രദ്ധയോടെ കൂട്ടീടാം,",
+  "ഒന്നിനോടൊന്ന്, പത്തിനോടു പത്ത്,",
+  "കാട്ടിലെ കൂട്ടരോടൊത്ത് കണക്ക്!"
+ ],
+ "activity": "നിന്റെ ജനനത്തീയതിയിലെ അക്കങ്ങൾകൊണ്ട് ഏറ്റവും വലുതും ചെറുതുമായ മൂന്നക്കസംഖ്യകൾ എഴുതി അവയുടെ തുകയും വ്യത്യാസവും കാണൂ.",
+ "talk": [
+  "എത്ര നൂറുകൾ ചേർന്നാൽ ആയിരം?",
+  "ഒന്നുകളുടെ തുക 9-ൽ കൂടിയാൽ എന്തു ചെയ്യും?",
+  "ഏറ്റവും വലിയ മൂന്നക്കസംഖ്യ ഏത്?"
+ ],
+ "summary": "നൂറുകളിലും ആയിരങ്ങളിലുമുള്ള സംഖ്യകൾ വായിക്കാനും എഴുതാനും ക്രമപ്പെടുത്താനും പഠിച്ചു. സ്ഥാനമനുസരിച്ച് വലിയ സംഖ്യകൾ കൂട്ടാനും കുറയ്ക്കാനും പഠിച്ചു. അക്കങ്ങൾ മാറ്റിവച്ച് വലുതും ചെറുതുമായ സംഖ്യകൾ ഉണ്ടാക്കാം.",
+ "questions": [
+  {
+   "prompt": "100 വീതമുള്ള 20 കെട്ടുകൾ =",
+   "options": [
+    "2000",
+    "200",
+    "120",
+    "1200"
+   ],
+   "correct_index": 0,
+   "explanation": "20 × 100 = 2000."
+  },
+  {
+   "prompt": "345 + 230 = ?",
+   "options": [
+    "575",
+    "565",
+    "585",
+    "675"
+   ],
+   "correct_index": 0,
+   "explanation": "നൂറ് 5, പത്ത് 7, ഒന്ന് 5."
+  },
+  {
+   "prompt": "900 − 450 = ?",
+   "options": [
+    "450",
+    "550",
+    "350",
+    "500"
+   ],
+   "correct_index": 0,
+   "explanation": "900-ന്റെ പകുതി 450."
+  },
+  {
+   "prompt": "3, 7, 1 കൊണ്ട് ഏറ്റവും വലിയ സംഖ്യ?",
+   "options": [
+    "731",
+    "137",
+    "713",
+    "371"
+   ],
+   "correct_index": 0,
+   "explanation": "വലിയ അക്കം ആദ്യം വയ്ക്കാം."
+  },
+  {
+   "prompt": "5 + 6 = 11. തുടർച്ചയായ രണ്ടു സംഖ്യകളുടെ തുക —",
+   "options": [
+    "ഒറ്റസംഖ്യ",
+    "ഇരട്ടസംഖ്യ",
+    "പൂജ്യം",
+    "പത്ത്"
+   ],
+   "correct_index": 0,
+   "explanation": "എപ്പോഴും ഒറ്റസംഖ്യ കിട്ടും."
+  }
+ ]
+}

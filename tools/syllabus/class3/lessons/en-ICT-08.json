@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-08",
+ "grade": 3,
+ "subject": "ICT",
+ "chapter_no": 8,
+ "lang": "en",
+ "title": "Let's Sort the Garbage",
+ "subtitle": "Putting waste in the right box",
+ "hero_picture": "Two children, Amy and Varun, sorting household waste into colourful corporation litter bins: green for food waste, blue for plastic, others for paper and glass.",
+ "sections": [
+  {
+   "heading": "Household Garbage",
+   "text": [
+    "Amy and Varun collected the household garbage.",
+    "There are food waste, plastic, paper and glass.",
+    "In which box shall we put each one?"
+   ],
+   "points": [
+    "Many kinds of waste",
+    "Decide the box",
+    "Help Amy and Varun"
+   ],
+   "caption": "Sorting at home",
+   "picture": "A pile of household garbage: vegetable peels, plastic bottles, paper, a broken glass bottle and old batteries, two children deciding where each goes."
+  },
+  {
+   "heading": "Separate Boxes",
+   "text": [
+    "Food waste goes in one box; it can become compost.",
+    "Plastic, paper and glass go in separate boxes for recycling.",
+    "Sorting keeps our surroundings clean."
+   ],
+   "points": [
+    "Food waste",
+    "Plastic, paper, glass",
+    "Recycle"
+   ],
+   "caption": "Colourful bins",
+   "picture": "Colour-coded litter bins in a row with simple picture symbols (a leaf, a bottle, paper, glass) and children dropping waste into the right ones."
+  },
+  {
+   "heading": "Waste Challenge Game",
+   "text": [
+    "Open the Waste Challenge game on the computer.",
+    "Sort each waste material separately.",
+    "Drag each item to the right box."
+   ],
+   "points": [
+    "Waste Challenge",
+    "Sort each item",
+    "Drag to the box"
+   ],
+   "caption": "Sorting on the computer",
+   "picture": "A child at a computer playing a waste challenge game, sorting waste items into the right boxes on screen."
+  },
+  {
+   "heading": "Clean the Street",
+   "text": [
+    "Collect the waste falling on the ground and put it in the right boxes.",
+    "Use the arrow keys to move the vehicle.",
+    "A clean place is a healthy place."
+   ],
+   "points": [
+    "Collect waste",
+    "Arrow keys",
+    "Clean and healthy"
+   ],
+   "caption": "Cleaning the street",
+   "picture": "A small garbage truck in a game collecting waste from the ground as a child presses arrow keys, a clean green street afterwards."
+  }
+ ],
+ "rhyme": [
+  "Peels in green and bottles in blue,",
+  "Paper and glass, separate too,",
+  "Sort the waste, keep it clean,",
+  "Make our village fresh and green!"
+ ],
+ "activity": "For one week, help your family sort waste at home into food waste, plastic and paper. Note what you collected.",
+ "talk": [
+  "Why should we sort waste?",
+  "Which waste can become compost?",
+  "How do you move the vehicle in the game?"
+ ],
+ "summary": "Household waste should be sorted into separate boxes: food waste, plastic, paper and glass. In the Waste Challenge game, we sort each item into the right box and keep the street clean.",
+ "questions": [
+  {
+   "prompt": "Vegetable peels go into the box for —",
+   "options": [
+    "Food waste",
+    "Glass",
+    "Plastic",
+    "Batteries"
+   ],
+   "correct_index": 0,
+   "explanation": "Peels are food waste."
+  },
+  {
+   "prompt": "Which waste can become compost?",
+   "options": [
+    "Food waste",
+    "Plastic",
+    "Glass",
+    "Metal"
+   ],
+   "correct_index": 0,
+   "explanation": "Food waste decomposes into compost."
+  },
+  {
+   "prompt": "A plastic bottle should be —",
+   "options": [
+    "Sorted for recycling",
+    "Burned",
+    "Thrown in the river",
+    "Buried in the garden"
+   ],
+   "correct_index": 0,
+   "explanation": "Plastic is sorted for recycling."
+  },
+  {
+   "prompt": "In the game, the vehicle is moved with —",
+   "options": [
+    "Arrow keys",
+    "The mouse wheel",
+    "The printer",
+    "The speaker"
+   ],
+   "correct_index": 0,
+   "explanation": "Use the arrow keys."
+  },
+  {
+   "prompt": "Sorting waste keeps our surroundings —",
+   "options": [
+    "Clean",
+    "Dirty",
+    "Noisy",
+    "Dark"
+   ],
+   "correct_index": 0,
+   "explanation": "Sorting helps keep places clean."
+  }
+ ]
+}

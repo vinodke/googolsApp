@@ -1,0 +1,157 @@
+{
+ "key": "en-MATHS-04",
+ "grade": 3,
+ "subject": "Mathematics",
+ "chapter_no": 4,
+ "lang": "en",
+ "title": "Let's Share",
+ "subtitle": "Equal groups and sharing",
+ "hero_picture": "Children playing the 'standing together' game on a school ground, forming small equal groups and holding hands, a teacher clapping.",
+ "sections": [
+  {
+   "heading": "Stand Together, Friends!",
+   "text": [
+    "20 children played the 'standing together' game.",
+    "When told 'Five together', they made 4 groups of 5.",
+    "Making equal groups is called division."
+   ],
+   "points": [
+    "Equal groups",
+    "20 in groups of 5 = 4",
+    "Division"
+   ],
+   "caption": "The grouping game",
+   "picture": "Twenty children making equal groups of five on the playground when the teacher calls 'Five together', some laughing."
+  },
+  {
+   "heading": "Sharing Mangoes",
+   "text": [
+    "The mangoes were shared equally among four classes.",
+    "12 mangoes shared by 4: each class gets 3.",
+    "Everyone gets the same — that is fair sharing."
+   ],
+   "points": [
+    "Share equally",
+    "12 ÷ 4 = 3",
+    "Fair to all"
+   ],
+   "caption": "Mangoes for four classes",
+   "picture": "Ripe yellow mangoes and unripe green mangoes being shared equally into four baskets for four classes."
+  },
+  {
+   "heading": "Manchadi Game",
+   "text": [
+    "There are 12 manchadi seeds in a bowl.",
+    "Shared between 2 children, each gets 6. Among 3, each gets 4.",
+    "12 ÷ 3 = 4."
+   ],
+   "points": [
+    "Divide into 2, 3, 4",
+    "Same seeds, different groups",
+    "The ÷ sign"
+   ],
+   "caption": "Sharing manchadi seeds",
+   "picture": "Red manchadi seeds collected under a manchadi tree, shared equally into three small bowls by children."
+  },
+  {
+   "heading": "Kitchen Garden",
+   "text": [
+    "45 pots were arranged in 5 equal rows.",
+    "Each row has 45 ÷ 5 = 9 pots.",
+    "Division and multiplication are friends: 5 × 9 = 45."
+   ],
+   "points": [
+    "Rows of pots",
+    "45 ÷ 5 = 9",
+    "Check by multiplying"
+   ],
+   "caption": "Pots in rows",
+   "picture": "A school kitchen garden with 45 potted saplings arranged in five equal rows, children watering them."
+  },
+  {
+   "heading": "Sweets and Benches",
+   "text": [
+    "15 sweets shared by 3 children: each gets 5.",
+    "28 children, 4 on each bench: 28 ÷ 4 = 7 benches.",
+    "Division tells how many in each group or how many groups."
+   ],
+   "points": [
+    "How many each?",
+    "How many groups?",
+    "Story sums"
+   ],
+   "caption": "Benches in the class",
+   "picture": "A classroom with benches, four children sitting on each bench, and a toy train in the school park with equal compartments."
+  }
+ ],
+ "rhyme": [
+  "Share the mangoes, share the sweets,",
+  "Equal groups for all the seats,",
+  "Twelve by three is four each friend,",
+  "Fair sharing till the end!"
+ ],
+ "activity": "Take 24 beads or seeds. Share them equally into 2, 3, 4, 6 and 8 groups. Write how many are in each group.",
+ "talk": [
+  "If 10 sweets are shared by 2 children, how many does each get?",
+  "How can multiplication check a division?",
+  "Why is equal sharing fair?"
+ ],
+ "summary": "Sharing equally or making equal groups is division. 12 ÷ 3 = 4 means 12 shared among 3 gives 4 each. Multiplication can check division: 3 × 4 = 12.",
+ "questions": [
+  {
+   "prompt": "20 children in groups of 5 make how many groups?",
+   "options": [
+    "4",
+    "5",
+    "15",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "20 ÷ 5 = 4."
+  },
+  {
+   "prompt": "12 seeds shared by 3 children — each gets?",
+   "options": [
+    "4",
+    "3",
+    "9",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "12 ÷ 3 = 4."
+  },
+  {
+   "prompt": "45 pots in 5 rows — how many in each row?",
+   "options": [
+    "9",
+    "8",
+    "40",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "45 ÷ 5 = 9."
+  },
+  {
+   "prompt": "15 sweets shared by 3 children — each gets?",
+   "options": [
+    "5",
+    "3",
+    "12",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "15 ÷ 3 = 5."
+  },
+  {
+   "prompt": "28 children, 4 on each bench — how many benches?",
+   "options": [
+    "7",
+    "6",
+    "8",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "28 ÷ 4 = 7."
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "key": "en-MATHS-11",
+ "grade": 3,
+ "subject": "Mathematics",
+ "chapter_no": 11,
+ "lang": "en",
+ "title": "Let's Measure",
+ "subtitle": "Centimetres and metres",
+ "hero_picture": "Children playing a game of rolling marbles on a school verandah, measuring the distance with their feet and a ruler, a teacher smiling.",
+ "sections": [
+  {
+   "heading": "Rolling Marbles",
+   "text": [
+    "Allen and his friend measured how far a marble rolled using their feet.",
+    "Their answers were different! Feet are not the same size.",
+    "So we need a standard unit to measure."
+   ],
+   "points": [
+    "Measure with feet",
+    "Different answers",
+    "Need a common unit"
+   ],
+   "caption": "Measuring with feet",
+   "picture": "Two children measuring the distance a marble rolled with their feet and getting different answers, puzzled faces."
+  },
+  {
+   "heading": "Centimetres",
+   "text": [
+    "On a scale, the gap between two long lines is 1 centimetre.",
+    "Place the object at zero and read where it ends.",
+    "A pencil may be 15 centimetres long."
+   ],
+   "points": [
+    "1 centimetre",
+    "Start at zero",
+    "Measure small things"
+   ],
+   "caption": "Using a scale",
+   "picture": "A ruler with centimetre marks (no digits) placed beside a pencil, a pen and an eraser on a desk to measure them."
+  },
+  {
+   "heading": "One Metre",
+   "text": [
+    "Mother's sari was too long to measure with a small scale.",
+    "Join paper strips to make a long scale of 100 centimetres.",
+    "100 centimetres = 1 metre."
+   ],
+   "points": [
+    "Long things need a long scale",
+    "100 cm = 1 m",
+    "Guess, then measure"
+   ],
+   "caption": "Making a metre",
+   "picture": "Five paper strips joined end to end on the classroom floor to make a long one-metre measuring tape, children measuring a desk and the blackboard."
+  },
+  {
+   "heading": "How Tall? How Thick?",
+   "text": [
+    "Measure your height and your friends' heights.",
+    "Which objects in the class are more than 1 metre tall?",
+    "Wrap a string around a pillar to measure how thick it is."
+   ],
+   "points": [
+    "Height",
+    "Metre and centimetre",
+    "Around a pillar"
+   ],
+   "caption": "Measuring heights",
+   "picture": "Children measuring each other's height against a wall with a long paper tape, and the winners of a jumping contest standing on steps of different heights."
+  },
+  {
+   "heading": "Total Length",
+   "text": [
+    "Make a rectangle with eerkkil bits and find the total length around it.",
+    "When ribbons are tied into a ring, some length is used in the knot.",
+    "Measure carefully and add the lengths."
+   ],
+   "points": [
+    "Add lengths",
+    "Around a shape",
+    "Careful measuring"
+   ],
+   "caption": "Adding lengths",
+   "picture": "A child wrapping a string around a round pillar to measure its thickness, and ribbons tied together into a ring."
+  }
+ ],
+ "rhyme": [
+  "Hand-spans, feet, they're not the same,",
+  "A scale will help us in this game,",
+  "A hundred centimetres, so it's said,",
+  "Make one metre — from toe to head!"
+ ],
+ "activity": "Guess the length of your bed, a door and a table at home. Then measure them with a tape and write both answers.",
+ "talk": [
+  "Why did Allen and his friend get different answers?",
+  "How many centimetres make a metre?",
+  "Is your height more or less than 1 metre?"
+ ],
+ "summary": "Measuring with feet or hand-spans gives different answers, so we use standard units. Small lengths are measured in centimetres and long lengths in metres. 100 centimetres make 1 metre.",
+ "questions": [
+  {
+   "prompt": "100 centimetres = ?",
+   "options": [
+    "1 metre",
+    "10 metres",
+    "1 kilogram",
+    "100 metres"
+   ],
+   "correct_index": 0,
+   "explanation": "100 cm make 1 m."
+  },
+  {
+   "prompt": "Which is best measured in centimetres?",
+   "options": [
+    "A pencil",
+    "A road",
+    "A river",
+    "A train"
+   ],
+   "correct_index": 0,
+   "explanation": "Small things are measured in cm."
+  },
+  {
+   "prompt": "Why do we need a scale?",
+   "options": [
+    "Everyone's feet are different",
+    "Scales are pretty",
+    "Feet are too long",
+    "To draw only"
+   ],
+   "correct_index": 0,
+   "explanation": "A standard unit gives the same answer."
+  },
+  {
+   "prompt": "Where should we start measuring on a scale?",
+   "options": [
+    "At zero",
+    "At 5",
+    "At the end",
+    "Anywhere"
+   ],
+   "correct_index": 0,
+   "explanation": "Place one end at zero."
+  },
+  {
+   "prompt": "Which is more than 1 metre tall?",
+   "options": [
+    "A door",
+    "A pencil",
+    "An eraser",
+    "A spoon"
+   ],
+   "correct_index": 0,
+   "explanation": "A door is about 2 metres tall."
+  }
+ ]
+}

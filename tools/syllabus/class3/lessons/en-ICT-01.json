@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-01",
+ "grade": 3,
+ "subject": "ICT",
+ "chapter_no": 1,
+ "lang": "en",
+ "title": "Which Train is it?",
+ "subtitle": "Finding the right train by its features",
+ "hero_picture": "Children at a railway station with toy trains of different colours and shapes, a computer screen nearby showing a colourful train puzzle game.",
+ "sections": [
+  {
+   "heading": "Our Train",
+   "text": [
+    "To travel, we must get into the right train.",
+    "Trains differ in colour, shape and the number of coaches.",
+    "Look carefully at every detail."
+   ],
+   "points": [
+    "Colours",
+    "Shapes",
+    "Number of coaches"
+   ],
+   "caption": "Look at every train",
+   "picture": "Several toy trains with engines and coaches of different colours and patterns on parallel tracks, a child comparing them."
+  },
+  {
+   "heading": "The Train Game",
+   "text": [
+    "Open the Playbox and find the Logic Railroad game.",
+    "A train is shown for a short time. Remember it!",
+    "Then pick the same train from many."
+   ],
+   "points": [
+    "Open Playbox",
+    "Logic Railroad",
+    "Remember the train"
+   ],
+   "caption": "Logic Railroad",
+   "picture": "A child at a computer playing a train-matching logic game, a friendly robot beside the monitor, colourful train pictures on the screen."
+  },
+  {
+   "heading": "Drag and Click OK",
+   "text": [
+    "Drag the right train up with the mouse.",
+    "Don't forget to press OK.",
+    "Forgot the train? Click to see it again."
+   ],
+   "points": [
+    "Use the mouse",
+    "Drag up",
+    "Press OK"
+   ],
+   "caption": "Drag the train",
+   "picture": "A child dragging a train picture upward on a computer screen with a mouse and clicking a big green OK button."
+  },
+  {
+   "heading": "Next Level",
+   "text": [
+    "Each level is a little harder.",
+    "Play all the levels.",
+    "Watching carefully helps memory."
+   ],
+   "points": [
+    "Levels get harder",
+    "Play all levels",
+    "Sharpen your memory"
+   ],
+   "caption": "Stars for each level",
+   "picture": "Children cheering as a computer screen shows stars for completing a level, a teacher smiling."
+  }
+ ],
+ "rhyme": [
+  "Coaches red and engines blue,",
+  "Look again, which train is true?",
+  "Drag it up and press OK,",
+  "Off we go on our way!"
+ ],
+ "activity": "Draw two trains that look almost the same. Ask a friend to find three differences.",
+ "talk": [
+  "How are trains different from one another?",
+  "Why must we press OK?",
+  "How does this game help our memory?"
+ ],
+ "summary": "We can identify a train by its colour, shape and coaches. In the Logic Railroad game, we remember a train, drag the matching one up and press OK.",
+ "questions": [
+  {
+   "prompt": "Where do we find the Logic Railroad game?",
+   "options": [
+    "Playbox",
+    "Notepad",
+    "Calculator",
+    "Camera"
+   ],
+   "correct_index": 0,
+   "explanation": "Open the Playbox to find it."
+  },
+  {
+   "prompt": "After choosing the train, we must press —",
+   "options": [
+    "OK",
+    "Delete",
+    "Shut down",
+    "Print"
+   ],
+   "correct_index": 0,
+   "explanation": "Pressing OK checks the answer."
+  },
+  {
+   "prompt": "Which device do we use to drag?",
+   "options": [
+    "Mouse",
+    "Speaker",
+    "Printer",
+    "Monitor"
+   ],
+   "correct_index": 0,
+   "explanation": "We drag with the mouse."
+  },
+  {
+   "prompt": "The game helps improve our —",
+   "options": [
+    "Memory",
+    "Height",
+    "Voice",
+    "Weight"
+   ],
+   "correct_index": 0,
+   "explanation": "Remembering the train trains our memory."
+  },
+  {
+   "prompt": "Trains can differ in —",
+   "options": [
+    "Colour and coaches",
+    "Smell",
+    "Taste",
+    "Temperature"
+   ],
+   "correct_index": 0,
+   "explanation": "Look at colour, shape and coaches."
+  }
+ ]
+}

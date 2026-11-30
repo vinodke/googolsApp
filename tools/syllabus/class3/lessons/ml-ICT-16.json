@@ -1,0 +1,142 @@
+{
+ "key": "ml-ICT-16",
+ "grade": 3,
+ "subject": "വിവരവിനിമയ സാങ്കേതികവിദ്യ",
+ "chapter_no": 16,
+ "lang": "ml",
+ "title": "ജില്ല തിരിച്ചറിയാം",
+ "subtitle": "കേരളത്തിലെ ജില്ലകളും ഉത്സവങ്ങളും",
+ "hero_picture": "A colourful outline map of Kerala made of 14 differently coloured districts (no labels), surrounded by festival pictures: a boat race, an elephant procession and a theyyam.",
+ "sections": [
+  {
+   "heading": "കേരളത്തിലെ ഉത്സവങ്ങൾ",
+   "text": [
+    "കേരളത്തിൽ പ്രശസ്തമായ ധാരാളം ആഘോഷങ്ങളുണ്ട്.",
+    "വള്ളംകളി, ആനകളുള്ള പൂരം, തെയ്യം തുടങ്ങിയവ.",
+    "ഓരോന്നും ഏതു ജില്ലയിലേതെന്ന് കണ്ടെത്താം!"
+   ],
+   "points": [
+    "വള്ളംകളി",
+    "പൂരം",
+    "തെയ്യം"
+   ],
+   "caption": "ഉത്സവചിത്രങ്ങൾ",
+   "picture": "Kerala festivals: a snake boat race on a backwater, elephants with golden caparisons at a temple festival, a theyyam performer, a Kathakali dancer."
+  },
+  {
+   "heading": "ഭൂപടത്തിൽ കണ്ടെത്താം",
+   "text": [
+    "14 ജില്ലകളുള്ള കേരളഭൂപടം നോക്കാം.",
+    "വടക്കേയറ്റത്ത് കാസർകോട്; തെക്കേയറ്റത്ത് തിരുവനന്തപുരം.",
+    "നിന്റെ ജില്ല ഭൂപടത്തിൽ കണ്ടെത്താം."
+   ],
+   "points": [
+    "14 ജില്ലകൾ",
+    "വടക്കുമുതൽ തെക്കുവരെ",
+    "നിന്റെ ജില്ല"
+   ],
+   "caption": "കേരളഭൂപടം",
+   "picture": "Children matching festival pictures to places on a big Kerala map on the classroom wall, drawing lines with ribbons."
+  },
+  {
+   "heading": "ടക്സ് പെയിന്റിൽ ഭൂപടം",
+   "text": [
+    "ടക്സ് പെയിന്റ് തുറന്ന് കേരളഭൂപടം കണ്ടെത്താം.",
+    "ആരോകീകൾകൊണ്ട് ചിത്രങ്ങൾ നോക്കാം.",
+    "കേരളഭൂപടം തുറക്കാം."
+   ],
+   "points": [
+    "ടക്സ് പെയിന്റ്",
+    "ഭൂപടം കണ്ടെത്താം",
+    "തുറക്കാം"
+   ],
+   "caption": "ടക്സ് പെയിന്റിലെ ഭൂപടം",
+   "picture": "A child at a computer using Tux Paint to open a Kerala map and fill districts with different colours (no text)."
+  },
+  {
+   "heading": "ജില്ലകൾക്ക് നിറം",
+   "text": [
+    "ഒരു നിറം തിരഞ്ഞെടുത്ത് ജില്ലയിൽ നിറയ്ക്കാം.",
+    "അയൽജില്ലകൾക്ക് വ്യത്യസ്ത നിറങ്ങൾ നൽകാം.",
+    "ഇപ്പോൾ ഭൂപടം വായിക്കാൻ എളുപ്പം!"
+   ],
+   "points": [
+    "നിറം നിറയ്ക്കാം",
+    "അയൽജില്ലകൾ വേറെ നിറം",
+    "വായിക്കാൻ എളുപ്പം"
+   ],
+   "caption": "ഭൂപടത്തിന് നിറം",
+   "picture": "A finished colourful Kerala district map on the screen, neighbouring districts in different colours, children clapping."
+  }
+ ],
+ "rhyme": [
+  "പതിനാലു ജില്ലകൾ നിരനിരയായ്,",
+  "കാസർകോടുമുതൽ തെക്കോളം,",
+  "ഓരോന്നിനും നിറമേകാം,",
+  "നമ്മുടെ കേരളം സുന്ദരമാം!"
+ ],
+ "activity": "കേരളഭൂപടം വരച്ച് നിന്റെ ജില്ലയ്ക്ക് നിറം നൽകി അയൽജില്ലകളുടെ പേരുകൾ എഴുതൂ.",
+ "talk": [
+  "കേരളത്തിൽ എത്ര ജില്ലകൾ?",
+  "കേരളത്തിന്റെ വടക്കേയറ്റത്തെ ജില്ല?",
+  "അയൽജില്ലകൾക്ക് വ്യത്യസ്ത നിറം നൽകുന്നത് എന്തിന്?"
+ ],
+ "summary": "കേരളത്തിൽ 14 ജില്ലകളും ധാരാളം ഉത്സവങ്ങളുമുണ്ട്. ഭൂപടത്തിൽ ജില്ലകൾ കണ്ടെത്തി, ടക്സ് പെയിന്റിൽ കേരളഭൂപടം തുറന്ന് അയൽജില്ലകൾക്ക് വ്യത്യസ്ത നിറം നൽകി.",
+ "questions": [
+  {
+   "prompt": "കേരളത്തിൽ എത്ര ജില്ലകൾ?",
+   "options": [
+    "14",
+    "10",
+    "12",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "കേരളത്തിൽ 14 ജില്ലകൾ."
+  },
+  {
+   "prompt": "വടക്കേയറ്റത്തെ ജില്ല?",
+   "options": [
+    "കാസർകോട്",
+    "കൊല്ലം",
+    "കോട്ടയം",
+    "തൃശ്ശൂർ"
+   ],
+   "correct_index": 0,
+   "explanation": "കാസർകോടാണ് വടക്കേയറ്റം."
+  },
+  {
+   "prompt": "തലസ്ഥാനമായ തിരുവനന്തപുരം —",
+   "options": [
+    "തെക്കേയറ്റത്ത്",
+    "വടക്കേയറ്റത്ത്",
+    "നടുവിൽ",
+    "കിഴക്ക്"
+   ],
+   "correct_index": 0,
+   "explanation": "തെക്കേയറ്റത്താണ്."
+  },
+  {
+   "prompt": "ഭൂപടത്തിന് നിറം നൽകിയത് —",
+   "options": [
+    "ടക്സ് പെയിന്റിൽ",
+    "കാൽക്കുലേറ്ററിൽ",
+    "മ്യൂസിക് പ്ലെയറിൽ",
+    "ക്ലോക്കിൽ"
+   ],
+   "correct_index": 0,
+   "explanation": "ടക്സ് പെയിന്റ് ഉപയോഗിച്ചു."
+  },
+  {
+   "prompt": "അയൽജില്ലകൾക്ക് —",
+   "options": [
+    "വ്യത്യസ്ത നിറം",
+    "ഒരേ നിറം",
+    "നിറമില്ല",
+    "കറുപ്പ് മാത്രം"
+   ],
+   "correct_index": 0,
+   "explanation": "വ്യത്യസ്ത നിറം അതിരുകൾ വ്യക്തമാക്കും."
+  }
+ ]
+}

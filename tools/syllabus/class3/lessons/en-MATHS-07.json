@@ -1,0 +1,157 @@
+{
+ "key": "en-MATHS-07",
+ "grade": 3,
+ "subject": "Mathematics",
+ "chapter_no": 7,
+ "lang": "en",
+ "title": "Let's Draw",
+ "subtitle": "Triangles, rectangles, circles and patterns",
+ "hero_picture": "A Kerala school decorated for a welcome fest with triangle festoons, children Anu, Subi and a new boy Vidhu making a greeting card with dots and a paper boat.",
+ "sections": [
+  {
+   "heading": "Shapes in a Paper Boat",
+   "text": [
+    "Vidhu gave his friends a paper boat.",
+    "When we unfold it, we see triangles and rectangles in the folds.",
+    "Count how many of each shape you get."
+   ],
+   "points": [
+    "Fold and unfold",
+    "Triangles and rectangles",
+    "Count the shapes"
+   ],
+   "caption": "Shapes in a paper boat",
+   "picture": "A colourful paper boat being unfolded on a desk to show the triangles and rectangles made by its folds, a girl pasting the cut shapes in a notebook."
+  },
+  {
+   "heading": "Making Shapes with Sticks",
+   "text": [
+    "Anu and friends made shapes with eerkkil sticks.",
+    "A triangle needs 3 sticks. A rectangle needs 4 sticks.",
+    "With 24 sticks, how many triangles can you make?"
+   ],
+   "points": [
+    "Triangle: 3 sides",
+    "Rectangle: 4 sides",
+    "24 sticks = 8 triangles"
+   ],
+   "caption": "Stick shapes",
+   "picture": "Children making rectangles and triangles with thin coconut-leaf sticks (eerkkil) of the same length on a classroom floor."
+  },
+  {
+   "heading": "Pictures in Tiles",
+   "text": [
+    "The new classroom floor has tiles with lovely designs.",
+    "A rectangle can be cut into two triangles along a line.",
+    "Make your own tile design by joining dots."
+   ],
+   "points": [
+    "Tile designs",
+    "Cut into triangles",
+    "Join the dots"
+   ],
+   "caption": "Tile patterns",
+   "picture": "Beautiful floor tile designs made of triangles, squares and rectangles in a smart classroom, children drawing their own tile designs on dotted paper."
+  },
+  {
+   "heading": "Shapes Around Us",
+   "text": [
+    "A brick and a matchbox are rectangular blocks.",
+    "A football and an orange are like balls (spheres).",
+    "Find such shapes in your school."
+   ],
+   "points": [
+    "Rectangular blocks",
+    "Ball shapes",
+    "Look around you"
+   ],
+   "caption": "Blocks and balls",
+   "picture": "Everyday objects shaped like rectangular blocks and balls: a brick, a matchbox, a book, a football, an orange and a marble, sorted into two groups."
+  },
+  {
+   "heading": "Patterns",
+   "text": [
+    "Vidhu made a table cloth by vegetable printing.",
+    "Shapes repeat in a pattern: triangle, square, triangle, square...",
+    "Draw what comes next in a pattern."
+   ],
+   "points": [
+    "Vegetable printing",
+    "Repeating shapes",
+    "What comes next?"
+   ],
+   "caption": "Shape patterns",
+   "picture": "Vegetable printing: a child stamping a table cloth with cut lady's finger, potato and onion pieces dipped in paint to make a repeating pattern of shapes."
+  }
+ ],
+ "rhyme": [
+  "Three sticks make a triangle,",
+  "Four sticks make a rectangle,",
+  "Fold a boat and look inside,",
+  "Shapes are hiding side by side!"
+ ],
+ "activity": "Make a greeting card for a friend using only triangles, rectangles and circles. Count each shape you used.",
+ "talk": [
+  "How many sticks do you need for two triangles?",
+  "Name two things shaped like a rectangular block.",
+  "Can you make a pattern with leaves and flowers?"
+ ],
+ "summary": "Triangles have 3 sides and rectangles have 4 sides. We can find shapes in paper boats, tiles and things around us. Shapes can be joined to make pictures and repeated to make patterns.",
+ "questions": [
+  {
+   "prompt": "How many sides does a triangle have?",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "A triangle has 3 sides."
+  },
+  {
+   "prompt": "How many sticks make 2 rectangles (not sharing sides)?",
+   "options": [
+    "8",
+    "6",
+    "4",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "Each rectangle needs 4 sticks: 4 + 4 = 8."
+  },
+  {
+   "prompt": "Which is a rectangular block?",
+   "options": [
+    "Brick",
+    "Ball",
+    "Orange",
+    "Marble"
+   ],
+   "correct_index": 0,
+   "explanation": "A brick has flat rectangular faces."
+  },
+  {
+   "prompt": "A rectangle cut along a corner-to-corner line gives —",
+   "options": [
+    "Two triangles",
+    "Two circles",
+    "Three squares",
+    "One triangle"
+   ],
+   "correct_index": 0,
+   "explanation": "The diagonal cuts it into two triangles."
+  },
+  {
+   "prompt": "Triangle, square, triangle, square, ... What next?",
+   "options": [
+    "Triangle",
+    "Square",
+    "Circle",
+    "Star"
+   ],
+   "correct_index": 0,
+   "explanation": "The pattern repeats triangle, square."
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "key": "en-ENG-02",
+ "grade": 3,
+ "subject": "English",
+ "chapter_no": 2,
+ "lang": "ml",
+ "title": "Honesty Pays",
+ "subtitle": "The farmer and his gold coin",
+ "hero_picture": "A hardworking Kerala-style farmer holding a shining gold coin in his palm in front of his small village hut, a grand palace with a high wall in the distance.",
+ "sections": [
+  {
+   "heading": "The Farmer's Coin",
+   "text": [
+    "A hardworking and honest farmer lived near the palace.",
+    "After many years of work, he bought a gold coin.",
+    "\"This is mine, the result of my hard work,\" he said."
+   ],
+   "points": [
+    "Hard work",
+    "Saving for the future",
+    "One shining coin"
+   ],
+   "caption": "The farmer's gold coin",
+   "picture": "A poor but smiling farmer in a village holding up one shining gold coin, his tools and a small hut behind him, paddy fields around."
+  },
+  {
+   "heading": "A Safe Place",
+   "text": [
+    "The farmer found a loose brick in the palace wall.",
+    "He kept the coin in the gap and put the brick back.",
+    "\"Be safe here, my dear coin!\" he whispered."
+   ],
+   "points": [
+    "A loose brick",
+    "Hiding the coin",
+    "Walking home happily"
+   ],
+   "caption": "Hiding the coin in the wall",
+   "picture": "A farmer tiptoeing beside a high palace wall, pulling out a loose brick and placing a gold coin in the gap, looking around carefully."
+  },
+  {
+   "heading": "Caught!",
+   "text": [
+    "One day there was a carnival. The farmer wanted to take his wife.",
+    "He ran to the wall to take his coin. A guard shouted, \"Who is there?\"",
+    "The soldiers caught him and took him to the king."
+   ],
+   "points": [
+    "The carnival",
+    "The king sees him",
+    "To the royal court"
+   ],
+   "caption": "Soldiers catch the farmer",
+   "picture": "A frightened farmer near the palace wall, a king watching from a balcony, two soldiers running toward the farmer, festive carnival flags in the distance."
+  },
+  {
+   "heading": "The King's Offer",
+   "text": [
+    "The farmer told the king the whole story.",
+    "\"Take two coins... ten coins... a thousand coins!\" said the king.",
+    "But the farmer wanted only his own coin."
+   ],
+   "points": [
+    "The farmer tells the truth",
+    "The king tests him",
+    "He refuses many coins"
+   ],
+   "caption": "The king's test",
+   "picture": "A royal court with a smiling king on a throne offering a big bag of gold coins, the honest farmer standing politely with folded hands, shaking his head."
+  },
+  {
+   "heading": "A Clever Idea",
+   "text": [
+    "\"I will give you half of my kingdom,\" said the king.",
+    "\"I will take the half where my coin is kept, and give the kingdom back!\"",
+    "The king admired his honesty and gave him his coin and a gift."
+   ],
+   "points": [
+    "A clever answer",
+    "Honesty is rewarded",
+    "Hard work pays"
+   ],
+   "caption": "Honesty pays",
+   "picture": "The king laughing happily and giving the farmer his own coin and a box of glittering gold coins as a gift, the farmer's wife smiling, carnival lights outside."
+  }
+ ],
+ "rhyme": [
+  "Work all day and save with care,",
+  "Tell the truth and always share,",
+  "A coin of gold is good to hold,",
+  "But honesty is worth more than gold!"
+ ],
+ "activity": "Draw three workers you see near your home and the tools they use. Write one line about each.",
+ "talk": [
+  "Where did the farmer hide his coin?",
+  "Why did the farmer refuse the king's coins?",
+  "What was the farmer's clever idea?"
+ ],
+ "summary": "The honest farmer worked hard for one gold coin. He told the king the truth and refused other coins. His honesty and clever idea won the king's heart. Honesty pays.",
+ "questions": [
+  {
+   "prompt": "Where did the farmer hide his gold coin?",
+   "options": [
+    "In the palace wall",
+    "Under his bed",
+    "In a tree",
+    "In a well"
+   ],
+   "correct_index": 0,
+   "explanation": "He kept it behind a loose brick in the palace wall."
+  },
+  {
+   "prompt": "Why did the farmer go back for the coin?",
+   "options": [
+    "To take his wife to the carnival",
+    "To buy land",
+    "To give it to the king",
+    "To buy a cow"
+   ],
+   "correct_index": 0,
+   "explanation": "His wife wished to see the carnival."
+  },
+  {
+   "prompt": "What did the farmer want from the king?",
+   "options": [
+    "Only his own coin",
+    "Half the kingdom",
+    "A thousand coins",
+    "A palace"
+   ],
+   "correct_index": 0,
+   "explanation": "His own coin was precious to him."
+  },
+  {
+   "prompt": "What did the king admire?",
+   "options": [
+    "The farmer's honesty",
+    "The farmer's dress",
+    "The farmer's house",
+    "The farmer's song"
+   ],
+   "correct_index": 0,
+   "explanation": "He admired his hard work and honesty."
+  },
+  {
+   "prompt": "In 'The Little Red Hen', who did all the work?",
+   "options": [
+    "The hen",
+    "The cow",
+    "The dog",
+    "The pig"
+   ],
+   "correct_index": 0,
+   "explanation": "The hen worked alone while her friends played."
+  }
+ ]
+}

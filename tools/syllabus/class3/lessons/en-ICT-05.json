@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-05",
+ "grade": 3,
+ "subject": "ICT",
+ "chapter_no": 5,
+ "lang": "en",
+ "title": "So Many Shapes!",
+ "subtitle": "Completing shape patterns",
+ "hero_picture": "A colourful classroom wall with shape patterns of circles, triangles, squares and stars, a child at a computer arranging shapes.",
+ "sections": [
+  {
+   "heading": "Complete the Pattern",
+   "text": [
+    "Shapes can be arranged in a fixed pattern.",
+    "Look at the first few shapes and find the rule.",
+    "Then choose the shape that comes next."
+   ],
+   "points": [
+    "Look carefully",
+    "Find the rule",
+    "Choose the next shape"
+   ],
+   "caption": "What comes next?",
+   "picture": "A row of coloured shapes in a repeating pattern with one empty place at the end, a child choosing the right shape from a basket."
+  },
+  {
+   "heading": "Shape Patterns Game",
+   "text": [
+    "Open eduActiv8, Grade 3, Mathematics, Patterns, Shape Patterns.",
+    "Drag shapes from the second row so the first row forms a pattern.",
+    "Play all the levels."
+   ],
+   "points": [
+    "eduActiv8",
+    "Drag shapes",
+    "All levels"
+   ],
+   "caption": "Shape patterns on the computer",
+   "picture": "A child at a computer dragging shapes from a lower row into an upper row to complete a pattern in a shape-patterns game."
+  },
+  {
+   "heading": "Patterns in Art",
+   "text": [
+    "Rangoli and kolam use repeating shapes.",
+    "Cloth designs and tiles have patterns too.",
+    "Patterns make things beautiful."
+   ],
+   "points": [
+    "Rangoli",
+    "Cloth and tiles",
+    "Beautiful patterns"
+   ],
+   "caption": "Patterns in rangoli",
+   "picture": "Rangoli on a Kerala doorstep made of repeating flower and diamond shapes in bright powders, a girl finishing it."
+  },
+  {
+   "heading": "Well Done!",
+   "text": [
+    "Each level brings a new pattern.",
+    "Think before you drag.",
+    "Practice makes you quicker."
+   ],
+   "points": [
+    "New patterns",
+    "Think first",
+    "Practise"
+   ],
+   "caption": "Stars for patterns",
+   "picture": "A child receiving stars on a computer screen for completing all levels, classmates clapping."
+  }
+ ],
+ "rhyme": [
+  "Circle, star and square in a line,",
+  "Repeat them all, the pattern's fine,",
+  "Drag the shape and fill the space,",
+  "Patterns put a smile on your face!"
+ ],
+ "activity": "Draw a rangoli pattern using only circles and triangles. Colour it in a repeating way.",
+ "talk": [
+  "Where do you see shape patterns at home?",
+  "How do you find what comes next in a pattern?",
+  "Which level was hardest?"
+ ],
+ "summary": "Shapes arranged in a fixed order make a pattern. We find the rule to complete it. In the Shape Patterns game, we drag shapes to complete the pattern.",
+ "questions": [
+  {
+   "prompt": "Circle, square, circle, square, ... next?",
+   "options": [
+    "Circle",
+    "Square",
+    "Triangle",
+    "Star"
+   ],
+   "correct_index": 0,
+   "explanation": "Circle and square repeat."
+  },
+  {
+   "prompt": "In the game we drag shapes from the —",
+   "options": [
+    "Second row",
+    "Keyboard",
+    "Speaker",
+    "Printer"
+   ],
+   "correct_index": 0,
+   "explanation": "We drag from the second row."
+  },
+  {
+   "prompt": "Rangoli uses —",
+   "options": [
+    "Repeating shapes",
+    "Only letters",
+    "Only numbers",
+    "Nothing"
+   ],
+   "correct_index": 0,
+   "explanation": "Rangoli has repeating designs."
+  },
+  {
+   "prompt": "To complete a pattern, first find the —",
+   "options": [
+    "Rule",
+    "Colour of the computer",
+    "Time",
+    "Weather"
+   ],
+   "correct_index": 0,
+   "explanation": "The rule tells what comes next."
+  },
+  {
+   "prompt": "Which game section has Shape Patterns?",
+   "options": [
+    "Mathematics, Patterns",
+    "Music",
+    "Weather",
+    "Calendar"
+   ],
+   "correct_index": 0,
+   "explanation": "It is under Mathematics, Patterns."
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-12",
+ "grade": 3,
+ "subject": "ICT",
+ "chapter_no": 12,
+ "lang": "en",
+ "title": "Let's Show the Way",
+ "subtitle": "Giving directions with arrows",
+ "hero_picture": "A Kerala village junction with houses on both sides, a girl Anu giving directions to a friend, arrows drawn on the road, a computer showing a path game.",
+ "sections": [
+  {
+   "heading": "Anu's House",
+   "text": [
+    "'Anu's house is the second one to the left from the junction, after 3 houses.'",
+    "Directions tell us how to reach a place.",
+    "Left, right, forward and back help us explain."
+   ],
+   "points": [
+    "Giving directions",
+    "Left and right",
+    "Count the houses"
+   ],
+   "caption": "Finding Anu's house",
+   "picture": "A village road junction with three houses in a row and a second house to the left after the junction, a child pointing the way."
+  },
+  {
+   "heading": "Path Encoding",
+   "text": [
+    "Open GCompris, Logic, Path encoding.",
+    "Use the arrow keys to show the way for Tux.",
+    "The route Tux takes is shown on the screen."
+   ],
+   "points": [
+    "GCompris Path encoding",
+    "Arrow keys",
+    "Tux follows"
+   ],
+   "caption": "Showing Tux the way",
+   "picture": "A computer screen with a grid path where a penguin follows arrows to reach a goal, a child pressing arrow keys."
+  },
+  {
+   "heading": "Relative Directions",
+   "text": [
+    "Next, play 'Path encoding relative'.",
+    "Here left and right are from Tux's point of view.",
+    "Imagine you are Tux and turn the way he faces."
+   ],
+   "points": [
+    "Tux's left and right",
+    "Think like Tux",
+    "Turn and move"
+   ],
+   "caption": "Directions from Tux's side",
+   "picture": "Four large arrow keys on a keyboard glowing in different colours, and footprints on a grid floor following them."
+  },
+  {
+   "heading": "Direction Game",
+   "text": [
+    "Draw a grid on the ground.",
+    "One friend gives directions; another walks.",
+    "Reach the treasure!"
+   ],
+   "points": [
+    "Grid game",
+    "Give and follow",
+    "Reach the goal"
+   ],
+   "caption": "Playing directions outside",
+   "picture": "Children playing a direction game on a chalk grid in the school yard: one child gives directions, another walks."
+  }
+ ],
+ "rhyme": [
+  "Forward two and turn to the right,",
+  "Left at the corner, the house is in sight,",
+  "Arrows tell us where to go,",
+  "Show the way and say hello!"
+ ],
+ "activity": "Write directions from your house to the nearest shop using 'left', 'right' and 'straight'.",
+ "talk": [
+  "How would you tell a friend the way to your house?",
+  "Which keys show the way to Tux?",
+  "What is different in 'Path encoding relative'?"
+ ],
+ "summary": "Directions tell us how to reach a place using left, right, forward and back. In the GCompris Path encoding game, we use arrow keys to guide Tux along the route.",
+ "questions": [
+  {
+   "prompt": "Which keys guide Tux in Path encoding?",
+   "options": [
+    "Arrow keys",
+    "Letter keys",
+    "Function keys",
+    "Enter only"
+   ],
+   "correct_index": 0,
+   "explanation": "Arrow keys show the way."
+  },
+  {
+   "prompt": "Path encoding is in GCompris —",
+   "options": [
+    "Logic",
+    "Music",
+    "Measures",
+    "Colours"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a Logic activity."
+  },
+  {
+   "prompt": "In 'Path encoding relative', left and right are from —",
+   "options": [
+    "Tux's point of view",
+    "The screen's top",
+    "The teacher's side",
+    "Nowhere"
+   ],
+   "correct_index": 0,
+   "explanation": "Think as Tux faces."
+  },
+  {
+   "prompt": "Words used for directions are —",
+   "options": [
+    "Left, right, forward",
+    "Red, blue, green",
+    "One, two, three",
+    "Hot, cold, warm"
+   ],
+   "correct_index": 0,
+   "explanation": "These tell the way."
+  },
+  {
+   "prompt": "Directions help us —",
+   "options": [
+    "Reach a place",
+    "Sleep",
+    "Eat",
+    "Sing"
+   ],
+   "correct_index": 0,
+   "explanation": "They guide us to a place."
+  }
+ ]
+}

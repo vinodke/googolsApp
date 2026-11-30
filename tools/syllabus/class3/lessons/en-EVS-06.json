@@ -1,0 +1,157 @@
+{
+ "key": "en-EVS-06",
+ "grade": 3,
+ "subject": "Environmental Science",
+ "chapter_no": 6,
+ "lang": "en",
+ "title": "To the World of Animals",
+ "subtitle": "Animals around us, their food and life",
+ "hero_picture": "A Kerala home yard full of animals: a cow, goats, hens with chicks, a duck, a cat and a dog, a girl named Mithra feeding them; birds and butterflies in the garden.",
+ "sections": [
+  {
+   "heading": "Animals We Raise",
+   "text": [
+    "Mithra raises a cow, hens and a cat at home.",
+    "We raise animals for milk, eggs, meat, security and joy.",
+    "Domestic animals need food, water, shelter and love."
+   ],
+   "points": [
+    "Milk, eggs, meat",
+    "Security and joy",
+    "Care for them"
+   ],
+   "caption": "Domestic animals help us",
+   "picture": "Domestic animals that help us: a cow giving milk, hens laying eggs, a dog guarding a gate, a cat playing, a girl caring for them with a basket of feed."
+  },
+  {
+   "heading": "Tiny Ones and Giants",
+   "text": [
+    "Some creatures are tiny like ants; some are giants like elephants.",
+    "Many tiny creatures live around our school.",
+    "Animals differ in colour, spots, shape and size."
+   ],
+   "points": [
+    "Smallest and largest",
+    "Look with a magnifying glass",
+    "Many features"
+   ],
+   "caption": "Big and small creatures",
+   "picture": "Tiny creatures and giants side by side: an ant, a ladybird and a snail on a leaf in front, and an elephant and a giraffe far behind, children comparing sizes with a magnifying glass."
+  },
+  {
+   "heading": "Life in the Sea",
+   "text": [
+    "The sea is home to many more creatures than the land.",
+    "Sea horse, starfish, octopus, sea cucumber and sea cow live there.",
+    "Animals move in different ways: swim, hop, crawl, fly."
+   ],
+   "points": [
+    "Sea creatures",
+    "Strange names",
+    "Different movements"
+   ],
+   "caption": "Creatures of the sea",
+   "picture": "Wonderful sea creatures under water: a sea horse, a starfish, an octopus, a sea turtle, a jellyfish and colourful fish among corals."
+  },
+  {
+   "heading": "What Do They Eat?",
+   "text": [
+    "Herbivores eat only plant parts, like the cow and goat.",
+    "Carnivores eat meat, like the lion and eagle. They have sharp teeth, claws or beaks.",
+    "Omnivores eat both, like the hen and crow."
+   ],
+   "points": [
+    "Herbivores: plants",
+    "Carnivores: meat",
+    "Omnivores: both"
+   ],
+   "caption": "Food of animals",
+   "picture": "Animals and their food: a cow eating grass, a lion with sharp teeth, an eagle with sharp claws diving, a hen pecking grains and worms, a duck in a pond."
+  },
+  {
+   "heading": "The Butterfly's Life",
+   "text": [
+    "Mithra saw tiny eggs on a leaf. Worms came out — the larvae!",
+    "The larva became a pupa, and then a beautiful butterfly.",
+    "Kerala's official butterfly is the Malabar banded peacock (Buddha Mayoori)."
+   ],
+   "points": [
+    "Egg, larva, pupa, butterfly",
+    "Butterflies have names",
+    "Grow plants that butterflies love"
+   ],
+   "caption": "From egg to butterfly",
+   "picture": "The life of a butterfly: tiny eggs on a leaf, a green caterpillar eating a leaf, a hanging pupa, and a colourful butterfly flying out near pagoda flowers."
+  }
+ ],
+ "rhyme": [
+  "Cows eat grass and lions eat meat,",
+  "Crows eat both, whatever's to eat,",
+  "A caterpillar sleeps, then wakes to fly,",
+  "A butterfly dances in the sky!"
+ ],
+ "activity": "Observe the creatures in your garden for three days. Make a list of their names, sizes and what they eat.",
+ "talk": [
+  "Which animals are raised in your home or neighbourhood?",
+  "Is a hen a herbivore, carnivore or omnivore?",
+  "What are the stages in the life of a butterfly?"
+ ],
+ "summary": "We raise animals for many uses. Creatures differ in size, features and movement. Some eat plants, some eat meat, some eat both. A butterfly grows from egg to larva to pupa to butterfly.",
+ "questions": [
+  {
+   "prompt": "An animal that eats only plants is a —",
+   "options": [
+    "Herbivore",
+    "Carnivore",
+    "Omnivore",
+    "Predator"
+   ],
+   "correct_index": 0,
+   "explanation": "Herbivores like the cow eat plant parts."
+  },
+  {
+   "prompt": "Which animal is a carnivore?",
+   "options": [
+    "Lion",
+    "Cow",
+    "Goat",
+    "Rabbit"
+   ],
+   "correct_index": 0,
+   "explanation": "The lion eats meat and has sharp teeth."
+  },
+  {
+   "prompt": "A butterfly larva looks like a —",
+   "options": [
+    "Worm",
+    "Fish",
+    "Bird",
+    "Frog"
+   ],
+   "correct_index": 0,
+   "explanation": "The larva (caterpillar) looks like a worm."
+  },
+  {
+   "prompt": "Where do the sea horse and starfish live?",
+   "options": [
+    "In the sea",
+    "In the forest",
+    "In the desert",
+    "On trees"
+   ],
+   "correct_index": 0,
+   "explanation": "They are sea creatures."
+  },
+  {
+   "prompt": "Kerala's official butterfly is —",
+   "options": [
+    "Malabar banded peacock",
+    "Grass jewel",
+    "Lemon pansy",
+    "Common mormon"
+   ],
+   "correct_index": 0,
+   "explanation": "It is called Buddha Mayoori."
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-04",
+ "grade": 3,
+ "subject": "ICT",
+ "chapter_no": 4,
+ "lang": "en",
+ "title": "Which Colour is it?",
+ "subtitle": "Knowing and matching colours",
+ "hero_picture": "A child painting with many bright colours at an easel and a computer screen beside her showing colour patches, crayons and paint pots on the table.",
+ "sections": [
+  {
+   "heading": "Colours We Know",
+   "text": [
+    "What colours do you know?",
+    "Red, blue, green, yellow, white, black, pink and orange.",
+    "What colour will you give to a leaf? To the sky?"
+   ],
+   "points": [
+    "Name the colours",
+    "Colours of things",
+    "Choose the right colour"
+   ],
+   "caption": "Many colours",
+   "picture": "Paint pots of white, red, pink, black, orange, blue, green and yellow arranged in a row with brushes, a child naming them."
+  },
+  {
+   "heading": "Colour Matching Game",
+   "text": [
+    "Open eduActiv8, Grade 3, Art and Colour, Colour Matching.",
+    "Drag the names to the right colours.",
+    "Then try the next group of colours."
+   ],
+   "points": [
+    "eduActiv8",
+    "Drag names",
+    "Next group"
+   ],
+   "caption": "Matching colours on the computer",
+   "picture": "A child at a computer playing a colour matching game, dragging colour names to colour patches on the screen (shown as plain coloured cards)."
+  },
+  {
+   "heading": "Colours Around Us",
+   "text": [
+    "A tomato is red and a banana is yellow.",
+    "Leaves are green and the sky is blue.",
+    "A crow is black and clouds are white."
+   ],
+   "points": [
+    "Look around",
+    "Colours of nature",
+    "Name and match"
+   ],
+   "caption": "Colours of things",
+   "picture": "Objects of different colours: a red tomato, a yellow banana, a green leaf, a blue sky, a white cloud and a black crow."
+  },
+  {
+   "heading": "Mixing Colours",
+   "text": [
+    "Mix red and yellow to get orange.",
+    "Mix blue and yellow to get green.",
+    "Try mixing colours on paper!"
+   ],
+   "points": [
+    "Red + yellow = orange",
+    "Blue + yellow = green",
+    "Experiment"
+   ],
+   "caption": "Making new colours",
+   "picture": "Children mixing two paint colours on a palette to make new colours: red and yellow making orange, blue and yellow making green."
+  }
+ ],
+ "rhyme": [
+  "Red like a tomato, yellow like the sun,",
+  "Green like a leaf, colours are fun!",
+  "Match the name, drag it right,",
+  "Colours make the world so bright!"
+ ],
+ "activity": "Collect ten things at home of different colours and arrange them like a rainbow.",
+ "talk": [
+  "What colour is a ripe mango?",
+  "Which two colours make green?",
+  "What is your favourite colour and why?"
+ ],
+ "summary": "We know many colours and see them all around us. In the colour matching game, we drag colour names to the right colours. Mixing colours makes new colours.",
+ "questions": [
+  {
+   "prompt": "What colour is a leaf?",
+   "options": [
+    "Green",
+    "Red",
+    "Black",
+    "White"
+   ],
+   "correct_index": 0,
+   "explanation": "Leaves are green."
+  },
+  {
+   "prompt": "Red and yellow mixed make —",
+   "options": [
+    "Orange",
+    "Blue",
+    "Black",
+    "Pink"
+   ],
+   "correct_index": 0,
+   "explanation": "Red + yellow = orange."
+  },
+  {
+   "prompt": "Blue and yellow mixed make —",
+   "options": [
+    "Green",
+    "Red",
+    "White",
+    "Brown"
+   ],
+   "correct_index": 0,
+   "explanation": "Blue + yellow = green."
+  },
+  {
+   "prompt": "In the game, we drag the —",
+   "options": [
+    "Names to colours",
+    "Colours away",
+    "Computer",
+    "Screen"
+   ],
+   "correct_index": 0,
+   "explanation": "We match names to colours."
+  },
+  {
+   "prompt": "What colour is a crow?",
+   "options": [
+    "Black",
+    "Yellow",
+    "Pink",
+    "Green"
+   ],
+   "correct_index": 0,
+   "explanation": "Crows are black."
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "key": "en-EVS-03",
+ "grade": 3,
+ "subject": "Environmental Science",
+ "chapter_no": 3,
+ "lang": "en",
+ "title": "The World We Live In",
+ "subtitle": "The Earth, the sky, India and Keralam",
+ "hero_picture": "The round blue and green Earth seen from space with white clouds, the bright Sun on one side and the Moon nearby, a classroom globe and two curious children in the corner.",
+ "sections": [
+  {
+   "heading": "Is the Earth Flat?",
+   "text": [
+    "Sayan said the Earth is flat. Samatha said it is not.",
+    "A tiny square cut from a big ball looks flat, but the ball is round.",
+    "The Earth is round like a ball. We see only a small part, so it looks flat."
+   ],
+   "points": [
+    "The Earth is round",
+    "We see only a small part",
+    "Try the ball experiment"
+   ],
+   "caption": "Round or flat?",
+   "picture": "Two children debating in a classroom whether the Earth is flat or round, a teacher smiling and holding a plastic ball with a small square marked on it."
+  },
+  {
+   "heading": "The Globe",
+   "text": [
+    "A globe is a small model of the Earth.",
+    "Most of the globe is blue. Blue shows water — the seas and oceans.",
+    "Each country is shown in a different colour."
+   ],
+   "points": [
+    "Model of the Earth",
+    "Blue means water",
+    "Countries in colours"
+   ],
+   "caption": "Studying the globe",
+   "picture": "A classroom globe on a stand showing blue oceans and coloured land, children pointing at it, a picture of the round Earth from space on the wall."
+  },
+  {
+   "heading": "The Sun, the Moon and the Stars",
+   "text": [
+    "The sky is all around us. We see the Sun, clouds, the Moon and stars.",
+    "Stars are there in the day too, but the bright Sun hides them.",
+    "The Moon has no light of its own. It reflects the Sun's light."
+   ],
+   "points": [
+    "Stars hidden by sunlight",
+    "Moonlight is sunlight",
+    "The Sun is very big"
+   ],
+   "caption": "Sights in the sky",
+   "picture": "A sky scene split into day and night: the bright Sun in a blue sky by day, and the Moon and many twinkling stars at night over Kerala coconut palms."
+  },
+  {
+   "heading": "India, Our Country",
+   "text": [
+    "A map is a drawing of the shape of a land on paper.",
+    "Our National Flag is saffron, white and green with the Ashoka Chakra.",
+    "The tiger is our National Animal and the peacock our National Bird."
+   ],
+   "points": [
+    "Maps",
+    "National Flag",
+    "National symbols"
+   ],
+   "caption": "Our country India",
+   "picture": "A clear outline map of India in one colour with the Indian national flag, a peacock and a tiger beside it, children looking at it (no text or labels)."
+  },
+  {
+   "heading": "Our Keralam",
+   "text": [
+    "Keralam was formed as the land of Malayalam speakers. Kerala Piravi is on 1 November.",
+    "Keralam has 14 districts.",
+    "It has three natural regions: high ranges, midlands and coastal areas."
+   ],
+   "points": [
+    "Kerala Piravi",
+    "14 districts",
+    "High ranges, midlands, coast"
+   ],
+   "caption": "The regions of Keralam",
+   "picture": "Kerala's three natural regions from mountains to sea: high ranges with tea and coffee estates, midlands with coconut and rubber, and coastal areas with fishing boats and backwaters."
+  }
+ ],
+ "rhyme": [
+  "The Earth is round, just like a ball,",
+  "The sky is high above us all,",
+  "Sun by day and Moon by night,",
+  "Keralam green, a lovely sight!"
+ ],
+ "activity": "Draw the map of Keralam and colour your district. Write the names of its neighbouring districts.",
+ "talk": [
+  "Why does the Earth look flat to us?",
+  "Why can't we see stars during the day?",
+  "In which natural region of Keralam do you live?"
+ ],
+ "summary": "The Earth is round; a globe is its model and blue shows water. The Sun lights the sky; the Moon reflects sunlight. India is our country with its flag and national symbols. Keralam has 14 districts and three natural regions.",
+ "questions": [
+  {
+   "prompt": "What shape is the Earth?",
+   "options": [
+    "Round like a ball",
+    "Flat like a plate",
+    "Square",
+    "Triangle"
+   ],
+   "correct_index": 0,
+   "explanation": "The Earth is round."
+  },
+  {
+   "prompt": "What does blue show on a globe?",
+   "options": [
+    "Water",
+    "Forests",
+    "Deserts",
+    "Mountains"
+   ],
+   "correct_index": 0,
+   "explanation": "Blue shows the seas and oceans."
+  },
+  {
+   "prompt": "Why does the Moon shine?",
+   "options": [
+    "It reflects sunlight",
+    "It has its own light",
+    "Stars light it",
+    "It is on fire"
+   ],
+   "correct_index": 0,
+   "explanation": "The Moon reflects the Sun's light."
+  },
+  {
+   "prompt": "Our National Animal is —",
+   "options": [
+    "Tiger",
+    "Elephant",
+    "Lion",
+    "Peacock"
+   ],
+   "correct_index": 0,
+   "explanation": "The tiger is India's National Animal."
+  },
+  {
+   "prompt": "How many districts does Keralam have?",
+   "options": [
+    "14",
+    "10",
+    "20",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "Keralam has 14 districts."
+  }
+ ]
+}

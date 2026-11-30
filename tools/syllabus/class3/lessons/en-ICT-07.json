@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-07",
+ "grade": 3,
+ "subject": "ICT",
+ "chapter_no": 7,
+ "lang": "en",
+ "title": "Let's Find the Way",
+ "subtitle": "Helping Tux through the maze",
+ "hero_picture": "A cute penguin (Tux) standing confused at the entrance of a green hedge maze, a child at a computer ready to guide him.",
+ "sections": [
+  {
+   "heading": "Tux is Lost",
+   "text": [
+    "Tux is standing without knowing the way.",
+    "Shall we help him?",
+    "A maze has many paths but only one leads out."
+   ],
+   "points": [
+    "Tux needs help",
+    "Many paths",
+    "One way out"
+   ],
+   "caption": "Tux in the maze",
+   "picture": "A friendly penguin lost in a colourful garden maze with many paths, a child pointing the right way."
+  },
+  {
+   "heading": "The Maze Game",
+   "text": [
+    "Open GCompris and find the Maze game.",
+    "Help Tux move forward to the end.",
+    "Avoid the walls and dead ends."
+   ],
+   "points": [
+    "GCompris Maze",
+    "Move forward",
+    "Avoid dead ends"
+   ],
+   "caption": "Playing Maze",
+   "picture": "A computer screen showing a maze game with a small penguin at the start and a goal at the end, a child pressing arrow keys."
+  },
+  {
+   "heading": "Using Arrow Keys",
+   "text": [
+    "Press the arrow keys to move Tux: up, down, left and right.",
+    "Look ahead before you move.",
+    "If you hit a wall, try another path."
+   ],
+   "points": [
+    "Up, down, left, right",
+    "Look ahead",
+    "Try another path"
+   ],
+   "caption": "The arrow keys",
+   "picture": "A keyboard close-up with the four arrow keys highlighted in bright colours, a child's fingers on them."
+  },
+  {
+   "heading": "Out of the Maze!",
+   "text": [
+    "Tux reaches the end. Hooray!",
+    "Each level has a bigger maze.",
+    "Mazes help us plan and think."
+   ],
+   "points": [
+    "Reach the goal",
+    "Bigger mazes",
+    "Planning"
+   ],
+   "caption": "Tux finds the way",
+   "picture": "The penguin reaching the end of the maze happily, stars and confetti, the child cheering."
+  }
+ ],
+ "rhyme": [
+  "Left and right and up we go,",
+  "Tux is lost, so help him so,",
+  "Down the path and past the wall,",
+  "Out of the maze — we did it all!"
+ ],
+ "activity": "Draw a small maze on paper and ask a friend to find the way out with a pencil.",
+ "talk": [
+  "Which keys move Tux?",
+  "What do you do when Tux hits a wall?",
+  "How does planning help in a maze?"
+ ],
+ "summary": "Tux was lost in a maze. In the GCompris Maze game, we use the arrow keys to move him along the right path and reach the end.",
+ "questions": [
+  {
+   "prompt": "Which keys move Tux in the maze?",
+   "options": [
+    "Arrow keys",
+    "Number keys",
+    "Space bar only",
+    "Escape"
+   ],
+   "correct_index": 0,
+   "explanation": "Arrow keys move him in four directions."
+  },
+  {
+   "prompt": "Tux is a —",
+   "options": [
+    "Penguin",
+    "Cat",
+    "Dog",
+    "Parrot"
+   ],
+   "correct_index": 0,
+   "explanation": "Tux is the Linux penguin."
+  },
+  {
+   "prompt": "The Maze game is in —",
+   "options": [
+    "GCompris",
+    "A calculator",
+    "A camera",
+    "A browser"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a GCompris activity."
+  },
+  {
+   "prompt": "If Tux hits a wall, we —",
+   "options": [
+    "Try another path",
+    "Stop playing",
+    "Switch off",
+    "Cry"
+   ],
+   "correct_index": 0,
+   "explanation": "Find a different path."
+  },
+  {
+   "prompt": "A maze helps us learn to —",
+   "options": [
+    "Plan",
+    "Sleep",
+    "Sing",
+    "Cook"
+   ],
+   "correct_index": 0,
+   "explanation": "We plan the route."
+  }
+ ]
+}

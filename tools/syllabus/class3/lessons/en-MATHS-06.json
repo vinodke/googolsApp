@@ -1,0 +1,157 @@
+{
+ "key": "en-MATHS-06",
+ "grade": 3,
+ "subject": "Mathematics",
+ "chapter_no": 6,
+ "lang": "en",
+ "title": "At a Glance",
+ "subtitle": "Collecting, sorting and showing data",
+ "hero_picture": "Children in a classroom making a fruit salad, a table full of mixed fruits: bananas, mangoes, guavas, oranges and pineapple, a boy Milan counting them.",
+ "sections": [
+  {
+   "heading": "Fruit Salad",
+   "text": [
+    "Children in Milan's class brought fruits for a fruit salad.",
+    "The fruits were all mixed up. How can we count them?",
+    "Sort them first: bananas, mangoes, guavas, oranges."
+   ],
+   "points": [
+    "Mixed things",
+    "Sort into groups",
+    "Then count"
+   ],
+   "caption": "Sorting fruits",
+   "picture": "Mixed fruits sorted into neat separate groups on a table — bananas, mangoes, guavas, oranges — so each kind can be counted easily."
+  },
+  {
+   "heading": "Tables and Tally",
+   "text": [
+    "Write each kind of fruit and its number in a table.",
+    "Which fruit is the most in number? Which is only one?",
+    "A table shows information at a glance."
+   ],
+   "points": [
+    "Make a table",
+    "Most and least",
+    "Read the table"
+   ],
+   "caption": "Counting with a table",
+   "picture": "A simple picture graph on a chart paper using drawn fruit icons in rows for each kind of fruit (no text or numbers), children comparing rows."
+  },
+  {
+   "heading": "Picture Graph",
+   "text": [
+    "Draw one picture for each fruit in a row.",
+    "The longest row shows the most fruits.",
+    "Picture graphs make comparing easy."
+   ],
+   "points": [
+    "One picture for one item",
+    "Longest row = most",
+    "Compare quickly"
+   ],
+   "caption": "A picture graph",
+   "picture": "Milan's mother making unniyappam in the kitchen, vessels of different kinds arranged on shelves, Milan counting cups, plates and glasses."
+  },
+  {
+   "heading": "Snacks and Vessels",
+   "text": [
+    "Milan counted the vessels in the kitchen.",
+    "Ask your friends about their favourite snacks.",
+    "Make a table of how many like each snack."
+   ],
+   "points": [
+    "Count and record",
+    "Survey friends",
+    "Favourite snacks"
+   ],
+   "caption": "Favourite snacks survey",
+   "picture": "A toy shop with toy cars, buses, lorries, auto-rickshaws and bicycles arranged on shelves, children choosing a birthday gift."
+  },
+  {
+   "heading": "Toy Vehicles",
+   "text": [
+    "At the toy shop, there were many cars, buses and lorries.",
+    "Which vehicle is the least? Which are equal in number?",
+    "Data helps us decide and compare."
+   ],
+   "points": [
+    "Count each kind",
+    "Least and equal",
+    "Use data to decide"
+   ],
+   "caption": "At the toy shop",
+   "picture": "A busy village picture with animals and birds — cows, goats, hens, ducks, crows and parrots — for children to count and compare."
+  }
+ ],
+ "rhyme": [
+  "Sort the fruits and count them right,",
+  "Make a table, neat and bright,",
+  "Draw a picture, row by row,",
+  "At a glance, now we know!"
+ ],
+ "activity": "Ask 10 friends their favourite fruit. Make a table and a picture graph of the answers.",
+ "talk": [
+  "Why should we sort things before counting?",
+  "How does a picture graph help us?",
+  "Which snack is the class favourite?"
+ ],
+ "summary": "We collect information, sort it into groups and count each group. Tables and picture graphs show the information at a glance, so we can easily find the most, the least and equal amounts.",
+ "questions": [
+  {
+   "prompt": "What should we do first with mixed fruits before counting?",
+   "options": [
+    "Sort them",
+    "Eat them",
+    "Throw them",
+    "Cut them"
+   ],
+   "correct_index": 0,
+   "explanation": "Sorting makes counting easy."
+  },
+  {
+   "prompt": "In a picture graph, the longest row shows —",
+   "options": [
+    "The most",
+    "The least",
+    "Nothing",
+    "Equal"
+   ],
+   "correct_index": 0,
+   "explanation": "More pictures mean more items."
+  },
+  {
+   "prompt": "A table helps us see information —",
+   "options": [
+    "At a glance",
+    "Slowly",
+    "Never",
+    "Only at night"
+   ],
+   "correct_index": 0,
+   "explanation": "Tables organise data clearly."
+  },
+  {
+   "prompt": "If there are 5 buses and 5 cars, they are —",
+   "options": [
+    "Equal in number",
+    "More buses",
+    "More cars",
+    "None"
+   ],
+   "correct_index": 0,
+   "explanation": "5 = 5."
+  },
+  {
+   "prompt": "Asking friends about their favourite snacks is a —",
+   "options": [
+    "Survey",
+    "Song",
+    "Race",
+    "Story"
+   ],
+   "correct_index": 0,
+   "explanation": "A survey collects information."
+  }
+ ]
+}

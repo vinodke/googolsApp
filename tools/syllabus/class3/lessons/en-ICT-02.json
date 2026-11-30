@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-02",
+ "grade": 3,
+ "subject": "ICT",
+ "chapter_no": 2,
+ "lang": "en",
+ "title": "Is there Life?",
+ "subtitle": "Living and non-living things",
+ "hero_picture": "A child planting a sapling in a school garden with a friendly robot asking 'is it alive?', plants, birds, stones and toys around.",
+ "sections": [
+  {
+   "heading": "Is the Plant Alive?",
+   "text": [
+    "Robo the robot wondered: is a plant alive?",
+    "A plant grows, needs water and air, and makes new plants.",
+    "So a plant is a living thing."
+   ],
+   "points": [
+    "Robo's doubt",
+    "Plants grow",
+    "Plants are alive"
+   ],
+   "caption": "Robo's question",
+   "picture": "A mix of living and non-living things on a table and garden: a plant, a cat, a fish in a bowl, a stone, a ball, a pencil and a toy car."
+  },
+  {
+   "heading": "Living and Non-living",
+   "text": [
+    "Living things breathe, eat, grow and move or respond.",
+    "Non-living things like stones and chairs do not grow.",
+    "Classify things around you."
+   ],
+   "points": [
+    "Living: grow, breathe",
+    "Non-living: do not grow",
+    "Classify"
+   ],
+   "caption": "Two groups",
+   "picture": "Two groups drawn on a board: living things like a bird, a tree and a child on one side, non-living things like a chair, a book and a stone on the other."
+  },
+  {
+   "heading": "The Sorting Game",
+   "text": [
+    "Open the Vocabulary activity in the computer.",
+    "Place the living beings to the right and other objects to the left.",
+    "Click OK after classifying."
+   ],
+   "points": [
+    "Drag and drop",
+    "Right: living",
+    "Click OK"
+   ],
+   "caption": "Sorting on the computer",
+   "picture": "A child at a computer dragging pictures of living things to the right and objects to the left in a sorting game, a robot cheering."
+  },
+  {
+   "heading": "Plant a Shade",
+   "text": [
+    "When we plant a seedling, we plant a cool shade.",
+    "Living things need care.",
+    "Water your plants every day."
+   ],
+   "points": [
+    "Plant trees",
+    "Care for living things",
+    "Water daily"
+   ],
+   "caption": "A seedling grows",
+   "picture": "A seedling growing taller day by day in a pot shown in four stages, with a watering can, showing that living things grow."
+  }
+ ],
+ "rhyme": [
+  "A bird can fly, a tree can grow,",
+  "A stone just sits, it doesn't know,",
+  "Living things need love and care,",
+  "Water, food and fresh air!"
+ ],
+ "activity": "Make two lists: ten living things and ten non-living things you see at home.",
+ "talk": [
+  "How do we know a plant is alive?",
+  "Is a car living or non-living? Why?",
+  "What do living things need?"
+ ],
+ "summary": "Living things grow, breathe and need food and water. Non-living things do not. In the computer game, we drag living beings to the right and objects to the left and click OK.",
+ "questions": [
+  {
+   "prompt": "Which is a living thing?",
+   "options": [
+    "A plant",
+    "A stone",
+    "A chair",
+    "A pencil"
+   ],
+   "correct_index": 0,
+   "explanation": "A plant grows and needs water."
+  },
+  {
+   "prompt": "Which is non-living?",
+   "options": [
+    "A ball",
+    "A cat",
+    "A fish",
+    "A tree"
+   ],
+   "correct_index": 0,
+   "explanation": "A ball does not grow or breathe."
+  },
+  {
+   "prompt": "In the game, living beings go to the —",
+   "options": [
+    "Right",
+    "Left",
+    "Top",
+    "Bottom"
+   ],
+   "correct_index": 0,
+   "explanation": "Place living beings to the right."
+  },
+  {
+   "prompt": "Living things —",
+   "options": [
+    "Grow",
+    "Never change",
+    "Do not need food",
+    "Are made of plastic"
+   ],
+   "correct_index": 0,
+   "explanation": "All living things grow."
+  },
+  {
+   "prompt": "After sorting, click —",
+   "options": [
+    "OK",
+    "Close",
+    "Delete",
+    "Off"
+   ],
+   "correct_index": 0,
+   "explanation": "Click OK to check."
+  }
+ ]
+}

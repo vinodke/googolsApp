@@ -1,0 +1,157 @@
+{
+ "key": "en-MATHS-05",
+ "grade": 3,
+ "subject": "Mathematics",
+ "chapter_no": 5,
+ "lang": "en",
+ "title": "How Much in a Bottle?",
+ "subtitle": "Litres, millilitres, kilograms and grams",
+ "hero_picture": "A water relay game on a school ground: teams passing water in small cups to fill big bottles, splashing and laughing, bottles of different sizes in a row.",
+ "sections": [
+  {
+   "heading": "Water Relay",
+   "text": [
+    "Leju's class played a water relay in groups.",
+    "Each group's water was poured into glasses to compare.",
+    "Which group collected the most water?"
+   ],
+   "points": [
+    "Compare amounts",
+    "More and less",
+    "Teamwork"
+   ],
+   "caption": "The water relay",
+   "picture": "Glasses filled with water by different groups in a water relay, lined up to compare which group collected the most, children cheering."
+  },
+  {
+   "heading": "Litres and Millilitres",
+   "text": [
+    "We measure liquids in litres and millilitres.",
+    "1 litre = 1000 millilitres. Half a litre = 500 millilitres.",
+    "Make your own measuring jars from bottles."
+   ],
+   "points": [
+    "Litre (L)",
+    "Millilitre (mL)",
+    "1 L = 1000 mL"
+   ],
+   "caption": "Measuring jars",
+   "picture": "Home-made measuring jars of 1 litre, half litre and smaller sizes made from cut plastic bottles with marked levels (no numbers), a child pouring water."
+  },
+  {
+   "heading": "At the Milk Society",
+   "text": [
+    "Leju's father measured milk twice with a 2-litre vessel and once with a 1-litre vessel.",
+    "2 + 2 + 1 = 5 litres of milk.",
+    "How many glasses of water do you drink a day?"
+   ],
+   "points": [
+    "Measure with vessels",
+    "Add the litres",
+    "Drink enough water"
+   ],
+   "caption": "Selling milk",
+   "picture": "A milk society counter where a farmer pours milk using a 2-litre and a 1-litre measuring vessel into a big can, the farmer's son watching."
+  },
+  {
+   "heading": "Tiny Bottles of Attar",
+   "text": [
+    "Attar is sold in small 5 millilitre bottles.",
+    "20 bottles need 20 × 5 = 100 millilitres.",
+    "Small amounts are measured in millilitres."
+   ],
+   "points": [
+    "Small amounts",
+    "Multiply millilitres",
+    "Shop maths"
+   ],
+   "caption": "The attar shop",
+   "picture": "A shopkeeper filling tiny 5 millilitre perfume (attar) bottles from a big bottle, many small bottles on the counter."
+  },
+  {
+   "heading": "How Heavy?",
+   "text": [
+    "Weight is measured in kilograms and grams. 1 kilogram = 1000 grams.",
+    "An Onam food kit had items of different weights.",
+    "A full gas cylinder weighs about 29 kilograms!"
+   ],
+   "points": [
+    "Kilogram (kg)",
+    "Gram (g)",
+    "1 kg = 1000 g"
+   ],
+   "caption": "Weighing things",
+   "picture": "Weighing things: a kitchen scale with a packet of rice, a big balance with a sack, a gas cylinder, and children checking their own weight on a weighing machine."
+  }
+ ],
+ "rhyme": [
+  "Litres of milk and millilitres of scent,",
+  "Kilograms of rice in a sack well bent,",
+  "Measure the water, measure the weight,",
+  "Measuring right is really great!"
+ ],
+ "activity": "Find three bottles at home. Guess which holds the most, then fill them with water using a cup and count the cups.",
+ "talk": [
+  "How many millilitres make a litre?",
+  "Which is heavier, 1 kilogram of rice or 1 kilogram of cotton?",
+  "Which things at home are measured in litres?"
+ ],
+ "summary": "Liquids are measured in litres and millilitres; 1 litre = 1000 millilitres. Weight is measured in kilograms and grams; 1 kilogram = 1000 grams. We use measuring vessels and weighing scales in daily life.",
+ "questions": [
+  {
+   "prompt": "1 litre = ?",
+   "options": [
+    "1000 millilitres",
+    "100 millilitres",
+    "10 millilitres",
+    "1 millilitre"
+   ],
+   "correct_index": 0,
+   "explanation": "1 L = 1000 mL."
+  },
+  {
+   "prompt": "2 L + 2 L + 1 L = ?",
+   "options": [
+    "5 litres",
+    "4 litres",
+    "3 litres",
+    "6 litres"
+   ],
+   "correct_index": 0,
+   "explanation": "2 + 2 + 1 = 5."
+  },
+  {
+   "prompt": "20 bottles of 5 mL need —",
+   "options": [
+    "100 mL",
+    "25 mL",
+    "200 mL",
+    "50 mL"
+   ],
+   "correct_index": 0,
+   "explanation": "20 × 5 = 100."
+  },
+  {
+   "prompt": "1 kilogram = ?",
+   "options": [
+    "1000 grams",
+    "100 grams",
+    "10 grams",
+    "500 grams"
+   ],
+   "correct_index": 0,
+   "explanation": "1 kg = 1000 g."
+  },
+  {
+   "prompt": "Milk is measured in —",
+   "options": [
+    "Litres",
+    "Kilograms",
+    "Metres",
+    "Hours"
+   ],
+   "correct_index": 0,
+   "explanation": "Liquids are measured in litres."
+  }
+ ]
+}

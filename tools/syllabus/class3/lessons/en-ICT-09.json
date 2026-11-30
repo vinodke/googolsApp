@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-09",
+ "grade": 3,
+ "subject": "ICT",
+ "chapter_no": 9,
+ "lang": "en",
+ "title": "Songbox",
+ "subtitle": "Making music on the computer",
+ "hero_picture": "A school arts festival rehearsal camp: children singing and playing a drum, a harmonium and a flute, a computer playing music in the corner.",
+ "sections": [
+  {
+   "heading": "Arts Festival Rehearsal",
+   "text": [
+    "The school arts festival is near. Children are rehearsing songs.",
+    "Music has tunes and rhythm.",
+    "There are tunes in your computer too. Listen!"
+   ],
+   "points": [
+    "Arts festival",
+    "Tune and rhythm",
+    "Listen to tunes"
+   ],
+   "caption": "Rehearsal camp",
+   "picture": "Children practising songs at a rehearsal camp with a teacher keeping rhythm, musical notes floating in the air (no text)."
+  },
+  {
+   "heading": "Tunes in the Class Folder",
+   "text": [
+    "Find the tunes in your class folder in Files on the desktop.",
+    "Click and listen to each tune.",
+    "Can we make music on a computer? Why not!"
+   ],
+   "points": [
+    "Open Files",
+    "Class folder",
+    "Click to listen"
+   ],
+   "caption": "Listening on the computer",
+   "picture": "A child at a computer listening to tunes from a folder with headphones, musical note icons on the screen."
+  },
+  {
+   "heading": "Music with Omnitux",
+   "text": [
+    "Open Omnitux and choose a level.",
+    "Click to hear each sound, then drag it to a Tux.",
+    "Click each Tux to hear the tune you made."
+   ],
+   "points": [
+    "Omnitux",
+    "Drag sounds",
+    "Hear your tune"
+   ],
+   "caption": "Penguins with sounds",
+   "picture": "A music game screen with cute penguins in a row, each holding a musical instrument, a child dragging sounds to them."
+  },
+  {
+   "heading": "The Musical Scale",
+   "text": [
+    "Try the musical scale level.",
+    "Click the notes forwards and backwards and listen.",
+    "Make your own little tune!"
+   ],
+   "points": [
+    "Musical scale",
+    "Forwards and backwards",
+    "Your own tune"
+   ],
+   "caption": "Playing a scale",
+   "picture": "A child playing a tune on a simple musical scale of coloured bars on the screen, friends dancing happily."
+  }
+ ],
+ "rhyme": [
+  "Sa Ri Ga Ma, the notes go high,",
+  "Pa Dha Ni Sa, up to the sky,",
+  "Drag a sound to every Tux,",
+  "Music made with clicks and tricks!"
+ ],
+ "activity": "Make up a short tune by clapping and tapping. Teach it to your family.",
+ "talk": [
+  "Where are the tunes in your computer?",
+  "What do you drag to the Tux in Omnitux?",
+  "What happens when you click the scale backwards?"
+ ],
+ "summary": "Computers can play and make music. We listened to tunes in the class folder, made tunes in Omnitux by dragging sounds to Tux, and played a musical scale.",
+ "questions": [
+  {
+   "prompt": "Where are the tunes in the computer?",
+   "options": [
+    "In the class folder in Files",
+    "In the calculator",
+    "On the keyboard",
+    "In the printer"
+   ],
+   "correct_index": 0,
+   "explanation": "Open Files and the class folder."
+  },
+  {
+   "prompt": "Which program helps make music with Tux?",
+   "options": [
+    "Omnitux",
+    "Calculator",
+    "Text editor",
+    "Camera"
+   ],
+   "correct_index": 0,
+   "explanation": "Omnitux has music activities."
+  },
+  {
+   "prompt": "To hear a sound, we —",
+   "options": [
+    "Click it",
+    "Delete it",
+    "Print it",
+    "Close it"
+   ],
+   "correct_index": 0,
+   "explanation": "Clicking plays the sound."
+  },
+  {
+   "prompt": "The notes Sa Ri Ga Ma Pa Dha Ni make a —",
+   "options": [
+    "Musical scale",
+    "Shape",
+    "Map",
+    "Clock"
+   ],
+   "correct_index": 0,
+   "explanation": "They are the notes of a scale."
+  },
+  {
+   "prompt": "We use what to listen privately?",
+   "options": [
+    "Headphones",
+    "Mouse",
+    "Monitor",
+    "Printer"
+   ],
+   "correct_index": 0,
+   "explanation": "Headphones let us listen."
+  }
+ ]
+}
