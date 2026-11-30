@@ -1,3 +1,4 @@
+import { useEffect, useRef, type CSSProperties } from 'react'
 import { Link } from 'react-router'
 import './home.css'
 
@@ -55,42 +56,74 @@ const AUDIENCES = [
 
 const FAQ = [
   ['Is Googols free?', 'Yes. Students can read lessons, watch videos, take quizzes and ask the AI teacher every day for free. Premium adds more AI teacher questions per day.'],
-  ['Which classes are available?', 'Classes 1, 2 and 3 of the Kerala SCERT syllabus are live in both Malayalam and English medium. Higher classes are being added one by one.'],
+  ['Which classes are available?', 'Classes 1, 2 and 3 of the Kerala SCERT syllabus are live in both Malayalam and English medium. Higher classes are being added one by one, and the NCERT (CBSE) syllabus is coming soon.'],
   ['Can my child learn in Malayalam?', 'Yes. Choose Malayalam or English medium and switch at any time. Lessons, narration and AI answers follow the language you pick.'],
   ['Does the AI teacher make things up?', 'It answers from approved lesson text first and shows the lesson it used. When a question goes beyond the lessons, the answer is clearly labelled as a general explanation.'],
   ['How do parents give consent?', 'The student creates a one-time code on the Family page. The parent signs in with their own account, enters the code and accepts the consent notice.'],
 ] as const
 
+/** Adds .is-in to [data-reveal] elements as they scroll into view (all at once when IntersectionObserver is missing). */
+function useReveal() {
+  const ref = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const root = ref.current
+    if (!root) return
+    const items = Array.from(root.querySelectorAll<HTMLElement>('[data-reveal]'))
+    if (typeof IntersectionObserver === 'undefined') { items.forEach(el => el.classList.add('is-in')); return }
+    const io = new IntersectionObserver(entries => {
+      for (const e of entries) if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target) }
+    }, { rootMargin: '0px 0px -12% 0px', threshold: 0.12 })
+    items.forEach(el => io.observe(el))
+    return () => io.disconnect()
+  }, [])
+  return ref
+}
+
 export function HomePage() {
+  const ref = useReveal()
   return (
-    <div className="hp-page">
+    <div className="hp-page" ref={ref}>
       <section className="hp-hero">
-        <img className="hp-hero-photo" src={PHOTO.hero} alt="A study desk with a tablet lesson and textbooks on the veranda of a Kerala home" fetchPriority="high" width={1536} height={1024} />
+        <div className="hp-hero-media"><img className="hp-hero-photo" src={PHOTO.hero} alt="A study desk with a tablet lesson and textbooks on the veranda of a Kerala home" fetchPriority="high" width={1536} height={1024} /></div>
         <div className="hp-hero-shade" aria-hidden="true" />
+        <div className="hp-float-wrap" aria-hidden="true">
+          <div className="hp-float hp-float-a">
+            <span className="hp-float-kicker">Now playing</span>
+            <strong>Class 3 · EVS · Narrated lesson</strong>
+            <span className="hp-progress"><i /></span>
+          </div>
+          <div className="hp-float hp-float-b">
+            <span className="hp-float-kicker">AI teacher</span>
+            <strong>Answered from your lesson</strong>
+            <span className="hp-dots"><i /><i /><i /></span>
+          </div>
+          <div className="hp-float hp-float-c" lang="ml"><strong>മലയാളം</strong><span>·</span><strong>English</strong></div>
+        </div>
         <div className="site-container hp-hero-inner">
-          <p className="hp-kicker">AI learning for Kerala school students</p>
-          <h1>Your textbook, explained patiently, in your own language.</h1>
-          <p className="hp-hero-lead">
+          <p className="hp-kicker hp-in hp-d1">AI learning for Kerala school students</p>
+          <h1 className="hp-in hp-d2">Your textbook, explained patiently, in your own language.</h1>
+          <p className="hp-hero-lead hp-in hp-d3">
             Googols turns every chapter of the Kerala SCERT syllabus into clear lessons, narrated videos and quizzes, with an AI teacher that answers doubts from those same lessons, in Malayalam or English.
           </p>
-          <div className="hp-actions">
+          <div className="hp-actions hp-in hp-d4">
             <Link to="/register" className="hp-btn hp-btn-primary">Get Started for Free</Link>
             <a href="#what-you-get" className="hp-btn hp-btn-outline">See what’s inside</a>
           </div>
+          <p className="hp-boards hp-in hp-d4"><span className="hp-board-live">Kerala SCERT · live now</span><span className="hp-board-soon">NCERT (CBSE) · coming soon</span></p>
         </div>
       </section>
 
       <section className="hp-facts" aria-label="Googols at a glance">
         <div className="site-container hp-facts-row">
-          {FACTS.map(([big, small]) => (
-            <div key={big} className="hp-fact"><strong>{big}</strong><span>{small}</span></div>
+          {FACTS.map(([big, small], i) => (
+            <div key={big} className="hp-fact hp-in" style={{ animationDelay: `${0.9 + i * 0.12}s` }}><strong>{big}</strong><span>{small}</span></div>
           ))}
         </div>
       </section>
 
       <section id="what-you-get" className="hp-section">
         <div className="site-container hp-split">
-          <div className="hp-split-photo">
+          <div className="hp-split-photo" data-reveal>
             <img src={PHOTO.classroom} alt="A sunlit Kerala classroom with wooden benches and a lesson on the screen" loading="lazy" width={1536} height={1024} />
           </div>
           <div>
@@ -98,7 +131,7 @@ export function HomePage() {
             <h2>Everything a chapter needs, in one place</h2>
             <ol className="hp-list">
               {CONTENT.map(([t, d], i) => (
-                <li key={t}><span className="hp-num">{String(i + 1).padStart(2, '0')}</span><div><h3>{t}</h3><p>{d}</p></div></li>
+                <li key={t} data-reveal style={{ '--i': i } as CSSProperties}><span className="hp-num">{String(i + 1).padStart(2, '0')}</span><div><h3>{t}</h3><p>{d}</p></div></li>
               ))}
             </ol>
           </div>
@@ -107,14 +140,14 @@ export function HomePage() {
 
       <section className="hp-section hp-ink">
         <div className="site-container">
-          <header className="hp-head">
+          <header className="hp-head" data-reveal>
             <p className="hp-label">Why Googols is different</p>
             <h2>Made for the way Kerala students actually learn</h2>
             <p>Most learning apps are built for one national course and one language. Googols was built the other way round.</p>
           </header>
           <div className="hp-diff">
-            {DIFFERENT.map(([t, d]) => (
-              <article key={t}><h3>{t}</h3><p>{d}</p></article>
+            {DIFFERENT.map(([t, d], i) => (
+              <article key={t} data-reveal style={{ '--i': i } as CSSProperties}><h3>{t}</h3><p>{d}</p></article>
             ))}
           </div>
         </div>
@@ -122,14 +155,14 @@ export function HomePage() {
 
       <section className="hp-section">
         <div className="site-container">
-          <header className="hp-head">
+          <header className="hp-head" data-reveal>
             <p className="hp-label">Who it’s for</p>
             <h2>One platform for the whole circle around a child</h2>
           </header>
           <div className="hp-people">
-            {AUDIENCES.map(a => (
-              <article key={a.who} className="hp-person">
-                <img src={a.photo} alt={a.alt} loading="lazy" width={1536} height={1024} />
+            {AUDIENCES.map((a, i) => (
+              <article key={a.who} className="hp-person" data-reveal style={{ '--i': i } as CSSProperties}>
+                <div className="hp-person-photo"><img src={a.photo} alt={a.alt} loading="lazy" width={1536} height={1024} /></div>
                 <div className="hp-person-body">
                   <p className="hp-label">{a.who}</p>
                   <h3>{a.title}</h3>
@@ -154,11 +187,12 @@ export function HomePage() {
               <div><dt>Screened for safety</dt><dd>Personal details are blocked and every answer is checked.</dd></div>
             </dl>
           </div>
-          <div className="hp-chat" aria-hidden="true">
+          <div className="hp-chat" aria-hidden="true" data-reveal>
             <div className="hp-chat-top"><strong>Googols AI Teacher</strong><span>Maths</span></div>
             <p className="hp-msg hp-msg-me">How do I find the area of a triangle?</p>
             <p className="hp-msg hp-msg-ai">Area = ½ × base × height. Think of it as half of a rectangle. Shall we try the example from your lesson?<small>From your Maths lesson</small></p>
             <p className="hp-msg hp-msg-me" lang="ml">ലളിതമായി പറയൂ</p>
+            <p className="hp-msg hp-typing"><i /><i /><i /></p>
             <p className="hp-msg hp-msg-ai" lang="ml">ഒരു ചതുരം കോണോടുകോൺ മുറിച്ചാൽ രണ്ട് ത്രികോണങ്ങൾ കിട്ടും. ഓരോന്നിനും ചതുരത്തിന്റെ പകുതി വിസ്തീർണം.</p>
           </div>
         </div>
@@ -180,7 +214,7 @@ export function HomePage() {
       </section>
 
       <section className="hp-cta">
-        <div className="site-container hp-cta-inner">
+        <div className="site-container hp-cta-inner" data-reveal>
           <h2>Give your child a patient teacher for every chapter.</h2>
           <p>Free to start. Choose your class and medium in under a minute.</p>
           <div className="hp-actions hp-actions-center">
