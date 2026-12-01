@@ -1,12 +1,13 @@
 import { useEffect, useRef, type CSSProperties } from 'react'
 import { Link } from 'react-router'
+import { Icon, type IconName } from '../../app/Icons'
 import { GalaxyStarfield } from './GalaxyStarfield'
 import './home.css'
 
 /** Photos are AI-generated illustrations of places and adults; see the note at the foot of the page. */
 const PHOTO = {
   hero: '/images/home/hero.jpg',
-  classroom: '/images/home/classroom.jpg',
+  classroom: '/images/home/classroom.png',
   family: '/images/home/family.jpg',
   young: '/images/home/young.jpg',
   teacher: '/images/home/teacher.jpg',
@@ -19,6 +20,18 @@ const SPACE = {
   saturn: '/images/space/saturn.png',
   jupiter: '/images/space/jupiter.png',
 } as const
+
+const LEFT_LEARN_ICONS: ReadonlyArray<{ name: IconName; label: string }> = [
+  { name: 'grad', label: 'SCERT lesson' },
+  { name: 'pen', label: 'Practice' },
+  { name: 'sparkles', label: 'AI help' },
+]
+
+const RIGHT_LEARN_ICONS: ReadonlyArray<{ name: IconName; label: string }> = [
+  { name: 'book', label: 'Malayalam' },
+  { name: 'globe', label: 'English' },
+  { name: 'trophy', label: 'Rewards' },
+]
 
 const REWARDS = [
   ['XP', 'for every lesson, chapter and quiz'],
@@ -136,23 +149,6 @@ export function HomePage() {
         </div>
       </section>
 
-      <section id="what-you-get" className="hp-section">
-        <div className="site-container hp-split">
-          <div className="hp-split-photo" data-reveal>
-            <img src={PHOTO.classroom} alt="A sunlit Kerala classroom with wooden benches and a lesson on the screen" loading="lazy" width={1536} height={1024} />
-          </div>
-          <div>
-            <p className="hp-label">What you get</p>
-            <h2>Everything a chapter needs, in one place</h2>
-            <ol className="hp-list">
-              {CONTENT.map(([t, d], i) => (
-                <li key={t} data-reveal style={{ '--i': i } as CSSProperties}><span className="hp-num">{String(i + 1).padStart(2, '0')}</span><div><h3>{t}</h3><p>{d}</p></div></li>
-              ))}
-            </ol>
-          </div>
-        </div>
-      </section>
-
       <section className="hp-space" aria-labelledby="hp-space-title">
         <GalaxyStarfield seed={17} />
         <div className="hp-nebula" aria-hidden="true" />
@@ -176,6 +172,26 @@ export function HomePage() {
 
       <section className="hp-section hp-ink">
         <GalaxyStarfield seed={43} shooting={false} network={false} />
+        <div className="hp-learn-decor" aria-hidden="true">
+          <div className="hp-learn-photo hp-learn-photo-left">
+            <img className="hp-learn-photo-portrait" src="/images/home/hp-learn-left.png" alt="" width={549} height={1061} />
+            <span><Icon name="book" size={18} /></span>
+          </div>
+          <div className="hp-learn-photo hp-learn-photo-right">
+            <img src="/images/home/hp-learn-right.svg" alt="" width={480} height={360} />
+            <span><Icon name="grad" size={18} /></span>
+          </div>
+          {LEFT_LEARN_ICONS.map(({ name, label }, i) => (
+            <div key={label} className={`hp-learn-chip hp-learn-chip-l${i + 1}`} style={{ '--i': i } as CSSProperties}>
+              <Icon name={name} size={20} /><span>{label}</span>
+            </div>
+          ))}
+          {RIGHT_LEARN_ICONS.map(({ name, label }, i) => (
+            <div key={label} className={`hp-learn-chip hp-learn-chip-r${i + 1}`} style={{ '--i': i + 3 } as CSSProperties}>
+              <Icon name={name} size={20} /><span>{label}</span>
+            </div>
+          ))}
+        </div>
         <div className="site-container">
           <header className="hp-head" data-reveal>
             <p className="hp-label">Why Googols is different</p>
@@ -190,7 +206,24 @@ export function HomePage() {
         </div>
       </section>
 
-      <section className="hp-section">
+      <section id="what-you-get" className="hp-section hp-gradient-band">
+        <div className="site-container hp-split">
+          <div className="hp-split-photo" data-reveal>
+            <img src={PHOTO.classroom} alt="A sunlit Kerala classroom with wooden benches and a lesson on the screen" loading="lazy" width={1536} height={1024} />
+          </div>
+          <div>
+            <p className="hp-label">What you get</p>
+            <h2>Everything a chapter needs, in one place</h2>
+            <ol className="hp-list">
+              {CONTENT.map(([t, d], i) => (
+                <li key={t} data-reveal style={{ '--i': i } as CSSProperties}><span className="hp-num">{String(i + 1).padStart(2, '0')}</span><div><h3>{t}</h3><p>{d}</p></div></li>
+              ))}
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section className="hp-section hp-gradient-band">
         <div className="site-container">
           <header className="hp-head" data-reveal>
             <p className="hp-label">Who it’s for</p>
@@ -212,7 +245,7 @@ export function HomePage() {
         </div>
       </section>
 
-      <section className="hp-section hp-tinted">
+      <section className="hp-section hp-gradient-band">
         <div className="site-container hp-split hp-split-reverse">
           <div>
             <p className="hp-label">The AI teacher</p>
@@ -235,7 +268,7 @@ export function HomePage() {
         </div>
       </section>
 
-      <section className="hp-section">
+      <section className="hp-section hp-gradient-band">
         <div className="site-container hp-faq-wrap">
           <header className="hp-head hp-head-left">
             <p className="hp-label">Questions</p>
