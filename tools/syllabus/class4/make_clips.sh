@@ -10,12 +10,11 @@ HERE=$(cd "$(dirname "$0")" && pwd); TOOLS=$(dirname "$HERE")
 export KLING_HOST="https://$AI.services.ai.azure.com"
 export KLING_KEY=$(az cognitiveservices account keys list -n "$AI" -g "$AIRG" --query key1 -o tsv 2>/dev/null)
 K=$(az storage account keys list -n "$ST" -g "$RG" --query [0].value -o tsv 2>/dev/null)
-E=$(date -u -d '+1 hour' +%Y-%m-%dT%H:%MZ)
 grep -v '^#' "$HERE/clips.txt" | while read -r key sec prompt; do
   [ -z "$key" ] && continue
   out="$CLIPS/$key/sec-$sec.mp4"; [ -s "$out" ] && { echo "skip $key $sec"; continue; }
   pic="$OUT/$key/pic-$sec.jpg"; [ -f "$pic" ] || { echo "no picture $pic"; continue; }
-  blob="clipsrc/$key-pic-$sec.jpg"
+  blob="clipsrc/$key-pic-$sec.jpg"; E=$(date -u -d '+1 hour' +%Y-%m-%dT%H:%MZ)   # fresh link per clip (a run can take over an hour)
   az storage blob upload --account-name "$ST" --account-key "$K" -c exports -n "$blob" -f "$pic" --overwrite -o none 2>/dev/null
   S=$(az storage blob generate-sas --account-name "$ST" --account-key "$K" -c exports -n "$blob" --permissions r --expiry "$E" -o tsv 2>/dev/null)
   IMAGE_URL="https://$ST.blob.core.windows.net/exports/$blob?$S" python3 "$TOOLS/gen_clip.py" "$prompt" "$out" 5 || echo "FAILED $key $sec"
