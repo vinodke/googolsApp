@@ -1,0 +1,142 @@
+{
+ "key": "ml-ICT-05",
+ "grade": 4,
+ "subject": "വിവരവിനിമയ സാങ്കേതികവിദ്യ",
+ "chapter_no": 5,
+ "lang": "ml",
+ "title": "24 മണിക്കൂർ ക്ലോക്ക്",
+ "subtitle": "റെയിൽവേ സമയം വായിക്കാം",
+ "hero_picture": "A busy Kerala railway station platform with a big digital clock and a long express train waiting, passengers with bags.",
+ "sections": [
+  {
+   "heading": "പതിനെട്ട് മണിയോ?",
+   "text": [
+    "'ജയന്തി ജനത എക്സ്പ്രസ് 18 മണി 55 മിനിറ്റിന് പുറപ്പെടും.'",
+    "റെയിൽവേയും വിമാനത്താവളങ്ങളും 24 മണിക്കൂർ ക്ലോക്ക് ഉപയോഗിക്കുന്നു.",
+    "0 മുതൽ 23 വരെ മണിക്കൂർ എണ്ണുന്നതിനാൽ രാവിലെയും വൈകിട്ടും തമ്മിൽ മാറിപ്പോകില്ല."
+   ],
+   "points": [
+    "റെയിൽവേ ഉപയോഗിക്കുന്നു",
+    "0 മുതൽ 23 വരെ",
+    "a.m., p.m. വേണ്ട"
+   ],
+   "caption": "സ്റ്റേഷനിലെ സമയം",
+   "picture": "A railway announcement board shown as a big digital clock, a family looking up at it with suitcases."
+  },
+  {
+   "heading": "സമയം മാറ്റാം",
+   "text": [
+    "രാവിലത്തെ സമയം അതുപോലെ: 9 മണി = 09:00.",
+    "ഉച്ചയ്ക്കു ശേഷം 12 കൂട്ടണം: വൈകിട്ട് 6:55 = 18:55.",
+    "അർധരാത്രി 00:00; ഉച്ച 12:00."
+   ],
+   "points": [
+    "രാവിലെ: അതുപോലെ",
+    "ഉച്ചയ്ക്കുശേഷം: 12 കൂട്ടാം",
+    "00:00 അർധരാത്രി"
+   ],
+   "caption": "ഉച്ചകഴിഞ്ഞാൽ + 12",
+   "picture": "Two clocks side by side, a round clock showing about seven in the evening and a digital clock beside it, a sunset outside."
+  },
+  {
+   "heading": "Time Matching കളി",
+   "text": [
+    "Eduactiv8 തുറന്ന് ലോഗിൻ ചെയ്ത് Maths, Time, Clock ലേക്ക് പോകാം.",
+    "Time Matching തിരഞ്ഞെടുത്ത് ലെവൽ 7 മുതൽ തുടങ്ങാം.",
+    "ഒരേ സമയം കാണിക്കുന്ന ഘടികാരങ്ങൾ തിരഞ്ഞെടുക്കാം."
+   ],
+   "points": [
+    "Eduactiv8",
+    "Time Matching",
+    "ഘടികാരങ്ങൾ ചേർക്കാം"
+   ],
+   "caption": "സമയം ചേർക്കാം",
+   "picture": "A child matching pairs of clock pictures on a computer screen, one round and one digital in each pair."
+  },
+  {
+   "heading": "നിത്യജീവിതത്തിൽ",
+   "text": [
+    "മൊബൈൽ ഫോണിൽ 24 മണിക്കൂർ സമയം കാണിക്കാം.",
+    "ട്രെയിൻ, വിമാന ടിക്കറ്റുകളിൽ ഇത് ഉപയോഗിക്കുന്നു.",
+    "ദിനചര്യ 24 മണിക്കൂർ സമയത്തിലാക്കി പരിശീലിക്കാം."
+   ],
+   "points": [
+    "ഫോണിലും ടിക്കറ്റിലും",
+    "ദിവസം ആസൂത്രണം",
+    "പരിശീലനം"
+   ],
+   "caption": "ഒരു ദിവസം 24 മണിക്കൂർ",
+   "picture": "A child writing a daily timetable chart with clock drawings for waking up, school, play and sleep."
+  }
+ ],
+ "rhyme": [
+  "രാവിലെ സമയം അതുപോലെ,",
+  "ഉച്ചകഴിഞ്ഞാൽ പന്ത്രണ്ട് കൂട്ടാം,",
+  "പതിനെട്ട് അമ്പത്തഞ്ചിന് ട്രെയിൻ പോകും,",
+  "ഇരുപത്തിനാല് മണിക്കൂർ ഒരു ദിവസം!"
+ ],
+ "activity": "ദിവസവും ചെയ്യുന്ന അഞ്ച് കാര്യങ്ങളും അവയുടെ സമയവും സാധാരണ രീതിയിലും 24 മണിക്കൂർ രീതിയിലും എഴുതൂ.",
+ "talk": [
+  "റെയിൽവേ 24 മണിക്കൂർ ക്ലോക്ക് ഉപയോഗിക്കുന്നത് എന്തിന്?",
+  "വൈകിട്ട് 4:30 എന്നത് 24 മണിക്കൂർ സമയത്തിൽ എത്ര?",
+  "00:00 ഏതു സമയം?"
+ ],
+ "summary": "0 മുതൽ 23 വരെ മണിക്കൂർ എണ്ണുന്നതിനാൽ 24 മണിക്കൂർ ക്ലോക്കിൽ രാവിലെയും വൈകിട്ടും മാറിപ്പോകില്ല. രാവിലത്തെ സമയം അതുപോലെ; ഉച്ചയ്ക്കുശേഷം 12 കൂട്ടണം (വൈകിട്ട് 6:55 = 18:55). അർധരാത്രി 00:00, ഉച്ച 12:00. Eduactiv8 ലെ Time Matching കളി പരിശീലനത്തിന് സഹായിക്കും.",
+ "questions": [
+  {
+   "prompt": "വൈകിട്ട് 6:55 → 24 മണിക്കൂർ സമയം —",
+   "options": [
+    "18:55",
+    "06:55",
+    "16:55",
+    "12:55"
+   ],
+   "correct_index": 0,
+   "explanation": "6 + 12 = 18."
+  },
+  {
+   "prompt": "അർധരാത്രി 24 മണിക്കൂർ സമയത്തിൽ —",
+   "options": [
+    "00:00",
+    "12:00",
+    "24:24",
+    "06:00"
+   ],
+   "correct_index": 0,
+   "explanation": "ദിവസം 00:00 ന് തുടങ്ങുന്നു."
+  },
+  {
+   "prompt": "സാധാരണയായി 24 മണിക്കൂർ ക്ലോക്ക് ഉപയോഗിക്കുന്നത് —",
+   "options": [
+    "റെയിൽവേ",
+    "പാചകക്കാർ മാത്രം",
+    "കർഷകർ മാത്രം",
+    "ആരും ഇല്ല"
+   ],
+   "correct_index": 0,
+   "explanation": "റെയിൽവേയും വിമാനത്താവളങ്ങളും."
+  },
+  {
+   "prompt": "Time Matching കളി ഏതു സോഫ്റ്റ്‌വെയറിൽ?",
+   "options": [
+    "Eduactiv8",
+    "Thalam",
+    "Scratch",
+    "Tux Typing"
+   ],
+   "correct_index": 0,
+   "explanation": "Eduactiv8 ലെ Maths, Time, Clock."
+  },
+  {
+   "prompt": "21:00 എന്നാൽ —",
+   "options": [
+    "രാത്രി 9 മണി",
+    "രാവിലെ 9 മണി",
+    "ഉച്ച",
+    "അർധരാത്രി"
+   ],
+   "correct_index": 0,
+   "explanation": "21 − 12 = 9, രാത്രി."
+  }
+ ]
+}

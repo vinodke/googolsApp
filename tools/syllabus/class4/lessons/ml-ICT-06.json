@@ -1,0 +1,142 @@
+{
+ "key": "ml-ICT-06",
+ "grade": 4,
+ "subject": "വിവരവിനിമയ സാങ്കേതികവിദ്യ",
+ "chapter_no": 6,
+ "lang": "ml",
+ "title": "ക്രമത്തിലാക്കാം",
+ "subtitle": "വാക്കുകൾ ക്രമപ്പെടുത്തി വാക്യമാക്കാം",
+ "hero_picture": "Children building a toy house with blocks, first the walls and then the roof, next to a computer showing word blocks.",
+ "sections": [
+  {
+   "heading": "ക്രമം പ്രധാനം",
+   "text": [
+    "വീടുണ്ടാക്കുമ്പോൾ ആദ്യം ചുമരും പിന്നെ മേൽക്കൂരയും.",
+    "വാക്യത്തിലെ വാക്കുകൾക്കും ശരിയായ ക്രമം വേണം.",
+    "കൂടിക്കലർന്ന വാക്കുകൾക്ക് അർഥമുണ്ടാകില്ല."
+   ],
+   "points": [
+    "ആദ്യം വേണ്ടത് ആദ്യം",
+    "വാക്കുകൾക്ക് ക്രമം",
+    "അർഥപൂർണം"
+   ],
+   "caption": "ആദ്യം ചുമര്, പിന്നെ മേൽക്കൂര",
+   "picture": "Two children stacking colourful toy blocks into walls and placing a red roof on top."
+  },
+  {
+   "heading": "Ordering Sentences കളി",
+   "text": [
+    "GCompris ൽ Words വിഭാഗം തുറക്കാം.",
+    "Ordering Sentences തിരഞ്ഞെടുക്കാം.",
+    "കളിക്കാൻ GCompris ന്റെ ഭാഷ ഇംഗ്ലീഷാക്കണം."
+   ],
+   "points": [
+    "GCompris Words",
+    "Ordering Sentences",
+    "ഭാഷ ഇംഗ്ലീഷ്"
+   ],
+   "caption": "കളി കണ്ടെത്താം",
+   "picture": "A teacher showing a child where to click on a computer screen full of word tiles."
+  },
+  {
+   "heading": "വാക്കുകൾ വലിച്ചിടാം",
+   "text": [
+    "വാക്കുകാർഡുകൾ കൂടിക്കലർന്ന് വരും.",
+    "അവ ശരിയായ ക്രമത്തിൽ മുകളിലെ ബോക്സിലേക്ക് വലിച്ചിടാം.",
+    "വാക്യത്തിന് അർഥമുണ്ടോ എന്ന് പരിശോധിക്കാം."
+   ],
+   "points": [
+    "ഡ്രാഗ് ചെയ്ത് ഇടാം",
+    "മുകളിലെ ബോക്സ്",
+    "അർഥം പരിശോധിക്കാം"
+   ],
+   "caption": "വാക്യം നിർമിക്കാം",
+   "picture": "A hand on a mouse dragging blank coloured word tiles into a row on a screen."
+  },
+  {
+   "heading": "വലിച്ചിടും മുമ്പ് ചിന്തിക്കാം",
+   "text": [
+    "ആര് എന്നതിൽ തുടങ്ങാം.",
+    "പിന്നെ എന്തു ചെയ്യുന്നു എന്ന് ചേർക്കാം.",
+    "അവസാനം എവിടെ, എപ്പോൾ."
+   ],
+   "points": [
+    "ആര്",
+    "എന്തു ചെയ്യുന്നു",
+    "എവിടെ, എപ്പോൾ"
+   ],
+   "caption": "വാക്യശില്പികൾ",
+   "picture": "Children holding up big cards and standing in a line to form a sentence, classmates clapping."
+  }
+ ],
+ "rhyme": [
+  "ചുമര് ആദ്യം, പിന്നെ മേൽക്കൂര,",
+  "വാക്കുകൾ ക്രമത്തിൽ, അർഥം തെളിയും,",
+  "വലിച്ചിട്ടാൽ വാക്യം വളരും,",
+  "വൃത്തിയായ് വ്യക്തമായ് പറയാം!"
+ ],
+ "activity": "കൂടിക്കലർന്ന അഞ്ച് വാക്യങ്ങൾ കടലാസുകഷണങ്ങളിൽ എഴുതി കൂട്ടുകാരനോട് ക്രമപ്പെടുത്താൻ പറയൂ.",
+ "talk": [
+  "വാക്കുകളുടെ ക്രമം പ്രധാനമാകുന്നത് എന്തുകൊണ്ട്?",
+  "Ordering Sentences GCompris ൽ എവിടെ?",
+  "വാക്യത്തിൽ സാധാരണ ആദ്യം വരുന്നത് ഏതു വാക്ക്?"
+ ],
+ "summary": "ചുമരിനു ശേഷം മേൽക്കൂര പണിയുന്നതുപോലെ, വാക്യമാകാൻ വാക്കുകൾ ശരിയായ ക്രമത്തിലാകണം. GCompris ലെ Words വിഭാഗത്തിലുള്ള Ordering Sentences പ്രവർത്തനത്തിൽ കൂടിക്കലർന്ന വാക്കുകൾ ക്രമത്തിൽ മുകളിലെ ബോക്സിലേക്ക് വലിച്ചിടാം. കളിക്കാൻ ഭാഷ ഇംഗ്ലീഷാക്കണം.",
+ "questions": [
+  {
+   "prompt": "Ordering Sentences ൽ വാക്കുകൾ നീക്കുന്നത് —",
+   "options": [
+    "വലിച്ചിട്ട്",
+    "മായ്ച്ച്",
+    "പ്രിന്റ് ചെയ്ത്",
+    "നിറം നൽകി"
+   ],
+   "correct_index": 0,
+   "explanation": "മുകളിലെ ബോക്സിലേക്ക് വലിച്ചിടണം."
+  },
+  {
+   "prompt": "Ordering Sentences GCompris ലെ ഏതു വിഭാഗത്തിൽ?",
+   "options": [
+    "Words",
+    "Experiment",
+    "Music",
+    "Measures"
+   ],
+   "correct_index": 0,
+   "explanation": "Words വിഭാഗത്തിൽ."
+  },
+  {
+   "prompt": "ഇംഗ്ലീഷിൽ കളിക്കാൻ മാറ്റേണ്ടത് —",
+   "options": [
+    "GCompris ന്റെ ഭാഷ",
+    "മൗസ്",
+    "സ്ക്രീൻ നിറം",
+    "ശബ്ദം"
+   ],
+   "correct_index": 0,
+   "explanation": "ഭാഷ ഇംഗ്ലീഷാക്കണം."
+  },
+  {
+   "prompt": "ശരിയായ ക്രമത്തിലുള്ളത് —",
+   "options": [
+    "അമ്മു പുസ്തകം വായിക്കുന്നു.",
+    "പുസ്തകം അമ്മു വായിക്കുന്നു ഒരു.",
+    "വായിക്കുന്നു അമ്മു.",
+    "പുസ്തകം വായിക്കുന്നു ഒരു അമ്മു."
+   ],
+   "correct_index": 0,
+   "explanation": "ആര് + എന്ത് + ചെയ്യുന്നു."
+  },
+  {
+   "prompt": "വീടുണ്ടാക്കുമ്പോൾ ആദ്യം —",
+   "options": [
+    "ചുമര്",
+    "മേൽക്കൂര",
+    "പെയിന്റ്",
+    "കർട്ടൻ"
+   ],
+   "correct_index": 0,
+   "explanation": "ചുമരിനു ശേഷമാണ് മേൽക്കൂര."
+  }
+ ]
+}

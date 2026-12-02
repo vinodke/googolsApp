@@ -1,0 +1,142 @@
+{
+ "key": "ml-ICT-02",
+ "grade": 4,
+ "subject": "വിവരവിനിമയ സാങ്കേതികവിദ്യ",
+ "chapter_no": 2,
+ "lang": "ml",
+ "title": "റോമൻ അക്കങ്ങൾ",
+ "subtitle": "GCompris ഉപയോഗിച്ച് റോമൻ അക്കങ്ങൾ പഠിക്കാം",
+ "hero_picture": "Two children looking at an old clock tower with Roman numeral marks and then at a computer showing a number game.",
+ "sections": [
+  {
+   "heading": "മറ്റൊരു രീതിയിൽ അക്കങ്ങൾ",
+   "text": [
+    "ചില ഘടികാരങ്ങളിൽ 1, 5, 10 എന്നതിനു പകരം I, V, X കാണാം.",
+    "പണ്ട് റോമിൽ ഉപയോഗിച്ചിരുന്ന ഇവയാണ് റോമൻ അക്കങ്ങൾ.",
+    "ഘടികാരങ്ങളിലും പുസ്തകങ്ങളിലും പട്ടികകളിലും ഇന്നും ഇവ കാണാം."
+   ],
+   "points": [
+    "റോമൻ അക്കങ്ങൾ",
+    "I, V, X",
+    "ഘടികാരത്തിൽ"
+   ],
+   "caption": "പഴയ അക്കങ്ങൾ, ഇന്നും",
+   "picture": "A grand old clock face with Roman numeral marks drawn as simple strokes, pigeons on the tower."
+  },
+  {
+   "heading": "GCompris ൽ കളിക്കാം",
+   "text": [
+    "GCompris തുറന്ന് History വിഭാഗത്തിലേക്ക് പോകാം.",
+    "Roman Numerals എന്ന പ്രവർത്തനം തിരഞ്ഞെടുക്കാം.",
+    "ഉത്തരം ബോക്സിൽ ടൈപ്പ് ചെയ്ത് പരിശോധിക്കാം."
+   ],
+   "points": [
+    "GCompris",
+    "History വിഭാഗം",
+    "Roman Numerals കളി"
+   ],
+   "caption": "കളിച്ചു പഠിക്കാം",
+   "picture": "Children playing a number game on a computer in a school lab, one child typing on the keyboard."
+  },
+  {
+   "heading": "റോമൻ അക്കങ്ങളുടെ രീതി",
+   "text": [
+    "I = 1, V = 5, X = 10, L = 50, C = 100.",
+    "വലുതിനു ശേഷം ചെറുത് വന്നാൽ കൂട്ടണം: VI = 6, XI = 11.",
+    "വലുതിനു മുമ്പ് ചെറുത് വന്നാൽ കുറയ്ക്കണം: IV = 4, IX = 9."
+   ],
+   "points": [
+    "I, V, X, L, C",
+    "പിന്നിൽ: കൂട്ടണം",
+    "മുന്നിൽ: കുറയ്ക്കണം"
+   ],
+   "caption": "കൂട്ടലോ കുറയ്ക്കലോ",
+   "picture": "Wooden sticks arranged on a table to form simple Roman numeral shapes, a child counting them."
+  },
+  {
+   "heading": "എല്ലാ ലെവലും പൂർത്തിയാക്കാം",
+   "text": [
+    "ഓരോ ലെവലിലും പ്രയാസമേറിയ സംഖ്യകൾ.",
+    "സംഖ്യകളെ റോമൻ അക്കമാക്കാം, റോമൻ അക്കങ്ങളെ സംഖ്യയാക്കാം.",
+    "എല്ലാ ലെവലും കടന്ന് റോമൻ അക്കവിദഗ്ധരാകാം!"
+   ],
+   "points": [
+    "ലെവൽ ലെവലായി",
+    "ഇരുദിശയിലും",
+    "വിദഗ്ധരാകാം"
+   ],
+   "caption": "ലെവൽ കടക്കാം!",
+   "picture": "A happy child raising both arms in front of a computer, stars and a trophy shape on the screen."
+  }
+ ],
+ "rhyme": [
+  "I ഒന്ന്, V അഞ്ച്,",
+  "X പത്ത്, ഓർത്തുവയ്ക്കാം,",
+  "ചെറുത് മുന്നിൽ, കുറച്ചീടാം,",
+  "ചെറുത് പിന്നിൽ, കൂട്ടീടാം!"
+ ],
+ "activity": "നിന്റെ വയസ്സും റോൾ നമ്പറും റോമൻ അക്കത്തിൽ എഴുതൂ. റോമൻ അക്കങ്ങൾ കാണുന്ന മൂന്ന് ഇടങ്ങൾ കണ്ടെത്തൂ.",
+ "talk": [
+  "റോമൻ അക്കങ്ങൾ എവിടെയെല്ലാം കാണാം?",
+  "IV ഉം VI ഉം തമ്മിലുള്ള വ്യത്യാസം എന്ത്?",
+  "ഏതു സോഫ്റ്റ്‌വെയറിലാണ് Roman Numerals കളി?"
+ ],
+ "summary": "അക്കങ്ങൾ എഴുതാനുള്ള പഴയ രീതിയാണ് റോമൻ അക്കങ്ങൾ: I = 1, V = 5, X = 10, L = 50, C = 100. വലുതിനു ശേഷം ചെറുത് വന്നാൽ കൂട്ടണം (VI = 6); മുമ്പ് വന്നാൽ കുറയ്ക്കണം (IV = 4). GCompris ലെ History വിഭാഗത്തിലുള്ള Roman Numerals പ്രവർത്തനത്തിലൂടെ പരിശീലിക്കാം.",
+ "questions": [
+  {
+   "prompt": "V സൂചിപ്പിക്കുന്നത് —",
+   "options": [
+    "5",
+    "10",
+    "1",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "V = 5."
+  },
+  {
+   "prompt": "IX = ?",
+   "options": [
+    "9",
+    "11",
+    "4",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "X നു മുന്നിൽ I: 10 − 1 = 9."
+  },
+  {
+   "prompt": "Roman Numerals കളി ഏതു സോഫ്റ്റ്‌വെയറിൽ?",
+   "options": [
+    "GCompris",
+    "TuxMath",
+    "Scratch",
+    "CuteWriter"
+   ],
+   "correct_index": 0,
+   "explanation": "GCompris ലെ History വിഭാഗത്തിൽ."
+  },
+  {
+   "prompt": "XII = ?",
+   "options": [
+    "12",
+    "7",
+    "21",
+    "102"
+   ],
+   "correct_index": 0,
+   "explanation": "X + I + I = 12."
+  },
+  {
+   "prompt": "4 ന്റെ റോമൻ അക്കം —",
+   "options": [
+    "IV",
+    "VI",
+    "IIII മാത്രം",
+    "XL"
+   ],
+   "correct_index": 0,
+   "explanation": "V നു മുന്നിൽ I: 5 − 1 = 4."
+  }
+ ]
+}
