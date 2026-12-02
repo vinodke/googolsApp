@@ -1,0 +1,88 @@
+{
+ "key": "en-MATHS-08",
+ "grade": 4,
+ "subject": "Mathematics",
+ "chapter_no": 8,
+ "lang": "en",
+ "title": "Measuring Lengths",
+ "subtitle": "Millimetres, centimetres, metres and kilometres",
+ "hero_picture": "An Excellence Fest in a Kerala government LP school with stalls, children measuring a notebook and a ribbon with rulers and a measuring tape, colourful flags overhead.",
+ "sections": [
+  {
+   "heading": "Measuring Exactly",
+   "text": [
+    "Not every length is a whole number of centimetres.",
+    "On a ruler, the small lines between centimetre marks are millimetres. 1 centimetre = 10 millimetres.",
+    "A pencil of 5 cm 7 mm is 57 mm long."
+   ],
+   "points": ["Use the small lines", "1 cm = 10 mm", "cm and mm together"],
+   "caption": "Every little line counts",
+   "picture": "A close view of a ruler beside a yellow pencil, the tip ending between two centimetre marks, a child's finger pointing to the small millimetre lines."
+  },
+  {
+   "heading": "Adding and Subtracting Lengths",
+   "text": [
+    "7 cm 8 mm + 5 cm 3 mm = 12 cm 11 mm = 13 cm 1 mm.",
+    "A 15 cm ribbon, with 8 cm 4 mm cut off: 150 mm − 84 mm = 66 mm = 6 cm 6 mm left.",
+    "A square of side 9 cm 5 mm needs 4 × 9 cm 5 mm = 38 cm of eerkkil."
+   ],
+   "points": ["10 mm make 1 cm", "Change to mm to subtract", "Multiply lengths"],
+   "caption": "Joining and cutting",
+   "picture": "Two pencils lying end to end along a ruler, a ribbon being cut with scissors, and a square made of thin coconut-leaf sticks."
+  },
+  {
+   "heading": "Metres in Sports",
+   "text": [
+    "1 metre = 100 centimetres. Half a metre is 50 cm; a quarter metre is 25 cm.",
+    "Chinnu's long jumps: 1 m 96 cm, 2 m 17 cm and 2 m 46 cm. Her best is 2 m 46 cm.",
+    "Her third jump is 50 cm more than her first."
+   ],
+   "points": ["1 m = 100 cm", "Compare jumps", "Find how much more"],
+   "caption": "First place in long jump",
+   "picture": "A girl in a sports uniform leaping into a sand pit during a school sports day, a teacher holding a measuring tape and classmates cheering."
+  },
+  {
+   "heading": "Kilometres",
+   "text": [
+    "1 kilometre = 1000 metres. Three and a half kilometres = 3 km 500 m = 3500 m.",
+    "One lap of the track is 400 metres; 3000 metres is 3 kilometres.",
+    "Manu rides 2 km 500 m to school and back again: 5 kilometres a day."
+   ],
+   "points": ["1 km = 1000 m", "km and m together", "Distance there and back"],
+   "caption": "Long distances",
+   "picture": "A boy riding a bicycle along a village road to a Kerala school, a milestone at the roadside and green paddy fields around."
+  },
+  {
+   "heading": "Lengths in Daily Life",
+   "text": [
+    "The zoo is 24 km 500 m from school. After 17 km 260 m, 7 km 240 m remain.",
+    "20 km of K-FON internet cable is needed; after 12 km 673 m, 7 km 327 m is left.",
+    "A road of 9 km 825 m is tarred; after 4 km 300 m on day one, 5 km 525 m remains."
+   ],
+   "points": ["How far is left", "Subtract km and m", "Real-life measuring"],
+   "caption": "Measuring our world",
+   "picture": "Workers laying a long cable along a roadside and a road roller tarring a village road, a school bus on the finished smooth part."
+  }
+ ],
+ "rhyme": [
+  "Ten millimetres make a centimetre small,",
+  "A hundred centimetres, a metre tall,",
+  "A thousand metres, a kilometre long,",
+  "Measure it right and you won't go wrong!"
+ ],
+ "activity": "Measure your pencil, eraser and notebook in centimetres and millimetres. Then find how many metres it is from your classroom door to the school gate by counting steps and measuring one step.",
+ "talk": [
+  "Why do we need millimetres?",
+  "How many metres make a kilometre?",
+  "How far is your home from school?"
+ ],
+ "summary": "Small lengths are measured in millimetres: 1 cm = 10 mm, so 5 cm 7 mm is 57 mm. Longer lengths use metres (1 m = 100 cm) and long distances use kilometres (1 km = 1000 m). We add, subtract and multiply lengths by changing units when needed, in jumps, races, journeys, cables and roads.",
+ "questions": [
+  {"prompt": "1 centimetre = ? millimetres", "options": ["10", "100", "1000", "5"], "correct_index": 0, "explanation": "There are 10 mm in 1 cm."},
+  {"prompt": "5 cm 7 mm = ? mm", "options": ["57", "507", "75", "12"], "correct_index": 0, "explanation": "50 mm + 7 mm = 57 mm."},
+  {"prompt": "7 cm 8 mm + 5 cm 3 mm = ?", "options": ["13 cm 1 mm", "12 cm 1 mm", "12 cm 11 mm only", "13 cm 11 mm"], "correct_index": 0, "explanation": "12 cm 11 mm = 13 cm 1 mm."},
+  {"prompt": "1 kilometre = ? metres", "options": ["1000", "100", "10", "10000"], "correct_index": 0, "explanation": "There are 1000 m in 1 km."},
+  {"prompt": "Three and a half kilometres = ?", "options": ["3500 metres", "350 metres", "3050 metres", "3005 metres"], "correct_index": 0, "explanation": "3 km 500 m = 3500 m."},
+  {"prompt": "9 km 825 m − 4 km 300 m = ?", "options": ["5 km 525 m", "5 km 125 m", "4 km 525 m", "6 km 525 m"], "correct_index": 0, "explanation": "9825 m − 4300 m = 5525 m."}
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "key": "en-MATHS-11",
+ "grade": 4,
+ "subject": "Mathematics",
+ "chapter_no": 11,
+ "lang": "en",
+ "title": "Pictures Tell A Tale",
+ "subtitle": "Reading and making tables, pictographs and tally marks",
+ "hero_picture": "Kerala schoolchildren visiting a green agrifarm with cows, goats, hens, ducks and rabbits, a child counting the animals and writing in a notebook.",
+ "sections": [
+  {
+   "heading": "Counting at the Agrifarm",
+   "text": [
+    "Children of Chellakkad school visit the agrifarm and count each kind of animal.",
+    "They write the numbers in a table: animal and number.",
+    "From the table they find which animal is most, which is least, and which are more than the cows."
+   ],
+   "points": ["Count and record", "Make a table", "Most and least"],
+   "caption": "A table of animals",
+   "picture": "A farm scene with many hens, some goats, a few cows and two rabbits, children with clipboards counting them under a mango tree."
+  },
+  {
+   "heading": "Pictographs",
+   "text": [
+    "A pictograph shows numbers with small pictures.",
+    "If one head icon stands for 5 students, 5 icons mean 25 students.",
+    "The school's pictograph shows how girls and boys come to school: walking, bus, bicycle or autorickshaw."
+   ],
+   "points": ["Pictures stand for numbers", "One icon = 5", "Read the key"],
+   "caption": "Pictures that count",
+   "picture": "A big chart on a school wall with rows of small smiling face icons beside pictures of a bus, a bicycle, an autorickshaw and walking feet."
+  },
+  {
+   "heading": "A Tree for Every Home",
+   "text": [
+    "The panchayat gave seedlings: jackfruit 80, golden shower 60, teak 50, sapota 10, and more.",
+    "Draw one tree icon for every 10 seedlings: 8 icons for jackfruit.",
+    "Which seedling was given the most? Which the least?"
+   ],
+   "points": ["Make a pictograph", "One icon = 10", "Compare the rows"],
+   "caption": "Seedlings for every home",
+   "picture": "Children carrying small potted seedlings of mango, jackfruit and tamarind home from a panchayat office, planting one in a courtyard."
+  },
+  {
+   "heading": "Tally Marks",
+   "text": [
+    "In the Math quiz, points were marked with tally marks.",
+    "Four lines and one line across them mean 5.",
+    "Count the bundles of five, then the single lines, to find each child's score."
+   ],
+   "points": ["|||| crossed = 5", "Count in fives", "Find the top scorer"],
+   "caption": "Keeping score",
+   "picture": "A blackboard with names drawn as plain chalk boxes and bundles of tally marks in white chalk, children raising hands in a quiz."
+  },
+  {
+   "heading": "Asking Questions from Data",
+   "text": [
+    "Groups collected books to renovate the school library.",
+    "From the table: Which group collected the most? Which groups collected the same? How many in all?",
+    "Make your own table about your friends, like how they come to school, and ask questions."
+   ],
+   "points": ["Read the table", "Compare and add", "Make your own survey"],
+   "caption": "Data tells a story",
+   "picture": "A school library being renovated, children stacking donated books on new shelves in neat piles of different heights."
+  }
+ ],
+ "rhyme": [
+  "Count the cows and count the hens,",
+  "Make a table with your pens,",
+  "Pictures, tallies, rows so neat,",
+  "Data makes our story complete!"
+ ],
+ "activity": "Ask ten friends how they come to school. Show the answers with tally marks, then make a pictograph where one picture stands for 2 children.",
+ "talk": [
+  "What does one icon stand for in a pictograph?",
+  "How do tally marks make counting easy?",
+  "What questions can you ask from a table?"
+ ],
+ "summary": "We collect information by counting and record it in tables. A pictograph shows numbers using small pictures, where each picture stands for a fixed number given in the key. Tally marks are drawn in bundles of five to count quickly. From tables and pictographs we find the most, the least, the total and differences, and we can make our own surveys.",
+ "questions": [
+  {"prompt": "One icon stands for 5 students. 6 icons show —", "options": ["30 students", "11 students", "6 students", "56 students"], "correct_index": 0, "explanation": "6 × 5 = 30."},
+  {"prompt": "In tally marks, four lines with one across stand for —", "options": ["5", "4", "6", "10"], "correct_index": 0, "explanation": "A crossed bundle means 5."},
+  {"prompt": "80 jackfruit seedlings, one tree icon = 10. How many icons?", "options": ["8", "80", "10", "18"], "correct_index": 0, "explanation": "80 ÷ 10 = 8."},
+  {"prompt": "A picture graph that uses icons is called a —", "options": ["Pictograph", "Calendar", "Map", "Abacus"], "correct_index": 0, "explanation": "A pictograph shows data with pictures."},
+  {"prompt": "Golden shower 60, teak 50. How many more golden shower?", "options": ["10", "110", "5", "20"], "correct_index": 0, "explanation": "60 − 50 = 10."},
+  {"prompt": "Three bundles of five and two single tally lines mean —", "options": ["17", "15", "32", "7"], "correct_index": 0, "explanation": "5 + 5 + 5 + 2 = 17."}
+ ]
+}

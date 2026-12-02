@@ -1,0 +1,88 @@
+{
+ "key": "en-MATHS-06",
+ "grade": 4,
+ "subject": "Mathematics",
+ "chapter_no": 6,
+ "lang": "en",
+ "title": "Decreasing Numbers",
+ "subtitle": "Subtracting four-digit numbers in many ways",
+ "hero_picture": "Kerala children playing under a huge banyan tree with handmade abacuses, square sheets and a treasure-hunt paper clue tucked under a root.",
+ "sections": [
+  {
+   "heading": "Subtracting with Tens",
+   "text": [
+    "999 − 100 = 899 and 9999 − 1000 = 8999.",
+    "340 − 120: think of 34 tens − 12 tens = 22 tens = 220.",
+    "346 − 162: count up from 162 to 346, or subtract place by place."
+   ],
+   "points": ["Take away hundreds and thousands", "Use tens to subtract", "Count up to find the difference"],
+   "caption": "Easy ways to take away",
+   "picture": "Two children with a wooden abacus of three rods, sliding beads down to show subtraction, number cards on the ground."
+  },
+  {
+   "heading": "Find the Difference",
+   "text": [
+    "What should be added to 3542 to get 3798? 3542 + 8 = 3550, + 50 = 3600, + 100 = 3700, + 98 = 3798. So the difference is 256.",
+    "5849 − 2617: subtract thousands, hundreds, tens and ones: 3232.",
+    "Check on an abacus or with square sheets of thousands, hundreds, tens and ones."
+   ],
+   "points": ["Add on to find the difference", "Subtract place by place", "Check with an abacus"],
+   "caption": "A treasure hunt of differences",
+   "picture": "Children following paper clues around a school yard to find a prize box of abacuses under a banyan tree."
+  },
+  {
+   "heading": "Electricity Meter",
+   "text": [
+    "Kichu's meter showed 3845 last time and 4526 now.",
+    "Units used = 4526 − 3845 = 681.",
+    "Switch off lights and fans after use to save electricity."
+   ],
+   "points": ["New reading − old reading", "Units used", "Save electricity"],
+   "caption": "How much did we use?",
+   "picture": "A boy and his mother looking at an electricity meter on the wall of a Kerala house, and a hand switching off a fan."
+  },
+  {
+   "heading": "At the Circus",
+   "text": [
+    "Tickets: 90 rupees for a child, 180 rupees for an adult. Two adults and two children pay 540 rupees.",
+    "They gave 1000 rupees. Change: 1000 − 540 = 460 rupees.",
+    "Another way: 999 − 539 = 460. Subtracting 1 from both numbers keeps the difference the same."
+   ],
+   "points": ["Find the total cost", "Find the change", "Easy trick: 999 − 539"],
+   "caption": "Change at the counter",
+   "picture": "A colourful circus tent at evening, a family of four at the ticket counter handing over money and getting change, acrobats on a poster."
+  },
+  {
+   "heading": "Savings and Shopping",
+   "text": [
+    "Kichu deposited 5484 rupees and withdrew 3295. Balance: 5484 − 3295 = 2189 rupees.",
+    "Jina has 4275 rupees. A bicycle costs 8999 rupees. She needs 4724 rupees more.",
+    "Subtraction tells us what is left and how much more is needed."
+   ],
+   "points": ["Deposit − withdrawal = balance", "How much more is needed", "Plan your spending"],
+   "caption": "Money left and money needed",
+   "picture": "Children playing bank and shop under a tree with play money, a passbook, a bicycle and a football with price tags shown as coloured cards."
+  }
+ ],
+ "rhyme": [
+  "Take away thousands, hundreds too,",
+  "Tens and ones, and you'll be through,",
+  "Count up or count down, either way,",
+  "Subtraction helps us every day!"
+ ],
+ "activity": "Find your home's electricity meter reading this month and last month (ask an elder). Subtract to find the units used, and list two ways to save power.",
+ "talk": [
+  "How can you find 1000 − 540 in two ways?",
+  "How do we know how much electricity a house used?",
+  "Why is it good to save money in a bank?"
+ ],
+ "summary": "We subtract four-digit numbers in many ways: taking away place by place, using tens and hundreds, counting up from the smaller number, or making both numbers one less (1000 − 540 = 999 − 539). Subtraction helps us find units of electricity used, change at a counter, the balance in a passbook, and how much more money is needed.",
+ "questions": [
+  {"prompt": "9999 − 1000 = ?", "options": ["8999", "9000", "8899", "9899"], "correct_index": 0, "explanation": "Take one thousand away from 9 thousands."},
+  {"prompt": "What must be added to 3542 to get 3798?", "options": ["256", "246", "356", "266"], "correct_index": 0, "explanation": "8 + 50 + 100 + 98 = 256."},
+  {"prompt": "Meter reading changed from 3845 to 4526. Units used?", "options": ["681", "781", "671", "1681"], "correct_index": 0, "explanation": "4526 − 3845 = 681."},
+  {"prompt": "1000 − 540 = ?", "options": ["460", "560", "540", "440"], "correct_index": 0, "explanation": "999 − 539 = 460."},
+  {"prompt": "5484 − 3295 = ?", "options": ["2189", "2289", "2199", "1189"], "correct_index": 0, "explanation": "2000 + 189 = 2189."},
+  {"prompt": "5849 − 2617 = ?", "options": ["3232", "3222", "3132", "2232"], "correct_index": 0, "explanation": "5−2, 8−6, 4−1, 9−7 gives 3232."}
+ ]
+}

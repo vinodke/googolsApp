@@ -1,0 +1,88 @@
+{
+ "key": "en-MATHS-02",
+ "grade": 4,
+ "subject": "Mathematics",
+ "chapter_no": 2,
+ "lang": "en",
+ "title": "Beyond Thousand",
+ "subtitle": "Four-digit and five-digit numbers",
+ "hero_picture": "A cheerful toy car race on a curvy track, cartoon cars with number plates racing past a big signboard, children cheering from the stands.",
+ "sections": [
+  {
+   "heading": "Hello, Thousand!",
+   "text": [
+    "The largest three-digit number is 999. One more than 999 is 1000, the smallest four-digit number.",
+    "Ten hundreds make one thousand: 100 + 100 + ... ten times = 1000.",
+    "So 1000 rupees can be ten 100-rupee notes or a hundred 10-rupee notes."
+   ],
+   "points": ["999 + 1 = 1000", "10 hundreds = 1 thousand", "Smallest four-digit number"],
+   "caption": "One more makes a thousand",
+   "picture": "An abacus with a new rod for thousands and one bead on it, beside a stack of ten bundles of hundred-rupee-style play notes."
+  },
+  {
+   "heading": "Thousands on the Abacus",
+   "text": [
+    "Each car gets 1000 points for a round: 5 rounds give five thousand (5000).",
+    "Places from the right are Ones, Tens, Hundreds and Thousands (Th H T O).",
+    "Ten thousands make ten thousand (10000), a five-digit number."
+   ],
+   "points": ["Th H T O", "5 thousands = 5000", "10 thousands = 10000"],
+   "caption": "Thousands place",
+   "picture": "A colourful abacus with four rods labelled only by bead colours, beads showing a four-digit number, and toy race cars crossing a finish line."
+  },
+  {
+   "heading": "Reading and Writing",
+   "text": [
+    "1000 + 300 + 30 = 1330, read as one thousand three hundred and thirty.",
+    "7707 is seven thousand seven hundred and seven; 9009 is nine thousand and nine.",
+    "With the cards 3, 5, 8, 1 we can make many four-digit numbers; the largest is 8531."
+   ],
+   "points": ["Number in words", "Expanded form", "Make numbers with cards"],
+   "caption": "Read the number",
+   "picture": "Four big number cards on a desk being rearranged by children, and a car's muddy number plate being wiped clean to show the digits."
+  },
+  {
+   "heading": "Comparing and Ordering",
+   "text": [
+    "Toto travelled 8564 km and Mickey 8546 km. Same thousands and hundreds; 6 tens is more than 4 tens, so Toto went farther.",
+    "Compare digits from the left to find the larger number.",
+    "Arrange distances from largest to smallest in a table."
+   ],
+   "points": ["Compare from the left", "8564 > 8546", "Arrange in order"],
+   "caption": "Who went farthest?",
+   "picture": "A race results board with cars lined up on podium steps of different heights, the winning car holding a trophy and a big cheque."
+  },
+  {
+   "heading": "Patterns and Money",
+   "text": [
+    "Continue patterns: 500, 1000, 1500, 2000 ... and 9400, 9300, 9200 ...",
+    "Tomo's repair: 3500 + 2500 + 4000 = 10000 rupees.",
+    "Four tyres at 2500 rupees each cost 10000 rupees."
+   ],
+   "points": ["Number patterns", "Adding money", "Find the total"],
+   "caption": "Patterns and totals",
+   "picture": "A car in a friendly workshop with a mechanic changing a tyre, a new battery and paint cans on the shelf, stacked tyres nearby."
+  }
+ ],
+ "rhyme": [
+  "Nine hundred ninety-nine, add one more,",
+  "A thousand comes knocking at the door,",
+  "Thousands, hundreds, tens and ones,",
+  "Big numbers are such fun to run!"
+ ],
+ "activity": "Make four-digit numbers using the digits 5, 4, 0 and 7. Write the largest and smallest in words, and show the largest on an abacus drawing.",
+ "talk": [
+  "What is one more than the largest three-digit number?",
+  "How do you compare 6375 and 6735?",
+  "How many 100-rupee notes make 1000 rupees?"
+ ],
+ "summary": "One more than 999 is 1000, the smallest four-digit number. Ten hundreds make a thousand and ten thousands make ten thousand. Four-digit numbers have Thousands, Hundreds, Tens and Ones places. We read and write them in words and in expanded form, compare them digit by digit from the left, and use them in patterns and money sums.",
+ "questions": [
+  {"prompt": "The smallest four-digit number is —", "options": ["1000", "999", "1111", "9999"], "correct_index": 0, "explanation": "999 + 1 = 1000."},
+  {"prompt": "How many hundreds make one thousand?", "options": ["10", "100", "1000", "9"], "correct_index": 0, "explanation": "Ten hundreds make a thousand."},
+  {"prompt": "Which is larger?", "options": ["8564", "8546", "8456", "8465"], "correct_index": 0, "explanation": "Compare tens: 6 tens is more than 4 tens."},
+  {"prompt": "1000 + 300 + 30 = ?", "options": ["1330", "1303", "1033", "3130"], "correct_index": 0, "explanation": "1 thousand, 3 hundreds, 3 tens, 0 ones."},
+  {"prompt": "Next in the pattern: 500, 1000, 1500, ...", "options": ["2000", "1600", "2500", "1550"], "correct_index": 0, "explanation": "Add 500 each time."},
+  {"prompt": "Four tyres cost 2500 rupees each. Total cost?", "options": ["10000 rupees", "7500 rupees", "2504 rupees", "9000 rupees"], "correct_index": 0, "explanation": "2500 × 4 = 10000."}
+ ]
+}

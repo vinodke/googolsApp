@@ -1,0 +1,88 @@
+{
+ "key": "en-MATHS-05",
+ "grade": 4,
+ "subject": "Mathematics",
+ "chapter_no": 5,
+ "lang": "en",
+ "title": "It's Time",
+ "subtitle": "Hours, minutes, seconds and the calendar",
+ "hero_picture": "A Kerala girl getting ready for school in the morning, a round wall clock and a digital clock on the shelf, a yellow school bus arriving at the gate outside.",
+ "sections": [
+  {
+   "heading": "Reading the Clock",
+   "text": [
+    "'Only fifteen minutes for the school bus!' Nidhi looks at the clock: quarter past seven.",
+    "A digital clock shows hours, minutes and seconds, like 09:29:59.",
+    "One second after 9 hours 29 minutes 59 seconds, it shows 09:30:00. 60 seconds make a minute."
+   ],
+   "points": ["Analogue and digital clocks", "Hours : minutes : seconds", "60 seconds = 1 minute"],
+   "caption": "What's the time?",
+   "picture": "A round analogue clock and a digital clock side by side on a school wall, children looking up at them in a corridor."
+  },
+  {
+   "heading": "Hands of the Clock",
+   "text": [
+    "The second hand moves fastest; it goes round once in 1 minute.",
+    "The minute hand goes round once in 1 hour (60 minutes).",
+    "The hour hand goes round once in 12 hours, so twice in a day. 1 hour = 60 minutes = 3600 seconds."
+   ],
+   "points": ["Second hand: 1 minute", "Minute hand: 1 hour", "Hour hand: 12 hours"],
+   "caption": "Round and round the clock",
+   "picture": "Children making their own paper-plate clocks with three coloured hands, a teacher holding up a finished clock with a long thin second hand."
+  },
+  {
+   "heading": "Finding Time Taken",
+   "text": [
+    "The rocket launch is at 3:30. It is now 11:15. Time left: 4 hours 15 minutes.",
+    "In race walking, the child who finishes in the least time comes first.",
+    "A tap leaking 1 millilitre every second wastes 600 millilitres in 10 minutes. Don't waste water!"
+   ],
+   "points": ["Count hours, then minutes", "Least time wins", "Save every drop"],
+   "caption": "How long did it take?",
+   "picture": "Children doing a race walk on a school ground while a teacher holds a stopwatch, and a dripping tap with a bucket collecting water."
+  },
+  {
+   "heading": "What Can You Do in a Minute?",
+   "text": [
+    "How long do you take to count to 50? Guess, then check with a digital clock.",
+    "Compare times in a table: the shortest and the longest.",
+    "In payasam making, 2 hours 10 seconds, 1 hour 50 minutes 25 seconds and 132 minutes 35 seconds can all be compared in seconds."
+   ],
+   "points": ["Guess and check", "Compare times", "Change hours to minutes"],
+   "caption": "Every second counts",
+   "picture": "A cooking competition at a school reunion with several pots of payasam on stoves, a big clock on the wall and smiling cooks stirring."
+  },
+  {
+   "heading": "The Calendar",
+   "text": [
+    "National Mathematics Day is on 22 December.",
+    "Dates in one column of a calendar are the same weekday, 7 days apart: 3, 10, 17, 24.",
+    "If March 28 is a Thursday, then March 21 and March 14 are Thursdays too, so March 11 is a Monday."
+   ],
+   "points": ["Weeks of 7 days", "Count days between dates", "Patterns in a calendar"],
+   "caption": "Days and dates",
+   "picture": "A school notice board with a big wall calendar, some dates circled in colour, and children counting the days with their fingers."
+  }
+ ],
+ "rhyme": [
+  "Tick goes the second, round in a minute,",
+  "Sixty minutes make an hour, no limit,",
+  "Twice the hour hand goes round in a day,",
+  "Use your time well in work and play!"
+ ],
+ "activity": "Use a clock to time three things you do: brushing your teeth, writing your name ten times and drinking a glass of water. Write each time in minutes and seconds.",
+ "talk": [
+  "Which hand of a clock moves fastest?",
+  "How many minutes are there in 2 hours?",
+  "Which day of the week is your birthday this year?"
+ ],
+ "summary": "Clocks show hours, minutes and seconds. 60 seconds make a minute and 60 minutes make an hour. The second hand goes round once a minute, the minute hand once an hour and the hour hand once in 12 hours. We find time taken by counting hours and then minutes, compare times, and use the calendar where dates in a column are 7 days apart.",
+ "questions": [
+  {"prompt": "How many seconds make one minute?", "options": ["60", "100", "30", "24"], "correct_index": 0, "explanation": "60 seconds = 1 minute."},
+  {"prompt": "Which hand of a clock moves fastest?", "options": ["Second hand", "Minute hand", "Hour hand", "All move the same"], "correct_index": 0, "explanation": "The second hand goes round once every minute."},
+  {"prompt": "From 11:15 to 3:30 is —", "options": ["4 hours 15 minutes", "3 hours 15 minutes", "4 hours 30 minutes", "3 hours 45 minutes"], "correct_index": 0, "explanation": "11:15 to 3:15 is 4 hours, then 15 more minutes."},
+  {"prompt": "2 hours = ? minutes", "options": ["120", "200", "60", "100"], "correct_index": 0, "explanation": "2 × 60 = 120 minutes."},
+  {"prompt": "A trip starts at 5:30 in the morning and ends at 5:30 in the evening. How long?", "options": ["12 hours", "10 hours", "24 hours", "11 hours"], "correct_index": 0, "explanation": "Morning 5:30 to evening 5:30 is 12 hours."},
+  {"prompt": "National Mathematics Day is on —", "options": ["22 December", "14 November", "5 September", "15 August"], "correct_index": 0, "explanation": "It is celebrated on 22 December."}
+ ]
+}
