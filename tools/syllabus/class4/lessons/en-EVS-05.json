@@ -1,0 +1,88 @@
+{
+ "key": "en-EVS-05",
+ "grade": 4,
+ "subject": "Environmental Science",
+ "chapter_no": 5,
+ "lang": "en",
+ "title": "Around us in Different Forms",
+ "subtitle": "Solids, liquids, gases and changes of state",
+ "hero_picture": "A bright Kerala classroom table with a stone, a block of chocolate, a bottle of coconut oil, a jar of honey, a glass of water and colourful balloons, children curiously examining them.",
+ "sections": [
+  {
+   "heading": "Solids",
+   "text": [
+    "Anu could draw a stone, a chocolate and a chair, but not water or coconut oil. Why?",
+    "Objects with a definite shape are solids.",
+    "Solids have weight and need space: a stone dropped into a full glass pushes water out."
+   ],
+   "points": ["Definite shape", "Have weight", "Occupy space"],
+   "caption": "Solids keep their shape",
+   "picture": "Children lifting a small brick and a large brick, and a stone tied to a string being lowered into a glass of water that overflows."
+  },
+  {
+   "heading": "Liquids",
+   "text": [
+    "Water takes the shape of whatever vessel it is in. It has no definite shape.",
+    "A bottle weighs more when filled with water, so water has weight. Flowing water can turn a wheel, so it has power.",
+    "Things that flow and have no definite shape are liquids: water, coconut oil, honey, kerosene, petrol."
+   ],
+   "points": ["Takes the shape of the container", "Has weight", "Flowing water has power"],
+   "caption": "Liquids flow",
+   "picture": "Water poured into a round jar, a tall bottle and a square box taking each shape, and a small paddle wheel of ice-cream spoons spinning under a running tap."
+  },
+  {
+   "heading": "Air Is All Around",
+   "text": [
+    "Moving air is wind. It turns a toy fan and spreads the smell of jasmine across a room.",
+    "Air has water in it: drops form on a glass of ice and inside a bus window on a rainy day.",
+    "Air needs space, has weight and can lift books when blown into a milk cover."
+   ],
+   "points": ["Moving air is wind", "Air contains water", "Air has weight and needs space"],
+   "caption": "We cannot see air, but it is there",
+   "picture": "A child running with a coconut-leaf toy pinwheel spinning, a kite flying, and two balloons balanced on a stick with one balloon popped and tipping down."
+  },
+  {
+   "heading": "Gases",
+   "text": [
+    "Air fills a balloon and takes its shape. It has no definite shape of its own.",
+    "Air exists as a gas. Gases fill any space they are in.",
+    "So matter is found in three states: solid, liquid and gas."
+   ],
+   "points": ["Air is a gas", "Gases spread to fill space", "Three states of matter"],
+   "caption": "Solid, liquid, gas",
+   "picture": "Colourful balloons of different shapes at a birthday party, gas balloons rising at a beach, and a chart picture of a stone, a glass of water and a puff of air."
+  },
+  {
+   "heading": "One Substance, Three Forms",
+   "text": [
+    "Ice, water and steam are the same substance. Heating ice gives water; heating water gives water vapour. Cooling turns it back.",
+    "Ghee and coconut oil also change state when heated or cooled. Mercury is a metal that is liquid at room temperature; it is used in thermometers.",
+    "Wet clothes dry because water turns into vapour. This is evaporation. Different liquids evaporate at different rates."
+   ],
+   "points": ["Ice, water, steam", "Heating and cooling change state", "Evaporation"],
+   "caption": "Matter can change its form",
+   "picture": "Ice cubes melting in a steel bowl, a pot of water boiling with steam rising on a stove, and wet clothes drying on a line in the sun."
+  }
+ ],
+ "rhyme": [
+  "A stone keeps its shape, so solid and still,",
+  "Water flows freely wherever it will,",
+  "Air fills the balloon, though it's out of sight,",
+  "Heat turns ice to steam, what a wonderful sight!"
+ ],
+ "activity": "Put five drops each of water, coconut oil and milk in three lids and keep them in the same place. Check every hour and note which dries first.",
+ "talk": [
+  "Why could Anu not draw water?",
+  "How do we know that air has weight?",
+  "Why do wet clothes become dry?"
+ ],
+ "summary": "Things around us are solids, liquids or gases. Solids have a definite shape, weight and need space. Liquids flow and take the shape of their container. Air is a gas: it has weight, needs space and has no definite shape; moving air is wind. Heating and cooling change matter from one state to another, like ice, water and steam. Liquids turning into vapour is called evaporation.",
+ "questions": [
+  {"prompt": "Objects having a definite shape are called —", "options": ["Solids", "Liquids", "Gases", "Vapours"], "correct_index": 0, "explanation": "Solids keep their own shape."},
+  {"prompt": "Moving air is called —", "options": ["Wind", "Steam", "Rain", "Vapour"], "correct_index": 0, "explanation": "Wind is air in motion."},
+  {"prompt": "Ice, water and steam are three states of —", "options": ["Water", "Oil", "Air", "Mercury"], "correct_index": 0, "explanation": "All three are the same substance, water."},
+  {"prompt": "Which metal is a liquid at room temperature?", "options": ["Mercury", "Iron", "Copper", "Gold"], "correct_index": 0, "explanation": "Mercury is liquid and is used in thermometers."},
+  {"prompt": "The process by which a liquid becomes vapour is —", "options": ["Evaporation", "Freezing", "Melting", "Rusting"], "correct_index": 0, "explanation": "Wet clothes dry because water evaporates."},
+  {"prompt": "Which of these is a liquid?", "options": ["Honey", "Stone", "Chair", "Chocolate bar"], "correct_index": 0, "explanation": "Honey flows and has no definite shape."}
+ ]
+}

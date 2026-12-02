@@ -1,0 +1,88 @@
+{
+ "key": "en-EVS-06",
+ "grade": 4,
+ "subject": "Environmental Science",
+ "chapter_no": 6,
+ "lang": "en",
+ "title": "Marvels of Sky",
+ "subtitle": "Earth, Sun, Moon, the solar system and calendars",
+ "hero_picture": "Kerala children lying on a terrace at night looking up at a starry sky with a bright full moon, one child pointing with a pair of binoculars, coconut palms silhouetted around.",
+ "sections": [
+  {
+   "heading": "Rotation and Revolution",
+   "text": [
+    "The Earth spins on its own axis. This is rotation; one rotation takes one day (24 hours) and gives us day and night.",
+    "The Earth also moves around the Sun on a fixed path. This is revolution; it takes one year (365¼ days).",
+    "The Moon moves around the Earth."
+   ],
+   "points": ["Rotation: 24 hours", "Revolution: 365¼ days", "Moon goes round the Earth"],
+   "caption": "The Earth is always moving",
+   "picture": "A simple model of the Sun as a big yellow ball, the Earth tilted and spinning with an arrow around it, and a small Moon circling the Earth, against a dark blue background."
+  },
+  {
+   "heading": "The Solar System",
+   "text": [
+    "Bodies that move around the Sun on fixed paths are planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.",
+    "Mercury is closest to the Sun; Neptune is farthest. Jupiter is the biggest; Saturn has rings.",
+    "Bodies that move around planets are satellites. The Moon is the Earth's satellite."
+   ],
+   "points": ["Eight planets", "Jupiter biggest, Saturn ringed", "Moon: Earth's satellite"],
+   "caption": "Our family in space",
+   "picture": "A colourful friendly picture of the solar system: the glowing Sun and eight planets in their orbits, Jupiter big and striped, Saturn with rings, the Earth blue and green."
+  },
+  {
+   "heading": "Faces of the Moon",
+   "text": [
+    "The Moon's shape seems to change each night because we see different amounts of its sunlit side.",
+    "On a Full Moon day the Earth is between the Sun and the Moon, and we see the whole lit face.",
+    "On a New Moon day the Moon is between the Sun and the Earth, so we cannot see it at all."
+   ],
+   "points": ["Full Moon", "New Moon", "Phases change every night"],
+   "caption": "The changing Moon",
+   "picture": "A row of Moon shapes from a thin crescent to half moon to full moon over Kerala backwaters at night, reflected in the water."
+  },
+  {
+   "heading": "Journey to the Moon",
+   "text": [
+    "The Moon is the only body in space where humans have walked.",
+    "It has many hills and craters.",
+    "The study of the Moon is selenology; the study of its surface is selenography. Schools celebrate Moon Day."
+   ],
+   "points": ["Humans walked on the Moon", "Hills and craters", "Selenology"],
+   "caption": "Exploring the Moon",
+   "picture": "An astronaut in a white spacesuit standing on the grey cratered surface of the Moon beside a lander, with the blue Earth rising in the black sky."
+  },
+  {
+   "heading": "Calendars",
+   "text": [
+    "We use the Gregorian (English) calendar, the Kollavarsham (Malayalam) calendar, the Shaka year and the Hijra year.",
+    "Kollavarsham begins in Chingam; its months run from Chingam to Karkidakam.",
+    "Small numbers in a calendar box show the same day in the other calendars."
+   ],
+   "points": ["Gregorian calendar", "Kollavarsham: Chingam to Karkidakam", "Shaka and Hijra years"],
+   "caption": "Many ways to count days",
+   "picture": "A big wall calendar in a Kerala home with a large date and small numbers in the corner, a child and grandmother looking at it together, rain outside the window."
+  }
+ ],
+ "rhyme": [
+  "Round and round the Earth will spin,",
+  "Day comes out and night comes in,",
+  "Full Moon smiling, New Moon hides,",
+  "Eight bright planets on their rides!"
+ ],
+ "activity": "Look at the Moon at the same time for seven nights and draw its shape each night. Find today's date in the Gregorian and Kollavarsham calendars.",
+ "talk": [
+  "What causes day and night?",
+  "Why can't we see the Moon on a New Moon day?",
+  "In which Malayalam month does Kollavarsham begin?"
+ ],
+ "summary": "The Earth rotates on its axis in 24 hours, causing day and night, and revolves around the Sun in 365¼ days. The solar system has the Sun, eight planets and their satellites; the Moon is Earth's satellite. The Moon's shape seems to change: we see it fully on Full Moon day and not at all on New Moon day. Humans have walked on the Moon. We use several calendars: Gregorian, Kollavarsham, Shaka and Hijra.",
+ "questions": [
+  {"prompt": "The Earth's spinning on its own axis is called —", "options": ["Rotation", "Revolution", "Evaporation", "Orbit"], "correct_index": 0, "explanation": "Rotation takes 24 hours and gives day and night."},
+  {"prompt": "How long does the Earth take to revolve around the Sun?", "options": ["365¼ days", "24 hours", "30 days", "12 hours"], "correct_index": 0, "explanation": "One revolution takes one year."},
+  {"prompt": "Which is the biggest planet in the solar system?", "options": ["Jupiter", "Earth", "Mars", "Mercury"], "correct_index": 0, "explanation": "Jupiter is the largest planet."},
+  {"prompt": "The day when the Moon cannot be seen at all is —", "options": ["New Moon day", "Full Moon day", "Moon Day", "Half Moon day"], "correct_index": 0, "explanation": "The Moon is between the Sun and the Earth then."},
+  {"prompt": "A celestial body that moves around a planet is a —", "options": ["Satellite", "Star", "Planet", "Comet"], "correct_index": 0, "explanation": "The Moon is the satellite of the Earth."},
+  {"prompt": "Kollavarsham begins in the month of —", "options": ["Chingam", "Medam", "Karkidakam", "January"], "correct_index": 0, "explanation": "The Malayalam year starts in Chingam."}
+ ]
+}

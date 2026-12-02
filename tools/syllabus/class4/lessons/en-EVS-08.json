@@ -1,0 +1,88 @@
+{
+ "key": "en-EVS-08",
+ "grade": 4,
+ "subject": "Environmental Science",
+ "chapter_no": 8,
+ "lang": "en",
+ "title": "Yesteryears and Now",
+ "subtitle": "Changes in schools, roads, vehicles, inventions and local government",
+ "hero_picture": "Two halves of one Kerala village scene: on the left, long ago, a thatched school shed, a mud road and a bullock cart; on the right, today, a concrete school building, a smooth road with buses and cars.",
+ "sections": [
+  {
+   "heading": "Our School Then and Now",
+   "text": [
+    "Sonu's school began in 1954 in a shed of dried coconut leaves and areca palm wood, with teachers from the village.",
+    "Children walked long distances; many could not attend school.",
+    "Today schools have concrete buildings, modern classrooms, drinking water, labs, libraries and biodiversity gardens."
+   ],
+   "points": ["A thatched shed in 1954", "Long walks to school", "Modern facilities now"],
+   "caption": "How our school has grown",
+   "picture": "A grandfather showing his grandson an old photo of a thatched village school with a mud floor, and the bright modern school building with a garden behind them."
+  },
+  {
+   "heading": "Roads and Vehicles",
+   "text": [
+    "Long ago people walked through lanes and field bunds, and used bullock carts, horse carts, palanquins, canoes and sailboats.",
+    "Now we have four-lane and six-lane roads and smart roads.",
+    "Cars, buses, lorries, trains, aeroplanes, ships, helicopters and even seaplanes carry people and goods on land, water and air."
+   ],
+   "points": ["Bullock carts and canoes", "Wide modern roads", "Travel by land, water and air"],
+   "caption": "Journeys then and now",
+   "picture": "Old and new transport side by side: a bullock cart and a palanquin on a mud road, a canoe on a river, and a modern train, a bus and an aeroplane above."
+  },
+  {
+   "heading": "Inventions Make Work Easier",
+   "text": [
+    "Before paper, people wrote on palm leaves, copper plates and stone with a metal stylus; later came feather pens, ink pens and ball pens.",
+    "Machines like motor pumps, washing machines and gas stoves save time and effort.",
+    "New machines create new jobs, and every job is important. Artificial Intelligence (AI) is now changing our lives; John McCarthy is called its father."
+   ],
+   "points": ["Palm leaf to ball pen", "Machines save time", "All jobs matter; AI is new"],
+   "caption": "Inventions change our lives",
+   "picture": "A timeline of writing tools: a palm-leaf manuscript with a metal stylus, a feather pen and inkpot, an ink pen and a ball pen, next to a washing machine and a friendly robot."
+  },
+  {
+   "heading": "Local Self-Government",
+   "text": [
+    "Every building gets a number from the local self-government.",
+    "Villages have a Grama Panchayat (head: President), towns a Municipality (Chairperson) and cities a Municipal Corporation (Mayor). Members are elected from wards.",
+    "In the Gramasabha (Wardsabha in cities) every voter can discuss the area's needs. Public places need ramps, lifts and rails for differently abled people."
+   ],
+   "points": ["Panchayat, Municipality, Corporation", "Elected ward members", "Gramasabha for everyone"],
+   "caption": "We decide together",
+   "picture": "Villagers of all ages sitting in a Gramasabha meeting in a Kerala panchayat hall, a woman in a wheelchair going up a ramp at the entrance."
+  },
+  {
+   "heading": "History of Our Place",
+   "text": [
+    "A history museum shows old household things, ornaments, coins, clothes and pictures of past struggles.",
+    "Long ago many people died of cholera, plague and smallpox. We also lived through the COVID pandemic and lockdown.",
+    "Struggles, pandemics, inventions, disasters and changes together make the history of a place."
+   ],
+   "points": ["History museums", "Pandemics of the past", "Our place has a story"],
+   "caption": "Every place has a history",
+   "picture": "Children in a small local history museum looking at an old brass lamp, an earthen pot, old coins in a glass case and a traditional musical instrument."
+  }
+ ],
+ "rhyme": [
+  "A shed of palm leaves was our school of old,",
+  "Bullock carts rolled where the mud roads strolled,",
+  "Now trains and planes and robots too,",
+  "Yesterday's story makes today new!"
+ ],
+ "activity": "Ask your grandparents how they went to school and what vehicles they used. Write five changes between their time and now, and find your house number card.",
+ "talk": [
+  "How were schools different in the past?",
+  "How do machines make our work easier?",
+  "What is discussed in a Gramasabha?"
+ ],
+ "summary": "Over the years schools, houses and roads have changed from thatched sheds and mud lanes to modern buildings and wide roads. Vehicles grew from bullock carts and canoes to trains and aeroplanes. Inventions from palm-leaf writing to AI make work easier and create new jobs; every job is important. Local self-governments (Panchayat, Municipality, Corporation) meet people's common needs, and every voter can take part in the Gramasabha. Struggles, pandemics, inventions and changes make the history of a place.",
+ "questions": [
+  {"prompt": "Before paper, people wrote on —", "options": ["Palm leaves", "Plastic sheets", "Glass", "Computers"], "correct_index": 0, "explanation": "They wrote on palm leaves, copper plates and stone."},
+  {"prompt": "The local self-government in a village is the —", "options": ["Grama Panchayat", "Municipal Corporation", "Municipality", "Parliament"], "correct_index": 0, "explanation": "Villages have Grama Panchayats."},
+  {"prompt": "The head of a Municipal Corporation is the —", "options": ["Mayor", "President", "Chairperson", "Principal"], "correct_index": 0, "explanation": "A Corporation is headed by the Mayor."},
+  {"prompt": "Who is called the father of Artificial Intelligence?", "options": ["John McCarthy", "Raja Ravi Varma", "Dr. Salim Ali", "Rabindranath Tagore"], "correct_index": 0, "explanation": "The American computer scientist John McCarthy."},
+  {"prompt": "Which vehicle was used long ago and carried by people?", "options": ["Palanquin", "Helicopter", "Lorry", "Seaplane"], "correct_index": 0, "explanation": "A palanquin was carried on people's shoulders."},
+  {"prompt": "Which disease spread as a pandemic in the past?", "options": ["Smallpox", "A common cold only", "Toothache", "Sunburn"], "correct_index": 0, "explanation": "Cholera, plague and smallpox killed many people long ago."}
+ ]
+}

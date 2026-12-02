@@ -1,0 +1,88 @@
+{
+ "key": "en-EVS-07",
+ "grade": 4,
+ "subject": "Environmental Science",
+ "chapter_no": 7,
+ "lang": "en",
+ "title": "Know the Directions - Know our Homelands",
+ "subtitle": "Directions, compass, maps and Kerala's rivers",
+ "hero_picture": "A Kerala family in a car on a hilly road, the mother checking a map on a phone, a girl in the back seat holding a small magnetic compass, green hills and a river below.",
+ "sections": [
+  {
+   "heading": "Finding Directions",
+   "text": [
+    "GPS (Global Positioning System) uses satellites to tell us our location and the time.",
+    "Before GPS, people found their way using directions: from the Sun, shadows and stars.",
+    "Face the rising Sun: that is East. West is behind you, North is on your left and South on your right."
+   ],
+   "points": ["GPS uses satellites", "The Sun rises in the East", "East, West, North, South"],
+   "caption": "Which way is East?",
+   "picture": "A girl standing on a field at sunrise facing the rising Sun with her arms stretched out to the sides, her long shadow falling behind her."
+  },
+  {
+   "heading": "The Magnetic Compass",
+   "text": [
+    "A magnetic compass shows directions even when the Sun is hidden.",
+    "Its magnetic needle always points north and south; the marked tip shows North.",
+    "Between the four main directions are North-East, South-East, South-West and North-West."
+   ],
+   "points": ["Needle points north-south", "Marked tip = North", "Eight directions"],
+   "caption": "The compass never forgets",
+   "picture": "A close view of a round magnetic compass with a red and white needle held in a child's palm, a classroom with a blackboard, door and windows behind."
+  },
+  {
+   "heading": "Reading a Map",
+   "text": [
+    "A map shows places from above. Signs and symbols for buildings, roads, rivers, fields and forests are explained in the map's index.",
+    "The map of Noolpuzha Grama Panchayat in Wayanad shows its 17 wards, schools, paddy fields and the river.",
+    "On a map, North is at the top, so your right side points East."
+   ],
+   "points": ["Symbols and index", "Panchayat map with wards", "North is at the top"],
+   "caption": "Maps tell us where things are",
+   "picture": "A colourful village map spread on a table, showing a winding river, paddy fields, a school, a hospital, a playground and a forest with a north arrow in the corner, children pointing at it."
+  },
+  {
+   "heading": "Through Kerala",
+   "text": [
+    "Kerala has 14 districts. The Arabian Sea lies to its west; Thiruvananthapuram is the southernmost district and Kasaragod the northernmost.",
+    "Kerala shares borders with Tamil Nadu and Karnataka.",
+    "The map shows airports, seaports, railway lines and district headquarters."
+   ],
+   "points": ["14 districts", "Arabian Sea to the west", "Neighbours: Tamil Nadu, Karnataka"],
+   "caption": "Our state on the map",
+   "picture": "A simple friendly outline map of Kerala as a long green strip beside the blue Arabian Sea, small pictures of a plane, a ship, a train and coconut palms along it."
+  },
+  {
+   "heading": "Rivers and Backwaters",
+   "text": [
+    "Kerala has 44 rivers: 41 flow west to the sea and 3 (Kabani, Bhavani and Pambar) flow east.",
+    "Periyar, Bharathappuzha, Pamba and Chaliyar are big rivers.",
+    "Kerala also has many backwaters and lakes, such as Vembanad, Ashtamudi and Sasthamkotta. Rivers flow far; lakes spread wide."
+   ],
+   "points": ["44 rivers", "3 flow east", "Vembanad, Ashtamudi, Sasthamkotta"],
+   "caption": "Kerala, land of rivers",
+   "picture": "A peaceful Kerala backwater with a houseboat, coconut palms along the bank, a long river flowing down from green hills in the distance."
+  }
+ ],
+ "rhyme": [
+  "Face the Sun at morning, East is where you stare,",
+  "North is on your left hand, South the right side there,",
+  "The compass needle guides us, the map shows every place,",
+  "Rivers run to the sea with gentle, flowing grace!"
+ ],
+ "activity": "Use the rising Sun or a compass to find the four directions at your home. Draw a simple map of your house and street, mark North and add symbols for the things you show.",
+ "talk": [
+  "How did people find their way before GPS?",
+  "Which direction does the compass needle point to?",
+  "Why do most rivers of Kerala flow towards the west?"
+ ],
+ "summary": "GPS uses satellites to show our location. Directions can be found from the rising Sun (East), shadows, stars or a magnetic compass, whose needle points north-south. Maps use symbols explained in an index, with North at the top. Kerala has 14 districts, the Arabian Sea to the west, and Tamil Nadu and Karnataka as neighbours. It has 44 rivers, 41 flowing west and 3 flowing east, and many backwaters like Vembanad and Ashtamudi.",
+ "questions": [
+  {"prompt": "In which direction does the Sun rise?", "options": ["East", "West", "North", "South"], "correct_index": 0, "explanation": "The Sun appears to rise in the East."},
+  {"prompt": "The marked tip of a compass needle points to —", "options": ["North", "South", "East", "West"], "correct_index": 0, "explanation": "The needle points north-south; the marked tip shows North."},
+  {"prompt": "How many rivers are there in Kerala?", "options": ["44", "14", "41", "34"], "correct_index": 0, "explanation": "Kerala has 44 rivers."},
+  {"prompt": "Which of these rivers flows towards the east?", "options": ["Kabani", "Periyar", "Bharathappuzha", "Pamba"], "correct_index": 0, "explanation": "Kabani, Bhavani and Pambar flow east."},
+  {"prompt": "The sea to the west of Kerala is the —", "options": ["Arabian Sea", "Bay of Bengal", "Indian Ocean only", "Red Sea"], "correct_index": 0, "explanation": "Kerala's coast is on the Arabian Sea."},
+  {"prompt": "The signs and symbols on a map are explained in its —", "options": ["Index", "Title", "Compass", "Scale bar only"], "correct_index": 0, "explanation": "The index of a map explains its symbols."}
+ ]
+}
