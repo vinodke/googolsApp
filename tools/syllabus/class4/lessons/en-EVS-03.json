@@ -1,0 +1,88 @@
+{
+ "key": "en-EVS-03",
+ "grade": 4,
+ "subject": "Environmental Science",
+ "chapter_no": 3,
+ "lang": "en",
+ "title": "Winged Buddies",
+ "subtitle": "Birds: features, food, nests and care",
+ "hero_picture": "A green White Cheeked Barbet singing on a branch of a Kerala tree, with a parrot, a kingfisher and a myna nearby, and children watching quietly with a pair of binoculars.",
+ "sections": [
+  {
+   "heading": "Watching Birds",
+   "text": [
+    "'Kutroo, kutroo!' sings the green White Cheeked Barbet (Chinna Kutturuvan).",
+    "Birds differ in colour, size and body shape. A crow has one colour; a peacock has many.",
+    "When you watch a bird, note the place, time, size, colour, beak, legs, feathers, sound and how it flies."
+   ],
+   "points": ["Birds differ in colour and shape", "Watch with care, maybe binoculars", "Write an observation note"],
+   "caption": "Every bird is different",
+   "picture": "A child sitting quietly by a field bund at evening writing an observation note about a green parrot with a red curved beak and a rose ring on its neck."
+  },
+  {
+   "heading": "Beaks, Legs and Food",
+   "text": [
+    "Parrots eat grains and fruits, kingfishers catch fish, kites hunt small animals and sunbirds suck nectar.",
+    "Beaks and legs suit the food: herons have long legs and long pointed beaks for hunting in water.",
+    "Owls sleep by day and hunt at night with soft feathers that make no sound."
+   ],
+   "points": ["Food decides beak shape", "Water birds: long legs", "Owls: night hunters"],
+   "caption": "Built to find food",
+   "picture": "Birds with their food: a kingfisher diving for a fish, a heron with long legs standing in a pond, a sunbird drinking nectar from a flower, an owl on a branch under the moon."
+  },
+  {
+   "heading": "Nests and Eggs",
+   "text": [
+    "Nests differ in shape, size, materials and place: tree hollows, grass cups, hanging nests and mud nests.",
+    "Eggs differ in size and colour.",
+    "The ostrich is the largest living bird and lays the largest egg, about one and a half kilograms, but it cannot fly."
+   ],
+   "points": ["Many kinds of nests", "Eggs differ in size and colour", "Ostrich: largest bird and egg"],
+   "caption": "Homes of birds",
+   "picture": "Different bird nests: a weaver bird's hanging nest, a parrot in a tree hollow, a small cup nest with blue eggs, and a big ostrich beside its large egg."
+  },
+  {
+   "heading": "Migratory Birds and Helpers of Nature",
+   "text": [
+    "Some birds fly far away to escape bad weather, find food and lay eggs, and come back later. They are migratory birds, like the Indian Paradise Flycatcher and Indian Pitta.",
+    "Birds spread seeds, so trees like the peepal grow even on buildings.",
+    "In summer, keep water in earthen pots under trees for birds, and change it often."
+   ],
+   "points": ["Migratory birds travel and return", "Birds spread seeds", "Water pots for thirsty birds"],
+   "caption": "Birds help the earth",
+   "picture": "A flock of migratory birds flying in a V across a sunset sky over Kerala backwaters, and children placing an earthen pot of water under a tree for birds."
+  },
+  {
+   "heading": "Save Our Birds",
+   "text": [
+    "The Great Hornbill, Kerala's state bird and 'farmer of the forest', and the house sparrow are decreasing because of fewer tall trees and less food.",
+    "The Red Data Book lists endangered species.",
+    "Dr. Salim Ali was India's greatest birdwatcher. His birthday, 12 November, is National Birdwatching Day, and Thattekkad Bird Sanctuary is named after him."
+   ],
+   "points": ["Great Hornbill in danger", "Red Data Book", "Dr. Salim Ali and Thattekkad"],
+   "caption": "Protect our winged buddies",
+   "picture": "A Great Hornbill with its big yellow casque flying over a tall evergreen forest tree in a bird sanctuary, a birdwatcher with binoculars below."
+  }
+ ],
+ "rhyme": [
+  "Kutroo sings the barbet, green as a leaf,",
+  "The kingfisher dives for its fish beneath,",
+  "Hornbill and sparrow, please don't go away,",
+  "We'll plant tall trees for you to stay!"
+ ],
+ "activity": "Watch one bird near your home for ten minutes. Write its colour, beak, legs, food and sound, and draw it. Keep a pot of water for birds this summer.",
+ "talk": [
+  "Why do birds have different kinds of beaks?",
+  "Why do some birds migrate?",
+  "How can we protect the Great Hornbill?"
+ ],
+ "summary": "Birds differ in colour, size, beak, legs, nests and eggs. Their beaks and legs suit the food they eat. Owls hunt at night. Migratory birds travel far for food, good weather and breeding. Birds spread seeds and help nature. The Great Hornbill, Kerala's state bird, is endangered. Dr. Salim Ali, India's greatest birdwatcher, is remembered on National Birdwatching Day, 12 November.",
+ "questions": [
+  {"prompt": "Which is the largest living bird?", "options": ["Ostrich", "Emu", "Peacock", "Great Hornbill"], "correct_index": 0, "explanation": "The ostrich is the largest bird and lays the largest egg, but cannot fly."},
+  {"prompt": "Which is the state bird of Kerala?", "options": ["Great Hornbill", "Peacock", "Parrot", "Kingfisher"], "correct_index": 0, "explanation": "The Great Hornbill, the 'farmer of the forest', is Kerala's state bird."},
+  {"prompt": "Birds that fly far away and return when the weather is good are called —", "options": ["Migratory birds", "Nocturnal birds", "Water birds", "Flightless birds"], "correct_index": 0, "explanation": "They migrate for food, weather and breeding."},
+  {"prompt": "National Birdwatching Day is on —", "options": ["12 November", "14 November", "5 June", "15 August"], "correct_index": 0, "explanation": "It is Dr. Salim Ali's birthday."},
+  {"prompt": "Which bird hunts at night?", "options": ["Owl", "Crow", "Parrot", "Sparrow"], "correct_index": 0, "explanation": "Owls are nocturnal; their soft feathers make no sound."},
+  {"prompt": "The book that lists endangered species is the —", "options": ["Red Data Book", "Green Book", "Bird Diary", "Nature Album"], "correct_index": 0, "explanation": "The Red Data Book records endangered and rare species."}
+ ]
+}

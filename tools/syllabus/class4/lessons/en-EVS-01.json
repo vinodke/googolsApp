@@ -1,0 +1,88 @@
+{
+ "key": "en-EVS-01",
+ "grade": 4,
+ "subject": "Environmental Science",
+ "chapter_no": 1,
+ "lang": "en",
+ "title": "Organisms and Surroundings",
+ "subtitle": "Adaptation, habitats and ecosystems",
+ "hero_picture": "Kerala schoolchildren with notebooks observing a clear water lily pond beside a paddy field, a Jamun tree with birds and squirrels on the bank, fish, frogs and a crab in the water.",
+ "sections": [
+  {
+   "heading": "Life Around a Pond",
+   "text": [
+    "Raina's class observed a water lily pond near a paddy field.",
+    "Fish, frogs, tadpoles, crabs, snails and water snakes lived in the water.",
+    "Birds, squirrels, chameleons, spiders and ants lived on the Jamun tree nearby."
+   ],
+   "points": ["Organisms in water", "Organisms on trees", "Every organism needs a place to live"],
+   "caption": "A pond full of life",
+   "picture": "A water lily pond with fish rising to the surface, frogs on lily pads, tadpoles, a crab and snails, and a Jamun tree with a bird and a squirrel on the bank."
+  },
+  {
+   "heading": "Made to Fit: Adaptation",
+   "text": [
+    "A fish's body shape, fins, tail fin, smooth scales and slippery skin help it move through water. It breathes with gills.",
+    "Desert plants have thick green stems that store water, small leaves or thorns, a waxy coating and very deep roots.",
+    "Any body feature that helps an organism survive in its surroundings is called adaptation."
+   ],
+   "points": ["Fish: fins, scales, gills", "Desert plants store water", "Adaptation = body features for survival"],
+   "caption": "Adaptations help organisms survive",
+   "picture": "Side by side: a streamlined fish swimming with fins and tail, a cactus with a thick green stem and thorns in a sunny desert, and a frog with webbed feet beside a floating water lily."
+  },
+  {
+   "heading": "Animals of Land, Water, Desert and Ice",
+   "text": [
+    "The water lily floats with air sacs in its stem; the frog swims with webbed feet.",
+    "The camel's hump stores fat, so it can go for days without water. A layer of fat under the penguin's skin protects it from the polar cold.",
+    "The desert kangaroo rat lives in deep burrows by day, hunts at night and gets water from seeds and grains."
+   ],
+   "points": ["Camel: hump of fat", "Penguin: fat under skin", "Kangaroo rat: lives without drinking"],
+   "caption": "Every animal suits its home",
+   "picture": "A camel walking across desert sand dunes, a group of penguins on snowy ice, and a small kangaroo rat hopping near its burrow under the moon."
+  },
+  {
+   "heading": "Habitats and Ecosystems",
+   "text": [
+    "The place where an organism lives and gets everything it needs is its habitat. Ponds, rivers, fields and trees are habitats.",
+    "Forests are natural habitats; a school biodiversity park is a man-made habitat.",
+    "Living and non-living things (soil, air, water, sunlight) depend on each other. Such an area is an ecosystem, like a pond, hill, sacred grove (kavu), forest or sea."
+   ],
+   "points": ["Habitat = home with all needs", "Natural and man-made habitats", "Ecosystem = living and non-living together"],
+   "caption": "Living things depend on each other",
+   "picture": "A green Kerala hillside ecosystem: a sacred grove with big trees, a stream, a paddy field with a stork catching small creatures, butterflies, sunlight and rain clouds."
+  },
+  {
+   "heading": "Protect Our Ecosystems",
+   "text": [
+    "Cutting down hills, too much pesticide and chemical fertiliser, and throwing waste around harm ecosystems.",
+    "Air, water and soil pollution make people, plants and animals sick, and reduce oxygen for fish.",
+    "Floods, landslides and forest fires cause great damage. Follow warnings, follow the Green Protocol and manage waste well."
+   ],
+   "points": ["Stop pollution", "Heed disaster warnings", "Green Protocol and waste care"],
+   "caption": "We are the protectors",
+   "picture": "Children of a Kerala school sorting waste into bins for the Haritha Karma Sena, making compost and planting saplings on a hillside, with clean air and a clear stream."
+  }
+ ],
+ "rhyme": [
+  "Fins for the fish and a hump for the camel,",
+  "Thorns on the cactus, a coat for the seal,",
+  "Pond, hill and forest, we all share one home,",
+  "Keep it clean and green wherever we roam!"
+ ],
+ "activity": "Visit a pond, tree or field near your home. List five living and five non-living things you see, and draw arrows to show who depends on whom.",
+ "talk": [
+  "Why can't a fish live on land?",
+  "How does a camel survive in the desert?",
+  "What can your family do to reduce pollution at home?"
+ ],
+ "summary": "Organisms live in habitats that give them food, water and shelter. Body features that help them survive there are called adaptations: fins and gills in fish, water-storing stems in desert plants, a fat hump in camels. Living and non-living things depend on each other in an ecosystem. Pollution, destroying hills and careless waste harm ecosystems, so we must protect them.",
+ "questions": [
+  {"prompt": "Fish breathe with the help of —", "options": ["Gills", "Lungs", "Skin", "Fins"], "correct_index": 0, "explanation": "Fish take oxygen from water using gills."},
+  {"prompt": "A body feature that helps an organism survive in its surroundings is called —", "options": ["Adaptation", "Habitat", "Pollution", "Ecosystem"], "correct_index": 0, "explanation": "Such features are adaptations."},
+  {"prompt": "What helps the camel live for days without drinking water?", "options": ["Fat stored in its hump", "Its long neck", "Its thick fur", "Its short tail"], "correct_index": 0, "explanation": "The hump stores fat that helps the camel survive in the desert."},
+  {"prompt": "Which of these is a man-made habitat?", "options": ["A school biodiversity park", "A forest", "A river", "A hill"], "correct_index": 0, "explanation": "People make biodiversity parks; forests, rivers and hills are natural."},
+  {"prompt": "Where living and non-living things live in interdependence is called —", "options": ["An ecosystem", "A burrow", "A desert plant", "An adaptation"], "correct_index": 0, "explanation": "An ecosystem is an environment where living and non-living things depend on each other."},
+  {"prompt": "Which of these harms an ecosystem?", "options": ["Excessive use of pesticides", "Planting trees", "Composting waste", "Saving water"], "correct_index": 0, "explanation": "Too much pesticide pollutes soil and water."}
+ ]
+}

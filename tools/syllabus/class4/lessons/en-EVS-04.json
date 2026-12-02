@@ -1,0 +1,88 @@
+{
+ "key": "en-EVS-04",
+ "grade": 4,
+ "subject": "Environmental Science",
+ "chapter_no": 4,
+ "lang": "en",
+ "title": "Kerala: A Symphony of Art",
+ "subtitle": "Art forms, music, painting and festivals of Kerala",
+ "hero_picture": "A colourful school Kalolsavam stage in Kerala with children performing a folk dance, a lighted brass Nilavilakku at the front, proud parents and teachers watching.",
+ "sections": [
+  {
+   "heading": "School Kalolsavam",
+   "text": [
+    "Neethu won first prize for folk dance and second prize for light music at the School Kalolsavam (Art and Cultural Festival).",
+    "Some items are stage items, like dance, drama, monoact and speech.",
+    "Others, like pencil drawing and painting, are off-stage items."
+   ],
+   "points": ["Art and cultural festival", "Stage items", "Off-stage items"],
+   "caption": "Our art festival",
+   "picture": "Children at a school arts festival: a girl receiving a prize trophy on stage, others doing a monoact and a speech, and a group painting in a classroom."
+  },
+  {
+   "heading": "Dances in a Circle",
+   "text": [
+    "Thiruvathirakali: women in Kerala dress clap and dance around a lit Nilavilakku in the month of Dhanu.",
+    "Margamkali sings the history of Christianity; dancers wear chatta and mundu. Oppana is danced around the bride at Muslim weddings; Vattappattu (Aanoppana) is by men.",
+    "Mangalamkali (Kalyanakali) of Kasaragod and Kannur is danced at weddings. Villadichanpattu of South Kerala uses a big bow, a pot and a stick with bells."
+   ],
+   "points": ["Thiruvathirakali, Margamkali", "Oppana, Vattappattu", "Mangalamkali, Villadichanpattu"],
+   "caption": "Art forms of many communities",
+   "picture": "Women in cream and gold Kerala saris dancing Thiruvathirakali in a circle around a tall lit brass lamp, clapping their hands, at night."
+  },
+  {
+   "heading": "Theyyam",
+   "text": [
+    "Theyyam is a ritual art of North Kerala that joins art and devotion. It is also called Theyyattam or Kaliyattam.",
+    "The name is believed to come from 'Daivam' (God); dancers perform in the form of deities.",
+    "The main instrument is the chenda, with maddalam, ilathalam and kombu."
+   ],
+   "points": ["Ritual art of North Kerala", "From 'Daivam'", "Chenda is the main drum"],
+   "caption": "The colourful Theyyam",
+   "picture": "A Theyyam performer in a huge bright red and gold headdress and painted face dancing near a village shrine, drummers playing chenda beside, gentle and festive."
+  },
+  {
+   "heading": "Songs and Paintings",
+   "text": [
+    "Folk songs are passed down by word of mouth and tell of farming, work and customs. Classical music has precise style and rhythm; Kerala gave much to Carnatic and Hindustani music.",
+    "Maharaja Swathi Thirunal composed over five hundred songs. Moyinkutty Vaidyar is the best-known poet of Mappilappattu.",
+    "Raja Ravi Varma, the world-famous painter, brought modern painting to Kerala."
+   ],
+   "points": ["Folk and classical music", "Swathi Thirunal, Moyinkutty Vaidyar", "Raja Ravi Varma"],
+   "caption": "Music and art of Kerala",
+   "picture": "A musician playing a veena with a singer in a traditional Kerala hall, and children looking at a framed classical oil painting in an art exhibition."
+  },
+  {
+   "heading": "Festivals and Celebrations",
+   "text": [
+    "Thrissur Pooram is one of Kerala's most famous festivals.",
+    "Onam is Kerala's national festival, celebrated at home and school with pookkalam, games and sadya.",
+    "Every place has its own festivals that bring people together."
+   ],
+   "points": ["Thrissur Pooram", "Onam: Kerala's festival", "Festivals unite people"],
+   "caption": "Kerala celebrates together",
+   "picture": "An Onam celebration in a Kerala school: a big colourful flower pookkalam, children in traditional dress, a tug of war, and a banana-leaf sadya."
+  }
+ ],
+ "rhyme": [
+  "Clap for Thiruvathira round the lamp so bright,",
+  "Oppana and Margamkali, a joyful sight,",
+  "Theyyam dances to the chenda's beat,",
+  "Kerala's art makes every heart complete!"
+ ],
+ "activity": "Find out one art form or festival of your village. Draw a picture of it and write three lines about who performs it and when.",
+ "talk": [
+  "Which art forms are danced in a circle?",
+  "What is Theyyam and where is it popular?",
+  "How do you celebrate Onam at home and at school?"
+ ],
+ "summary": "Kerala has many art forms: Thiruvathirakali, Margamkali, Oppana, Vattappattu, Mangalamkali, Villadichanpattu and Theyyam, a ritual art of North Kerala with the chenda. Folk songs pass from generation to generation; Swathi Thirunal and Moyinkutty Vaidyar enriched our music, and Raja Ravi Varma brought modern painting. Festivals like Thrissur Pooram and Onam bring people together.",
+ "questions": [
+  {"prompt": "Which art form is performed around the bride at Muslim weddings?", "options": ["Oppana", "Theyyam", "Thiruvathirakali", "Villadichanpattu"], "correct_index": 0, "explanation": "Oppana is a group dance at Muslim wedding celebrations."},
+  {"prompt": "The main instrument used in Theyyam is the —", "options": ["Chenda", "Veena", "Flute", "Violin"], "correct_index": 0, "explanation": "Theyyam is performed to the rhythm of the chenda."},
+  {"prompt": "Who brought modern painting to Kerala?", "options": ["Raja Ravi Varma", "Swathi Thirunal", "Kunchan Nambiar", "Moyinkutty Vaidyar"], "correct_index": 0, "explanation": "Raja Ravi Varma is a world-famous painter from Kerala."},
+  {"prompt": "Moyinkutty Vaidyar is famous for —", "options": ["Mappilappattu", "Kathakali", "Ottan Thullal", "Margamkali"], "correct_index": 0, "explanation": "He is the most renowned composer of Mappila songs."},
+  {"prompt": "Thiruvathirakali is danced around a —", "options": ["Lighted Nilavilakku", "Big bow", "Flower carpet", "Chenda"], "correct_index": 0, "explanation": "Women clap and dance around a lit pedestal oil lamp."},
+  {"prompt": "Who invented Ottan Thullal?", "options": ["Kunchan Nambiar", "Raja Ravi Varma", "Swathi Thirunal", "K. Kelappan"], "correct_index": 0, "explanation": "Kunchan Nambiar created Ottan Thullal."}
+ ]
+}
