@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-08",
+ "grade": 4,
+ "subject": "Information and Communication Technology",
+ "chapter_no": 8,
+ "lang": "en",
+ "title": "Let's Write on the Computer",
+ "subtitle": "Typing with CuteWriter",
+ "hero_picture": "A child typing a short paragraph about her family on a computer in a school lab, a family photo frame beside the monitor, rain outside the window.",
+ "sections": [
+  {
+   "heading": "Words in the Rain",
+   "text": [
+    "Oh no! Rain washed away the letters written on paper.",
+    "Writing on a computer keeps it safe.",
+    "We can save and open it any time."
+   ],
+   "points": [
+    "Paper can get wet",
+    "Computer keeps it safe",
+    "Save and open again"
+   ],
+   "caption": "Keep your writing safe",
+   "picture": "A child holding a wet paper with smudged ink in the rain, a computer on a desk inside the classroom."
+  },
+  {
+   "heading": "Open CuteWriter",
+   "text": [
+    "CuteWriter is a program for typing.",
+    "Click on the page and start typing.",
+    "Write about My Family."
+   ],
+   "points": [
+    "A typing program",
+    "Click and type",
+    "My Family"
+   ],
+   "caption": "Start typing",
+   "picture": "A clean white page on a computer screen with a blinking cursor, a child's fingers on the keyboard."
+  },
+  {
+   "heading": "Important Keys",
+   "text": [
+    "Space bar puts a gap between words.",
+    "Backspace removes the letter before the cursor; Enter starts a new line.",
+    "Caps Lock types capital letters."
+   ],
+   "points": [
+    "Space bar",
+    "Backspace and Enter",
+    "Caps Lock"
+   ],
+   "caption": "Keys to remember",
+   "picture": "A big friendly keyboard with the space bar, Enter, Backspace and Caps Lock keys glowing in different colours."
+  },
+  {
+   "heading": "Colour, Size and Save",
+   "text": [
+    "Choose a colour for the letters.",
+    "Make the letters bigger or smaller.",
+    "Click Save; later use Open to make changes."
+   ],
+   "points": [
+    "Letter colour",
+    "Letter size",
+    "Save and Open"
+   ],
+   "caption": "Make it beautiful",
+   "picture": "Colourful letters of different sizes appearing on a page on a screen, a save icon highlighted."
+  }
+ ],
+ "rhyme": [
+  "Tap the keys, the letters appear,",
+  "Space between, so words are clear,",
+  "Enter for a brand new line,",
+  "Save my writing, it is mine!"
+ ],
+ "activity": "Type five sentences about your family in CuteWriter. Use Caps Lock for the first letter of names, change the colour and save the file.",
+ "talk": [
+  "Why is writing on a computer useful?",
+  "What does the Backspace key do?",
+  "How can you change your saved writing later?"
+ ],
+ "summary": "CuteWriter lets us type and save our writing so it stays safe. The space bar puts gaps between words, Backspace removes a letter, Enter starts a new line and Caps Lock types capital letters. We can change the colour and size of letters, click Save, and use Open to edit later.",
+ "questions": [
+  {
+   "prompt": "Which key puts a gap between words?",
+   "options": [
+    "Space bar",
+    "Enter",
+    "Caps Lock",
+    "Backspace"
+   ],
+   "correct_index": 0,
+   "explanation": "The space bar adds a space."
+  },
+  {
+   "prompt": "Which key starts a new line?",
+   "options": [
+    "Enter",
+    "Space bar",
+    "Caps Lock",
+    "Shift only"
+   ],
+   "correct_index": 0,
+   "explanation": "Enter moves to the next line."
+  },
+  {
+   "prompt": "Caps Lock is used to type —",
+   "options": [
+    "Capital letters",
+    "Numbers only",
+    "Pictures",
+    "Spaces"
+   ],
+   "correct_index": 0,
+   "explanation": "It turns on capital letters."
+  },
+  {
+   "prompt": "To remove a wrong letter we press —",
+   "options": [
+    "Backspace",
+    "Enter",
+    "Space bar",
+    "Caps Lock"
+   ],
+   "correct_index": 0,
+   "explanation": "Backspace deletes the letter before the cursor."
+  },
+  {
+   "prompt": "The typing program in this lesson is —",
+   "options": [
+    "CuteWriter",
+    "TuxMath",
+    "KGeography",
+    "Phet"
+   ],
+   "correct_index": 0,
+   "explanation": "We type in CuteWriter."
+  }
+ ]
+}

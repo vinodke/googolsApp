@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-05",
+ "grade": 4,
+ "subject": "Information and Communication Technology",
+ "chapter_no": 5,
+ "lang": "en",
+ "title": "24 Hour Clock",
+ "subtitle": "Reading time like the railways",
+ "hero_picture": "A busy Kerala railway station platform with a big digital clock and a long express train waiting, passengers with bags.",
+ "sections": [
+  {
+   "heading": "Eighteen Hours?",
+   "text": [
+    "'Jayanthi Janatha Express leaves at 18 hours 55 minutes.'",
+    "Railways and airports use the 24-hour clock.",
+    "It counts hours from 0 to 23, so there is no confusion between morning and evening."
+   ],
+   "points": [
+    "Used by railways",
+    "Hours from 0 to 23",
+    "No a.m. or p.m."
+   ],
+   "caption": "Time at the station",
+   "picture": "A railway announcement board shown as a big digital clock, a family looking up at it with suitcases."
+  },
+  {
+   "heading": "Changing the Time",
+   "text": [
+    "Morning times stay the same: 9 o'clock is 09:00.",
+    "After noon, add 12: 6:55 in the evening is 18:55.",
+    "Midnight is 00:00 and noon is 12:00."
+   ],
+   "points": [
+    "Morning: same",
+    "Afternoon: add 12",
+    "00:00 is midnight"
+   ],
+   "caption": "Afternoon + 12",
+   "picture": "Two clocks side by side, a round clock showing about seven in the evening and a digital clock beside it, a sunset outside."
+  },
+  {
+   "heading": "Time Matching Game",
+   "text": [
+    "Open Eduactiv8, log in and go to Maths, Time, Clock.",
+    "Choose Time Matching and start from level 7.",
+    "Select the clocks that show the same time."
+   ],
+   "points": [
+    "Eduactiv8",
+    "Time Matching",
+    "Match the clocks"
+   ],
+   "caption": "Match the time",
+   "picture": "A child matching pairs of clock pictures on a computer screen, one round and one digital in each pair."
+  },
+  {
+   "heading": "Using It Every Day",
+   "text": [
+    "Mobile phones can show 24-hour time.",
+    "Train and flight tickets use it.",
+    "Practise by changing your daily timetable into 24-hour time."
+   ],
+   "points": [
+    "Phones and tickets",
+    "Plan your day",
+    "Practise often"
+   ],
+   "caption": "24 hours in a day",
+   "picture": "A child writing a daily timetable chart with clock drawings for waking up, school, play and sleep."
+  }
+ ],
+ "rhyme": [
+  "Morning hours stay just the same,",
+  "After noon, add twelve to the game,",
+  "Eighteen fifty-five, the train's away,",
+  "Twenty-four hours make a day!"
+ ],
+ "activity": "Write five things you do in a day and the time of each, first in the usual way and then in 24-hour time.",
+ "talk": [
+  "Why do railways use the 24-hour clock?",
+  "What is 4:30 in the evening in 24-hour time?",
+  "What time is 00:00?"
+ ],
+ "summary": "The 24-hour clock counts hours from 0 to 23, so morning and evening times are never mixed up. Morning times stay the same; for afternoon and evening we add 12 (6:55 p.m. is 18:55). Midnight is 00:00 and noon is 12:00. The Time Matching game in Eduactiv8 helps us practise.",
+ "questions": [
+  {
+   "prompt": "6:55 in the evening in 24-hour time is —",
+   "options": [
+    "18:55",
+    "06:55",
+    "16:55",
+    "12:55"
+   ],
+   "correct_index": 0,
+   "explanation": "6 + 12 = 18."
+  },
+  {
+   "prompt": "Midnight in 24-hour time is —",
+   "options": [
+    "00:00",
+    "12:00",
+    "24:24",
+    "06:00"
+   ],
+   "correct_index": 0,
+   "explanation": "The day begins at 00:00."
+  },
+  {
+   "prompt": "Who commonly uses the 24-hour clock?",
+   "options": [
+    "Railways",
+    "Only cooks",
+    "Only farmers",
+    "No one"
+   ],
+   "correct_index": 0,
+   "explanation": "Railways and airports use it."
+  },
+  {
+   "prompt": "Which software has the Time Matching game?",
+   "options": [
+    "Eduactiv8",
+    "Thalam",
+    "Scratch",
+    "Tux Typing"
+   ],
+   "correct_index": 0,
+   "explanation": "Maths, Time, Clock in Eduactiv8."
+  },
+  {
+   "prompt": "21:00 is —",
+   "options": [
+    "9 o'clock at night",
+    "9 o'clock in the morning",
+    "Noon",
+    "Midnight"
+   ],
+   "correct_index": 0,
+   "explanation": "21 − 12 = 9 p.m."
+  }
+ ]
+}

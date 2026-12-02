@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-17",
+ "grade": 4,
+ "subject": "Information and Communication Technology",
+ "chapter_no": 17,
+ "lang": "en",
+ "title": "The Obedient Computer",
+ "subtitle": "Giving commands with Scratch",
+ "hero_picture": "School students marching in a neat parade on the school ground following a commander's call, and a cute orange cartoon cat on a computer screen copying them.",
+ "sections": [
+  {
+   "heading": "Follow the Commands",
+   "text": [
+    "In a parade, the troop moves exactly as the commander says.",
+    "A computer also does exactly what we tell it.",
+    "Instructions for a computer are called code."
+   ],
+   "points": [
+    "Commander gives orders",
+    "Computer obeys",
+    "Code"
+   ],
+   "caption": "Forward march!",
+   "picture": "Students in uniform marching in a straight line on a school ground, a student leader calling out commands."
+  },
+  {
+   "heading": "Meet Dango Cat",
+   "text": [
+    "Open Scratch 3 (TurboWarp).",
+    "The cat on the stage is called a sprite.",
+    "Code blocks tell the sprite what to do."
+   ],
+   "points": [
+    "Scratch 3 (TurboWarp)",
+    "Sprite",
+    "Code blocks"
+   ],
+   "caption": "A cat that listens",
+   "picture": "A friendly cartoon cat sprite on a simple stage, colourful puzzle-like code blocks beside it."
+  },
+  {
+   "heading": "Arrange the Blocks",
+   "text": [
+    "Drag blocks like 'move steps' into the coding area.",
+    "Join them in order like puzzle pieces.",
+    "Click the green flag to run the code."
+   ],
+   "points": [
+    "Drag and join blocks",
+    "Order matters",
+    "Green flag runs code"
+   ],
+   "caption": "Snap the blocks",
+   "picture": "Colourful jigsaw-like blocks snapping together in a column, a green flag button at the top."
+  },
+  {
+   "heading": "Move Further",
+   "text": [
+    "Change the number of steps to move longer distances.",
+    "Repeat blocks to move again and again.",
+    "There can be more than one way to solve a task."
+   ],
+   "points": [
+    "Change the steps",
+    "Repeat",
+    "Many solutions"
+   ],
+   "caption": "Try new ways",
+   "picture": "Two children excitedly pointing as the cat sprite walks across the screen to a target star."
+  }
+ ],
+ "rhyme": [
+  "Move ten steps, the cat obeys,",
+  "Turn around in clever ways,",
+  "Green flag says it's time to run,",
+  "Coding Scratch is so much fun!"
+ ],
+ "activity": "In Scratch, make Dango Cat move to the other side of the stage in two different ways. Show your friend both codes.",
+ "talk": [
+  "How is a computer like a troop in a parade?",
+  "What is a sprite?",
+  "What does the green flag do?"
+ ],
+ "summary": "A computer obeys our instructions exactly, like a troop following a commander. In Scratch 3 (TurboWarp), the character on the stage is a sprite. We drag code blocks such as move steps, join them in order and click the green flag to run the code. Changing numbers or repeating blocks makes the sprite move further.",
+ "questions": [
+  {
+   "prompt": "Instructions given to a computer are called —",
+   "options": [
+    "Code",
+    "Paint",
+    "Music",
+    "Maps"
+   ],
+   "correct_index": 0,
+   "explanation": "Computers follow code."
+  },
+  {
+   "prompt": "In Scratch, the character on the stage is a —",
+   "options": [
+    "Sprite",
+    "Pixel",
+    "Folder",
+    "Window"
+   ],
+   "correct_index": 0,
+   "explanation": "Characters in Scratch are sprites."
+  },
+  {
+   "prompt": "To run the code in Scratch we click the —",
+   "options": [
+    "Green flag",
+    "Red circle",
+    "Print button",
+    "Save button"
+   ],
+   "correct_index": 0,
+   "explanation": "The green flag starts the program."
+  },
+  {
+   "prompt": "Which software is used in this lesson?",
+   "options": [
+    "Scratch 3 (TurboWarp)",
+    "KGeography",
+    "Thalam",
+    "CuteWriter"
+   ],
+   "correct_index": 0,
+   "explanation": "We code Dango Cat in Scratch."
+  },
+  {
+   "prompt": "To make the sprite move further, we can —",
+   "options": [
+    "Increase the number of steps",
+    "Delete the sprite",
+    "Close Scratch",
+    "Change the colour only"
+   ],
+   "correct_index": 0,
+   "explanation": "More steps means a longer move."
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-13",
+ "grade": 4,
+ "subject": "Information and Communication Technology",
+ "chapter_no": 13,
+ "lang": "en",
+ "title": "Let's Help the Submarine",
+ "subtitle": "Piloting a submarine in GCompris",
+ "hero_picture": "A friendly yellow cartoon submarine gliding under a blue sea past fish, coral and rocks, bubbles rising.",
+ "sections": [
+  {
+   "heading": "Under the Sea",
+   "text": [
+    "A submarine travels under water.",
+    "It must move without hitting rocks.",
+    "Let's learn how to control one in a game."
+   ],
+   "points": [
+    "Submarines go under water",
+    "Avoid the rocks",
+    "Control carefully"
+   ],
+   "caption": "A journey under water",
+   "picture": "A submarine moving through a calm blue ocean with colourful fish and coral reefs below."
+  },
+  {
+   "heading": "Pilot a Submarine",
+   "text": [
+    "Open GCompris, then Experiment, then Pilot a Submarine.",
+    "Your job is to reach the other side safely.",
+    "Increase the speed carefully."
+   ],
+   "points": [
+    "GCompris Experiment",
+    "Pilot a Submarine",
+    "Go slow and steady"
+   ],
+   "caption": "Ready to dive",
+   "picture": "A child holding a mouse, a submarine game on the screen with dials and levers drawn as simple shapes."
+  },
+  {
+   "heading": "The Controls",
+   "text": [
+    "One control changes the speed.",
+    "One changes the water in the tanks to go up or down.",
+    "One changes the direction."
+   ],
+   "points": [
+    "Speed",
+    "Water tanks: up or down",
+    "Direction"
+   ],
+   "caption": "Speed, tanks and rudder",
+   "picture": "A cutaway drawing of a submarine showing its tanks filling with water to dive and emptying to rise."
+  },
+  {
+   "heading": "Why Tanks Matter",
+   "text": [
+    "Filling the tanks with water makes the submarine heavier, so it sinks.",
+    "Pushing water out makes it lighter, so it rises.",
+    "Play all the levels to become a captain!"
+   ],
+   "points": [
+    "Heavier: sinks",
+    "Lighter: rises",
+    "Become a captain"
+   ],
+   "caption": "Sink and float",
+   "picture": "A child testing a bottle in a bucket of water, sinking when filled and floating when empty."
+  }
+ ],
+ "rhyme": [
+  "Fill the tanks and down we go,",
+  "Empty them, we rise up slow,",
+  "Steer away from rocks so grey,",
+  "Submarine on its way!"
+ ],
+ "activity": "Fill a small plastic bottle with different amounts of water and put it in a bucket. Note when it floats and when it sinks.",
+ "talk": [
+  "How does a submarine go down?",
+  "What controls are in the game?",
+  "Why must we increase speed carefully?"
+ ],
+ "summary": "A submarine travels under water. In GCompris, Experiment, Pilot a Submarine, we control the speed, the water in the tanks and the direction to reach the other side without hitting anything. Filling the tanks makes it sink; pushing water out makes it rise.",
+ "questions": [
+  {
+   "prompt": "A submarine sinks when its tanks are filled with —",
+   "options": [
+    "Water",
+    "Air only",
+    "Sand",
+    "Oil"
+   ],
+   "correct_index": 0,
+   "explanation": "Water makes it heavier."
+  },
+  {
+   "prompt": "Pilot a Submarine is in which section of GCompris?",
+   "options": [
+    "Experiment",
+    "Words",
+    "History",
+    "Music"
+   ],
+   "correct_index": 0,
+   "explanation": "It is under Experiment."
+  },
+  {
+   "prompt": "To rise, a submarine must —",
+   "options": [
+    "Push water out of its tanks",
+    "Add more water",
+    "Stop the engine",
+    "Turn left"
+   ],
+   "correct_index": 0,
+   "explanation": "Less water makes it lighter."
+  },
+  {
+   "prompt": "In the game we should increase speed —",
+   "options": [
+    "Carefully",
+    "As fast as possible",
+    "Never",
+    "Only backwards"
+   ],
+   "correct_index": 0,
+   "explanation": "Going too fast can hit rocks."
+  },
+  {
+   "prompt": "A submarine travels —",
+   "options": [
+    "Under water",
+    "In the sky",
+    "On roads",
+    "Underground"
+   ],
+   "correct_index": 0,
+   "explanation": "Submarines move under water."
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-16",
+ "grade": 4,
+ "subject": "Information and Communication Technology",
+ "chapter_no": 16,
+ "lang": "en",
+ "title": "Let's Divide Equally",
+ "subtitle": "Fractions with GCompris",
+ "hero_picture": "A family sharing a round cake cut into equal pieces at a dining table, one piece kept aside on a plate for a little brother.",
+ "sections": [
+  {
+   "heading": "Share Equally",
+   "text": [
+    "'Divide equally and keep one portion for Appu.'",
+    "When something is split into equal parts, each part is a fraction.",
+    "One of two equal parts is a half (1/2)."
+   ],
+   "points": [
+    "Equal parts",
+    "Fractions",
+    "Half is 1/2"
+   ],
+   "caption": "Fair sharing",
+   "picture": "A round chapati cut into two equal halves on a plate, two children each holding one half."
+  },
+  {
+   "heading": "Create the Fractions",
+   "text": [
+    "Open GCompris, then Arithmetic, then Create the Fractions.",
+    "The game tells you how much of the whole to select.",
+    "Click the right number of parts."
+   ],
+   "points": [
+    "GCompris Arithmetic",
+    "Create the Fractions",
+    "Select the parts"
+   ],
+   "caption": "Make the fraction",
+   "picture": "A circle and a rectangle divided into equal coloured parts on a screen, some parts shaded."
+  },
+  {
+   "heading": "Find the Fractions",
+   "text": [
+    "Next, play Find the Fractions.",
+    "Look at the shaded parts and say the fraction.",
+    "Type your answer and click OK."
+   ],
+   "points": [
+    "Find the Fractions",
+    "Look at shaded parts",
+    "Click OK"
+   ],
+   "caption": "Name the fraction",
+   "picture": "A pizza-shaped circle with three out of four slices coloured, a child thinking."
+  },
+  {
+   "heading": "Fractions Every Day",
+   "text": [
+    "Half a glass, a quarter of an orange, one-third of a cake.",
+    "The bottom number tells how many equal parts.",
+    "The top number tells how many parts we take."
+   ],
+   "points": [
+    "Half, quarter, third",
+    "Bottom: equal parts",
+    "Top: parts taken"
+   ],
+   "caption": "Fractions around us",
+   "picture": "An orange cut into four equal segments, a glass half full of milk and a cake with one slice taken out."
+  }
+ ],
+ "rhyme": [
+  "Cut the cake in equal parts,",
+  "Share it fair with happy hearts,",
+  "One of four, a quarter, see,",
+  "Fractions are as fair as can be!"
+ ],
+ "activity": "Fold a paper into 2, 4 and 8 equal parts. Colour one part each time and write the fraction.",
+ "talk": [
+  "What is a fraction?",
+  "What does 1/4 mean?",
+  "Where are the fraction games in GCompris?"
+ ],
+ "summary": "When a whole is divided into equal parts, each part is a fraction. One of two equal parts is a half (1/2), one of four is a quarter (1/4). In GCompris Arithmetic, Create the Fractions asks us to select parts, and Find the Fractions asks us to name the shaded fraction.",
+ "questions": [
+  {
+   "prompt": "One of two equal parts is —",
+   "options": [
+    "A half",
+    "A quarter",
+    "A third",
+    "A whole"
+   ],
+   "correct_index": 0,
+   "explanation": "1/2 is a half."
+  },
+  {
+   "prompt": "A cake cut into 4 equal parts. One part is —",
+   "options": [
+    "1/4",
+    "1/2",
+    "4/1",
+    "1/3"
+   ],
+   "correct_index": 0,
+   "explanation": "One of four equal parts."
+  },
+  {
+   "prompt": "The fraction games are in which section of GCompris?",
+   "options": [
+    "Arithmetic",
+    "History",
+    "Music",
+    "Logic"
+   ],
+   "correct_index": 0,
+   "explanation": "Create and Find the Fractions are in Arithmetic."
+  },
+  {
+   "prompt": "For a fraction, the parts must be —",
+   "options": [
+    "Equal",
+    "Different sizes",
+    "Coloured",
+    "Round"
+   ],
+   "correct_index": 0,
+   "explanation": "Fractions need equal parts."
+  },
+  {
+   "prompt": "3 of 4 equal parts shaded is —",
+   "options": [
+    "3/4",
+    "1/4",
+    "4/3",
+    "3/3"
+   ],
+   "correct_index": 0,
+   "explanation": "3 parts taken out of 4."
+  }
+ ]
+}

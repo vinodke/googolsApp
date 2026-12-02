@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-01",
+ "grade": 4,
+ "subject": "Information and Communication Technology",
+ "chapter_no": 1,
+ "lang": "en",
+ "title": "Let's Draw a Picture",
+ "subtitle": "Drawing and colouring with a computer",
+ "hero_picture": "A girl drawing a colourful butterfly and flowers on a computer screen in a school lab using a mouse, her friend watching happily.",
+ "sections": [
+  {
+   "heading": "Draw on the Computer",
+   "text": [
+    "Drawing the same picture again and again by hand takes time.",
+    "On a computer we can draw a picture once and colour it in many ways.",
+    "Open the Drawing software from the activity menu."
+   ],
+   "points": [
+    "Open the Drawing software",
+    "Draw with the mouse",
+    "Try again easily"
+   ],
+   "caption": "Drawing made easy",
+   "picture": "A child at a computer holding a mouse, a simple drawing of a house and a tree appearing on the screen."
+  },
+  {
+   "heading": "Drawing Tools",
+   "text": [
+    "Choose a tool to draw shapes like lines, rectangles and circles.",
+    "Use the fill tool to give colour.",
+    "Pick a new colour from the colour box to change it."
+   ],
+   "points": [
+    "Shape tools",
+    "Fill colour",
+    "Change colour"
+   ],
+   "caption": "Tools for drawing",
+   "picture": "A large friendly computer screen showing colourful shape icons, a paint bucket icon and a palette of colour circles, with no words."
+  },
+  {
+   "heading": "Same Picture, New Colours",
+   "text": [
+    "Copy the same picture and colour each one differently.",
+    "Draw as many pictures as you like.",
+    "Make a picture for a greeting card or a class chart."
+   ],
+   "points": [
+    "Colour the same picture many ways",
+    "Be creative",
+    "Make cards and charts"
+   ],
+   "caption": "One picture, many colours",
+   "picture": "Four copies of the same cartoon fish on a screen, each coloured differently: red, blue, green and yellow."
+  },
+  {
+   "heading": "Save Your Work",
+   "text": [
+    "Click Save to keep the picture in the computer.",
+    "Give it a name you can remember.",
+    "Open it later to make changes."
+   ],
+   "points": [
+    "Click Save",
+    "Name your file",
+    "Open it again"
+   ],
+   "caption": "Keep your drawing safe",
+   "picture": "A child clicking a save icon on a screen, a folder icon with a drawing inside it, the teacher giving a thumbs up."
+  }
+ ],
+ "rhyme": [
+  "Click and drag, a line I make,",
+  "Circles, boxes, a fish, a lake,",
+  "Fill with colour, bright and new,",
+  "Save my picture, just for you!"
+ ],
+ "activity": "Draw a picture of your school on the computer using shapes. Colour it in two different ways and save both pictures.",
+ "talk": [
+  "Why is drawing on a computer easy?",
+  "Which tool fills colour?",
+  "Why should we save our work?"
+ ],
+ "summary": "We can draw pictures on a computer using the Drawing software. Shape tools draw lines, rectangles and circles, the fill tool gives colour and the colour box changes colours. The same picture can be coloured many ways. Clicking Save keeps our drawing safe so we can open it again.",
+ "questions": [
+  {
+   "prompt": "Which software do we use to draw pictures here?",
+   "options": [
+    "Drawing",
+    "Tux Typing",
+    "KGeography",
+    "Thalam"
+   ],
+   "correct_index": 0,
+   "explanation": "The Drawing software has tools to draw and colour."
+  },
+  {
+   "prompt": "To keep a picture in the computer we click —",
+   "options": [
+    "Save",
+    "Delete",
+    "Close",
+    "Undo"
+   ],
+   "correct_index": 0,
+   "explanation": "Save stores the picture."
+  },
+  {
+   "prompt": "The tool used to give colour to a closed shape is the —",
+   "options": [
+    "Fill tool",
+    "Eraser",
+    "Line tool",
+    "Scroll bar"
+   ],
+   "correct_index": 0,
+   "explanation": "The fill tool colours a shape."
+  },
+  {
+   "prompt": "We use the mouse to —",
+   "options": [
+    "Draw and click",
+    "Print paper",
+    "Charge the computer",
+    "Play music only"
+   ],
+   "correct_index": 0,
+   "explanation": "The mouse moves the pointer to draw and click."
+  },
+  {
+   "prompt": "A saved picture can be —",
+   "options": [
+    "Opened again and changed",
+    "Never seen again",
+    "Only printed",
+    "Only deleted"
+   ],
+   "correct_index": 0,
+   "explanation": "Saved work can be opened and edited."
+  }
+ ]
+}

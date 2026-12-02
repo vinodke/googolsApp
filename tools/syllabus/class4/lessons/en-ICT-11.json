@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-11",
+ "grade": 4,
+ "subject": "Information and Communication Technology",
+ "chapter_no": 11,
+ "lang": "en",
+ "title": "States and Capitals",
+ "subtitle": "Exploring the map of India with KGeography",
+ "hero_picture": "The Kerala Express train travelling across a colourful map of India, passing through states shown in different pastel colours.",
+ "sections": [
+  {
+   "heading": "The Kerala Express",
+   "text": [
+    "The Kerala Express travels from Kerala through many states.",
+    "Every state has a capital city.",
+    "Let's find them on a computer map."
+   ],
+   "points": [
+    "A long train journey",
+    "States and capitals",
+    "Use a map"
+   ],
+   "caption": "Across India by train",
+   "picture": "A long blue and white express train running past green fields and hills under a bright sky."
+  },
+  {
+   "heading": "KGeography",
+   "text": [
+    "Open KGeography and choose the map of India.",
+    "Click on a state to see its name and capital.",
+    "Answer questions to test yourself."
+   ],
+   "points": [
+    "Open KGeography",
+    "Map of India",
+    "Click a state"
+   ],
+   "caption": "A map that talks",
+   "picture": "A child clicking on a coloured map of India on a school computer, the teacher beside her."
+  },
+  {
+   "heading": "States on the Route",
+   "text": [
+    "Kerala – Thiruvananthapuram; Tamil Nadu – Chennai.",
+    "Andhra Pradesh – Amaravati; Maharashtra – Mumbai.",
+    "Madhya Pradesh – Bhopal; Uttar Pradesh – Lucknow."
+   ],
+   "points": [
+    "Kerala, Tamil Nadu",
+    "Andhra, Maharashtra",
+    "Madhya Pradesh, Uttar Pradesh"
+   ],
+   "caption": "Capitals along the way",
+   "picture": "A route line on a pastel map of India with small markers for cities, a little train icon moving along."
+  },
+  {
+   "heading": "Complete the Table",
+   "text": [
+    "Write the states and capitals the train passes.",
+    "Find the neighbours of Kerala.",
+    "Make a quiz for your friends."
+   ],
+   "points": [
+    "Fill the table",
+    "Kerala's neighbours",
+    "Class quiz"
+   ],
+   "caption": "Map masters",
+   "picture": "Children holding small cut-out shapes of states and fitting them like a jigsaw puzzle on a table."
+  }
+ ],
+ "rhyme": [
+  "Kerala Express, off we go,",
+  "Through the states, above, below,",
+  "Capitals we learn on the way,",
+  "Map of India, hip hooray!"
+ ],
+ "activity": "Using KGeography, list five states of India and their capitals. Mark them on a blank map in your notebook.",
+ "talk": [
+  "What is the capital of Tamil Nadu?",
+  "How does KGeography help us learn?",
+  "Name two states that share a border with Kerala."
+ ],
+ "summary": "Every state of India has a capital. The KGeography software shows the map of India; clicking a state shows its name and capital, and quizzes test us. The Kerala Express passes Kerala (Thiruvananthapuram), Tamil Nadu (Chennai), Andhra Pradesh (Amaravati), Maharashtra (Mumbai), Madhya Pradesh (Bhopal) and Uttar Pradesh (Lucknow).",
+ "questions": [
+  {
+   "prompt": "The capital of Kerala is —",
+   "options": [
+    "Thiruvananthapuram",
+    "Kochi",
+    "Kozhikode",
+    "Thrissur"
+   ],
+   "correct_index": 0,
+   "explanation": "Thiruvananthapuram is Kerala's capital."
+  },
+  {
+   "prompt": "The capital of Tamil Nadu is —",
+   "options": [
+    "Chennai",
+    "Bengaluru",
+    "Hyderabad",
+    "Mumbai"
+   ],
+   "correct_index": 0,
+   "explanation": "Chennai is the capital of Tamil Nadu."
+  },
+  {
+   "prompt": "Which software shows the map of India here?",
+   "options": [
+    "KGeography",
+    "TuxMath",
+    "CuteWriter",
+    "Thalam"
+   ],
+   "correct_index": 0,
+   "explanation": "KGeography teaches maps."
+  },
+  {
+   "prompt": "Bhopal is the capital of —",
+   "options": [
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Uttar Pradesh",
+    "Karnataka"
+   ],
+   "correct_index": 0,
+   "explanation": "Bhopal is in Madhya Pradesh."
+  },
+  {
+   "prompt": "Mumbai is the capital of —",
+   "options": [
+    "Maharashtra",
+    "Gujarat",
+    "Goa",
+    "Kerala"
+   ],
+   "correct_index": 0,
+   "explanation": "Mumbai is Maharashtra's capital."
+  }
+ ]
+}
