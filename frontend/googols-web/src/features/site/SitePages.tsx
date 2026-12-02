@@ -1,5 +1,5 @@
 import { useMutation } from '@tanstack/react-query'
-import { useState, type FormEvent, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type CSSProperties, type FormEvent, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { Icon, type IconName } from '../../app/Icons'
 import { api, errorMessage, fieldErrors } from '../../core/api/client'
@@ -24,31 +24,364 @@ function Section({ id, eyebrow, title, intro, children, tone, scene, className }
   )
 }
 
-function Steps({ steps, colorful = false }: { steps: { title: string; text: string }[]; colorful?: boolean }) {
+function useInView<T extends Element>() {
+  const ref = useRef<T | null>(null)
+  const [inView, setInView] = useState(false)
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    let done = false
+    let observer: IntersectionObserver | undefined
+    const reveal = () => {
+      if (done) return
+      done = true
+      setInView(true)
+      observer?.disconnect()
+      window.removeEventListener('scroll', check)
+      window.removeEventListener('resize', check)
+    }
+    const check = () => {
+      if (el.getBoundingClientRect().top < window.innerHeight * 0.94) reveal()
+    }
+    if (typeof IntersectionObserver !== 'undefined') {
+      observer = new IntersectionObserver(
+        entries => { if (entries.some(entry => entry.isIntersecting)) reveal() },
+        { threshold: 0.16, rootMargin: '0px 0px -8% 0px' },
+      )
+      observer.observe(el)
+    }
+    window.addEventListener('scroll', check, { passive: true })
+    window.addEventListener('resize', check)
+    check()
+    return () => {
+      observer?.disconnect()
+      window.removeEventListener('scroll', check)
+      window.removeEventListener('resize', check)
+    }
+  }, [])
+  return { ref, inView }
+}
+
+function HiwSection(props: Parameters<typeof Section>[0]) {
+  const { ref, inView } = useInView<HTMLDivElement>()
   return (
-    <ol className="steps-row">
+    <div ref={ref} className={`hiw-observe${inView ? ' is-visible' : ''}`}>
+      <Section {...props} />
+    </div>
+  )
+}
+
+function HiwStepScene({ variant, index }: { variant: 'students' | 'parents' | 'teachers'; index: number }) {
+  const uid = `hiw-${variant}-${index}`
+  if (variant === 'students') {
+    if (index === 0) {
+      return (
+        <svg viewBox="0 0 160 120" fill="none" aria-hidden="true">
+          <defs><linearGradient id={`${uid}-a`} x1="52" y1="30" x2="112" y2="102" gradientUnits="userSpaceOnUse"><stop stopColor="#c7d2fe"/><stop offset="1" stopColor="#6366f1"/></linearGradient></defs>
+          <ellipse cx="80" cy="104" rx="46" ry="9" fill="#6366f1" opacity=".12"/>
+          <rect x="42" y="20" width="76" height="80" rx="14" fill="white" stroke="#e0e7ff" strokeWidth="2"/>
+          <circle cx="80" cy="46" r="15" fill={`url(#${uid}-a)`}/>
+          <circle cx="80" cy="42" r="5" fill="white" opacity=".7"/>
+          <path d="M68 58c3-7 21-7 24 0" stroke="white" strokeWidth="2.4" strokeLinecap="round"/>
+          <rect x="58" y="72" width="44" height="6" rx="3" fill="#e0e7ff"/>
+          <rect x="64" y="83" width="32" height="5" rx="2.5" fill="#eef2ff"/>
+          <circle cx="118" cy="26" r="11" fill="#eef2ff" stroke="#a5b4fc" strokeWidth="2"/>
+          <path d="M114 26l3 3 5-6" stroke="#4f46e5" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/>
+          <path d="M32 44l2 4 4 2-4 2-2 4-2-4-4-2 4-2 2-4Z" fill="#a5b4fc" opacity=".7"/>
+        </svg>
+      )
+    }
+    if (index === 1) {
+      return (
+        <svg viewBox="0 0 160 120" fill="none" aria-hidden="true">
+          <defs><linearGradient id={`${uid}-a`} x1="40" y1="30" x2="120" y2="100" gradientUnits="userSpaceOnUse"><stop stopColor="#5eead4"/><stop offset="1" stopColor="#0d9488"/></linearGradient></defs>
+          <ellipse cx="80" cy="106" rx="50" ry="9" fill="#0d9488" opacity=".12"/>
+          <rect x="34" y="76" width="64" height="14" rx="4" fill="#2dd4bf"/>
+          <rect x="30" y="62" width="72" height="14" rx="4" fill="#14b8a6"/>
+          <rect x="38" y="48" width="58" height="14" rx="4" fill="#99f6e4"/>
+          <path d="M80 24l34 12-34 12-34-12 34-12Z" fill={`url(#${uid}-a)`}/>
+          <path d="M80 24l34 12-34 12V24Z" fill="white" opacity=".16"/>
+          <path d="M114 36v16" stroke="#fbbf24" strokeWidth="3" strokeLinecap="round"/><circle cx="114" cy="54" r="4" fill="#fbbf24"/>
+          <circle cx="126" cy="74" r="10" fill="#ecfdf5" stroke="#5eead4" strokeWidth="2"/>
+          <path d="M122 74l3 3 5-6" stroke="#0d9488" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/>
+          <path d="M36 30l2 4 4 2-4 2-2 4-2-4-4-2 4-2 2-4Z" fill="#5eead4" opacity=".7"/>
+        </svg>
+      )
+    }
+    if (index === 2) {
+      return (
+        <svg viewBox="0 0 160 120" fill="none" aria-hidden="true">
+          <defs><linearGradient id={`${uid}-a`} x1="40" y1="34" x2="120" y2="92" gradientUnits="userSpaceOnUse"><stop stopColor="#7dd3fc"/><stop offset="1" stopColor="#0284c7"/></linearGradient></defs>
+          <ellipse cx="80" cy="106" rx="46" ry="9" fill="#0ea5e9" opacity=".12"/>
+          <rect x="28" y="28" width="78" height="54" rx="16" fill="white" stroke="#bae6fd" strokeWidth="2"/>
+          <path d="M48 82l-2 12 16-10" fill="white" stroke="#bae6fd" strokeWidth="2"/>
+          <circle cx="56" cy="54" r="4" fill={`url(#${uid}-a)`}/><circle cx="70" cy="54" r="4" fill={`url(#${uid}-a)`}/><circle cx="84" cy="54" r="4" fill={`url(#${uid}-a)`}/>
+          <path d="M118 26l4 8 8 4-8 4-4 8-4-8-8-4 8-4 4-8Z" fill="#38bdf8"/>
+          <circle cx="122" cy="80" r="12" fill="#e0f2fe" stroke="#7dd3fc" strokeWidth="2"/>
+          <path d="M117 80l3 3 6-6" stroke="#0284c7" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"/>
+          <circle cx="30" cy="98" r="3" fill="#7dd3fc" opacity=".7"/>
+        </svg>
+      )
+    }
+    return (
+      <svg viewBox="0 0 160 120" fill="none" aria-hidden="true">
+        <defs><linearGradient id={`${uid}-a`} x1="58" y1="30" x2="102" y2="96" gradientUnits="userSpaceOnUse"><stop stopColor="#fde68a"/><stop offset=".55" stopColor="#fbbf24"/><stop offset="1" stopColor="#d97706"/></linearGradient></defs>
+        <ellipse cx="80" cy="106" rx="46" ry="9" fill="#f59e0b" opacity=".12"/>
+        <path d="M60 28h40v18c0 16-9 26-20 26s-20-10-20-26V28Z" fill={`url(#${uid}-a)`}/>
+        <path d="M60 34H48c-6 0-10 4-10 9s4 9 10 9h12" stroke="#f59e0b" strokeWidth="4" strokeLinecap="round"/>
+        <path d="M100 34h12c6 0 10 4 10 9s-4 9-10 9h-12" stroke="#f59e0b" strokeWidth="4" strokeLinecap="round"/>
+        <rect x="74" y="72" width="12" height="12" rx="2" fill="#f59e0b"/>
+        <rect x="64" y="84" width="32" height="7" rx="3.5" fill="#fbbf24"/>
+        <rect x="56" y="92" width="48" height="9" rx="4.5" fill="#f59e0b"/>
+        <path d="M80 40l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1 3-6Z" fill="#fff7ed"/>
+        <path d="M128 34l3 6 6 3-6 3-3 6-3-6-6-3 6-3 3-6Z" fill="#fde68a"/>
+        <circle cx="34" cy="66" r="3.5" fill="#fbbf24" opacity=".8"/>
+      </svg>
+    )
+  }
+  if (variant === 'parents') {
+    if (index === 0) {
+      return (
+        <svg viewBox="0 0 160 120" fill="none" aria-hidden="true">
+          <defs><linearGradient id={`${uid}-a`} x1="52" y1="24" x2="110" y2="100" gradientUnits="userSpaceOnUse"><stop stopColor="#7dd3fc"/><stop offset="1" stopColor="#0284c7"/></linearGradient></defs>
+          <ellipse cx="80" cy="108" rx="40" ry="8" fill="#0ea5e9" opacity=".12"/>
+          <rect x="52" y="16" width="56" height="88" rx="14" fill={`url(#${uid}-a)`}/>
+          <rect x="58" y="26" width="44" height="64" rx="7" fill="white"/>
+          <rect x="66" y="36" width="28" height="16" rx="4" fill="#e0f2fe"/>
+          <circle cx="72" cy="44" r="2.5" fill="#0284c7"/><circle cx="80" cy="44" r="2.5" fill="#0284c7"/><circle cx="88" cy="44" r="2.5" fill="#0284c7"/>
+          <rect x="66" y="58" width="28" height="5" rx="2.5" fill="#bae6fd"/>
+          <rect x="66" y="68" width="20" height="5" rx="2.5" fill="#e0f2fe"/>
+          <circle cx="80" cy="84" r="3" fill="#94a3b8"/>
+          <path d="M126 30l3 6 6 3-6 3-3 6-3-6-6-3 6-3 3-6Z" fill="#7dd3fc"/>
+          <circle cx="34" cy="80" r="10" fill="#e0f2fe" stroke="#7dd3fc" strokeWidth="2"/><path d="M30 80l3 3 5-6" stroke="#0284c7" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/>
+        </svg>
+      )
+    }
+    if (index === 1) {
+      return (
+        <svg viewBox="0 0 160 120" fill="none" aria-hidden="true">
+          <defs><linearGradient id={`${uid}-a`} x1="50" y1="40" x2="110" y2="80" gradientUnits="userSpaceOnUse"><stop stopColor="#38bdf8"/><stop offset="1" stopColor="#0369a1"/></linearGradient></defs>
+          <ellipse cx="80" cy="106" rx="46" ry="9" fill="#0ea5e9" opacity=".12"/>
+          <circle cx="60" cy="60" r="22" stroke={`url(#${uid}-a)`} strokeWidth="8" fill="none"/>
+          <circle cx="100" cy="60" r="22" stroke="#7dd3fc" strokeWidth="8" fill="none"/>
+          <path d="M74 60h12" stroke="#0284c7" strokeWidth="6" strokeLinecap="round"/>
+          <path d="M120 30l3 6 6 3-6 3-3 6-3-6-6-3 6-3 3-6Z" fill="#7dd3fc"/>
+          <circle cx="36" cy="40" r="3.5" fill="#38bdf8" opacity=".7"/>
+          <circle cx="128" cy="84" r="4" fill="#bae6fd"/>
+        </svg>
+      )
+    }
+    if (index === 2) {
+      return (
+        <svg viewBox="0 0 160 120" fill="none" aria-hidden="true">
+          <defs><linearGradient id={`${uid}-a`} x1="52" y1="24" x2="108" y2="104" gradientUnits="userSpaceOnUse"><stop stopColor="#7dd3fc"/><stop offset="1" stopColor="#0284c7"/></linearGradient></defs>
+          <ellipse cx="80" cy="108" rx="42" ry="8" fill="#0ea5e9" opacity=".12"/>
+          <path d="M80 18l38 14v30c0 24-16 42-38 50-22-8-38-26-38-50V32l38-14Z" fill={`url(#${uid}-a)`}/>
+          <path d="M80 28l29 11v23c0 19-12 33-29 40-17-7-29-21-29-40V39l29-11Z" fill="#e0f2fe"/>
+          <path d="M66 66l10 10 20-22" stroke="#0284c7" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round"/>
+          <path d="M80 28l29 11v23c0 19-12 33-29 40V28Z" fill="white" opacity=".14"/>
+          <circle cx="30" cy="46" r="3.5" fill="#7dd3fc"/><circle cx="130" cy="58" r="3" fill="#38bdf8" opacity=".7"/>
+        </svg>
+      )
+    }
+    return (
+      <svg viewBox="0 0 160 120" fill="none" aria-hidden="true">
+        <defs><linearGradient id={`${uid}-a`} x1="44" y1="30" x2="116" y2="96" gradientUnits="userSpaceOnUse"><stop stopColor="#67e8f9"/><stop offset="1" stopColor="#0891b2"/></linearGradient></defs>
+        <ellipse cx="80" cy="106" rx="48" ry="9" fill="#0891b2" opacity=".12"/>
+        <rect x="34" y="24" width="92" height="72" rx="12" fill="white" stroke="#bae6fd" strokeWidth="2"/>
+        <rect x="46" y="68" width="12" height="18" rx="3" fill="#bae6fd"/>
+        <rect x="64" y="56" width="12" height="30" rx="3" fill="#7dd3fc"/>
+        <rect x="82" y="44" width="12" height="42" rx="3" fill={`url(#${uid}-a)`}/>
+        <rect x="100" y="60" width="12" height="26" rx="3" fill="#38bdf8"/>
+        <path d="M46 56l18-10 18 6 20-14" stroke="#0284c7" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"/>
+        <circle cx="102" cy="38" r="4" fill="#0284c7"/>
+        <path d="M126 84l3 6 6 3-6 3-3 6-3-6-6-3 6-3 3-6Z" fill="#67e8f9"/>
+      </svg>
+    )
+  }
+  if (index === 0) {
+    return (
+      <svg viewBox="0 0 160 120" fill="none" aria-hidden="true">
+        <defs><linearGradient id={`${uid}-a`} x1="44" y1="30" x2="116" y2="100" gradientUnits="userSpaceOnUse"><stop stopColor="#86efac"/><stop offset="1" stopColor="#15803d"/></linearGradient></defs>
+        <ellipse cx="80" cy="106" rx="46" ry="9" fill="#16a34a" opacity=".12"/>
+        <rect x="38" y="22" width="84" height="76" rx="12" fill="white" stroke="#bbf7d0" strokeWidth="2"/>
+        <rect x="46" y="30" width="26" height="32" rx="6" fill={`url(#${uid}-a)`}/>
+        <circle cx="59" cy="43" r="6" fill="white" opacity=".8"/>
+        <path d="M51 58c2-5 14-5 16 0" stroke="white" strokeWidth="2" strokeLinecap="round"/>
+        <rect x="80" y="34" width="34" height="6" rx="3" fill="#dcfce7"/>
+        <rect x="80" y="46" width="24" height="5" rx="2.5" fill="#ecfdf5"/>
+        <rect x="46" y="74" width="68" height="6" rx="3" fill="#dcfce7"/>
+        <rect x="46" y="84" width="48" height="5" rx="2.5" fill="#f0fdf4"/>
+        <circle cx="114" cy="26" r="10" fill="#ecfdf5" stroke="#86efac" strokeWidth="2"/>
+        <path d="M110 26l3 3 5-6" stroke="#15803d" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/>
+      </svg>
+    )
+  }
+  if (index === 1) {
+    return (
+      <svg viewBox="0 0 160 120" fill="none" aria-hidden="true">
+        <defs><linearGradient id={`${uid}-a`} x1="40" y1="30" x2="120" y2="100" gradientUnits="userSpaceOnUse"><stop stopColor="#5eead4"/><stop offset="1" stopColor="#0f766e"/></linearGradient></defs>
+        <ellipse cx="80" cy="106" rx="52" ry="9" fill="#0f766e" opacity=".12"/>
+        <rect x="24" y="24" width="112" height="60" rx="9" fill={`url(#${uid}-a)`}/>
+        <rect x="31" y="31" width="98" height="46" rx="5" fill="#ecfdf5"/>
+        <path d="M40 42h34M40 52h48M40 62h28" stroke="#86efac" strokeWidth="3" strokeLinecap="round"/>
+        <rect x="100" y="44" width="20" height="24" rx="3" fill="#a7f3d0" opacity=".8"/>
+        <rect x="36" y="92" width="34" height="8" rx="3" fill="#99f6e4"/>
+        <rect x="90" y="92" width="34" height="8" rx="3" fill="#99f6e4"/>
+        <circle cx="126" cy="34" r="9" fill="#d1fae5" stroke="#5eead4" strokeWidth="2"/><path d="M122 34l3 3 5-6" stroke="#0f766e" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+        <path d="M28 96l2 4 4 2-4 2-2 4-2-4-4-2 4-2 2-4Z" fill="#5eead4" opacity=".7"/>
+      </svg>
+    )
+  }
+  if (index === 2) {
+    return (
+      <svg viewBox="0 0 160 120" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id={`${uid}-a`} x1="52" y1="26" x2="108" y2="104" gradientUnits="userSpaceOnUse"><stop stopColor="#86efac"/><stop offset="1" stopColor="#15803d"/></linearGradient>
+          <linearGradient id={`${uid}-b`} x1="24" y1="40" x2="72" y2="100" gradientUnits="userSpaceOnUse"><stop stopColor="#bbf7d0"/><stop offset="1" stopColor="#4ade80"/></linearGradient>
+          <linearGradient id={`${uid}-c`} x1="88" y1="40" x2="136" y2="100" gradientUnits="userSpaceOnUse"><stop stopColor="#d9f99d"/><stop offset="1" stopColor="#65a30d"/></linearGradient>
+        </defs>
+        <ellipse cx="80" cy="108" rx="52" ry="8" fill="#16a34a" opacity=".12"/>
+        <circle cx="80" cy="42" r="17" fill={`url(#${uid}-a)`}/><circle cx="80" cy="37" r="6" fill="white" opacity=".7"/>
+        <path d="M64 72c4-11 28-11 32 0" stroke={`url(#${uid}-a)`} strokeWidth="12" strokeLinecap="round"/>
+        <circle cx="40" cy="58" r="13" fill={`url(#${uid}-b)`}/><circle cx="40" cy="54" r="4.5" fill="white" opacity=".7"/>
+        <path d="M28 84c3-8 21-8 24 0" stroke={`url(#${uid}-b)`} strokeWidth="9" strokeLinecap="round"/>
+        <circle cx="120" cy="58" r="13" fill={`url(#${uid}-c)`}/><circle cx="120" cy="54" r="4.5" fill="white" opacity=".7"/>
+        <path d="M108 84c3-8 21-8 24 0" stroke={`url(#${uid}-c)`} strokeWidth="9" strokeLinecap="round"/>
+        <path d="M132 28l2.5 5 5 2.5-5 2.5-2.5 5-2.5-5-5-2.5 5-2.5 2.5-5Z" fill="#86efac"/>
+      </svg>
+    )
+  }
+  return (
+    <svg viewBox="0 0 160 120" fill="none" aria-hidden="true">
+      <defs><linearGradient id={`${uid}-a`} x1="40" y1="28" x2="120" y2="98" gradientUnits="userSpaceOnUse"><stop stopColor="#a3e635"/><stop offset="1" stopColor="#15803d"/></linearGradient></defs>
+      <ellipse cx="80" cy="106" rx="48" ry="9" fill="#16a34a" opacity=".12"/>
+      <rect x="30" y="24" width="92" height="70" rx="11" fill="white" stroke="#bbf7d0" strokeWidth="2"/>
+      <rect x="42" y="64" width="12" height="20" rx="3" fill="#bbf7d0"/>
+      <rect x="60" y="52" width="12" height="32" rx="3" fill="#86efac"/>
+      <rect x="78" y="42" width="12" height="42" rx="3" fill={`url(#${uid}-a)`}/>
+      <rect x="96" y="58" width="12" height="26" rx="3" fill="#4ade80"/>
+      <circle cx="104" cy="44" r="15" fill="#f0fdf4" stroke="#4ade80" strokeWidth="3"/>
+      <path d="M114 54l8 8" stroke="#4ade80" strokeWidth="4" strokeLinecap="round"/>
+      <path d="M98 44l4 4 7-8" stroke="#15803d" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"/>
+      <path d="M126 86l2.5 5 5 2.5-5 2.5-2.5 5-2.5-5-5-2.5 5-2.5 2.5-5Z" fill="#a3e635"/>
+    </svg>
+  )
+}
+
+function HiwHeroScene() {
+  return (
+    <svg viewBox="0 0 480 440" fill="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="hiw-hero-orb" x1="160" y1="90" x2="330" y2="330" gradientUnits="userSpaceOnUse"><stop stopColor="#ddd6fe"/><stop offset=".55" stopColor="#a78bfa"/><stop offset="1" stopColor="#6d28d9"/></linearGradient>
+        <linearGradient id="hiw-hero-body" x1="170" y1="200" x2="320" y2="360" gradientUnits="userSpaceOnUse"><stop stopColor="#8b5cf6"/><stop offset="1" stopColor="#4c1d95"/></linearGradient>
+        <linearGradient id="hiw-hero-book" x1="60" y1="250" x2="170" y2="360" gradientUnits="userSpaceOnUse"><stop stopColor="#5eead4"/><stop offset="1" stopColor="#0d9488"/></linearGradient>
+        <linearGradient id="hiw-hero-card" x1="320" y1="220" x2="430" y2="330" gradientUnits="userSpaceOnUse"><stop stopColor="#ffffff"/><stop offset="1" stopColor="#e0f2fe"/></linearGradient>
+        <filter id="hiw-hero-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <ellipse cx="240" cy="392" rx="140" ry="22" fill="#6d28d9" opacity=".14"/>
+      <circle cx="240" cy="212" r="148" fill="url(#hiw-hero-orb)" opacity=".12"/>
+      <circle cx="240" cy="212" r="120" stroke="#c4b5fd" strokeWidth="2" opacity=".5"/>
+      <circle cx="240" cy="212" r="98" stroke="#ddd6fe" strokeWidth="1.5" opacity=".6" strokeDasharray="4 8"/>
+      <ellipse cx="240" cy="330" rx="74" ry="16" fill="#6d28d9" opacity=".18"/>
+      <path d="M196 300c-8-44-6-78 14-96 10-9 22-13 30-13s20 4 30 13c20 18 22 52 14 96" fill="url(#hiw-hero-body)"/>
+      <rect x="206" y="300" width="68" height="26" rx="13" fill="#4c1d95" opacity=".85"/>
+      <circle cx="240" cy="212" r="58" fill="url(#hiw-hero-orb)" filter="url(#hiw-hero-glow)"/>
+      <ellipse cx="220" cy="190" rx="20" ry="12" fill="white" opacity=".4"/>
+      <circle cx="220" cy="210" r="8" fill="white"/><circle cx="260" cy="210" r="8" fill="white"/>
+      <circle cx="221" cy="209" r="3.5" fill="#3b0764"/><circle cx="261" cy="209" r="3.5" fill="#3b0764"/>
+      <path d="M222 234c7 8 29 8 36 0" stroke="white" strokeWidth="4" strokeLinecap="round"/>
+      <path d="M240 154v-18" stroke="#a78bfa" strokeWidth="5" strokeLinecap="round"/><circle cx="240" cy="130" r="8" fill="#fbbf24" filter="url(#hiw-hero-glow)"/>
+      <circle cx="240" cy="212" r="84" stroke="url(#hiw-hero-orb)" strokeWidth="3" opacity=".4"/>
+      <g>
+        <path d="M88 296c-14-10-34-12-52-8v70c18-4 38-2 52 8v-70Z" fill="url(#hiw-hero-book)"/>
+        <path d="M88 296c14-10 34-12 52-8v70c-18-4-38-2-52 8v-70Z" fill="#2dd4bf"/>
+        <path d="M88 296c-10-7-26-9-40-7v58c14-2 30 0 40 6v-57Z" fill="white" opacity=".9"/>
+        <path d="M88 296v57" stroke="#0f766e" strokeWidth="2" opacity=".25"/>
+        <g stroke="#99f6e4" strokeWidth="3" strokeLinecap="round"><path d="M60 312h18M60 322h15"/><path d="M98 312h18M98 322h15"/></g>
+      </g>
+      <g transform="rotate(-8 382 268)">
+        <rect x="330" y="222" width="104" height="76" rx="14" fill="url(#hiw-hero-card)" stroke="white" strokeWidth="2"/>
+        <circle cx="354" cy="246" r="10" fill="#e0f2fe" stroke="#7dd3fc" strokeWidth="2"/><path d="M350 246l3 3 5-6" stroke="#0284c7" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/>
+        <rect x="372" y="240" width="46" height="6" rx="3" fill="#bae6fd"/>
+        <rect x="346" y="268" width="72" height="6" rx="3" fill="#e0f2fe"/>
+        <rect x="346" y="280" width="54" height="6" rx="3" fill="#eff6ff"/>
+      </g>
+      <g fill="#c4b5fd">
+        <path d="M382 96l5 11 11 5-11 5-5 11-5-11-11-5 11-5 5-11Z"/>
+        <path d="M100 148l4 8 8 4-8 4-4 8-4-8-8-4 8-4 4-8Z" opacity=".8"/>
+        <path d="M404 176l3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" opacity=".7"/>
+      </g>
+      <g fill="#fbbf24"><circle cx="86" cy="214" r="5"/><circle cx="408" cy="118" r="4" opacity=".8"/><circle cx="330" cy="376" r="4" opacity=".7"/><circle cx="150" cy="96" r="3.5" opacity=".8"/></g>
+      <g fill="#5eead4"><circle cx="420" cy="330" r="4" opacity=".8"/><circle cx="62" cy="330" r="3.5" opacity=".7"/></g>
+    </svg>
+  )
+}
+
+function HiwAiScene() {
+  return (
+    <svg viewBox="0 0 360 380" fill="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="hiw-ai-orb" x1="110" y1="60" x2="260" y2="270" gradientUnits="userSpaceOnUse"><stop stopColor="#ddd6fe"/><stop offset=".5" stopColor="#a78bfa"/><stop offset="1" stopColor="#5b21b6"/></linearGradient>
+        <linearGradient id="hiw-ai-body" x1="120" y1="200" x2="250" y2="330" gradientUnits="userSpaceOnUse"><stop stopColor="#8b5cf6"/><stop offset="1" stopColor="#4c1d95"/></linearGradient>
+        <filter id="hiw-ai-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <ellipse cx="180" cy="342" rx="108" ry="18" fill="#6d28d9" opacity=".14"/>
+      <circle cx="180" cy="188" r="124" fill="#a78bfa" opacity=".1"/>
+      <circle cx="180" cy="188" r="100" stroke="#c4b5fd" strokeWidth="2" opacity=".45" strokeDasharray="5 9"/>
+      <ellipse cx="180" cy="300" rx="58" ry="13" fill="#4c1d95" opacity=".2"/>
+      <path d="M144 276c-6-36-4-64 12-78 8-7 17-10 24-10s16 3 24 10c16 14 18 42 12 78" fill="url(#hiw-ai-body)"/>
+      <rect x="150" y="274" width="60" height="22" rx="11" fill="#4c1d95" opacity=".85"/>
+      <circle cx="180" cy="188" r="48" fill="url(#hiw-ai-orb)" filter="url(#hiw-ai-glow)"/>
+      <ellipse cx="164" cy="170" rx="16" ry="10" fill="white" opacity=".42"/>
+      <circle cx="164" cy="188" r="6.5" fill="white"/><circle cx="196" cy="188" r="6.5" fill="white"/>
+      <circle cx="165" cy="187" r="3" fill="#3b0764"/><circle cx="197" cy="187" r="3" fill="#3b0764"/>
+      <path d="M166 208c6 7 22 7 28 0" stroke="white" strokeWidth="3.4" strokeLinecap="round"/>
+      <path d="M180 140v-14" stroke="#a78bfa" strokeWidth="4" strokeLinecap="round"/><circle cx="180" cy="120" r="6.5" fill="#fbbf24"/>
+      <g transform="rotate(-7 70 120)">
+        <rect x="24" y="86" width="92" height="64" rx="12" fill="white" stroke="#ddd6fe" strokeWidth="2"/>
+        <rect x="36" y="98" width="44" height="6" rx="3" fill="#ddd6fe"/>
+        <rect x="36" y="110" width="62" height="5" rx="2.5" fill="#ede9fe"/>
+        <rect x="36" y="121" width="50" height="5" rx="2.5" fill="#f5f3ff"/>
+      </g>
+      <g transform="rotate(7 300 250)">
+        <rect x="258" y="214" width="86" height="60" rx="12" fill="white" stroke="#bae6fd" strokeWidth="2"/>
+        <circle cx="278" cy="234" r="9" fill="#e0f2fe" stroke="#7dd3fc" strokeWidth="2"/><path d="M274 234l3 3 5-6" stroke="#0284c7" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+        <rect x="292" y="230" width="38" height="5" rx="2.5" fill="#bae6fd"/>
+        <rect x="270" y="252" width="60" height="5" rx="2.5" fill="#e0f2fe"/>
+      </g>
+      <g fill="#c4b5fd">
+        <path d="M300 74l4 9 9 4-9 4-4 9-4-9-9-4 9-4 4-9Z"/>
+        <path d="M58 220l3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" opacity=".8"/>
+      </g>
+      <g fill="#fbbf24"><circle cx="66" cy="70" r="4"/><circle cx="308" cy="150" r="3.5" opacity=".8"/><circle cx="86" cy="300" r="3" opacity=".7"/></g>
+    </svg>
+  )
+}
+
+function Steps({ steps, variant = 'students' }: { steps: { title: string; text: string }[]; variant?: 'students' | 'parents' | 'teachers' }) {
+  const { ref, inView } = useInView<HTMLOListElement>()
+  return (
+    <ol ref={ref} className={`hiw-steps hiw-steps-${variant}${inView ? ' is-visible' : ''}`}>
       {steps.map((s, i) => (
-        <li key={s.title} className={`card step${colorful ? ' step-colorful' : ''}`}>
-          {colorful && <span className="step-sheen" aria-hidden="true" />}
-          <span className="step-no">{i + 1}</span>
-          <span className={`step-icon ${STEP_TINTS[i % STEP_TINTS.length]}`}><Icon name={STEP_ICONS[i % STEP_ICONS.length]} size={20} /></span>
-          <h3>{s.title}</h3>
-          <p className="muted small">{s.text}</p>
-          {colorful && (
-            <span className="step-visual" aria-hidden="true">
-              <span className="step-visual-track"><span /></span>
-              <span className="step-visual-spark"><Icon name="star" size={13} /></span>
-            </span>
-          )}
+        <li key={s.title} className="hiw-step" style={{ '--i': i } as CSSProperties}>
+          <div className="hiw-step-card">
+            <span className="hiw-step-orb" aria-hidden="true" />
+            <span className="hiw-step-no">{i + 1}</span>
+            <span className={`hiw-step-icon ${STEP_TINTS[i % STEP_TINTS.length]}`}><Icon name={STEP_ICONS[i % STEP_ICONS.length]} size={18} /></span>
+            <div className="hiw-step-art" aria-hidden="true"><HiwStepScene variant={variant} index={i} /></div>
+            <h3>{s.title}</h3>
+            <p className="muted small">{s.text}</p>
+          </div>
         </li>
       ))}
     </ol>
   )
 }
 
-function CtaBand() {
+function CtaBand({ className }: { className?: string } = {}) {
   return (
-    <section className="site-section">
+    <section className={`site-section${className ? ` ${className}` : ''}`}>
       <div className="site-container">
         <div className="cta-band">
           <div className="cta-deco" aria-hidden="true">
@@ -264,41 +597,125 @@ export function FeaturesPage() {
 // ---------- How it works
 
 export function HowItWorksPage() {
+  const aiSteps: [string, string, string][] = [
+    ['1', 'You ask', 'Your question, your class, subject and chapter.'],
+    ['2', 'Safety check', 'Personal details and unsafe content are screened.'],
+    ['3', 'Find your lesson', 'Googols looks up the matching approved lesson text.'],
+    ['4', 'Teach', 'The AI explains at your level and shows the lesson it used.'],
+  ]
+  const { ref: aiRef, inView: aiInView } = useInView<HTMLDivElement>()
+  const heroRef = useRef<HTMLElement | null>(null)
+  useEffect(() => {
+    const el = heroRef.current
+    if (!el) return
+    const mq = typeof window.matchMedia === 'function' ? window.matchMedia('(prefers-reduced-motion: reduce), (pointer: coarse)') : null
+    if (mq?.matches) return
+    let frame = 0
+    const onMove = (event: PointerEvent) => {
+      if (frame) return
+      frame = requestAnimationFrame(() => {
+        frame = 0
+        const rect = el.getBoundingClientRect()
+        const x = (event.clientX - rect.left) / rect.width - 0.5
+        const y = (event.clientY - rect.top) / rect.height - 0.5
+        el.style.setProperty('--hiw-px', x.toFixed(3))
+        el.style.setProperty('--hiw-py', y.toFixed(3))
+      })
+    }
+    const onLeave = () => {
+      el.style.setProperty('--hiw-px', '0')
+      el.style.setProperty('--hiw-py', '0')
+    }
+    el.addEventListener('pointermove', onMove)
+    el.addEventListener('pointerleave', onLeave)
+    return () => {
+      cancelAnimationFrame(frame)
+      el.removeEventListener('pointermove', onMove)
+      el.removeEventListener('pointerleave', onLeave)
+    }
+  }, [])
   return (
     <>
-      <PageHero eyebrow="How it works" title="Simple for students, parents and teachers" text="Here is what each person does, start to finish." />
-      <Section eyebrow="Students" title="Learn in four steps">
-        <Steps steps={STUDENT_STEPS} />
-      </Section>
-      <Section eyebrow="Parents" title="Stay in control" tone="soft">
+      <section className="hiw-hero" ref={heroRef}>
+        <div className="hiw-hero-bg" aria-hidden="true">
+          <span className="hiw-orb hiw-orb-a" />
+          <span className="hiw-orb hiw-orb-b" />
+          <span className="hiw-orb hiw-orb-c" />
+          <span className="hiw-spark hiw-spark-a" />
+          <span className="hiw-spark hiw-spark-b" />
+          <span className="hiw-spark hiw-spark-c" />
+          <span className="hiw-spark hiw-spark-d" />
+        </div>
+        <div className="site-container hiw-hero-inner">
+          <div className="hiw-hero-copy">
+            <span className="eyebrow">How it works</span>
+            <h1>Simple for <span className="hiw-grad">students, parents</span> and <span className="hiw-grad-2">teachers</span></h1>
+            <p className="lead">Here is what each person does, start to finish.</p>
+          </div>
+          <div className="hiw-hero-art" aria-hidden="true"><HiwHeroScene /></div>
+        </div>
+      </section>
+
+      <HiwSection
+        eyebrow="Students"
+        title="Learn in four steps"
+        className="hiw-section hiw-section-students"
+        scene={<div className="hiw-section-bg" aria-hidden="true"><span className="hiw-section-orb hiw-section-orb-a" /><span className="hiw-section-dots" /></div>}
+      >
+        <Steps steps={STUDENT_STEPS} variant="students" />
+      </HiwSection>
+
+      <HiwSection
+        eyebrow="Parents"
+        title="Stay in control"
+        className="hiw-section hiw-section-parents"
+        scene={<div className="hiw-section-bg" aria-hidden="true"><span className="hiw-section-orb hiw-section-orb-b" /><span className="hiw-section-dots" /></div>}
+      >
         <Steps steps={[
           { title: 'Get the code', text: 'Your child opens Family in Googols and taps Create code.' },
           { title: 'Link your account', text: 'Sign up as yourself, open Link a child and enter the code.' },
           { title: 'Give consent', text: 'Read the short notice and agree. The AI teacher switches on for your child.' },
           { title: 'Follow progress', text: 'See lessons, streaks and rewards. Withdraw consent any time.' },
-        ]} />
-      </Section>
-      <Section eyebrow="Teachers" title="Bring your class">
+        ]} variant="parents" />
+      </HiwSection>
+
+      <HiwSection
+        eyebrow="Teachers"
+        title="Bring your class"
+        className="hiw-section hiw-section-teachers"
+        scene={<div className="hiw-section-bg" aria-hidden="true"><span className="hiw-section-orb hiw-section-orb-c" /><span className="hiw-section-dots" /></div>}
+      >
         <Steps steps={[
           { title: 'Get teacher access', text: 'Contact us and we enable teacher access on your account.' },
           { title: 'Create a classroom', text: 'Pick the class and get a six-letter join code.' },
           { title: 'Students join', text: 'Students enter the code on their Family page.' },
           { title: 'See insights', text: 'Track lessons, quiz averages and the chapters that need attention.' },
-        ]} />
-      </Section>
-      <Section eyebrow="Behind the scenes" title="How the AI teacher answers" tone="soft">
-        <div className="flow">
-          {[
-            ['1', 'You ask', 'Your question, your class, subject and chapter.'],
-            ['2', 'Safety check', 'Personal details and unsafe content are screened.'],
-            ['3', 'Find your lesson', 'Googols looks up the matching approved lesson text.'],
-            ['4', 'Teach', 'The AI explains at your level and shows the lesson it used.'],
-          ].map(([n, t, d]) => (
-            <div key={n} className="flow-item"><span className="step-no">{n}</span><strong>{t}</strong><span className="muted small">{d}</span></div>
-          ))}
+        ]} variant="teachers" />
+      </HiwSection>
+
+      <HiwSection
+        eyebrow="Behind the scenes"
+        title="How the AI teacher answers"
+        className="hiw-section hiw-section-ai"
+        scene={<div className="hiw-section-bg" aria-hidden="true"><span className="hiw-section-orb hiw-section-orb-d" /><span className="hiw-section-dots" /></div>}
+      >
+        <div ref={aiRef} className={`hiw-ai${aiInView ? ' is-visible' : ''}`}>
+          <div className="hiw-ai-art" aria-hidden="true"><HiwAiScene /></div>
+          <div className="hiw-process">
+            {aiSteps.map(([n, t, d], i) => (
+              <div key={n} className="hiw-process-item" style={{ '--i': i } as CSSProperties}>
+                <span className="hiw-process-no">{n}</span>
+                <div>
+                  <strong>{t}</strong>
+                  <span className="muted small">{d}</span>
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
-      </Section>
-      <CtaBand />
+      </HiwSection>
+
+      <CtaBand className="hiw-cta-section" />
     </>
   )
 }
