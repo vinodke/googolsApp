@@ -1,0 +1,157 @@
+{
+ "key": "en-ENG-03",
+ "grade": 4,
+ "subject": "English",
+ "chapter_no": 3,
+ "lang": "en",
+ "title": "Pages of Wonder",
+ "subtitle": "The joy of reading books",
+ "hero_picture": "A storybook illustration of village children sitting under a tree around a kind woman in a red dupatta and white kurta, opening a bag full of colourful books.",
+ "sections": [
+  {
+   "heading": "A Thirst to Read",
+   "text": [
+    "In a faraway village, the children never went to school. They wandered here and there.",
+    "Every morning they watched other children ride the school bus in clean uniforms, reading books.",
+    "Ninnu and her friends wished they could read too."
+   ],
+   "points": [
+    "Children without school",
+    "Watching the school bus",
+    "Wishing to read"
+   ],
+   "caption": "A wish to learn",
+   "picture": "Village children in simple clothes watching a yellow school bus pass by on a dusty road."
+  },
+  {
+   "heading": "The Hidden Treasure",
+   "text": [
+    "One day a woman in a red dupatta came. The children called her Didi.",
+    "Her bag was full of books with bright covers in deep blue, bright red and many colours.",
+    "'These books are for you,' she said."
+   ],
+   "points": [
+    "Didi comes to the village",
+    "A bag full of books",
+    "Books are treasures"
+   ],
+   "caption": "The colourful treasure",
+   "picture": "A kind woman in a red dupatta opening a cloth bag full of colourful books for curious children."
+  },
+  {
+   "heading": "The Magic of Words",
+   "text": [
+    "Didi came every day and read wonderful stories to them.",
+    "Slowly the children learnt letters and words, and soon they could read by themselves.",
+    "When Didi fell ill, they found her address in a book and went to read stories to her."
+   ],
+   "points": [
+    "Learning letters and words",
+    "Reading on their own",
+    "Giving back to Didi"
+   ],
+   "caption": "Reading to Didi",
+   "picture": "Children sitting around a smiling woman resting in bed, reading picture books aloud to her."
+  },
+  {
+   "heading": "Books Are Friends",
+   "text": [
+    "A poem in this unit says good books are friendly things to own.",
+    "They wait when we are busy, and are there whenever we want them.",
+    "Books never insult us or leave us lonely."
+   ],
+   "points": [
+    "Books wait for us",
+    "Books are always there",
+    "Books are good company"
+   ],
+   "caption": "Friendly books",
+   "picture": "A child happily reading in a cosy corner with a stack of books and a cup of milk."
+  },
+  {
+   "heading": "A Book for Puchku",
+   "text": [
+    "Everyone kept calling Puchku, but she was hiding in a corner, reading!",
+    "In the library she could not reach a book on a high shelf. A tower with friends and wobbly chairs both crashed.",
+    "The tall librarian lifted her up and said, 'Next time, just ask.'"
+   ],
+   "points": [
+    "Puchku loves reading",
+    "Trying to reach the book",
+    "It is fine to ask for help"
+   ],
+   "caption": "Just ask!",
+   "picture": "A small girl being lifted by a smiling librarian to reach a book on a high library shelf."
+  }
+ ],
+ "rhyme": [
+  "Open a book, a door swings wide,",
+  "Forests and oceans wait inside,",
+  "Turn a page and fly away,",
+  "Read a little every day!"
+ ],
+ "activity": "Make a bookmark from a square sheet of paper by folding it into a corner pocket. Decorate it and write the name of your favourite book on it.",
+ "talk": [
+  "Why did the children want to read?",
+  "How did Didi change the children's lives?",
+  "What should Puchku do next time she needs help?"
+ ],
+ "summary": "Children in a faraway village never went to school until Didi came with a bag of colourful books. She read to them every day, and they learnt to read. When she fell ill, they found her and read stories to her. A poem tells us that good books are friends who are always there. Puchku, who loves reading, learns that it is fine to ask for help.",
+ "questions": [
+  {
+   "prompt": "What was in Didi's bag?",
+   "options": [
+    "Colourful books",
+    "Sweets",
+    "Toys",
+    "Clothes"
+   ],
+   "correct_index": 0,
+   "explanation": "The treasure was books."
+  },
+  {
+   "prompt": "What did Didi wear?",
+   "options": [
+    "A red dupatta over a white kurta",
+    "A blue saree",
+    "A school uniform",
+    "A raincoat"
+   ],
+   "correct_index": 0,
+   "explanation": "She wore a red dupatta over a white kurta."
+  },
+  {
+   "prompt": "How did the children find Didi's address?",
+   "options": [
+    "It was written in a book",
+    "A bus driver told them",
+    "They asked a teacher",
+    "On a phone"
+   ],
+   "correct_index": 0,
+   "explanation": "They saw it on the last page of a book."
+  },
+  {
+   "prompt": "The poem calls good books —",
+   "options": [
+    "friendly things to own",
+    "noisy things",
+    "heavy things",
+    "boring things"
+   ],
+   "correct_index": 0,
+   "explanation": "Books are friends."
+  },
+  {
+   "prompt": "Who helped Puchku reach the book?",
+   "options": [
+    "The librarian",
+    "Her mother",
+    "Boltu",
+    "A teacher"
+   ],
+   "correct_index": 0,
+   "explanation": "The tall librarian lifted her up."
+  }
+ ]
+}

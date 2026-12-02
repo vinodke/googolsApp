@@ -1,0 +1,157 @@
+{
+ "key": "en-ENG-01",
+ "grade": 4,
+ "subject": "English",
+ "chapter_no": 1,
+ "lang": "en",
+ "title": "Beyond Fear",
+ "subtitle": "Little Hands, Big Courage and everyday heroes",
+ "hero_picture": "A storybook illustration of a brave eight-year-old Kerala girl holding a phone, her little brother beside her, a red fire engine arriving outside a tiled-roof house under a rainy sky.",
+ "sections": [
+  {
+   "heading": "Fun Time in the Backyard",
+   "text": [
+    "Dilna and her little brother Isaac were playing in the backyard when the sky grew dark.",
+    "Dilna felt it was going to rain, so they ran inside.",
+    "In the living room they found their mother lying still on the floor."
+   ],
+   "points": [
+    "Dilna is the elder sister",
+    "Isaac is her little brother",
+    "Mother would not wake up"
+   ],
+   "caption": "Something is wrong",
+   "picture": "A girl and her small brother running from a backyard into a Kerala house as dark rain clouds gather."
+  },
+  {
+   "heading": "Staying Calm",
+   "text": [
+    "Dilna was only eight. She felt scared, but she knew she had to stay calm.",
+    "She remembered a game she used to play with her grandmother: in an emergency, call 101.",
+    "She comforted Isaac and went to the phone."
+   ],
+   "points": [
+    "Feel scared, stay calm",
+    "Remember what you learnt",
+    "101 is the fire and rescue helpline"
+   ],
+   "caption": "Courage means staying calm",
+   "picture": "A girl taking a deep breath beside a telephone, a thought bubble showing her grandmother teaching her the number 101."
+  },
+  {
+   "heading": "The Call for Help",
+   "text": [
+    "Her hands shook as she dialled 101. A lady asked, 'What's your emergency?'",
+    "Dilna gave her name and said her mother was lying still and would not wake up.",
+    "The lady kept talking to her calmly until help came."
+   ],
+   "points": [
+    "Say your name clearly",
+    "Tell what happened",
+    "Listen to the helper"
+   ],
+   "caption": "Calling the helpline",
+   "picture": "A girl speaking on a telephone while a kind lady officer with a headset answers at a fire station desk."
+  },
+  {
+   "heading": "Timely Help",
+   "text": [
+    "Soon a fire engine's siren sounded and two firemen rushed in.",
+    "They gave her mother first aid and some water. Slowly she opened her eyes.",
+    "Isaac shouted with joy, and their mother thanked the firemen."
+   ],
+   "points": [
+    "Firemen gave first aid",
+    "Mother woke up",
+    "Saying thank you"
+   ],
+   "caption": "Help arrives",
+   "picture": "Two firemen kneeling beside a mother on a living-room floor giving first aid, the two children watching with relief."
+  },
+  {
+   "heading": "Award for Bravery",
+   "text": [
+    "A few days later the firemen invited Dilna to the fire station and gave her an award.",
+    "Dilna did not feel like a hero; she was just glad her mother was safe.",
+    "A poem in this unit reminds us of everyday heroes in uniform who always come when they are called."
+   ],
+   "points": [
+    "An award for bravery",
+    "Heroes help without boasting",
+    "Everyday heroes protect and serve"
+   ],
+   "caption": "A little hero",
+   "picture": "A smiling girl receiving a certificate from a fire officer in front of a red fire engine, her brother and mother clapping."
+  }
+ ],
+ "rhyme": [
+  "When trouble comes, don't run or hide,",
+  "Take a breath and stand with pride,",
+  "Call for help, speak loud and clear,",
+  "Little hands can beat the fear!"
+ ],
+ "activity": "Make an emergency number card for your home with 101 (fire and rescue), 112 (all emergencies), 108 (ambulance) and a family phone number. Practise a pretend call with a friend.",
+ "talk": [
+  "What did Dilna do when she felt scared?",
+  "Who are the everyday heroes around you?",
+  "Why should we stay calm in an emergency?"
+ ],
+ "summary": "Dilna and Isaac found their mother lying still on the floor. Though she was only eight and scared, Dilna stayed calm, remembered her grandmother's lesson and dialled 101. Firemen came, gave first aid and her mother woke up. Dilna received an award for bravery. The unit also tells of a clever rabbit, Kichu, who used a mirror to scare away a bully wolf, and of everyday heroes who protect us.",
+ "questions": [
+  {
+   "prompt": "Which number did Dilna call for help?",
+   "options": [
+    "101",
+    "100",
+    "121",
+    "111"
+   ],
+   "correct_index": 0,
+   "explanation": "101 is the fire and rescue helpline in the story."
+  },
+  {
+   "prompt": "Who taught Dilna what to do in an emergency?",
+   "options": [
+    "Her grandmother",
+    "Her teacher",
+    "Isaac",
+    "A neighbour"
+   ],
+   "correct_index": 0,
+   "explanation": "She remembered a game she played with her grandmother."
+  },
+  {
+   "prompt": "How old was Dilna?",
+   "options": [
+    "Eight",
+    "Five",
+    "Ten",
+    "Twelve"
+   ],
+   "correct_index": 0,
+   "explanation": "Dilna was only eight years old."
+  },
+  {
+   "prompt": "What did the firemen give Dilna's mother?",
+   "options": [
+    "First aid and water",
+    "A cake",
+    "A new phone",
+    "Medicine from a shop"
+   ],
+   "correct_index": 0,
+   "explanation": "They gave first aid and some water."
+  },
+  {
+   "prompt": "How did Kichu Rabbit scare away Kunkan Wolf?",
+   "options": [
+    "He showed the wolf its own image in a mirror",
+    "He threw stones",
+    "He called the police",
+    "He ran into a hole"
+   ],
+   "correct_index": 0,
+   "explanation": "The wolf thought its reflection was another fierce wolf."
+  }
+ ]
+}
