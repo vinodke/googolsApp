@@ -190,7 +190,9 @@ All Class 1 KL-SCERT lessons (Malayalam 16, English 7, Maths 11, ICT 15; both me
 - `publish_class.py` now includes EVS (`<medium>-EVS-NN`).
 - Published 96 lessons (both mediums) with videos, 482 questions, 926 AI-teacher chunks. Rollback files: blob `deploy/rollbacks/class3_publish_rollback_*.json`.
 
-## Class 4 picture lessons (2 Dec 2026) - written, media not yet generated
+## Class 4 picture lessons, lesson videos and AI motion clips (3 Dec 2026) - published live
 - 87 hand-written Class 4 lessons (`tools/syllabus/class4/lessons`): Malayalam 6, English 5, Maths 11 + 11, EVS 8 + 8, ICT 19 + 19 (en + ml), from the 2025 SCERT textbooks (Malayalam b271/b900, English b272/b898, Maths b275/b903 + b277/b901, EVS b47/b279 + b281/b899, ICT b852/b851). Textbook poems and rhymes are replaced by original rhymes; stories are retold, not copied. `check_lessons.py` validates them.
 - 49 grid prompts (`make_prompts.py`; ml Maths/EVS/ICT reuse the en grids), 12 Kling clips in `class4/clips.txt`.
 - Run order (Cloud Shell): `gen_all.sh` -> `compose_all.sh` -> `make_clips.sh` -> `make_videos.sh` -> `run_db.sh publish_class.py 4 ~/w/out` (dry run, must show "missing: none") -> `upload_media.sh` -> `--apply`.
+- Published 98 lessons (both mediums) with videos, 528 questions, 930 AI-teacher chunks; 734 pictures and 98 videos in `lesson-files`. Rollback files: blob `deploy/rollbacks/class4_publish_rollback_20261203073402.json` (the `...071428` file is the dry run).
+- Cloud Shell resets wipe `~/w`, so `~/w/run4.sh` copied grids, clips and finished videos to `exports/c4work/` as it went (deleted after publishing). Fresh Cloud Shells also need `pip install --user pillow` and libfribidi in `~/lib` before composing.
