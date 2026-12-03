@@ -189,3 +189,8 @@ All Class 1 KL-SCERT lessons (Malayalam 16, English 7, Maths 11, ICT 15; both me
 - AI motion clips: 10 five-second Kling V3 Pro image-to-video clips (Azure AI Foundry, fal provider, `icoon-ai`; `gen_clip.py`, `class3/clips.txt`, `make_clips.sh`) animate one lesson picture each (seed germinating, butterfly life cycle, water filter, sunset, weaver birds, zebra crossing, marbles, measuring jars, rain and frog, flying house). `make_video.py` places `clips/sec-N.mp4` after section N with a blurred fill to 1280x720. Sora 2 on Azure is retired.
 - `publish_class.py` now includes EVS (`<medium>-EVS-NN`).
 - Published 96 lessons (both mediums) with videos, 482 questions, 926 AI-teacher chunks. Rollback files: blob `deploy/rollbacks/class3_publish_rollback_*.json`.
+
+## Class 4 picture lessons (2 Dec 2026) - written, media not yet generated
+- 87 hand-written Class 4 lessons (`tools/syllabus/class4/lessons`): Malayalam 6, English 5, Maths 11 + 11, EVS 8 + 8, ICT 19 + 19 (en + ml), from the 2025 SCERT textbooks (Malayalam b271/b900, English b272/b898, Maths b275/b903 + b277/b901, EVS b47/b279 + b281/b899, ICT b852/b851). Textbook poems and rhymes are replaced by original rhymes; stories are retold, not copied. `check_lessons.py` validates them.
+- 49 grid prompts (`make_prompts.py`; ml Maths/EVS/ICT reuse the en grids), 12 Kling clips in `class4/clips.txt`.
+- Run order (Cloud Shell): `gen_all.sh` -> `compose_all.sh` -> `make_clips.sh` -> `make_videos.sh` -> `run_db.sh publish_class.py 4 ~/w/out` (dry run, must show "missing: none") -> `upload_media.sh` -> `--apply`.

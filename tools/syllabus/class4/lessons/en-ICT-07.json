@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-07",
+ "grade": 4,
+ "subject": "Information and Communication Technology",
+ "chapter_no": 7,
+ "lang": "en",
+ "title": "Play the Piano",
+ "subtitle": "Making music with the computer",
+ "hero_picture": "Children celebrating a girl's birthday with a cake and balloons in a classroom, one child playing a colourful keyboard piano on a computer screen.",
+ "sections": [
+  {
+   "heading": "Music on the Computer",
+   "text": [
+    "At Meenu's birthday, friends sang a birthday song.",
+    "Our computer has a piano that can play songs.",
+    "Speakers or headphones let us hear the music."
+   ],
+   "points": [
+    "A computer piano",
+    "Speakers and headphones",
+    "Make songs"
+   ],
+   "caption": "Music for Meenu",
+   "picture": "A birthday party with a cake, candles and balloons, children singing around a smiling girl."
+  },
+  {
+   "heading": "Piano Composition",
+   "text": [
+    "Open GCompris, then Music, then Piano Composition.",
+    "Open level 7 to listen to a song with your teacher.",
+    "Open level 1 to make your own song."
+   ],
+   "points": [
+    "GCompris Music",
+    "Listen at level 7",
+    "Compose at level 1"
+   ],
+   "caption": "Let's find the piano",
+   "picture": "A computer screen showing a row of white and black piano keys, a child clicking one with the mouse."
+  },
+  {
+   "heading": "Notes in Order",
+   "text": [
+    "Each key has a name like C, D, E, F, G, A, B, with a number like G4 or C5.",
+    "Press the keys in the given order to make a tune.",
+    "Play it back and listen."
+   ],
+   "points": [
+    "Each key has a name",
+    "Press in order",
+    "Play and listen"
+   ],
+   "caption": "Notes make a tune",
+   "picture": "Musical notes drawn as colourful bubbles floating above a piano keyboard."
+  },
+  {
+   "heading": "Make Your Own Song",
+   "text": [
+    "Try making tunes of songs you already know.",
+    "Write the notes you used in your notebook.",
+    "Try the next levels with your teacher."
+   ],
+   "points": [
+    "Create your tune",
+    "Write the notes",
+    "Try new levels"
+   ],
+   "caption": "Little composers",
+   "picture": "Two children wearing headphones smiling at a computer, one writing notes in a notebook."
+  }
+ ],
+ "rhyme": [
+  "Press a key, a note will ring,",
+  "One by one, a song we sing,",
+  "C and D and G so bright,",
+  "Music made with all our might!"
+ ],
+ "activity": "Make a short tune of six notes in Piano Composition. Write the note names in your notebook and play it for your family.",
+ "talk": [
+  "How can a computer play music?",
+  "Where is Piano Composition in GCompris?",
+  "Why must notes be played in order?"
+ ],
+ "summary": "The computer can make music. In GCompris, Music, Piano Composition, we click piano keys with names like G4 and C5 in order to create a tune, then play it back. Level 7 plays a sample song, and level 1 lets us compose our own songs.",
+ "questions": [
+  {
+   "prompt": "Piano Composition is in which section of GCompris?",
+   "options": [
+    "Music",
+    "History",
+    "Words",
+    "Logic"
+   ],
+   "correct_index": 0,
+   "explanation": "It is under Music."
+  },
+  {
+   "prompt": "Notes on the piano have names like —",
+   "options": [
+    "G4, C5",
+    "X1, Z9",
+    "Red, Blue",
+    "Up, Down"
+   ],
+   "correct_index": 0,
+   "explanation": "Each key has a letter and a number."
+  },
+  {
+   "prompt": "To hear the computer's music we need —",
+   "options": [
+    "Speakers or headphones",
+    "A printer",
+    "A scanner",
+    "A pen drive only"
+   ],
+   "correct_index": 0,
+   "explanation": "Sound comes through speakers or headphones."
+  },
+  {
+   "prompt": "To make a tune we press the keys —",
+   "options": [
+    "In the right order",
+    "All together",
+    "Randomly",
+    "Only once"
+   ],
+   "correct_index": 0,
+   "explanation": "A tune is notes in order."
+  },
+  {
+   "prompt": "Which level do we open to compose our own song?",
+   "options": [
+    "Level 1",
+    "Level 7",
+    "Level 20",
+    "No level"
+   ],
+   "correct_index": 0,
+   "explanation": "The book asks us to open level 1."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "key": "en-MATHS-03",
+ "grade": 4,
+ "subject": "Mathematics",
+ "chapter_no": 3,
+ "lang": "en",
+ "title": "How Many Numbers",
+ "subtitle": "Place value, ordering and Roman numerals",
+ "hero_picture": "A happy group of Kerala schoolchildren with a teacher starting a study tour at Ernakulam railway station, a long train at the platform and a big distance board on the wall.",
+ "sections": [
+  {
+   "heading": "Distances on a Board",
+   "text": [
+    "A board at Ernakulam station shows distances: Hill Palace 11 km, Kanyakumari 307 km, Mysuru 385 km, Goa 744 km, Hyderabad Film City 1112 km, Taj Mahal 2424 km, Red Fort 2592 km.",
+    "The Red Fort is farthest; the Hill Palace is nearest.",
+    "Compare numbers by their digits from the left to arrange them in order."
+   ],
+   "points": ["Read big distances", "Farthest and nearest", "Arrange in order"],
+   "caption": "How far is it?",
+   "picture": "A railway platform with a big signboard of arrows pointing to faraway places shown only as small pictures: a fort, a white dome monument, a beach and a palace."
+  },
+  {
+   "heading": "Numbers in a Line",
+   "text": [
+    "Children stand in a line with consecutive ticket numbers. Mitra has 2986 and Sandra has 3010.",
+    "From 2986 to 3010 there are 25 children.",
+    "The number just before 3010 is 3009; the number just after is 3011."
+   ],
+   "points": ["Consecutive numbers", "Count from one to another", "Before and after"],
+   "caption": "Waiting to enter the castle",
+   "picture": "Children standing in a neat line holding tickets in front of a big stone castle gate, a smiling guard checking tickets."
+  },
+  {
+   "heading": "Place Value",
+   "text": [
+    "5432 is 5 thousands, 4 hundreds, 3 tens and 2 ones. It is also 54 hundreds and 32 ones, or 543 tens and 2 ones, or 5432 ones.",
+    "In 6315 the value of 6 is 6000.",
+    "Ten thousand = 10 thousands = 100 hundreds = 1000 tens = 10000 ones."
+   ],
+   "points": ["Value of each digit", "Split numbers in many ways", "10000 = 100 hundreds"],
+   "caption": "Every digit has a value",
+   "picture": "Children on a Water Metro boat on Kochi backwaters holding numbered food coupons, a number wheel game on a screen at a children's park."
+  },
+  {
+   "heading": "Digit Sums and Puzzles",
+   "text": [
+    "Coupon numbers between 8000 and 9000 with digit sum 10: 8002, 8011, 8020, 8101, 8110, 8200 and so on.",
+    "How many four-digit numbers can be made with just two digits?",
+    "Five-digit numbers can be shown on an abacus with five rods."
+   ],
+   "points": ["Sum of digits", "Make numbers with digits", "Five-digit numbers"],
+   "caption": "Number puzzles",
+   "picture": "Children solving a number puzzle together on a big poster, colourful number cards spread on the floor and an abacus with five rods."
+  },
+  {
+   "heading": "Roman Numerals",
+   "text": [
+    "Some clocks show Roman numerals instead of our numbers.",
+    "I = 1, V = 5, X = 10. II = 2, III = 3, IV = 4, VI = 6, IX = 9, XI = 11, XII = 12.",
+    "A smaller numeral before a bigger one means subtract (IV = 4); after it means add (VI = 6)."
+   ],
+   "points": ["I, V, X", "IV = 4, IX = 9", "Clock numbers I to XII"],
+   "caption": "Numbers on the clock",
+   "picture": "A large old wall clock in an airport hall with Roman numeral marks shown as simple stick shapes, travellers walking past a departure screen."
+  }
+ ],
+ "rhyme": [
+  "Thousands, hundreds, tens and ones,",
+  "Each digit's value, see how it runs,",
+  "I and V and X on the clock,",
+  "Numbers are keys for every lock!"
+ ],
+ "activity": "Write five numbers between 7000 and 8000 whose digits add up to 10. Draw a clock face with Roman numerals from I to XII.",
+ "talk": [
+  "What is the value of 3 in 4318?",
+  "How many hundreds are there in 10000?",
+  "What do IV and VI stand for?"
+ ],
+ "summary": "We read, compare and order four-digit numbers, find consecutive numbers before and after, and count how many numbers lie between two numbers. Each digit has a place value: 5432 is 5 thousands, 4 hundreds, 3 tens and 2 ones, and can be split in many ways. Ten thousand is 100 hundreds. Roman numerals I, V and X are used on some clocks: IV is 4, IX is 9 and XII is 12.",
+ "questions": [
+  {"prompt": "The value of 6 in 6315 is —", "options": ["6000", "600", "60", "6"], "correct_index": 0, "explanation": "6 is in the thousands place."},
+  {"prompt": "Which is the farthest from Ernakulam?", "options": ["Red Fort, 2592 km", "Taj Mahal, 2424 km", "Goa, 744 km", "Mysuru, 385 km"], "correct_index": 0, "explanation": "2592 is the largest of these distances."},
+  {"prompt": "The number just before 3010 is —", "options": ["3009", "3011", "3000", "2910"], "correct_index": 0, "explanation": "3010 − 1 = 3009."},
+  {"prompt": "How many hundreds make ten thousand?", "options": ["100", "10", "1000", "50"], "correct_index": 0, "explanation": "10000 = 100 × 100."},
+  {"prompt": "The Roman numeral IX stands for —", "options": ["9", "11", "4", "6"], "correct_index": 0, "explanation": "I before X means 10 − 1 = 9."},
+  {"prompt": "50 ones + 50 tens + 50 hundreds = ?", "options": ["5550", "5555", "5505", "5055"], "correct_index": 0, "explanation": "50 + 500 + 5000 = 5550."}
+ ]
+}

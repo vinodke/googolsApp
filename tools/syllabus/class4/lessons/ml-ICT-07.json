@@ -1,0 +1,142 @@
+{
+ "key": "ml-ICT-07",
+ "grade": 4,
+ "subject": "വിവരവിനിമയ സാങ്കേതികവിദ്യ",
+ "chapter_no": 7,
+ "lang": "ml",
+ "title": "പിയാനോ വായിക്കാം",
+ "subtitle": "കമ്പ്യൂട്ടർ കൊണ്ട് സംഗീതം",
+ "hero_picture": "Children celebrating a girl's birthday with a cake and balloons in a classroom, one child playing a colourful keyboard piano on a computer screen.",
+ "sections": [
+  {
+   "heading": "കമ്പ്യൂട്ടറിൽ സംഗീതം",
+   "text": [
+    "മീനുവിന്റെ ജന്മദിനത്തിന് കൂട്ടുകാർ പിറന്നാൾപ്പാട്ട് പാടി.",
+    "നമ്മുടെ കമ്പ്യൂട്ടറിലും പാട്ട് വായിക്കാവുന്ന പിയാനോ ഉണ്ട്.",
+    "സ്പീക്കറോ ഹെഡ്ഫോണോ ഉപയോഗിച്ച് സംഗീതം കേൾക്കാം."
+   ],
+   "points": [
+    "കമ്പ്യൂട്ടർ പിയാനോ",
+    "സ്പീക്കറും ഹെഡ്ഫോണും",
+    "പാട്ട് ഉണ്ടാക്കാം"
+   ],
+   "caption": "മീനുവിനായി സംഗീതം",
+   "picture": "A birthday party with a cake, candles and balloons, children singing around a smiling girl."
+  },
+  {
+   "heading": "Piano Composition",
+   "text": [
+    "GCompris ൽ Music, Piano Composition തുറക്കാം.",
+    "ടീച്ചറോടൊപ്പം ലെവൽ 7 തുറന്ന് ഒരു പാട്ട് കേൾക്കാം.",
+    "സ്വന്തം പാട്ടുണ്ടാക്കാൻ ലെവൽ 1 തുറക്കാം."
+   ],
+   "points": [
+    "GCompris Music",
+    "ലെവൽ 7 ൽ കേൾക്കാം",
+    "ലെവൽ 1 ൽ ചിട്ടപ്പെടുത്താം"
+   ],
+   "caption": "പിയാനോ കണ്ടെത്താം",
+   "picture": "A computer screen showing a row of white and black piano keys, a child clicking one with the mouse."
+  },
+  {
+   "heading": "ക്രമത്തിലുള്ള സ്വരങ്ങൾ",
+   "text": [
+    "ഓരോ കീയ്ക്കും G4, C5 പോലെ ഒരു പേരുണ്ട്.",
+    "നൽകിയ ക്രമത്തിൽ കീകൾ അമർത്തിയാൽ ഈണം കിട്ടും.",
+    "തിരികെ വായിച്ച് കേൾക്കാം."
+   ],
+   "points": [
+    "ഓരോ കീയ്ക്കും പേര്",
+    "ക്രമത്തിൽ അമർത്താം",
+    "വായിച്ച് കേൾക്കാം"
+   ],
+   "caption": "സ്വരങ്ങൾ ഈണമാകുന്നു",
+   "picture": "Musical notes drawn as colourful bubbles floating above a piano keyboard."
+  },
+  {
+   "heading": "സ്വന്തം പാട്ട്",
+   "text": [
+    "അറിയാവുന്ന പാട്ടുകളുടെ ഈണം ഉണ്ടാക്കിനോക്കാം.",
+    "ഉപയോഗിച്ച സ്വരങ്ങൾ നോട്ടുബുക്കിൽ എഴുതാം.",
+    "ടീച്ചറോടൊപ്പം അടുത്ത ലെവലുകൾ ശ്രമിക്കാം."
+   ],
+   "points": [
+    "ഈണം ചിട്ടപ്പെടുത്താം",
+    "സ്വരങ്ങൾ എഴുതാം",
+    "പുതിയ ലെവലുകൾ"
+   ],
+   "caption": "കൊച്ചു സംഗീതജ്ഞർ",
+   "picture": "Two children wearing headphones smiling at a computer, one writing notes in a notebook."
+  }
+ ],
+ "rhyme": [
+  "കീ അമർത്തിയാൽ സ്വരം മുഴങ്ങും,",
+  "ഓരോന്നായി പാട്ട് പിറക്കും,",
+  "C യും D യും G യും ചേർന്ന്,",
+  "നമ്മുടെ സംഗീതം ഉയരും!"
+ ],
+ "activity": "Piano Composition ൽ ആറ് സ്വരങ്ങളുള്ള ഒരു ചെറിയ ഈണം ഉണ്ടാക്കൂ. സ്വരങ്ങളുടെ പേരുകൾ എഴുതി വീട്ടുകാരെ കേൾപ്പിക്കൂ.",
+ "talk": [
+  "കമ്പ്യൂട്ടറിന് സംഗീതം വായിക്കാൻ കഴിയുന്നത് എങ്ങനെ?",
+  "Piano Composition GCompris ൽ എവിടെ?",
+  "സ്വരങ്ങൾ ക്രമത്തിൽ വായിക്കേണ്ടത് എന്തുകൊണ്ട്?"
+ ],
+ "summary": "കമ്പ്യൂട്ടറിൽ സംഗീതം ഉണ്ടാക്കാം. GCompris ലെ Music, Piano Composition ൽ G4, C5 പോലുള്ള പേരുകളുള്ള കീകൾ ക്രമത്തിൽ ക്ലിക്ക് ചെയ്ത് ഈണമുണ്ടാക്കി വായിച്ചുകേൾക്കാം. ലെവൽ 7 ഒരു മാതൃകാപ്പാട്ട് വായിക്കും; ലെവൽ 1 ൽ സ്വന്തം പാട്ട് ചിട്ടപ്പെടുത്താം.",
+ "questions": [
+  {
+   "prompt": "Piano Composition GCompris ലെ ഏതു വിഭാഗത്തിൽ?",
+   "options": [
+    "Music",
+    "History",
+    "Words",
+    "Logic"
+   ],
+   "correct_index": 0,
+   "explanation": "Music വിഭാഗത്തിൽ."
+  },
+  {
+   "prompt": "പിയാനോ കീകളുടെ പേരുകൾ ഇങ്ങനെ —",
+   "options": [
+    "G4, C5",
+    "X1, Z9",
+    "ചുവപ്പ്, നീല",
+    "മുകളിൽ, താഴെ"
+   ],
+   "correct_index": 0,
+   "explanation": "ഓരോ കീയ്ക്കും അക്ഷരവും അക്കവും."
+  },
+  {
+   "prompt": "കമ്പ്യൂട്ടറിലെ സംഗീതം കേൾക്കാൻ വേണ്ടത് —",
+   "options": [
+    "സ്പീക്കറോ ഹെഡ്ഫോണോ",
+    "പ്രിന്റർ",
+    "സ്കാനർ",
+    "പെൻഡ്രൈവ് മാത്രം"
+   ],
+   "correct_index": 0,
+   "explanation": "ശബ്ദം സ്പീക്കറിലൂടെ."
+  },
+  {
+   "prompt": "ഈണമുണ്ടാക്കാൻ കീകൾ അമർത്തേണ്ടത് —",
+   "options": [
+    "ശരിയായ ക്രമത്തിൽ",
+    "ഒന്നിച്ച്",
+    "എങ്ങനെയും",
+    "ഒറ്റത്തവണ മാത്രം"
+   ],
+   "correct_index": 0,
+   "explanation": "ഈണം ക്രമത്തിലുള്ള സ്വരങ്ങളാണ്."
+  },
+  {
+   "prompt": "സ്വന്തം പാട്ട് ചിട്ടപ്പെടുത്താൻ തുറക്കുന്ന ലെവൽ —",
+   "options": [
+    "ലെവൽ 1",
+    "ലെവൽ 7",
+    "ലെവൽ 20",
+    "ഒന്നുമില്ല"
+   ],
+   "correct_index": 0,
+   "explanation": "പുസ്തകം ലെവൽ 1 തുറക്കാൻ പറയുന്നു."
+  }
+ ]
+}

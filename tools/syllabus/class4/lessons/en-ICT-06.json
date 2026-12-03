@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-06",
+ "grade": 4,
+ "subject": "Information and Communication Technology",
+ "chapter_no": 6,
+ "lang": "en",
+ "title": "Let's Arrange",
+ "subtitle": "Ordering words into sentences",
+ "hero_picture": "Children building a toy house with blocks, first the walls and then the roof, next to a computer showing word blocks.",
+ "sections": [
+  {
+   "heading": "Order Matters",
+   "text": [
+    "To build a house, we build the walls first and then the roof.",
+    "Words in a sentence also need the right order.",
+    "Mixed-up words do not make sense."
+   ],
+   "points": [
+    "First things first",
+    "Words need order",
+    "Make sense"
+   ],
+   "caption": "First walls, then roof",
+   "picture": "Two children stacking colourful toy blocks into walls and placing a red roof on top."
+  },
+  {
+   "heading": "Ordering Sentences Game",
+   "text": [
+    "Open GCompris and go to Words.",
+    "Choose Ordering Sentences.",
+    "Change the GCompris language to English to play."
+   ],
+   "points": [
+    "GCompris Words",
+    "Ordering Sentences",
+    "Set language to English"
+   ],
+   "caption": "Find the game",
+   "picture": "A teacher showing a child where to click on a computer screen full of word tiles."
+  },
+  {
+   "heading": "Drag the Words",
+   "text": [
+    "Word cards appear in a jumble.",
+    "Drag them in the correct order to the upper box.",
+    "Check if the sentence makes sense."
+   ],
+   "points": [
+    "Drag and drop",
+    "Upper box",
+    "Check the meaning"
+   ],
+   "caption": "Build a sentence",
+   "picture": "A hand on a mouse dragging blank coloured word tiles into a row on a screen."
+  },
+  {
+   "heading": "Think Before You Drag",
+   "text": [
+    "Start with who is doing the action.",
+    "Then add what they do.",
+    "End with where or when."
+   ],
+   "points": [
+    "Who",
+    "Does what",
+    "Where or when"
+   ],
+   "caption": "Sentence builders",
+   "picture": "Children holding up big cards and standing in a line to form a sentence, classmates clapping."
+  }
+ ],
+ "rhyme": [
+  "Walls come first and then the roof,",
+  "Words in order give us proof,",
+  "Drag and drop, a sentence grows,",
+  "Neat and clear, that's how it goes!"
+ ],
+ "activity": "Write five jumbled sentences on slips of paper and ask a friend to arrange the words correctly.",
+ "talk": [
+  "Why is the order of words important?",
+  "Where is Ordering Sentences in GCompris?",
+  "What word usually comes first in a sentence?"
+ ],
+ "summary": "Just as we build walls before a roof, words must be in the right order to make a sentence. In GCompris, the Ordering Sentences activity in Words gives jumbled words that we drag, in order, into the upper box. We set the language to English to play.",
+ "questions": [
+  {
+   "prompt": "In Ordering Sentences, we move words by —",
+   "options": [
+    "Dragging them",
+    "Deleting them",
+    "Printing them",
+    "Colouring them"
+   ],
+   "correct_index": 0,
+   "explanation": "We drag the words to the upper box."
+  },
+  {
+   "prompt": "Ordering Sentences is in which section of GCompris?",
+   "options": [
+    "Words",
+    "Experiment",
+    "Music",
+    "Measures"
+   ],
+   "correct_index": 0,
+   "explanation": "It is in the Words section."
+  },
+  {
+   "prompt": "To play in English we change the —",
+   "options": [
+    "Language of GCompris",
+    "Mouse",
+    "Screen colour",
+    "Volume"
+   ],
+   "correct_index": 0,
+   "explanation": "The language must be set to English."
+  },
+  {
+   "prompt": "Which is in the correct order?",
+   "options": [
+    "Ammu reads a book.",
+    "Book a reads Ammu.",
+    "Reads Ammu book a.",
+    "A book Ammu reads."
+   ],
+   "correct_index": 0,
+   "explanation": "Who + action + what."
+  },
+  {
+   "prompt": "Building a house: what comes first?",
+   "options": [
+    "The walls",
+    "The roof",
+    "The paint",
+    "The curtains"
+   ],
+   "correct_index": 0,
+   "explanation": "Walls come before the roof."
+  }
+ ]
+}

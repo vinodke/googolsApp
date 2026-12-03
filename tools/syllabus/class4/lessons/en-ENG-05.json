@@ -1,0 +1,157 @@
+{
+ "key": "en-ENG-05",
+ "grade": 4,
+ "subject": "English",
+ "chapter_no": 5,
+ "lang": "en",
+ "title": "The Melody of Rain",
+ "subtitle": "The journey of a little raindrop",
+ "hero_picture": "A storybook illustration of smiling raindrops falling from a fluffy cloud over green Kerala paddy fields, a farmer looking up happily and children with paper boats.",
+ "sections": [
+  {
+   "heading": "Life in a Cloud",
+   "text": [
+    "A tiny raindrop lived in a big, fluffy cloud.",
+    "One day lightning flashed and thunder boomed: 'Get ready, little raindrops! A grand adventure awaits you!'",
+    "The raindrop had never been outside the cloud and felt scared and excited."
+   ],
+   "points": [
+    "Raindrops live in clouds",
+    "Thunder rumbles",
+    "An adventure begins"
+   ],
+   "caption": "Ready to fall",
+   "picture": "Cute raindrops with faces peeping out of a big grey cloud as lightning flashes."
+  },
+  {
+   "heading": "Down, Down, Down",
+   "text": [
+    "The raindrops were pushed out and fell together, laughing, 'Whee!'",
+    "From high up they saw trees, flowers, birds and a farmer looking up with hope.",
+    "Sunbeams shone through them and made them bright and colourful."
+   ],
+   "points": [
+    "Falling together",
+    "The world below",
+    "Sunbeams make colours"
+   ],
+   "caption": "Whee! Falling down",
+   "picture": "Raindrops falling over trees, flowers and a farmer in a paddy field who smiles up at the sky."
+  },
+  {
+   "heading": "Splat and Splash",
+   "text": [
+    "The raindrop landed on a brown cat with a soft SPLAT, and it shook its fur angrily.",
+    "Then it fell on the soil with a SPLASH and smelled the fresh, warm earth.",
+    "Friends landed on leaves and flowers, and some made tiny puddles."
+   ],
+   "points": [
+    "SPLAT on the cat",
+    "SPLASH on the soil",
+    "Puddles form"
+   ],
+   "caption": "Landing on Earth",
+   "picture": "A surprised brown cat under a tree shaking off raindrops, small puddles forming on the soil nearby."
+  },
+  {
+   "heading": "Into the Roots",
+   "text": [
+    "The raindrop seeped into the soil, trickling down to thirsty paddy roots.",
+    "'I was waiting for water,' a root sighed.",
+    "It travelled up into the plant, and the paddy leaves rustled in the evening breeze."
+   ],
+   "points": [
+    "Seeping into the soil",
+    "Roots drink water",
+    "Plants grow green"
+   ],
+   "caption": "Water for the paddy",
+   "picture": "A cut-away view of soil showing a raindrop travelling into paddy roots and up the stem."
+  },
+  {
+   "heading": "Back to the Sky",
+   "text": [
+    "Next morning the hot sun pulled the raindrops up, higher and higher.",
+    "Rivers looked like silver threads and fields like a green carpet.",
+    "Back in the cloud, they waited for the wind and their next adventure."
+   ],
+   "points": [
+    "The sun lifts water up",
+    "The water cycle",
+    "Rain will come again"
+   ],
+   "caption": "Rising again",
+   "picture": "Raindrops floating up towards a cloud above fields that look like a green carpet and rivers like silver threads."
+  }
+ ],
+ "rhyme": [
+  "Pitter patter, drop by drop,",
+  "Over fields and rooftops hop,",
+  "Up we go and down we fall,",
+  "Rain brings life to one and all!"
+ ],
+ "activity": "Make a slogan card about saving water, like 'Every drop is precious', and put it near a tap at school or home.",
+ "talk": [
+  "Why did the farmer look up with hope?",
+  "What happened when the raindrop fell on the cat?",
+  "How did the raindrop go back to the cloud?"
+ ],
+ "summary": "A little raindrop living in a cloud fell to the earth when thunder rumbled. It saw trees, birds and a hopeful farmer, landed SPLAT on a cat and SPLASH on the soil, then seeped into the ground and was drawn up by thirsty paddy roots. The next morning the sun's heat lifted it back to the cloud to wait for the next rain. Rain brings life, so every drop is precious.",
+ "questions": [
+  {
+   "prompt": "Where did the raindrop live?",
+   "options": [
+    "In a cloud",
+    "In a river",
+    "In a well",
+    "In a cup"
+   ],
+   "correct_index": 0,
+   "explanation": "It lived in a big fluffy cloud."
+  },
+  {
+   "prompt": "What sound did the raindrop make when it landed on the cat?",
+   "options": [
+    "SPLAT",
+    "BOOM",
+    "WHEE",
+    "BUZZ"
+   ],
+   "correct_index": 0,
+   "explanation": "A soft SPLAT."
+  },
+  {
+   "prompt": "Who looked up at the rain with hope?",
+   "options": [
+    "A farmer",
+    "A cat",
+    "The Mayor",
+    "A traveller"
+   ],
+   "correct_index": 0,
+   "explanation": "The farmer's fields needed water."
+  },
+  {
+   "prompt": "What took the raindrop back up to the sky?",
+   "options": [
+    "The sun's heat",
+    "A bird",
+    "The cat",
+    "A bucket"
+   ],
+   "correct_index": 0,
+   "explanation": "The hot sun pulled them up."
+  },
+  {
+   "prompt": "From high above, the rivers looked like —",
+   "options": [
+    "silver threads",
+    "green carpets",
+    "black stones",
+    "red ribbons"
+   ],
+   "correct_index": 0,
+   "explanation": "The fields looked like a green carpet."
+  }
+ ]
+}

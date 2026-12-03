@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-02",
+ "grade": 4,
+ "subject": "Information and Communication Technology",
+ "chapter_no": 2,
+ "lang": "en",
+ "title": "Roman Numerals",
+ "subtitle": "Learning Roman numbers with GCompris",
+ "hero_picture": "Two children looking at an old clock tower with Roman numeral marks and then at a computer showing a number game.",
+ "sections": [
+  {
+   "heading": "Numbers in Another Way",
+   "text": [
+    "Some clocks show I, V and X instead of 1, 5 and 10.",
+    "These are Roman numerals, used long ago in Rome.",
+    "We still see them on clocks, in books and in lists."
+   ],
+   "points": [
+    "Roman numerals",
+    "I, V, X",
+    "Seen on clocks"
+   ],
+   "caption": "Old numbers, still used",
+   "picture": "A grand old clock face with Roman numeral marks drawn as simple strokes, pigeons on the tower."
+  },
+  {
+   "heading": "Play in GCompris",
+   "text": [
+    "Open GCompris and go to the History section.",
+    "Choose the Roman Numerals activity.",
+    "Type the answer in the box and check it."
+   ],
+   "points": [
+    "GCompris",
+    "History section",
+    "Roman Numerals game"
+   ],
+   "caption": "Learning by playing",
+   "picture": "Children playing a number game on a computer in a school lab, one child typing on the keyboard."
+  },
+  {
+   "heading": "How Roman Numerals Work",
+   "text": [
+    "I = 1, V = 5, X = 10, L = 50, C = 100.",
+    "A smaller numeral after a bigger one is added: VI = 6, XI = 11.",
+    "A smaller numeral before a bigger one is subtracted: IV = 4, IX = 9."
+   ],
+   "points": [
+    "I, V, X, L, C",
+    "After: add",
+    "Before: subtract"
+   ],
+   "caption": "Add or subtract",
+   "picture": "Wooden sticks arranged on a table to form simple Roman numeral shapes, a child counting them."
+  },
+  {
+   "heading": "Complete All Levels",
+   "text": [
+    "Each level gives harder numbers.",
+    "Change numbers to Roman numerals and Roman numerals to numbers.",
+    "Finish all the levels to become a Roman number expert!"
+   ],
+   "points": [
+    "Level by level",
+    "Both ways",
+    "Become an expert"
+   ],
+   "caption": "Level up!",
+   "picture": "A happy child raising both arms in front of a computer, stars and a trophy shape on the screen."
+  }
+ ],
+ "rhyme": [
+  "I is one and V is five,",
+  "X is ten, let numbers thrive,",
+  "Smaller first, take away,",
+  "Smaller after, add, hooray!"
+ ],
+ "activity": "Write your age and your roll number in Roman numerals. Find three places where you see Roman numerals.",
+ "talk": [
+  "Where do we see Roman numerals?",
+  "What is the difference between IV and VI?",
+  "Which software has the Roman Numerals game?"
+ ],
+ "summary": "Roman numerals are an old way of writing numbers: I = 1, V = 5, X = 10, L = 50 and C = 100. A smaller numeral after a bigger one is added (VI = 6) and before it is subtracted (IV = 4). We can practise them in the Roman Numerals activity in the History section of GCompris.",
+ "questions": [
+  {
+   "prompt": "V stands for —",
+   "options": [
+    "5",
+    "10",
+    "1",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "V = 5."
+  },
+  {
+   "prompt": "IX = ?",
+   "options": [
+    "9",
+    "11",
+    "4",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "I before X: 10 − 1 = 9."
+  },
+  {
+   "prompt": "The Roman Numerals game is in which software?",
+   "options": [
+    "GCompris",
+    "TuxMath",
+    "Scratch",
+    "CuteWriter"
+   ],
+   "correct_index": 0,
+   "explanation": "It is in the History section of GCompris."
+  },
+  {
+   "prompt": "XII = ?",
+   "options": [
+    "12",
+    "7",
+    "21",
+    "102"
+   ],
+   "correct_index": 0,
+   "explanation": "X + I + I = 12."
+  },
+  {
+   "prompt": "Which is the Roman numeral for 4?",
+   "options": [
+    "IV",
+    "VI",
+    "IIII only",
+    "XL"
+   ],
+   "correct_index": 0,
+   "explanation": "I before V: 5 − 1 = 4."
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-04",
+ "grade": 4,
+ "subject": "Information and Communication Technology",
+ "chapter_no": 4,
+ "lang": "en",
+ "title": "Cross the Canal",
+ "subtitle": "Operating canal locks in GCompris",
+ "hero_picture": "A cartoon penguin in a small boat waiting at a canal lock with two gates, water at different levels on each side, green hills around.",
+ "sections": [
+  {
+   "heading": "A Boat on a Hill?",
+   "text": [
+    "Can a boat climb a hill? With canal locks it can!",
+    "A lock is a part of a canal with gates at both ends.",
+    "By changing the water level, a boat moves up or down."
+   ],
+   "points": [
+    "Canal locks",
+    "Gates at both ends",
+    "Water lifts the boat"
+   ],
+   "caption": "Boats can go uphill",
+   "picture": "A canal with steps of water locks going up a gentle hill, a small boat inside one lock."
+  },
+  {
+   "heading": "Play the Activity",
+   "text": [
+    "Open GCompris and go to the Experiment section.",
+    "Choose Operate a Canal Lock.",
+    "Help Tux move his boat to the other side."
+   ],
+   "points": [
+    "GCompris Experiment",
+    "Operate a Canal Lock",
+    "Help Tux"
+   ],
+   "caption": "Let's try it",
+   "picture": "A child at a school computer playing a game showing a boat and canal gates."
+  },
+  {
+   "heading": "Open in the Right Order",
+   "text": [
+    "Open the small valve to make the water level equal.",
+    "Then open the gate and move the boat in.",
+    "Close the gate, change the water level and open the next gate."
+   ],
+   "points": [
+    "Equal water levels",
+    "Gate, then valve",
+    "Order matters"
+   ],
+   "caption": "Step by step",
+   "picture": "A close drawing of a lock gate with a small valve, water flowing in and slowly rising around a boat."
+  },
+  {
+   "heading": "Locks in Real Life",
+   "text": [
+    "Locks help ships cross canals across land and hills.",
+    "Kerala's backwaters and some rivers also have regulators to control water.",
+    "Thinking in steps solves big problems."
+   ],
+   "points": [
+    "Ships use locks",
+    "Controlling water",
+    "Plan the steps"
+   ],
+   "caption": "Real canals",
+   "picture": "A big ship inside a huge canal lock with high walls, water rising, people watching from the side."
+  }
+ ],
+ "rhyme": [
+  "Open the valve, let water flow,",
+  "Up the boat begins to go,",
+  "Gate by gate, step by step,",
+  "Tux crosses with a happy pep!"
+ ],
+ "activity": "Draw the steps for moving a boat up through one lock: valve, gate, boat, gate. Explain them to a friend.",
+ "talk": [
+  "How can a boat go up a hill?",
+  "Why must the water levels be equal before opening a gate?",
+  "Where is the canal lock game in GCompris?"
+ ],
+ "summary": "A canal lock has gates at both ends. By opening valves and gates in the right order, the water level changes and a boat moves up or down. In GCompris (Experiment section), the Operate a Canal Lock activity lets us help Tux move his boat across. Doing things in the correct order is important.",
+ "questions": [
+  {
+   "prompt": "A canal lock helps a boat to —",
+   "options": [
+    "Move up or down a water level",
+    "Fly",
+    "Sink",
+    "Turn into a car"
+   ],
+   "correct_index": 0,
+   "explanation": "Locks change the water level."
+  },
+  {
+   "prompt": "Before opening a gate, the water on both sides must be —",
+   "options": [
+    "At the same level",
+    "Hot",
+    "Empty",
+    "Moving fast"
+   ],
+   "correct_index": 0,
+   "explanation": "Otherwise the gate cannot open safely."
+  },
+  {
+   "prompt": "The canal lock game is in which section of GCompris?",
+   "options": [
+    "Experiment",
+    "History",
+    "Music",
+    "Words"
+   ],
+   "correct_index": 0,
+   "explanation": "It is in the Experiment section."
+  },
+  {
+   "prompt": "Whom do we help in this game?",
+   "options": [
+    "Tux",
+    "Dango Cat",
+    "Kichu",
+    "Toto car"
+   ],
+   "correct_index": 0,
+   "explanation": "We help Tux move his boat."
+  },
+  {
+   "prompt": "In this game, doing things in the right —",
+   "options": [
+    "Order",
+    "Colour",
+    "Size",
+    "Language"
+   ],
+   "correct_index": 0,
+   "explanation": "Valves and gates must be opened in the right order."
+  }
+ ]
+}

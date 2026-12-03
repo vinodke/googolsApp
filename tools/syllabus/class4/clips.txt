@@ -1,0 +1,14 @@
+# AI motion clips (Kling V3 Pro via Foundry, silent, 5 s) placed after a lesson section. One line per clip:
+# <grid key> <section number> <motion prompt>     (ml lessons of the same chapter reuse the clip)
+en-EVS-01 1 Fish rise to the surface of a lily pond and frogs hop between lily pads while a bird lands on the tree branch above.
+en-EVS-03 3 A small bird weaves grass strands into a hanging nest on a branch, then sits beside three tiny eggs.
+en-EVS-05 5 An ice cube slowly melts into a puddle of water, which then rises as soft steam into the air.
+en-EVS-06 1 The Earth spins slowly on its tilted axis while moving along its orbit around a glowing Sun.
+en-EVS-06 3 The Moon goes through its phases, from a thin crescent growing to a bright full moon in a starry sky.
+en-EVS-07 2 The needle of a magnetic compass swings and settles, pointing to north, while the compass is turned slowly.
+en-ENG-02 5 A colourful kite rises and dances in the breeze, its tail fluttering and its string pulling it higher into a blue sky.
+en-ENG-04 3 Villagers drop carrots, beans and onions one by one into a big bubbling pot that a smiling traveller stirs round and round.
+en-ENG-05 2 Smiling raindrops fall from a grey cloud over green paddy fields while sunbeams make them sparkle in rainbow colours.
+ml-MAL-01 3 A colourful paper kite climbs higher and higher into the evening sky until its string snaps and it drifts away on the wind.
+ml-MAL-03 1 A paper boat floats gently down a sparkling river past jumping fish and swaying trees towards the sea.
+ml-MAL-05 4 A cage door swings open and a green parrot flaps out and flies away towards the trees.

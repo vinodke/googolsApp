@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-14",
+ "grade": 4,
+ "subject": "Information and Communication Technology",
+ "chapter_no": 14,
+ "lang": "en",
+ "title": "Utsav Mela",
+ "subtitle": "Making rhythm with the Thalam software",
+ "hero_picture": "A Kerala school entrance festival (Praveshanotsavam) with colourful muthukuda umbrellas, festoons, children playing chenda drums and welcoming new students.",
+ "sections": [
+  {
+   "heading": "Praveshanotsavam",
+   "text": [
+    "Ammu's school welcomed new friends with muthukuda, thoranam, chenda melam and a band.",
+    "The sound file of the chenda melam is in the School_Resources folder.",
+    "Play it and enjoy the rhythm."
+   ],
+   "points": [
+    "School entrance festival",
+    "Chenda melam",
+    "Play the sound file"
+   ],
+   "caption": "Welcome to school",
+   "picture": "A school gate decorated with tender coconut leaf festoons and bright umbrellas, drummers playing as small children walk in."
+  },
+  {
+   "heading": "The Thalam Software",
+   "text": [
+    "Open Thalam from the Kalipetty (Play box).",
+    "It has many instruments like chenda.",
+    "Click the rhythm part to make beats."
+   ],
+   "points": [
+    "Open Thalam",
+    "Many instruments",
+    "Click to make beats"
+   ],
+   "caption": "Instruments on a screen",
+   "picture": "A computer screen showing simple pictures of a chenda, cymbals and a drum, a child clicking on the chenda."
+  },
+  {
+   "heading": "Make a Melam",
+   "text": [
+    "Click on Chenda 1 to create a rhythm.",
+    "Add rhythms from other instruments.",
+    "Play them together to make a melody."
+   ],
+   "points": [
+    "Create rhythm",
+    "Add instruments",
+    "Play together"
+   ],
+   "caption": "Our own melam",
+   "picture": "A group of children at computers wearing headphones, moving to the beat, one child keeping time with her hand."
+  },
+  {
+   "heading": "Save Your Music",
+   "text": [
+    "Save the work with your teacher's help.",
+    "You can change the file format while saving.",
+    "Play your melam at the next school festival!"
+   ],
+   "points": [
+    "Save the work",
+    "Choose a format",
+    "Share it"
+   ],
+   "caption": "Keep the music",
+   "picture": "A teacher showing children how to save a file, a music note icon on the screen."
+  }
+ ],
+ "rhyme": [
+  "Chenda beats go dum dum dum,",
+  "Cymbals ring and children come,",
+  "Click a rhythm, make a beat,",
+  "Utsav Mela, what a treat!"
+ ],
+ "activity": "Create a short rhythm in Thalam using two instruments. Save it and play it for your class.",
+ "talk": [
+  "What happens at Praveshanotsavam?",
+  "Which instruments can you find in Thalam?",
+  "How do you save your music?"
+ ],
+ "summary": "At Praveshanotsavam, schools welcome new students with muthukuda, thoranam and chenda melam. The Thalam software in Kalipetty has instruments like chenda. We click rhythm parts to make beats, combine instruments into a melam and save our work with the teacher's help.",
+ "questions": [
+  {
+   "prompt": "The software used to create rhythm in this lesson is —",
+   "options": [
+    "Thalam",
+    "TuxMath",
+    "KGeography",
+    "Scratch"
+   ],
+   "correct_index": 0,
+   "explanation": "Thalam has instruments for rhythm."
+  },
+  {
+   "prompt": "The school entrance festival is called —",
+   "options": [
+    "Praveshanotsavam",
+    "Kalolsavam",
+    "Onam",
+    "Vishu"
+   ],
+   "correct_index": 0,
+   "explanation": "Praveshanotsavam welcomes new students."
+  },
+  {
+   "prompt": "The chenda melam sound file is in the folder —",
+   "options": [
+    "School_Resources",
+    "Downloads",
+    "Recycle Bin",
+    "Desktop only"
+   ],
+   "correct_index": 0,
+   "explanation": "The book says School_Resources."
+  },
+  {
+   "prompt": "To make beats in Thalam we —",
+   "options": [
+    "Click on the rhythm part",
+    "Type words",
+    "Draw circles",
+    "Delete files"
+   ],
+   "correct_index": 0,
+   "explanation": "Clicking creates rhythm."
+  },
+  {
+   "prompt": "Thalam is opened from the —",
+   "options": [
+    "Kalipetty",
+    "Printer",
+    "Calendar",
+    "Map"
+   ],
+   "correct_index": 0,
+   "explanation": "Kalipetty is the play box of activities."
+  }
+ ]
+}

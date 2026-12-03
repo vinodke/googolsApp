@@ -1,0 +1,88 @@
+{
+ "key": "en-MATHS-09",
+ "grade": 4,
+ "subject": "Mathematics",
+ "chapter_no": 9,
+ "lang": "en",
+ "title": "Equal Group",
+ "subtitle": "Sharing equally: division",
+ "hero_picture": "A Work Experience Camp at a Kerala LP school: children making soap bars, cloth dolls and chalk sticks at tables, neat boxes ready for packing.",
+ "sections": [
+  {
+   "heading": "Sharing Soap Bars",
+   "text": [
+    "The 'Haritham' club made 36 soap bars. Split equally into 2 boxes: 18 in each.",
+    "We write this as 36 ÷ 2 = 18. ÷ is the division sign.",
+    "36 ÷ 3 = 12, 36 ÷ 4 = 9, 36 ÷ 6 = 6, 36 ÷ 9 = 4."
+   ],
+   "points": ["Split into equal groups", "The ÷ sign", "36 can be shared many ways"],
+   "caption": "Equal boxes of soap",
+   "picture": "Rows of colourful handmade soap bars being placed equally into small cardboard boxes by smiling children in aprons."
+  },
+  {
+   "heading": "One by One, Then Faster",
+   "text": [
+    "48 dolls are packed equally into 6 boxes. Put one in each box again and again: 8 rounds, so 8 in each box.",
+    "Faster: 5 in each box uses 30, leaving 18; 2 more each uses 12, leaving 6; 1 more each uses 6.",
+    "5 + 2 + 1 = 8, so 48 ÷ 6 = 8, because 6 × 8 = 48."
+   ],
+   "points": ["Give out in rounds", "Take big steps", "Check with multiplication"],
+   "caption": "Packing dolls equally",
+   "picture": "Six open boxes in a row with cloth dolls being placed into them one by one, a girl counting the dolls left on the table."
+  },
+  {
+   "heading": "Division and Multiplication",
+   "text": [
+    "Division is the opposite of multiplication: 6 × 8 = 48 means 48 ÷ 6 = 8 and 48 ÷ 8 = 6.",
+    "8 ÷ 4 = 2, 80 ÷ 4 = 20, 800 ÷ 4 = 200.",
+    "Any number divided by 1 is itself; any number divided by itself is 1."
+   ],
+   "points": ["Opposite of multiplication", "Patterns with zeros", "÷ 1 and ÷ itself"],
+   "caption": "Partners in maths",
+   "picture": "A chalk stick factory corner: chalk sticks packed in boxes of ten on a shelf, a teacher pointing to a chart of multiplication and division facts."
+  },
+  {
+   "heading": "Sharing Chalks and Money",
+   "text": [
+    "9 boxes of 10 chalks and 6 more make 96 chalks. Shared among 8 classes: 80 ÷ 8 = 10 and 16 ÷ 8 = 2, so 12 each.",
+    "Colour pencils cost 4 rupees each. With 76 rupees: 80 ÷ 4 = 20, so 76 ÷ 4 = 19 pencils.",
+    "3600 rupees in 100-rupee notes is 3600 ÷ 100 = 36 notes."
+   ],
+   "points": ["Split the number to divide", "How many can we buy?", "Notes and money"],
+   "caption": "Dividing in daily life",
+   "picture": "A small school stationery store with boxes of colour pencils, a child counting coins and notes to pay, a jar of chalk sticks on the counter."
+  },
+  {
+   "heading": "Fruits, Rice and Rows",
+   "text": [
+    "Uncle Paramu puts 35 apples equally in 7 trays: 5 in each. 36 oranges in 6 trays: 6 in each.",
+    "84 parents sat 6 in a row: 84 ÷ 6 = 14 rows.",
+    "Each child gets 5 kg of Onam rice; a 50 kg sack serves 10 children."
+   ],
+   "points": ["Equal trays", "Rows of chairs", "Sacks of rice"],
+   "caption": "Fair shares for all",
+   "picture": "A cheerful fruit shop with apples, oranges, mangoes and pineapples arranged in neat equal trays, a friendly shopkeeper with a moustache."
+  }
+ ],
+ "rhyme": [
+  "Share the soap and share the sweets,",
+  "Equal groups make fair treats,",
+  "Times and divide are friends so true,",
+  "Six eights or forty-eight shared, it's you!"
+ ],
+ "activity": "Take 24 seeds or beads. Share them equally into 2, 3, 4, 6 and 8 groups. Write a division fact for each, and check it with multiplication.",
+ "talk": [
+  "How do you share 48 dolls equally into 6 boxes?",
+  "Why do we check division with multiplication?",
+  "How many 100-rupee notes make 3600 rupees?"
+ ],
+ "summary": "Division means sharing into equal groups. 36 ÷ 2 = 18 means 36 split into 2 equal groups gives 18 in each. We can divide by giving out one at a time or in bigger steps (5 + 2 + 1 = 8, so 48 ÷ 6 = 8). Division is the opposite of multiplication: 6 × 8 = 48. We use division to share chalks, soap, fruits, rice and money fairly.",
+ "questions": [
+  {"prompt": "36 ÷ 2 = ?", "options": ["18", "16", "34", "72"], "correct_index": 0, "explanation": "36 shared into 2 equal groups is 18 each."},
+  {"prompt": "48 dolls in 6 equal boxes. How many in each?", "options": ["8", "6", "7", "9"], "correct_index": 0, "explanation": "6 × 8 = 48."},
+  {"prompt": "800 ÷ 4 = ?", "options": ["200", "20", "2000", "400"], "correct_index": 0, "explanation": "8 ÷ 4 = 2, so 800 ÷ 4 = 200."},
+  {"prompt": "96 chalks shared among 8 classes. Each gets —", "options": ["12", "10", "11", "14"], "correct_index": 0, "explanation": "80 ÷ 8 = 10 and 16 ÷ 8 = 2; 10 + 2 = 12."},
+  {"prompt": "84 parents sit 6 in a row. How many rows?", "options": ["14", "12", "16", "78"], "correct_index": 0, "explanation": "6 × 14 = 84."},
+  {"prompt": "Any number divided by itself is —", "options": ["1", "0", "The number itself", "2"], "correct_index": 0, "explanation": "For example 6 ÷ 6 = 1."}
+ ]
+}

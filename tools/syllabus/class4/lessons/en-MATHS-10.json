@@ -1,0 +1,88 @@
+{
+ "key": "en-MATHS-10",
+ "grade": 4,
+ "subject": "Mathematics",
+ "chapter_no": 10,
+ "lang": "en",
+ "title": "Measuring Weights",
+ "subtitle": "Grams, kilograms, quintals, tons and litres",
+ "hero_picture": "A busy Kerala family preparing for a wedding: sacks of rice and sugar, cans of oil, baskets of vegetables and a list on paper, the father and son heading to a big grocery shop.",
+ "sections": [
+  {
+   "heading": "Bought by Weight",
+   "text": [
+    "Milan's list for his sister's wedding: rice 150 kg, sugar 150 kg, dal 75 kg, salt 5 kg, and oil 50 litres, milk 125 litres.",
+    "Rice, sugar and dal are bought by weight. Oil and milk are measured by volume in litres.",
+    "1000 grams = 1 kilogram."
+   ],
+   "points": ["Things bought by weight", "Liquids in litres", "1 kg = 1000 g"],
+   "caption": "The shopping list",
+   "picture": "A boy and his father at a big grocery shop counter with sacks of rice, sugar and dal, a weighing scale and tins of oil on the shelves."
+  },
+  {
+   "heading": "Quintals and Tons",
+   "text": [
+    "For very heavy things we use quintals and tons.",
+    "100 kilograms = 1 quintal; 1000 kilograms = 1 ton (10 quintals).",
+    "A ton of rice needs twenty 50-kilogram sacks."
+   ],
+   "points": ["1 quintal = 100 kg", "1 ton = 1000 kg", "20 sacks of 50 kg = 1 ton"],
+   "caption": "Big weights",
+   "picture": "A lorry unloading many big sacks at a warehouse, workers carrying sacks on their shoulders, a large platform weighing scale."
+  },
+  {
+   "heading": "Half and Quarter Kilograms",
+   "text": [
+    "Half a kilogram = 500 grams; a quarter kilogram = 250 grams.",
+    "2500 grams of green chilli = 2 kg 500 g.",
+    "2 quarter-kilogram packets and 3 half-kilogram packets weigh 500 g + 1500 g = 2 kg."
+   ],
+   "points": ["½ kg = 500 g", "¼ kg = 250 g", "Change grams to kilograms"],
+   "caption": "Small packets",
+   "picture": "A shopkeeper filling small paper packets of coriander and chilli on a balance scale with brass weights, packets labelled only by colour."
+  },
+  {
+   "heading": "Adding Weights",
+   "text": [
+    "The goods carrier is loaded with 635 kg of groceries and 375 kg of vegetables: 1010 kg in all, just over 1 ton.",
+    "The driver charges 50 rupees for each quintal carried.",
+    "Add weights carefully, keeping kilograms and grams separate."
+   ],
+   "points": ["Total weight", "Cost by the quintal", "Keep units the same"],
+   "caption": "Loading the van",
+   "picture": "A small goods carrier vehicle being loaded with sacks and baskets of vegetables like pumpkin, potato, onion and okra outside a market."
+  },
+  {
+   "heading": "Litres and Millilitres",
+   "text": [
+    "Tanks of 1000 L, 500 L and two of 200 L hold 1900 litres of water in all.",
+    "1 litre = 1000 millilitres.",
+    "Five 500 mL bottles and six 200 mL bottles hold 2500 mL + 1200 mL = 3700 mL = 3 L 700 mL."
+   ],
+   "points": ["1 L = 1000 mL", "Add capacities", "Bottles and tanks"],
+   "caption": "How much can it hold?",
+   "picture": "Water tanks of different sizes on the terrace of a Kerala house, and a row of glass oil bottles of two sizes on a shop shelf."
+  }
+ ],
+ "rhyme": [
+  "A thousand grams, a kilogram,",
+  "A hundred kilos, a quintal, ma'am,",
+  "A thousand kilos make a ton,",
+  "Weighing things is lots of fun!"
+ ],
+ "activity": "Look at the packets in your kitchen. Write the weight or volume printed on five of them, and arrange them from lightest to heaviest.",
+ "talk": [
+  "Which things are bought by weight and which by litres?",
+  "How many kilograms make a quintal? A ton?",
+  "How many 250 g packets make 1 kg?"
+ ],
+ "summary": "Solid things like rice and sugar are measured by weight: 1000 grams make a kilogram, 100 kilograms make a quintal and 1000 kilograms make a ton. Half a kilogram is 500 g and a quarter kilogram is 250 g. Liquids like oil and milk are measured in litres; 1 litre is 1000 millilitres. We add, subtract and change units to solve problems about shopping, loading and storing.",
+ "questions": [
+  {"prompt": "1 kilogram = ? grams", "options": ["1000", "100", "10", "500"], "correct_index": 0, "explanation": "1 kg = 1000 g."},
+  {"prompt": "1 quintal = ? kilograms", "options": ["100", "1000", "10", "50"], "correct_index": 0, "explanation": "100 kg make a quintal."},
+  {"prompt": "How many 50 kg sacks make 1 ton?", "options": ["20", "10", "50", "100"], "correct_index": 0, "explanation": "1000 ÷ 50 = 20."},
+  {"prompt": "A quarter kilogram is —", "options": ["250 grams", "25 grams", "500 grams", "400 grams"], "correct_index": 0, "explanation": "1000 ÷ 4 = 250 g."},
+  {"prompt": "635 kg + 375 kg = ?", "options": ["1010 kg", "1000 kg", "910 kg", "1110 kg"], "correct_index": 0, "explanation": "635 + 375 = 1010."},
+  {"prompt": "Which is measured in litres?", "options": ["Milk", "Rice", "Sugar", "Dal"], "correct_index": 0, "explanation": "Liquids like milk are measured in litres."}
+ ]
+}

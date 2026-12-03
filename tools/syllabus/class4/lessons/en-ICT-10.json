@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-10",
+ "grade": 4,
+ "subject": "Information and Communication Technology",
+ "chapter_no": 10,
+ "lang": "en",
+ "title": "Calendar Games",
+ "subtitle": "Finding days with GCompris",
+ "hero_picture": "A girl looking sadly at a wall calendar for a date that is missing, her friend pointing at the month of February.",
+ "sections": [
+  {
+   "heading": "A Missing Birthday",
+   "text": [
+    "'My birthday is not on this calendar!' Can you guess why?",
+    "Some months have 30 days, some 31, and February has 28 or 29.",
+    "A birthday on 29 February comes only every four years."
+   ],
+   "points": [
+    "30 or 31 days",
+    "February: 28 or 29",
+    "Leap year"
+   ],
+   "caption": "Where is my birthday?",
+   "picture": "A calendar page for February with 28 boxes and a girl holding a cake with a question mark."
+  },
+  {
+   "heading": "Find the Day",
+   "text": [
+    "Open GCompris, then Measures, then Find the Day.",
+    "Read the question and look at the calendar.",
+    "Click to check your answer."
+   ],
+   "points": [
+    "GCompris Measures",
+    "Find the Day",
+    "Check the answer"
+   ],
+   "caption": "Calendar game",
+   "picture": "A child using a computer showing a calendar grid, pointing with the mouse at a date."
+  },
+  {
+   "heading": "Counting Days",
+   "text": [
+    "Days in the same column are the same weekday.",
+    "Count forward or backward by weeks of 7 days.",
+    "Then count the extra days."
+   ],
+   "points": [
+    "Same column, same day",
+    "Jump by 7",
+    "Count the rest"
+   ],
+   "caption": "Jump by weeks",
+   "picture": "A calendar with arrows jumping down a column seven days at a time, a frog hopping along it."
+  },
+  {
+   "heading": "More Levels",
+   "text": [
+    "Next levels ask about February and other months.",
+    "Find holidays and special days.",
+    "Make your own calendar puzzles for friends."
+   ],
+   "points": [
+    "Harder levels",
+    "Special days",
+    "Make puzzles"
+   ],
+   "caption": "Calendar fun",
+   "picture": "Children around a big wall calendar circling festival days with coloured markers."
+  }
+ ],
+ "rhyme": [
+  "Thirty days, or thirty-one,",
+  "February's short, but still fun,",
+  "Jump by sevens, find the day,",
+  "Calendars show the way!"
+ ],
+ "activity": "Find which day of the week your birthday falls on this year and next year. What do you notice?",
+ "talk": [
+  "Why might a birthday be missing on a calendar?",
+  "How many days are there in a week?",
+  "Where is Find the Day in GCompris?"
+ ],
+ "summary": "Months have 30 or 31 days, and February has 28 or 29 (29 in a leap year). Dates in the same column of a calendar fall on the same weekday, so we can jump in sevens. The Find the Day activity in GCompris Measures gives calendar questions to solve and check.",
+ "questions": [
+  {
+   "prompt": "How many days does February have in a leap year?",
+   "options": [
+    "29",
+    "28",
+    "30",
+    "31"
+   ],
+   "correct_index": 0,
+   "explanation": "A leap year adds 29 February."
+  },
+  {
+   "prompt": "Find the Day is in which section of GCompris?",
+   "options": [
+    "Measures",
+    "Words",
+    "Music",
+    "Logic"
+   ],
+   "correct_index": 0,
+   "explanation": "It is under Measures."
+  },
+  {
+   "prompt": "Dates in the same calendar column fall on the —",
+   "options": [
+    "Same weekday",
+    "Same month only",
+    "Weekend",
+    "Different weekdays"
+   ],
+   "correct_index": 0,
+   "explanation": "They are 7 days apart."
+  },
+  {
+   "prompt": "If today is Monday, what day is it after 7 days?",
+   "options": [
+    "Monday",
+    "Sunday",
+    "Tuesday",
+    "Friday"
+   ],
+   "correct_index": 0,
+   "explanation": "7 days is one week."
+  },
+  {
+   "prompt": "Which month can have only 28 days?",
+   "options": [
+    "February",
+    "March",
+    "July",
+    "December"
+   ],
+   "correct_index": 0,
+   "explanation": "February has 28 days in a normal year."
+  }
+ ]
+}

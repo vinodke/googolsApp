@@ -1,0 +1,142 @@
+{
+ "key": "ml-ICT-19",
+ "grade": 4,
+ "subject": "വിവരവിനിമയ സാങ്കേതികവിദ്യ",
+ "chapter_no": 19,
+ "lang": "ml",
+ "title": "വലയിലാക്കാം",
+ "subtitle": "Tux Typing ൽ വാക്കുകൾ ടൈപ്പ് ചെയ്യാം",
+ "hero_picture": "A cartoon penguin with a fishing net catching fish that carry words as they fall from the sky into the sea, children laughing at a computer.",
+ "sections": [
+  {
+   "heading": "അക്ഷരമീനുകൾ",
+   "text": [
+    "Tux Typing ൽ വാക്കുകളുള്ള മീനുകൾ മുകളിൽ നിന്ന് വീഴും.",
+    "വാക്ക് ശരിയായി ടൈപ്പ് ചെയ്താൽ ടക്സ് മീനിനെ പിടിക്കും.",
+    "അവ താഴെയെത്താൻ അനുവദിക്കരുത്!"
+   ],
+   "points": [
+    "വീഴുന്ന വാക്കുമീനുകൾ",
+    "ശരിയായി ടൈപ്പ് ചെയ്യാം",
+    "വേഗത്തിലാകാം"
+   ],
+   "caption": "പെൻഗ്വിന് മീൻ",
+   "picture": "A penguin happily catching falling fish in a basket by the sea, children cheering."
+  },
+  {
+   "heading": "Fish Cascade",
+   "text": [
+    "Tux Typing തുറന്ന് Fish Cascade തിരഞ്ഞെടുക്കാം.",
+    "Medium, Short Words തിരഞ്ഞെടുക്കാം.",
+    "Easy, Hard, Long Words എന്നിവയും ടീച്ചർക്ക് തിരഞ്ഞെടുക്കാം."
+   ],
+   "points": [
+    "Fish Cascade",
+    "Medium, Short Words",
+    "ലെവൽ തിരഞ്ഞെടുക്കാം"
+   ],
+   "caption": "ലെവൽ തിരഞ്ഞെടുക്കാം",
+   "picture": "A child selecting a game level on a school computer, the teacher pointing to the screen."
+  },
+  {
+   "heading": "ടൈപ്പ് ചെയ്യാം, പറയാം",
+   "text": [
+    "ടൈപ്പ് ചെയ്യുമ്പോൾ വാക്കുകൾ ഉറക്കെ പറയാം.",
+    "രണ്ടു കൈയും കീബോർഡിൽ വയ്ക്കാം.",
+    "സ്ക്രീനിൽ നോക്കി ശ്രദ്ധയോടെ ടൈപ്പ് ചെയ്യാം."
+   ],
+   "points": [
+    "ഉറക്കെ വായിക്കാം",
+    "രണ്ടു കൈയും",
+    "കൃത്യത ആദ്യം"
+   ],
+   "caption": "ടൈപ്പ് ചെയ്യാം, പറയാം",
+   "picture": "Two hands on a keyboard in the home-row position, a child speaking a word aloud."
+  },
+  {
+   "heading": "പരിശീലനം വിജയം",
+   "text": [
+    "പരിശീലിക്കുംതോറും ടൈപ്പിങ് വേഗം കൂടും.",
+    "നീളമുള്ള വാക്കുകളും പ്രയാസമേറിയ ലെവലുകളും ശ്രമിക്കാം.",
+    "നന്നായി ടൈപ്പ് ചെയ്താൽ കമ്പ്യൂട്ടറിൽ വേഗം എഴുതാം."
+   ],
+   "points": [
+    "ദിവസവും പരിശീലിക്കാം",
+    "പ്രയാസമേറിയ ലെവലുകൾ",
+    "വേഗം ടൈപ്പ് ചെയ്യാം"
+   ],
+   "caption": "വേഗം കൂടുന്നു",
+   "picture": "A happy child with a medal around her neck in front of a computer, stars on the screen."
+  }
+ ],
+ "rhyme": [
+  "മീനുകൾ വീഴുന്നു, വാക്കുകൾ തെളിയുന്നു,",
+  "വേഗം ടൈപ്പ് ചെയ്യാം, ശരിയായ് ചെയ്യാം,",
+  "ടക്സ് പിടിക്കും ഒന്ന്, രണ്ട്, മൂന്ന്,",
+  "ടൈപ്പിങ് രസമാണ് നമുക്കെല്ലാം!"
+ ],
+ "activity": "Medium, Short Words ൽ പത്തു മിനിറ്റ് Fish Cascade കളിക്കൂ. ടൈപ്പ് ചെയ്ത അഞ്ച് വാക്കുകൾ എഴുതി ഉറക്കെ വായിക്കൂ.",
+ "talk": [
+  "ടക്സിനെ മീൻ പിടിക്കാൻ എങ്ങനെ സഹായിക്കാം?",
+  "ടൈപ്പ് ചെയ്യുമ്പോൾ വാക്കുകൾ പറയേണ്ടത് എന്തുകൊണ്ട്?",
+  "വേഗത്തിൽ ടൈപ്പ് ചെയ്യാൻ എന്തു ചെയ്യണം?"
+ ],
+ "summary": "Tux Typing ലെ Fish Cascade ൽ വാക്കുകളുമായി മീനുകൾ മുകളിൽ നിന്ന് വീഴുന്നു; താഴെയെത്തും മുമ്പ് ഓരോ വാക്കും ശരിയായി ടൈപ്പ് ചെയ്താൽ ടക്സ് പിടിക്കും. Easy, Medium, Hard, Short Words, Long Words തുടങ്ങിയ ലെവലുകളുണ്ട്. വാക്കുകൾ ഉറക്കെ പറഞ്ഞും ദിവസവും പരിശീലിച്ചും വേഗത്തിലും നന്നായും ടൈപ്പ് ചെയ്യാം.",
+ "questions": [
+  {
+   "prompt": "Fish Cascade കളി ഉള്ള സോഫ്റ്റ്‌വെയർ —",
+   "options": [
+    "Tux Typing",
+    "TuxMath",
+    "Scratch",
+    "Drawing"
+   ],
+   "correct_index": 0,
+   "explanation": "Tux Typing ൽ."
+  },
+  {
+   "prompt": "മീനിനെ പിടിക്കാൻ —",
+   "options": [
+    "അതിലെ വാക്ക് ശരിയായി ടൈപ്പ് ചെയ്യണം",
+    "അതിൽ ക്ലിക്ക് ചെയ്യണം",
+    "അതിനെ വരയ്ക്കണം",
+    "അവഗണിക്കണം"
+   ],
+   "correct_index": 0,
+   "explanation": "വാക്ക് ടൈപ്പ് ചെയ്താൽ മീൻ പിടിക്കാം."
+  },
+  {
+   "prompt": "പുസ്തകം ആദ്യം തിരഞ്ഞെടുക്കാൻ പറയുന്നത് —",
+   "options": [
+    "Medium, Short Words",
+    "Hard, Long Words മാത്രം",
+    "ലെവൽ വേണ്ട",
+    "Music ലെവൽ"
+   ],
+   "correct_index": 0,
+   "explanation": "Medium, Short Words ൽ തുടങ്ങാം."
+  },
+  {
+   "prompt": "ടൈപ്പ് ചെയ്യുമ്പോൾ —",
+   "options": [
+    "വാക്കുകൾ ഉറക്കെ പറയാം",
+    "കണ്ണടയ്ക്കാം",
+    "ഒരു വിരൽ മാത്രം ഉപയോഗിക്കാം",
+    "മറ്റെവിടെയെങ്കിലും നോക്കാം"
+   ],
+   "correct_index": 0,
+   "explanation": "ഉറക്കെ വായിക്കുന്നത് പഠനത്തെ സഹായിക്കും."
+  },
+  {
+   "prompt": "ടൈപ്പിങ് വേഗം കൂടുന്നത് —",
+   "options": [
+    "പരിശീലനം കൊണ്ട്",
+    "ഉച്ചത്തിലുള്ള പാട്ട് കൊണ്ട്",
+    "വലിയ സ്ക്രീൻ കൊണ്ട്",
+    "വെളിച്ചം കുറച്ച്"
+   ],
+   "correct_index": 0,
+   "explanation": "പതിവ് പരിശീലനം വേഗം കൂട്ടും."
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-19",
+ "grade": 4,
+ "subject": "Information and Communication Technology",
+ "chapter_no": 19,
+ "lang": "en",
+ "title": "Catch the Fish",
+ "subtitle": "Typing words with Tux Typing",
+ "hero_picture": "A cartoon penguin with a fishing net catching fish that carry words as they fall from the sky into the sea, children laughing at a computer.",
+ "sections": [
+  {
+   "heading": "Letter Fish",
+   "text": [
+    "In Tux Typing, fish with words fall from the top.",
+    "Type the word correctly to help Tux catch the fish.",
+    "Don't let them reach the bottom!"
+   ],
+   "points": [
+    "Falling word fish",
+    "Type correctly",
+    "Be quick"
+   ],
+   "caption": "Feed the penguin",
+   "picture": "A penguin happily catching falling fish in a basket by the sea, children cheering."
+  },
+  {
+   "heading": "Fish Cascade",
+   "text": [
+    "Open Tux Typing and choose Fish Cascade.",
+    "Choose Medium and Short Words.",
+    "Your teacher can also choose Easy, Hard or Long Words."
+   ],
+   "points": [
+    "Fish Cascade",
+    "Medium, Short Words",
+    "Choose a level"
+   ],
+   "caption": "Pick your level",
+   "picture": "A child selecting a game level on a school computer, the teacher pointing to the screen."
+  },
+  {
+   "heading": "Type and Say",
+   "text": [
+    "Say the words aloud while typing.",
+    "Use both hands on the keyboard.",
+    "Look at the screen and type carefully."
+   ],
+   "points": [
+    "Read aloud",
+    "Both hands",
+    "Accuracy first"
+   ],
+   "caption": "Type and speak",
+   "picture": "Two hands on a keyboard in the home-row position, a child speaking a word aloud."
+  },
+  {
+   "heading": "Practice Makes Perfect",
+   "text": [
+    "Typing gets faster with practice.",
+    "Try longer words and harder levels.",
+    "Good typing helps you write on the computer quickly."
+   ],
+   "points": [
+    "Practise daily",
+    "Harder levels",
+    "Type faster"
+   ],
+   "caption": "Getting faster",
+   "picture": "A happy child with a medal around her neck in front of a computer, stars on the screen."
+  }
+ ],
+ "rhyme": [
+  "Fish come falling, words in sight,",
+  "Type them quickly, type them right,",
+  "Tux will catch them, one, two, three,",
+  "Typing's fun for you and me!"
+ ],
+ "activity": "Play Fish Cascade for ten minutes on Medium, Short Words. Write five words you typed and read them aloud.",
+ "talk": [
+  "How do you help Tux catch the fish?",
+  "Why should we say the words while typing?",
+  "How can you become a faster typist?"
+ ],
+ "summary": "In Tux Typing, Fish Cascade, fish carrying words fall from the top and we type each word correctly before it reaches the bottom so Tux can catch it. We can choose levels like Easy, Medium and Hard, and Short or Long Words. Saying the words aloud and practising daily helps us type faster and better.",
+ "questions": [
+  {
+   "prompt": "Which software has the Fish Cascade game?",
+   "options": [
+    "Tux Typing",
+    "TuxMath",
+    "Scratch",
+    "Drawing"
+   ],
+   "correct_index": 0,
+   "explanation": "Fish Cascade is in Tux Typing."
+  },
+  {
+   "prompt": "To catch a fish we must —",
+   "options": [
+    "Type its word correctly",
+    "Click on it",
+    "Draw it",
+    "Ignore it"
+   ],
+   "correct_index": 0,
+   "explanation": "Typing the word catches the fish."
+  },
+  {
+   "prompt": "The book asks us to choose —",
+   "options": [
+    "Medium, Short Words",
+    "Hard, Long Words only",
+    "No level",
+    "Music level"
+   ],
+   "correct_index": 0,
+   "explanation": "Start with Medium, Short Words."
+  },
+  {
+   "prompt": "While typing we should —",
+   "options": [
+    "Say the words aloud",
+    "Close our eyes",
+    "Use one finger only",
+    "Look away"
+   ],
+   "correct_index": 0,
+   "explanation": "Reading aloud helps learning."
+  },
+  {
+   "prompt": "Typing becomes faster with —",
+   "options": [
+    "Practice",
+    "Louder music",
+    "A bigger screen",
+    "Less light"
+   ],
+   "correct_index": 0,
+   "explanation": "Regular practice improves speed."
+  }
+ ]
+}

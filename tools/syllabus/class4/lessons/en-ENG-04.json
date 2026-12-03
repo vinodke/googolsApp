@@ -1,0 +1,157 @@
+{
+ "key": "en-ENG-04",
+ "grade": 4,
+ "subject": "English",
+ "chapter_no": 4,
+ "lang": "en",
+ "title": "Delightful Bites",
+ "subtitle": "The Stone Soup and healthy food",
+ "hero_picture": "A storybook illustration of a young traveller stirring a big pot of soup over a fire in front of a village cottage while smiling villagers bring carrots, onions and beans.",
+ "sections": [
+  {
+   "heading": "The Hungry Traveller",
+   "text": [
+    "On a hot day a tired, hungry traveller reached a village where every door was shut.",
+    "An old woman said, 'We are poor; we don't have enough food for ourselves.'",
+    "Then the traveller took a round stone from his bag."
+   ],
+   "points": [
+    "A tired traveller",
+    "An unfriendly village",
+    "A round stone"
+   ],
+   "caption": "The journey",
+   "picture": "A tired young traveller with a bag knocking at the door of a small cottage on an empty village street."
+  },
+  {
+   "heading": "Stone Soup!",
+   "text": [
+    "'I'm going to make stone soup! It's delicious!' he announced.",
+    "The woman giggled but let him in, filled a pot with water and put it on the fire.",
+    "He put the clean stone in and stirred, humming a tune."
+   ],
+   "points": [
+    "Curiosity opens doors",
+    "Water and a stone",
+    "Stirring and humming"
+   ],
+   "caption": "The soup stone",
+   "picture": "A traveller dropping a round stone into a pot of bubbling water while an old woman watches, giggling."
+  },
+  {
+   "heading": "Everyone Adds Something",
+   "text": [
+    "'A pinch of salt and some butter would make it better,' he said, and the woman added them.",
+    "The smell drew neighbours. One brought turnips and beans, a young lady brought carrots, an old farmer brought a chicken.",
+    "Last, the traveller sprinkled in spices."
+   ],
+   "points": [
+    "Salt, butter, onions",
+    "Turnips, beans, carrots",
+    "Chicken and spices"
+   ],
+   "caption": "Sharing ingredients",
+   "picture": "Villagers bringing vegetables, beans and a basket to the cottage as a delicious aroma rises from the pot."
+  },
+  {
+   "heading": "The Secret of the Soup",
+   "text": [
+    "Everyone tasted it and said, 'It is really delicious!'",
+    "The traveller showed them the stone: 'It is just an ordinary stone. The soup is tasty because of what you shared.'",
+    "From that day the villagers shared their food and lived happily."
+   ],
+   "points": [
+    "The stone was ordinary",
+    "Sharing made it tasty",
+    "The village came together"
+   ],
+   "caption": "The realisation",
+   "picture": "Happy villagers eating soup from bowls at a long table while the traveller holds up a plain stone and smiles."
+  },
+  {
+   "heading": "Healthy Habits",
+   "text": [
+    "A poem in this unit tells of a child whose family gives good advice: brush your teeth, bathe, wash your hands, eat vegetables.",
+    "The child grumbles, but feels fresh, clean and full of energy.",
+    "In a funny picture story, a crispy pancake jumps out of the pan and runs away with the whole family chasing it!"
+   ],
+   "points": [
+    "Brush, bathe, wash hands",
+    "Eat vegetables every day",
+    "Healthy means happy"
+   ],
+   "caption": "Clean and healthy",
+   "picture": "A child brushing teeth, washing hands and eating a plate of colourful vegetables, drawn as three cheerful panels."
+  }
+ ],
+ "rhyme": [
+  "A stone, a pot, a fire bright,",
+  "A carrot here, a bean, a bite,",
+  "When everyone gives a little bit,",
+  "The soup is grand, we all love it!"
+ ],
+ "activity": "Plan a 'Nadan Bhakshya Mela' (home food fest) with your class. Bring one healthy home-made snack and write its recipe on a card to share.",
+ "talk": [
+  "Why did the old woman let the traveller in?",
+  "What made the soup really tasty?",
+  "Which healthy habits do you follow every day?"
+ ],
+ "summary": "A hungry traveller came to a village where no one would share food. He said he would make soup from a stone. Curious villagers each added something: salt, butter, onions, beans, carrots, chicken and spices. The soup was delicious, and the traveller showed them it was an ordinary stone. Sharing made the soup and brought the village together. The unit also teaches healthy habits like brushing, bathing, washing hands and eating vegetables.",
+ "questions": [
+  {
+   "prompt": "What did the traveller say he would make soup from?",
+   "options": [
+    "A stone",
+    "A shoe",
+    "Rice",
+    "Sand"
+   ],
+   "correct_index": 0,
+   "explanation": "He announced 'stone soup'."
+  },
+  {
+   "prompt": "Who brought carrots?",
+   "options": [
+    "A young lady",
+    "The old farmer",
+    "The traveller",
+    "A child"
+   ],
+   "correct_index": 0,
+   "explanation": "A young lady pulled carrots from her garden."
+  },
+  {
+   "prompt": "Why was the soup delicious?",
+   "options": [
+    "Everyone shared ingredients",
+    "The stone was magic",
+    "It was cooked for days",
+    "It was sugary"
+   ],
+   "correct_index": 0,
+   "explanation": "The stone was ordinary."
+  },
+  {
+   "prompt": "What did the old farmer bring?",
+   "options": [
+    "A chicken",
+    "Turnips",
+    "Butter",
+    "Salt"
+   ],
+   "correct_index": 0,
+   "explanation": "The farmer brought a chicken."
+  },
+  {
+   "prompt": "Which is a healthy habit from the poem?",
+   "options": [
+    "Eating vegetables every day",
+    "Skipping baths",
+    "Never brushing",
+    "Eating only sweets"
+   ],
+   "correct_index": 0,
+   "explanation": "Vegetables give energy."
+  }
+ ]
+}

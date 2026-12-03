@@ -1,0 +1,88 @@
+{
+ "key": "en-MATHS-04",
+ "grade": 4,
+ "subject": "Mathematics",
+ "chapter_no": 4,
+ "lang": "en",
+ "title": "Increasing Numbers",
+ "subtitle": "Adding four-digit numbers in many ways",
+ "hero_picture": "A Kerala family of four at a bright amusement park with a big gate, a shooting game stall, a dragon train ride and a photo corner with a giant butterfly.",
+ "sections": [
+  {
+   "heading": "Pairs That Make 1000",
+   "text": [
+    "To open the park gate, Dhwani must press two numbers that add up to 1000.",
+    "490 + 10 = 500, and 500 more makes 1000. So 490 + 510 = 1000.",
+    "Other pairs: 800 + 200, 793 + 207, 551 + 449."
+   ],
+   "points": ["Number pairs for 1000", "Break into easy steps", "Complete to the next hundred"],
+   "caption": "Open the door with 1000",
+   "picture": "A colourful amusement park gate with a big button panel, a girl pressing two buttons while her brother and parents wait smiling."
+  },
+  {
+   "heading": "Adding the Same Number",
+   "text": [
+    "Suhail hit 363 in each of three shots.",
+    "Add hundreds, tens and ones separately: 900 + 180 + 9 = 1089.",
+    "Or multiply each part by 3: 300 × 3 = 900, 60 × 3 = 180, 3 × 3 = 9."
+   ],
+   "points": ["Split by place value", "Add each part", "Use multiplication"],
+   "caption": "Three shots, one total",
+   "picture": "A friendly shooting game stall with a round target of coloured circles, a boy aiming a toy gun with suction darts, a score board beside him."
+  },
+  {
+   "heading": "Many Ways to Add",
+   "text": [
+    "2349 + 251: Dhanu adds 2300 + 200 and 49 + 51 to get 2600.",
+    "Dhwani adds place by place: 2000 + 500 + 90 + 10 = 2600.",
+    "Or add 1 to make 2350, then add 250 = 2600. Choose the easiest way."
+   ],
+   "points": ["Group friendly numbers", "Add place by place", "Make round numbers"],
+   "caption": "Different paths, same answer",
+   "picture": "Two big dice, one with four-digit faces and one with three-digit faces, rolling on a table while a brother and sister write sums on a slate."
+  },
+  {
+   "heading": "Reverse and Add",
+   "text": [
+    "Take 4123, reverse its digits to get 3214, and add: 4123 + 3214 = 7337.",
+    "7337 reads the same from both sides. Such numbers are palindromic numbers.",
+    "Do we always get a palindrome this way? Try and find out!"
+   ],
+   "points": ["Reverse the digits", "Add the two numbers", "Palindromic numbers"],
+   "caption": "Numbers that read both ways",
+   "picture": "A photo corner with a giant colourful butterfly whose wings have flower shapes, children posing and holding up two number cards."
+  },
+  {
+   "heading": "Adding in Daily Life",
+   "text": [
+    "Dhanu's game points: 2143 + 1457 = 3600.",
+    "Shopping: a cot (7200 rupees) and a TV (9999 rupees) need a big total; add carefully.",
+    "Players with more than 7000 points won Dragon Train tickets."
+   ],
+   "points": ["Add scores", "Add prices", "Compare totals"],
+   "caption": "Adding everyday",
+   "picture": "A family at a home appliance shop looking at a TV, a washing machine and a wooden cot with price tags shown as plain coloured cards, a dragon-shaped toy train ride outside."
+  }
+ ],
+ "rhyme": [
+  "Hundreds with hundreds, tens with tens,",
+  "Ones with ones, the sum then ends,",
+  "Reverse and add, a palindrome may appear,",
+  "Adding is easy when the steps are clear!"
+ ],
+ "activity": "Write any four-digit number, reverse its digits and add the two. Is the sum a palindrome? Try with five different numbers and note what you find.",
+ "talk": [
+  "What number added to 793 gives 1000?",
+  "Which way of adding 2349 + 251 do you like best? Why?",
+  "What is a palindromic number?"
+ ],
+ "summary": "We add four-digit numbers in many ways: making pairs that total 1000, splitting numbers into thousands, hundreds, tens and ones, grouping friendly numbers, and making round numbers first. Adding the same number many times can be done by multiplication. Reversing digits and adding sometimes gives a palindromic number, which reads the same both ways. We use addition for scores, prices and shopping.",
+ "questions": [
+  {"prompt": "490 + ? = 1000", "options": ["510", "500", "610", "410"], "correct_index": 0, "explanation": "490 + 10 = 500, and 500 more gives 1000."},
+  {"prompt": "363 + 363 + 363 = ?", "options": ["1089", "999", "1189", "1069"], "correct_index": 0, "explanation": "900 + 180 + 9 = 1089."},
+  {"prompt": "2349 + 251 = ?", "options": ["2600", "2590", "2500", "2700"], "correct_index": 0, "explanation": "2349 + 1 = 2350; 2350 + 250 = 2600."},
+  {"prompt": "4123 + 3214 = ?", "options": ["7337", "7333", "7347", "7237"], "correct_index": 0, "explanation": "7000 + 300 + 30 + 7 = 7337."},
+  {"prompt": "Which is a palindromic number?", "options": ["7337", "7373", "7733", "3377"], "correct_index": 0, "explanation": "7337 reads the same from left and right."},
+  {"prompt": "2143 + 1457 = ?", "options": ["3600", "3500", "3590", "3610"], "correct_index": 0, "explanation": "3000 + 500 + 90 + 10 = 3600."}
+ ]
+}

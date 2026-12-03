@@ -1,0 +1,157 @@
+{
+ "key": "en-ENG-02",
+ "grade": 4,
+ "subject": "English",
+ "chapter_no": 2,
+ "lang": "en",
+ "title": "Voices in Unison",
+ "subtitle": "Together we can do so much",
+ "hero_picture": "A storybook illustration of villagers in colourful clothes sharing water, food and wood together in a sandy village, rainbow ribbons floating in the sky.",
+ "sections": [
+  {
+   "heading": "Beneath the Quiet Sky",
+   "text": [
+    "On a vast sandy land there was a warm and peaceful village.",
+    "The villagers were simple and kind. They had never met outsiders.",
+    "One day a warm breeze swept through, and colourful ribbons fell from the sky like butterflies."
+   ],
+   "points": [
+    "A calm, peaceful village",
+    "A strange, magical breeze",
+    "Ribbons falling from the sky"
+   ],
+   "caption": "Ribbons from the sky",
+   "picture": "Blue, red and green ribbons fluttering down from the sky over a sandy village while villagers look up in wonder."
+  },
+  {
+   "heading": "Walls of Colours",
+   "text": [
+    "The villagers tied the ribbons on, and the colours spread on their skin: Lily became blue, Max red, Mia green.",
+    "Then a cold wind blew. Frightened by how different they looked, people split into groups by colour.",
+    "The blue group had food but no water, the red group had water but no food, and the green group had wood but no shelter."
+   ],
+   "points": [
+    "Colours made them look different",
+    "They split into groups",
+    "Each group lacked something"
+   ],
+   "caption": "Divided by colour",
+   "picture": "Three groups of villagers in blue, red and green standing apart in different corners of a village, looking worried."
+  },
+  {
+   "heading": "Dance of Colours",
+   "text": [
+    "Lily spoke up: 'We need to survive.' The villagers looked at each other and thought.",
+    "Slowly they began to share what they had, and everyone got what they needed.",
+    "Happiness spread, and the colours danced together like a rainbow."
+   ],
+   "points": [
+    "Speak up for others",
+    "Sharing solves problems",
+    "Unity brings happiness"
+   ],
+   "caption": "Sharing brings joy",
+   "picture": "Villagers of all colours sharing bread, water pots and firewood and dancing together under a rainbow."
+  },
+  {
+   "heading": "Little Ants, Big Work",
+   "text": [
+    "A poem in this unit is about ants, who seem not to know the word 'can't'.",
+    "They climb over, around and through anything in their way.",
+    "Tiny ants work together and never quit."
+   ],
+   "points": [
+    "Ants never give up",
+    "Ants work in teams",
+    "Small ones can do big things"
+   ],
+   "caption": "Teamwork of ants",
+   "picture": "A line of ants carrying crumbs of food together across a leaf and over a twig."
+  },
+  {
+   "heading": "Who Flies the Kite?",
+   "text": [
+    "A Mayor saw a boy flying a colourful kite and asked who made it fly so high.",
+    "The wind, the tail and the string each said, 'It is because of me!'",
+    "The Mayor smiled: 'Together you make the kite fly beautifully. This kite is a symbol of unity.'"
+   ],
+   "points": [
+    "Wind lifts",
+    "Tail keeps it steady",
+    "String makes it soar"
+   ],
+   "caption": "Every part matters",
+   "picture": "A boy flying a bright kite in a park while a smiling mayor watches, the kite's tail and string drawn with happy faces."
+  }
+ ],
+ "rhyme": [
+  "Blue and red and green so bright,",
+  "Share your bread and share your light,",
+  "Like the kite and string and breeze,",
+  "Together we can fly with ease!"
+ ],
+ "activity": "Make a paper kite with a friend. On it, write a message about unity, like 'Union is Strength'. Then fly it together.",
+ "talk": [
+  "Why did the villagers split into groups?",
+  "How did sharing help the villagers?",
+  "Who really flies the kite?"
+ ],
+ "summary": "In a peaceful village, magical ribbons gave people different colours, and they split into groups. Each group lacked something, until they began to share and everyone got what they needed. A poem shows how ants work together and never give up, and the story 'Who Flies the Kite?' shows that the wind, tail and string together make the kite soar. Together we can do much more than alone.",
+ "questions": [
+  {
+   "prompt": "What made the villagers look different?",
+   "options": [
+    "Colourful ribbons",
+    "Paint",
+    "Masks",
+    "Sunlight"
+   ],
+   "correct_index": 0,
+   "explanation": "The ribbon colours spread on their skin."
+  },
+  {
+   "prompt": "What did the blue group lack?",
+   "options": [
+    "Water",
+    "Food",
+    "Wood",
+    "Clothes"
+   ],
+   "correct_index": 0,
+   "explanation": "The blue group had food but no water."
+  },
+  {
+   "prompt": "How did the villagers solve their problem?",
+   "options": [
+    "They shared what they had",
+    "They left the village",
+    "They fought",
+    "They slept"
+   ],
+   "correct_index": 0,
+   "explanation": "Sharing gave everyone what they needed."
+  },
+  {
+   "prompt": "According to the poem, ants do not seem to know the word —",
+   "options": [
+    "can't",
+    "work",
+    "food",
+    "climb"
+   ],
+   "correct_index": 0,
+   "explanation": "Ants never give up."
+  },
+  {
+   "prompt": "The Mayor called the kite a symbol of —",
+   "options": [
+    "unity",
+    "speed",
+    "money",
+    "anger"
+   ],
+   "correct_index": 0,
+   "explanation": "Wind, tail and string work together."
+  }
+ ]
+}

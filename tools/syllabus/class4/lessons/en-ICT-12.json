@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-12",
+ "grade": 4,
+ "subject": "Information and Communication Technology",
+ "chapter_no": 12,
+ "lang": "en",
+ "title": "The Measurement Around",
+ "subtitle": "Finding perimeter with PhET Area Builder",
+ "hero_picture": "A Kerala grandmother and child making a rectangular vegetable bed for red cheera (amaranth) in a home garden, with a small fence around it.",
+ "sections": [
+  {
+   "heading": "A Bed for Red Cheera",
+   "text": [
+    "Red cheera seeds are sown in a long bed.",
+    "To make the bed bigger, we must lengthen the fence around it.",
+    "The total length around a shape is its perimeter."
+   ],
+   "points": [
+    "Vegetable bed",
+    "Fence around it",
+    "Perimeter"
+   ],
+   "caption": "Around the garden bed",
+   "picture": "A neat rectangular soil bed with young red cheera plants, a short bamboo fence around all four sides."
+  },
+  {
+   "heading": "Area Builder",
+   "text": [
+    "Open PhET Area Builder and choose Explore.",
+    "Place square cards together to make shapes.",
+    "Look at the side lengths to find the perimeter."
+   ],
+   "points": [
+    "PhET Area Builder",
+    "Explore",
+    "Square cards"
+   ],
+   "caption": "Build with squares",
+   "picture": "A screen with a grid and colourful square tiles being arranged into an L shape by a child's mouse clicks."
+  },
+  {
+   "heading": "Step by Step",
+   "text": [
+    "First, use the grid and the numbers shown.",
+    "Then hide the numbers and count on the grid.",
+    "Finally, find the perimeter with only the shape."
+   ],
+   "points": [
+    "Grid and numbers",
+    "Grid only",
+    "Shape only"
+   ],
+   "caption": "Getting better",
+   "picture": "Three panels of the same rectangle: with a grid and numbers, with only a grid, and plain."
+  },
+  {
+   "heading": "Perimeter Around Us",
+   "text": [
+    "Add all the sides: a 5 m by 3 m bed has a perimeter of 16 m.",
+    "Fences, borders and frames all use perimeter.",
+    "Click the bin to delete cards and try new shapes."
+   ],
+   "points": [
+    "Add all sides",
+    "Fences and frames",
+    "Try new shapes"
+   ],
+   "caption": "Measure around",
+   "picture": "Children walking around the edge of a school playground with a measuring tape, one writing numbers on a slate."
+  }
+ ],
+ "rhyme": [
+  "Walk around the garden bed,",
+  "Add each side, the teacher said,",
+  "Fence the cheera, long and wide,",
+  "Perimeter is all the outside!"
+ ],
+ "activity": "Measure the length and breadth of your table or a book and find its perimeter by adding all four sides.",
+ "talk": [
+  "What is perimeter?",
+  "How do you find the perimeter of a rectangle?",
+  "Which software helps us explore perimeter here?"
+ ],
+ "summary": "The perimeter is the total length around a shape. To fence a bigger vegetable bed, we need more fencing. In PhET Area Builder, we join square cards to make shapes and find the perimeter, first with the grid and numbers, then without them. We add all the sides to find the perimeter.",
+ "questions": [
+  {
+   "prompt": "The total length around a shape is its —",
+   "options": [
+    "Perimeter",
+    "Weight",
+    "Volume",
+    "Height"
+   ],
+   "correct_index": 0,
+   "explanation": "Perimeter is the distance around."
+  },
+  {
+   "prompt": "Perimeter of a 5 m by 3 m rectangle?",
+   "options": [
+    "16 m",
+    "15 m",
+    "8 m",
+    "30 m"
+   ],
+   "correct_index": 0,
+   "explanation": "5 + 3 + 5 + 3 = 16."
+  },
+  {
+   "prompt": "Which software is used to explore perimeter here?",
+   "options": [
+    "PhET Area Builder",
+    "Tux Typing",
+    "Drawing",
+    "KGeography"
+   ],
+   "correct_index": 0,
+   "explanation": "Area Builder in PhET."
+  },
+  {
+   "prompt": "A square of side 4 cm has a perimeter of —",
+   "options": [
+    "16 cm",
+    "8 cm",
+    "12 cm",
+    "4 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "4 × 4 = 16."
+  },
+  {
+   "prompt": "To make a bigger bed, the fence must be —",
+   "options": [
+    "Longer",
+    "Shorter",
+    "Thinner",
+    "The same"
+   ],
+   "correct_index": 0,
+   "explanation": "A bigger bed has a bigger perimeter."
+  }
+ ]
+}

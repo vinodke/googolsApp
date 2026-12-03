@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-15",
+ "grade": 4,
+ "subject": "Information and Communication Technology",
+ "chapter_no": 15,
+ "lang": "en",
+ "title": "Show the Way",
+ "subtitle": "Programming a maze path for Tux",
+ "hero_picture": "A cartoon penguin standing at the start of a colourful maze with a fish waiting at the end, arrows showing a path.",
+ "sections": [
+  {
+   "heading": "Giving Directions",
+   "text": [
+    "'Go straight, turn right and it's the 4th classroom.'",
+    "Clear steps help someone reach a place.",
+    "Computers also follow steps that we give."
+   ],
+   "points": [
+    "Clear steps",
+    "Straight, left, right",
+    "Computers follow steps"
+   ],
+   "caption": "Which way to go?",
+   "picture": "A child pointing down a school corridor and telling a friend the way, classroom doors in a row."
+  },
+  {
+   "heading": "Programming Maze",
+   "text": [
+    "Open GCompris and choose Programming Maze.",
+    "Help Tux reach the fish.",
+    "Choose each step of Tux's journey."
+   ],
+   "points": [
+    "GCompris",
+    "Programming Maze",
+    "Reach the fish"
+   ],
+   "caption": "Help Tux get his fish",
+   "picture": "A penguin in a simple garden maze with hedges, a fish at the end."
+  },
+  {
+   "heading": "Steps in Order",
+   "text": [
+    "Choose move forward, turn left or turn right.",
+    "Arrange the steps in the correct order.",
+    "Run the steps and watch Tux move."
+   ],
+   "points": [
+    "Forward, left, right",
+    "Arrange in order",
+    "Run and watch"
+   ],
+   "caption": "A list of instructions",
+   "picture": "A row of simple arrow cards laid out in order on a table: forward, forward, turn right, forward."
+  },
+  {
+   "heading": "Fix the Mistakes",
+   "text": [
+    "If Tux bumps into a wall, check your steps.",
+    "Change the wrong step and run again.",
+    "This is how programmers solve problems."
+   ],
+   "points": [
+    "Check the steps",
+    "Correct mistakes",
+    "Think like a programmer"
+   ],
+   "caption": "Try again",
+   "picture": "A child happily rearranging arrow cards after a mistake, a penguin reaching a fish on the screen."
+  }
+ ],
+ "rhyme": [
+  "Forward, forward, turn to the right,",
+  "Step by step, the path is bright,",
+  "Tux gets the fish, hooray, hooray,",
+  "We showed the way the coder's way!"
+ ],
+ "activity": "Write step-by-step directions from your classroom to the school office. Ask a friend to follow them exactly.",
+ "talk": [
+  "Why must instructions be in the correct order?",
+  "What does Tux want in the maze?",
+  "What do you do when Tux hits a wall?"
+ ],
+ "summary": "Directions are a list of clear steps. In GCompris Programming Maze, we help Tux reach the fish by choosing steps like move forward, turn left and turn right in the correct order. If something goes wrong, we find and fix the wrong step and run it again, just like programmers do.",
+ "questions": [
+  {
+   "prompt": "In Programming Maze, Tux wants to reach the —",
+   "options": [
+    "Fish",
+    "Ball",
+    "Car",
+    "Cake"
+   ],
+   "correct_index": 0,
+   "explanation": "Tux goes to the fish."
+  },
+  {
+   "prompt": "Instructions for a computer must be —",
+   "options": [
+    "In the correct order",
+    "Mixed up",
+    "Very long",
+    "In any order"
+   ],
+   "correct_index": 0,
+   "explanation": "Order matters in programming."
+  },
+  {
+   "prompt": "Which is a step in the maze game?",
+   "options": [
+    "Turn right",
+    "Jump over the wall",
+    "Fly",
+    "Dig"
+   ],
+   "correct_index": 0,
+   "explanation": "Tux moves forward or turns."
+  },
+  {
+   "prompt": "If Tux bumps into a wall we should —",
+   "options": [
+    "Check and fix the steps",
+    "Close the game",
+    "Restart the computer",
+    "Give up"
+   ],
+   "correct_index": 0,
+   "explanation": "Find the wrong step and correct it."
+  },
+  {
+   "prompt": "Giving step-by-step instructions to a computer is called —",
+   "options": [
+    "Programming",
+    "Painting",
+    "Singing",
+    "Measuring"
+   ],
+   "correct_index": 0,
+   "explanation": "A list of steps is a program."
+  }
+ ]
+}

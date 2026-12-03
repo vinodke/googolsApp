@@ -1,0 +1,88 @@
+{
+ "key": "en-EVS-02",
+ "grade": 4,
+ "subject": "Environmental Science",
+ "chapter_no": 2,
+ "lang": "en",
+ "title": "India is My Country",
+ "subtitle": "Freedom struggle, Constitution and unity in diversity",
+ "hero_picture": "Kerala schoolchildren in an Independence Day assembly saluting the Indian tricolour flag on a pole, holding small paper flags, with a school building decorated in saffron, white and green.",
+ "sections": [
+  {
+   "heading": "How the British Came to Rule",
+   "text": [
+    "Foreigners first came to India by ship to buy spices like pepper and cardamom, and silk and cotton cloth.",
+    "Indian rulers fought one another, so the foreigners grew powerful with guns and cannons.",
+    "The British slowly took control of trade, farming and kingdoms, and ruled India for almost 200 years."
+   ],
+   "points": ["Came for spices and cloth", "Divided rulers, strong weapons", "About 200 years of British rule"],
+   "caption": "Traders became rulers",
+   "picture": "Old wooden sailing ships arriving at a Kerala port long ago, traders loading sacks of black pepper and cardamom, bales of silk and cotton on the shore."
+  },
+  {
+   "heading": "The Freedom Struggle",
+   "text": [
+    "People protested by breaking unjust laws, refusing to cooperate and marching. This was the freedom struggle.",
+    "In the Salt Satyagraha (1930) Gandhiji marched to Dandi beach and made salt against the British salt tax.",
+    "In 1942 Gandhiji called 'Quit India' and 'Do or Die'. In Kerala, K. Kelappan, the 'Kerala Gandhi', led salt-making at Payyannur."
+   ],
+   "points": ["Salt Satyagraha 1930", "Quit India 1942", "Kelappan at Payyannur"],
+   "caption": "People rose for freedom",
+   "picture": "A peaceful crowd of Indians in white khadi walking on a long march to the seashore behind an old leader with a walking stick, picking up salt on the beach."
+  },
+  {
+   "heading": "Leaders of the Nation",
+   "text": [
+    "Gandhiji (Bapuji), born in Porbandar, Gujarat, led the struggle with truth and non-violence.",
+    "Jawaharlal Nehru (Chachaji) became the first Prime Minister; his birthday, 14 November, is Children's Day.",
+    "Sarojini Naidu, Netaji Subhas Chandra Bose, Sardar Patel, Bhagat Singh, Tilak and many more gave their lives to the cause."
+   ],
+   "points": ["Gandhiji: truth and non-violence", "Nehru: first Prime Minister", "Many brave freedom fighters"],
+   "caption": "We remember them",
+   "picture": "Children in a school library looking at a wall poster of freedom fighters drawn as simple respectful portraits, a teacher pointing, books open on the table."
+  },
+  {
+   "heading": "Freedom and the Constitution",
+   "text": [
+    "After long struggles, India became free on 15 August 1947.",
+    "The Constitution of India, drafted under the leadership of Dr. B. R. Ambedkar, came into effect on 26 January 1950.",
+    "It lists the rights and duties of citizens and rules for governments and elections."
+   ],
+   "points": ["Independence: 15 August 1947", "Constitution: 26 January 1950", "Dr. B. R. Ambedkar"],
+   "caption": "A free India with its own rules",
+   "picture": "A big open book of the Constitution of India on a desk with a fountain pen, the tricolour behind it, and fireworks over a city at midnight."
+  },
+  {
+   "heading": "Unity in Diversity",
+   "text": [
+    "India has 28 States and 8 Union Territories. Each State has a capital; Thiruvananthapuram is Kerala's.",
+    "People speak many languages, wear different dresses, celebrate Onam, Diwali, Eid and Christmas, and dance Mohiniyattam, Kathakali, Bharatanatyam and Kathak.",
+    "The National Flag, Anthem (Jana Gana Mana), Song (Vande Mataram) and Emblem unite us all."
+   ],
+   "points": ["28 States, 8 Union Territories", "Many languages and art forms", "National symbols unite us"],
+   "caption": "India is our pride",
+   "picture": "Children from different States of India in colourful traditional dresses holding hands in a circle around a map of India, dancers of Mohiniyattam, Bharatanatyam and Kathak beside them."
+  }
+ ],
+ "rhyme": [
+  "Salt from the seashore, a march to be free,",
+  "Gandhiji showed us the way of peace and glee,",
+  "Many tongues, many dresses, one heart we share,",
+  "India, my country, beyond compare!"
+ ],
+ "activity": "Interview an elder in your family about Independence Day celebrations of the past. Make a small magazine page with pictures of three freedom fighters and one fact about each.",
+ "talk": [
+  "Why did foreigners first come to India?",
+  "What was the Salt Satyagraha?",
+  "What makes us all Indians even though we are different?"
+ ],
+ "summary": "Foreigners came to India for trade and the British ruled for almost 200 years. Led by Gandhiji, people fought for freedom through the Salt Satyagraha, the Quit India Movement and many protests; in Kerala K. Kelappan led the salt protest at Payyannur. India became free on 15 August 1947 and the Constitution, drafted under Dr. B. R. Ambedkar, came into effect on 26 January 1950. India has 28 States and 8 Union Territories, many languages and cultures, united by our national symbols.",
+ "questions": [
+  {"prompt": "India became independent on —", "options": ["15 August 1947", "26 January 1950", "2 October 1869", "14 November 1889"], "correct_index": 0, "explanation": "India was declared free from British rule on 15 August 1947."},
+  {"prompt": "Who is called the 'Kerala Gandhi'?", "options": ["K. Kelappan", "A. K. Gopalan", "T. K. Madhavan", "K. P. Kesavan Menon"], "correct_index": 0, "explanation": "K. Kelappan led the salt protest at Payyannur and is called Kerala Gandhi."},
+  {"prompt": "The Constitution of India came into effect on —", "options": ["26 January 1950", "15 August 1947", "8 August 1942", "26 November 1930"], "correct_index": 0, "explanation": "We celebrate 26 January as Republic Day."},
+  {"prompt": "Who wrote our National Anthem 'Jana Gana Mana'?", "options": ["Rabindranath Tagore", "Bankim Chandra Chatterjee", "Sarojini Naidu", "Jawaharlal Nehru"], "correct_index": 0, "explanation": "Rabindranath Tagore wrote Jana Gana Mana."},
+  {"prompt": "How many States does India have now?", "options": ["28", "8", "14", "36"], "correct_index": 0, "explanation": "India has 28 States and 8 Union Territories."},
+  {"prompt": "Gandhiji's call during the Quit India Movement was —", "options": ["Do or Die", "Swaraj is my birthright", "Jai Jawan Jai Kisan", "Vande Mataram"], "correct_index": 0, "explanation": "In 1942 Gandhiji asked everyone to 'Do or Die'."}
+ ]
+}

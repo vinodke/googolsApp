@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-09",
+ "grade": 4,
+ "subject": "Information and Communication Technology",
+ "chapter_no": 9,
+ "lang": "en",
+ "title": "Where am I?",
+ "subtitle": "Position words with GCompris",
+ "hero_picture": "Children playing hide and seek in a school garden, one child peeping from behind a big tree, another under a bench.",
+ "sections": [
+  {
+   "heading": "Hide and Seek",
+   "text": [
+    "'I saw you behind the tree!'",
+    "Words like behind, in front of, on, under and beside tell where something is.",
+    "These are position words."
+   ],
+   "points": [
+    "Behind, in front of",
+    "On, under, beside",
+    "Position words"
+   ],
+   "caption": "Where are you hiding?",
+   "picture": "A cartoon of children hiding: one behind a tree, one under a table, one beside a door, all smiling."
+  },
+  {
+   "heading": "Positions Game",
+   "text": [
+    "Open GCompris, then Logic, then Positions.",
+    "A picture shows where a child is.",
+    "Click the word that shows the position."
+   ],
+   "points": [
+    "GCompris Logic",
+    "Positions",
+    "Click the right word"
+   ],
+   "caption": "Find the position",
+   "picture": "A child at a computer looking at a picture of a boy and a box, choosing between word buttons shown as blank tiles."
+  },
+  {
+   "heading": "Look Carefully",
+   "text": [
+    "Is the child in the box, on the box or behind the box?",
+    "Look at the picture before you click.",
+    "Change GCompris to English to play."
+   ],
+   "points": [
+    "In, on, behind",
+    "Look first",
+    "Play in English"
+   ],
+   "caption": "Look before you click",
+   "picture": "A box with a small child standing on it, beside it and inside it, three simple scenes."
+  },
+  {
+   "heading": "Positions Around Us",
+   "text": [
+    "The book is on the table; the bag is under the desk.",
+    "The teacher stands in front of the class.",
+    "Use position words when giving directions."
+   ],
+   "points": [
+    "Describe your classroom",
+    "Give directions",
+    "Use the words daily"
+   ],
+   "caption": "Everything has a place",
+   "picture": "A tidy classroom with a book on a table, a bag under a desk and a teacher in front of the blackboard."
+  }
+ ],
+ "rhyme": [
+  "On the table, under the chair,",
+  "Behind the tree, I'm hiding there,",
+  "In front, beside, I know them all,",
+  "Position words, big and small!"
+ ],
+ "activity": "Hide a toy in five places at home and describe each place with a position word.",
+ "talk": [
+  "What are position words?",
+  "Where is the Positions game in GCompris?",
+  "Describe where your bag is now."
+ ],
+ "summary": "Position words like on, under, in, behind, in front of and beside tell where something is. In GCompris, Logic, Positions, we look at a picture and click the word that shows the position. We use these words to describe places and give directions.",
+ "questions": [
+  {
+   "prompt": "The cat is ___ the table (lying on top).",
+   "options": [
+    "on",
+    "under",
+    "behind",
+    "in front of"
+   ],
+   "correct_index": 0,
+   "explanation": "On top means on."
+  },
+  {
+   "prompt": "Positions is in which section of GCompris?",
+   "options": [
+    "Logic",
+    "Music",
+    "History",
+    "Experiment"
+   ],
+   "correct_index": 0,
+   "explanation": "It is under Logic."
+  },
+  {
+   "prompt": "'I saw you behind the tree' — the position word is —",
+   "options": [
+    "behind",
+    "saw",
+    "tree",
+    "you"
+   ],
+   "correct_index": 0,
+   "explanation": "Behind tells the position."
+  },
+  {
+   "prompt": "A bag kept below the desk is —",
+   "options": [
+    "under the desk",
+    "on the desk",
+    "in front of the desk",
+    "beside the desk"
+   ],
+   "correct_index": 0,
+   "explanation": "Below means under."
+  },
+  {
+   "prompt": "Position words tell us —",
+   "options": [
+    "Where something is",
+    "How heavy it is",
+    "Its colour",
+    "Its price"
+   ],
+   "correct_index": 0,
+   "explanation": "They show position."
+  }
+ ]
+}

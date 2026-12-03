@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-18",
+ "grade": 4,
+ "subject": "Information and Communication Technology",
+ "chapter_no": 18,
+ "lang": "en",
+ "title": "Let's Make Shapes",
+ "subtitle": "Tangram puzzles on the computer",
+ "hero_picture": "A girl arranging seven colourful tangram pieces into the shape of a girl on a table, the same puzzle on a computer screen behind her.",
+ "sections": [
+  {
+   "heading": "Shapes Make Pictures",
+   "text": [
+    "Ammu is making a picture of herself with shapes.",
+    "A tangram has seven pieces: triangles, a square and a parallelogram.",
+    "Together they make many figures."
+   ],
+   "points": [
+    "Seven pieces",
+    "Triangles and squares",
+    "Many figures"
+   ],
+   "caption": "Pictures from pieces",
+   "picture": "Seven coloured tangram pieces spread out, beside a figure of a running person made from them."
+  },
+  {
+   "heading": "The Tangram Game",
+   "text": [
+    "Open GCompris and choose The Tangram Puzzle Game.",
+    "A shadow shape is shown.",
+    "Move the pieces to fill the shadow exactly."
+   ],
+   "points": [
+    "GCompris Tangram",
+    "Fill the shadow",
+    "Use all pieces"
+   ],
+   "caption": "Match the shadow",
+   "picture": "A grey shadow of a cat shape on a screen and coloured pieces moving into it."
+  },
+  {
+   "heading": "Turn and Flip",
+   "text": [
+    "Click to rotate a piece and turn it around.",
+    "Click to flip a piece over.",
+    "Try different positions until it fits."
+   ],
+   "points": [
+    "Rotate",
+    "Flip",
+    "Keep trying"
+   ],
+   "caption": "Turn it around",
+   "picture": "A triangle piece shown in three positions with curved arrows, showing turning and flipping."
+  },
+  {
+   "heading": "Make Your Own",
+   "text": [
+    "Make animals, people, houses and boats.",
+    "Draw your figures in your notebook.",
+    "Challenge friends to copy them."
+   ],
+   "points": [
+    "Be creative",
+    "Draw your figures",
+    "Challenge friends"
+   ],
+   "caption": "Tangram artists",
+   "picture": "Children sitting on a mat making a tangram boat, a bird and a house with paper pieces."
+  }
+ ],
+ "rhyme": [
+  "Seven pieces, small and wide,",
+  "Turn them round and flip each side,",
+  "A cat, a boat, a house, a tree,",
+  "Tangram shapes for you and me!"
+ ],
+ "activity": "Cut a square paper into the seven tangram pieces with your teacher's help. Make a bird and a house and draw them.",
+ "talk": [
+  "How many pieces are there in a tangram?",
+  "What does rotate mean?",
+  "Name three figures you can make with a tangram."
+ ],
+ "summary": "A tangram has seven pieces: five triangles, a square and a parallelogram. In GCompris, The Tangram Puzzle Game shows a shadow shape that we fill using all the pieces. We rotate and flip pieces until they fit, and we can create our own figures.",
+ "questions": [
+  {
+   "prompt": "How many pieces does a tangram have?",
+   "options": [
+    "7",
+    "5",
+    "4",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "A tangram has seven pieces."
+  },
+  {
+   "prompt": "To turn a piece around we —",
+   "options": [
+    "Rotate it",
+    "Delete it",
+    "Colour it",
+    "Copy it"
+   ],
+   "correct_index": 0,
+   "explanation": "Rotating turns a piece."
+  },
+  {
+   "prompt": "In the game we fill the —",
+   "options": [
+    "Shadow shape",
+    "Whole screen",
+    "Calendar",
+    "Map"
+   ],
+   "correct_index": 0,
+   "explanation": "The pieces must fit the shadow."
+  },
+  {
+   "prompt": "Which shape is a tangram piece?",
+   "options": [
+    "Triangle",
+    "Circle",
+    "Star",
+    "Heart"
+   ],
+   "correct_index": 0,
+   "explanation": "Tangrams have triangles, a square and a parallelogram."
+  },
+  {
+   "prompt": "The Tangram game is in —",
+   "options": [
+    "GCompris",
+    "TuxMath",
+    "KGeography",
+    "Thalam"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a GCompris activity."
+  }
+ ]
+}

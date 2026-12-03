@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-03",
+ "grade": 4,
+ "subject": "Information and Communication Technology",
+ "chapter_no": 3,
+ "lang": "en",
+ "title": "Aim the Target, Learn Multiplication",
+ "subtitle": "Practising tables with TuxMath",
+ "hero_picture": "A child playing a colourful space game on a computer, a friendly penguin cannon shooting at falling comets carrying numbers, stars and fireworks.",
+ "sections": [
+  {
+   "heading": "A Maths Game",
+   "text": [
+    "TuxMath is a game where comets fall from the sky.",
+    "Each comet carries a multiplication question.",
+    "Type the answer and press Enter to stop the comet."
+   ],
+   "points": [
+    "TuxMath",
+    "Falling comets",
+    "Type the product"
+   ],
+   "caption": "Save the city with maths",
+   "picture": "Cartoon comets falling towards little igloos, a penguin aiming at them, all in bright friendly colours."
+  },
+  {
+   "heading": "Start the Game",
+   "text": [
+    "Open TuxMath and choose Play Alone.",
+    "Go to Math Command Training Academy.",
+    "Choose a table, like Multiples of 3."
+   ],
+   "points": [
+    "Play Alone",
+    "Training Academy",
+    "Choose a table"
+   ],
+   "caption": "Getting ready",
+   "picture": "A teacher pointing at a computer screen while a boy chooses a game level with the mouse."
+  },
+  {
+   "heading": "Be Quick and Correct",
+   "text": [
+    "Use the number keys on the keyboard to type the product.",
+    "Correct answers stop the comets.",
+    "Wrong or slow answers let comets fall."
+   ],
+   "points": [
+    "Number keys",
+    "Fast and right",
+    "Learn your tables"
+   ],
+   "caption": "Practice makes perfect",
+   "picture": "Close view of small hands pressing number keys on a keyboard, comets on the screen above."
+  },
+  {
+   "heading": "Fireworks!",
+   "text": [
+    "Finish a level to see fireworks.",
+    "Try harder tables as you get better.",
+    "Play with friends and compare scores."
+   ],
+   "points": [
+    "Win to see fireworks",
+    "Harder levels",
+    "Play together"
+   ],
+   "caption": "Celebrate success",
+   "picture": "Colourful fireworks bursting on a computer screen while two children clap happily."
+  }
+ ],
+ "rhyme": [
+  "Comets falling, numbers bright,",
+  "Type the product, aim it right,",
+  "Three times four is twelve, hooray,",
+  "Tables are fun when we play!"
+ ],
+ "activity": "Play the Multiples of 3 and Multiples of 4 levels in TuxMath. Write down five products you got right quickly.",
+ "talk": [
+  "How does TuxMath help you learn tables?",
+  "Which keys do you use to type answers?",
+  "What happens when you answer correctly?"
+ ],
+ "summary": "TuxMath is a game for practising multiplication. Comets carrying questions fall from the sky, and we stop them by typing the correct product with the number keys and pressing Enter. We choose Play Alone and Math Command Training Academy, then a table like Multiples of 3. Finishing a level shows fireworks.",
+ "questions": [
+  {
+   "prompt": "Which software is used to practise multiplication here?",
+   "options": [
+    "TuxMath",
+    "Drawing",
+    "KGeography",
+    "CuteWriter"
+   ],
+   "correct_index": 0,
+   "explanation": "TuxMath has falling-comet maths games."
+  },
+  {
+   "prompt": "To stop a comet you must —",
+   "options": [
+    "Type the correct answer",
+    "Click the comet",
+    "Close the game",
+    "Draw a circle"
+   ],
+   "correct_index": 0,
+   "explanation": "Typing the right product stops it."
+  },
+  {
+   "prompt": "3 × 7 = ?",
+   "options": [
+    "21",
+    "24",
+    "18",
+    "37"
+   ],
+   "correct_index": 0,
+   "explanation": "3 × 7 = 21."
+  },
+  {
+   "prompt": "Which keys do we use to type the answers?",
+   "options": [
+    "Number keys",
+    "Arrow keys only",
+    "Function keys",
+    "Space bar only"
+   ],
+   "correct_index": 0,
+   "explanation": "We type products with the number keys."
+  },
+  {
+   "prompt": "Finishing a level shows —",
+   "options": [
+    "Fireworks",
+    "A blank screen",
+    "An error",
+    "A map"
+   ],
+   "correct_index": 0,
+   "explanation": "Fireworks celebrate a finished level."
+  }
+ ]
+}

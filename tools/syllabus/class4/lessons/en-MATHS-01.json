@@ -1,0 +1,88 @@
+{
+ "key": "en-MATHS-01",
+ "grade": 4,
+ "subject": "Mathematics",
+ "chapter_no": 1,
+ "lang": "en",
+ "title": "Lines and Shapes",
+ "subtitle": "Rectangles, squares and solid shapes",
+ "hero_picture": "A Kerala school decorated for World Oceans Day on 8 June, children hanging colourful paper fishes made of triangles, circles and rectangles on strings across the classroom.",
+ "sections": [
+  {
+   "heading": "Shapes Everywhere",
+   "text": [
+    "Kadalukani school is decorating for World Oceans Day with paper fishes.",
+    "The fishes are made of triangles, circles, rectangles and squares.",
+    "Atul even made a fish by sticking eerkkil (coconut-leaf midrib) bits on paper."
+   ],
+   "points": ["Triangle, circle, rectangle, square", "Make pictures with shapes", "Eerkkil figures"],
+   "caption": "Fishes made of shapes",
+   "picture": "Colourful paper fishes made of triangles, circles and rectangles pinned on a classroom board, and a fish made of thin straight sticks glued on paper."
+  },
+  {
+   "heading": "The Rectangle",
+   "text": [
+    "A rectangle has four sides and four corners.",
+    "Its top and bottom sides are horizontal and its left and right sides are vertical.",
+    "Measure with a ruler: opposite sides of a rectangle have the same length."
+   ],
+   "points": ["4 sides, 4 corners", "Straight up and across", "Opposite sides are equal"],
+   "caption": "Sides of a rectangle",
+   "picture": "A child measuring the sides of a rectangle drawn in a notebook with a ruler, a rectangle made of four sticks, two long and two short, lying beside."
+  },
+  {
+   "heading": "The Square",
+   "text": [
+    "A rectangle with all four sides of the same length is a square.",
+    "All squares are rectangles, but all rectangles are not squares.",
+    "Six squares folded together make a cube."
+   ],
+   "points": ["All four sides equal", "Every square is a rectangle", "Squares make a cube"],
+   "caption": "A special rectangle",
+   "picture": "A paper cut-out of six joined squares in a cross shape being folded by a child into a cube, with a finished paper cube beside it."
+  },
+  {
+   "heading": "Geoboard Fun",
+   "text": [
+    "Stretch rubber bands around pegs on a geoboard to make rectangles and squares.",
+    "Count the pegs to find the length of each side.",
+    "Loop a band around a peg and the three pegs nearest to it: you get a small square."
+   ],
+   "points": ["Make shapes with rubber bands", "Count to find side lengths", "Smallest square"],
+   "caption": "Shapes on a geoboard",
+   "picture": "A wooden geoboard with rows of pegs and colourful rubber bands stretched into rectangles and squares, small hands pulling a band."
+  },
+  {
+   "heading": "Solid Shapes and Tangram",
+   "text": [
+    "Around us are solid shapes: rectangular blocks, cubes, spheres and cones.",
+    "A box is a rectangular block; a dice is a cube; a ball is a sphere; an ice cream cone is a cone.",
+    "The seven pieces of a tangram can be joined to make many new figures."
+   ],
+   "points": ["Block, cube, sphere, cone", "Find shapes around you", "Tangram figures"],
+   "caption": "Shapes we can hold",
+   "picture": "A table with a shoe box, a dice, a football and a party hat cone, and seven colourful tangram pieces arranged into a running cat shape."
+  }
+ ],
+ "rhyme": [
+  "Four sides, four corners, the rectangle stands,",
+  "Opposite sides equal, measured by our hands,",
+  "Make all four the same and a square you'll see,",
+  "Six squares fold up into a cube for me!"
+ ],
+ "activity": "Collect ten objects at home and sort them as rectangular blocks, cubes, spheres and cones. Draw a rectangle and a square of side 8 cm in your notebook.",
+ "talk": [
+  "What is special about the sides of a rectangle?",
+  "Is every rectangle a square?",
+  "Which objects at home are shaped like a sphere?"
+ ],
+ "summary": "A rectangle has four sides and four corners; its top and bottom are horizontal, its left and right sides vertical, and opposite sides are equal. A rectangle with all sides equal is a square, so every square is a rectangle but not every rectangle is a square. Solid shapes around us include rectangular blocks, cubes, spheres and cones. A tangram's pieces make many figures.",
+ "questions": [
+  {"prompt": "How many sides does a rectangle have?", "options": ["4", "3", "5", "6"], "correct_index": 0, "explanation": "A rectangle has four sides and four corners."},
+  {"prompt": "A rectangle with all four sides equal is a —", "options": ["Square", "Triangle", "Circle", "Cone"], "correct_index": 0, "explanation": "That special rectangle is a square."},
+  {"prompt": "Which side lengths can make a rectangle?", "options": ["5, 8, 5, 8", "5, 8, 6, 7", "5, 6, 7, 9", "8, 8, 5, 8"], "correct_index": 0, "explanation": "Opposite sides of a rectangle must be equal."},
+  {"prompt": "String is pasted on all sides of a square of side 8 cm. Total length?", "options": ["32 cm", "16 cm", "24 cm", "64 cm"], "correct_index": 0, "explanation": "8 + 8 + 8 + 8 = 32 cm."},
+  {"prompt": "A ball has the shape of a —", "options": ["Sphere", "Cube", "Cone", "Rectangular block"], "correct_index": 0, "explanation": "A ball is a sphere."},
+  {"prompt": "One corner of a rectangular paper is cut off straight. How many corners now?", "options": ["5", "3", "4", "6"], "correct_index": 0, "explanation": "Cutting one corner makes two new corners: 4 − 1 + 2 = 5."}
+ ]
+}
