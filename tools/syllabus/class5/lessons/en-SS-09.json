@@ -1,0 +1,168 @@
+{
+ "key": "en-SS-09",
+ "grade": 5,
+ "subject": "Social Science",
+ "chapter_no": 9,
+ "lang": "en",
+ "title": "Clothing through the Ages",
+ "subtitle": "The history and variety of clothing",
+ "hero_picture": "A colourful timeline of clothing: early humans in bark and animal skin, a weaver at a handloom, and modern children in school uniforms and festive Kerala dress.",
+ "sections": [
+  {
+   "heading": "Why We Wear Clothes",
+   "text": [
+    "Fur, feathers and shells protect animals from heat and cold.",
+    "Clothes protect us from cold, heat and insects and keep our body temperature steady.",
+    "Clothing is one of the basic human needs."
+   ],
+   "points": [
+    "Animals have natural cover",
+    "Clothes protect us",
+    "A basic need"
+   ],
+   "caption": "Protection for the body",
+   "picture": "Animals with natural protection: a goat with thick fur, a parrot with feathers, a tortoise in its shell, and a child wrapped in a warm shawl."
+  },
+  {
+   "heading": "From Bark to Handloom",
+   "text": [
+    "Early hunters used grass, tree bark (maravuri) and animal hide as clothing, with bone and horn needles.",
+    "The handloom was a breakthrough. Cloth was dyed with indigo, and cotton became popular all over the world.",
+    "Balaramapuram, Kuthampully and Kannur are famous handloom centres in Kerala."
+   ],
+   "points": [
+    "Bark and hides",
+    "Handloom and indigo",
+    "Kerala handloom centres"
+   ],
+   "caption": "Early clothing to weaving",
+   "picture": "Early humans wearing tree bark (maravuri) and animal hides, sewing with bone needles near a cave."
+  },
+  {
+   "heading": "Machines and Change",
+   "text": [
+    "Machines like the spinning jenny made cloth faster and cheaper.",
+    "Europeans took raw cotton from India and sold machine-made cloth back, hurting Indian weavers.",
+    "Natural fibres come from plants and animals (cotton, silk, wool); synthetic fibres are made in factories."
+   ],
+   "points": [
+    "Mechanisation",
+    "Impact on Indian weavers",
+    "Natural and synthetic fibres"
+   ],
+   "caption": "The machine age",
+   "picture": "A Kerala handloom centre: a weaver at a wooden handloom, cotton thread, indigo-dyed cloth hanging to dry."
+  },
+  {
+   "heading": "Clothing and Freedom",
+   "text": [
+    "Clothing differs with climate, customs, jobs and regions. Art forms like Kathakali have special costumes.",
+    "In 1859, a proclamation by the Travancore king Uthram Thirunal Marthanda Varma allowed women of oppressed castes in southern Kerala to wear upper clothes.",
+    "Gandhiji used the charkha and khadi as tools of the freedom struggle, and the Swadeshi movement boycotted foreign cloth."
+   ],
+   "points": [
+    "Variety in clothing",
+    "Right to wear upper cloth, 1859",
+    "Charkha and khadi"
+   ],
+   "caption": "Clothes and rights",
+   "picture": "Freedom struggle: people spinning yarn on a charkha and wearing khadi, a gentle crowd boycotting foreign cloth."
+  },
+  {
+   "heading": "Use Clothes Wisely",
+   "text": [
+    "Today design and style change quickly, and tonnes of clothes are thrown away, harming the environment.",
+    "Old clothes can be reused to make bags, mats and toys.",
+    "Clothing should be available to everyone; we can share clothes with those in need."
+   ],
+   "points": [
+    "Reduce clothing waste",
+    "Reuse old clothes",
+    "Share with others"
+   ],
+   "caption": "Reuse and share",
+   "picture": "Children making bags and dolls from old clothes, a donation box of clothes for others, a tailoring shop with scraps."
+  }
+ ],
+ "rhyme": [
+  "Bark and skin in days of old,",
+  "Handloom cotton, blue and gold,",
+  "Khadi spun for freedom's call,",
+  "Share your clothes, there's enough for all!"
+ ],
+ "activity": "Collect cloth scraps from a tailoring shop. Sort them into natural and synthetic fibres, and make a small bag or doll from old cloth.",
+ "talk": [
+  "Why is clothing a basic need?",
+  "How did the charkha become a symbol of freedom?",
+  "What can we do with clothes we no longer use?"
+ ],
+ "summary": "Clothes protect us from heat, cold and insects, and clothing is a basic need. Early humans wore bark and hides; the handloom and cotton later spread, and Kerala has handloom centres like Balaramapuram, Kuthampully and Kannur. Machines made cloth faster but hurt Indian weavers. Fibres are natural or synthetic. Clothing varies with climate and customs; the 1859 Travancore proclamation gave oppressed women the right to wear upper clothes, and Gandhiji made khadi and the charkha symbols of freedom. Today we should reduce clothing waste and share clothes.",
+ "questions": [
+  {
+   "prompt": "Which is a famous handloom centre in Kerala?",
+   "options": [
+    "Balaramapuram",
+    "Munnar",
+    "Kovalam",
+    "Wayanad"
+   ],
+   "correct_index": 0,
+   "explanation": "Balaramapuram is in Thiruvananthapuram district."
+  },
+  {
+   "prompt": "Gandhiji's symbol of the Swadeshi movement was the —",
+   "options": [
+    "Charkha",
+    "Sword",
+    "Car",
+    "Computer"
+   ],
+   "correct_index": 0,
+   "explanation": "The spinning wheel stood for self-reliance."
+  },
+  {
+   "prompt": "Which is a natural fibre?",
+   "options": [
+    "Cotton",
+    "Nylon",
+    "Polyester",
+    "Acrylic"
+   ],
+   "correct_index": 0,
+   "explanation": "Cotton comes from the cotton plant."
+  },
+  {
+   "prompt": "In which year was the Travancore proclamation on upper clothes issued?",
+   "options": [
+    "1859",
+    "1947",
+    "1757",
+    "1950"
+   ],
+   "correct_index": 0,
+   "explanation": "Issued by Uthram Thirunal Marthanda Varma."
+  },
+  {
+   "prompt": "Early humans made clothes from —",
+   "options": [
+    "Tree bark and animal hide",
+    "Nylon",
+    "Plastic",
+    "Paper"
+   ],
+   "correct_index": 0,
+   "explanation": "They used materials from their surroundings."
+  },
+  {
+   "prompt": "A machine that made spinning faster was the —",
+   "options": [
+    "Spinning jenny",
+    "Charkha",
+    "Compass",
+    "Telescope"
+   ],
+   "correct_index": 0,
+   "explanation": "The spinning jenny mechanised spinning."
+  }
+ ]
+}

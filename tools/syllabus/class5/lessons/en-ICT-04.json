@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-04",
+ "grade": 5,
+ "subject": "ICT",
+ "chapter_no": 4,
+ "lang": "en",
+ "title": "Coding for Drawing",
+ "subtitle": "Making a sprite draw patterns in Scratch",
+ "hero_picture": "Children in a computer lab giving instructions to a cute beetle character on screen that draws a colourful flower pattern as it moves.",
+ "sections": [
+  {
+   "heading": "Meet Scratch",
+   "text": [
+    "Scratch is software for making animations and games by joining code blocks.",
+    "Characters in Scratch are called sprites. The default sprite is a cat on the stage.",
+    "We can delete a sprite and choose a new one, like a beetle, and change its size."
+   ],
+   "points": [
+    "Scratch: coding with blocks",
+    "Sprites are characters",
+    "Choose a new sprite"
+   ],
+   "caption": "A new friend",
+   "picture": "A coding window on a computer with colourful puzzle-like blocks on one side and a stage with a cartoon cat on the other (no text)."
+  },
+  {
+   "heading": "Giving Directions",
+   "text": [
+    "The directions in Scratch are arranged as blocks in the Code tab.",
+    "Blocks like 'move 10 steps' make the beetle move. Change the number to move further.",
+    "Click the green flag to run the program and the stop sign to stop it."
+   ],
+   "points": [
+    "Code blocks",
+    "Move steps",
+    "Green flag to start"
+   ],
+   "caption": "Telling the sprite what to do",
+   "picture": "A cute beetle character replacing the cat on the stage, resized smaller, children cheering."
+  },
+  {
+   "heading": "Repeat and Bounce",
+   "text": [
+    "The 'forever' block repeats instructions again and again.",
+    "The block 'if on edge, bounce' makes the beetle turn back when it touches the edge.",
+    "Save your work with 'Save as' from the File menu."
+   ],
+   "points": [
+    "Forever block",
+    "Bounce at the edge",
+    "Save your project"
+   ],
+   "caption": "Again and again",
+   "picture": "Colourful code blocks snapped together like puzzle pieces, and the beetle moving forward and bouncing at the edge of the stage."
+  },
+  {
+   "heading": "Drawing with Code",
+   "text": [
+    "Add the pen blocks: 'pen down' makes the sprite draw a line as it moves.",
+    "Turning and moving in a repeat makes beautiful patterns; 'erase all' clears the drawing.",
+    "Change 'set pen colour' and 'set pen size' to make colourful designs."
+   ],
+   "points": [
+    "Pen down to draw",
+    "Turn and repeat for patterns",
+    "Pen colour and size"
+   ],
+   "caption": "Patterns from code",
+   "picture": "The beetle drawing a beautiful star and flower pattern with a coloured pen trail as it turns, a green flag button glowing."
+  }
+ ],
+ "rhyme": [
+  "Snap the blocks and click the flag,",
+  "The beetle moves, no lag, no lag,",
+  "Pen down, turn and draw a star,",
+  "Coding takes us very far!"
+ ],
+ "activity": "In Scratch, make your sprite draw a square: repeat 4 times 'move 100 steps' and 'turn 90 degrees' with the pen down. Try a different colour.",
+ "talk": [
+  "What is a sprite?",
+  "What does the 'forever' block do?",
+  "How can you make the sprite draw?"
+ ],
+ "summary": "Scratch lets us code by joining blocks. Sprites are characters that can be changed and resized. Blocks like 'move' and 'turn' give directions, the green flag runs the program, 'forever' repeats and 'if on edge, bounce' turns the sprite at the edge. With 'pen down', the sprite draws as it moves, and turning in a repeat creates colourful patterns.",
+ "questions": [
+  {
+   "prompt": "Characters in Scratch are called —",
+   "options": [
+    "Sprites",
+    "Cursors",
+    "Polygons",
+    "Labels"
+   ],
+   "correct_index": 0,
+   "explanation": "Sprites act in animations and games."
+  },
+  {
+   "prompt": "Which button starts a Scratch program?",
+   "options": [
+    "Green flag",
+    "Red flag",
+    "Blue square",
+    "Spraycan"
+   ],
+   "correct_index": 0,
+   "explanation": "Click the green flag to run."
+  },
+  {
+   "prompt": "Which block repeats instructions again and again?",
+   "options": [
+    "Forever",
+    "Erase all",
+    "Stop",
+    "Save"
+   ],
+   "correct_index": 0,
+   "explanation": "Forever loops endlessly."
+  },
+  {
+   "prompt": "To make the sprite draw a line as it moves, use —",
+   "options": [
+    "Pen down",
+    "Pen up",
+    "Delete sprite",
+    "Bounce"
+   ],
+   "correct_index": 0,
+   "explanation": "Pen down leaves a trail."
+  },
+  {
+   "prompt": "Which block clears the drawing?",
+   "options": [
+    "Erase all",
+    "Pen down",
+    "Move 10 steps",
+    "Forever"
+   ],
+   "correct_index": 0,
+   "explanation": "Erase all removes the pattern."
+  }
+ ]
+}

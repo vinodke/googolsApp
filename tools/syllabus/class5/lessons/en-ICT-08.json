@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-08",
+ "grade": 5,
+ "subject": "ICT",
+ "chapter_no": 8,
+ "lang": "en",
+ "title": "Storytelling and Story Listening",
+ "subtitle": "Learning English in the E-Cube language lab",
+ "hero_picture": "Children in a school language lab wearing headphones, listening to a story on computers and recording their voices with microphones.",
+ "sections": [
+  {
+   "heading": "The Language Lab",
+   "text": [
+    "Risna and Maneesha go to the E-Cube English Language Lab in the school.",
+    "To enter the lab, each student uses a user name and a password given by the teacher.",
+    "The lab has stories, activities and tools for listening, speaking, reading and writing."
+   ],
+   "points": [
+    "E-Cube English Language Lab",
+    "User name and password",
+    "Stories and activities"
+   ],
+   "caption": "Into the lab",
+   "picture": "A school computer lab with a login screen shown as blank boxes, children typing their user names, a teacher helping."
+  },
+  {
+   "heading": "Bhavya's Rainbow Sambar",
+   "text": [
+    "Bhavya is a brilliant girl who taught her grandma to cook Rainbow Sambar.",
+    "Students select the story and listen to it carefully.",
+    "The story uses expressions of emotions and colourful vegetables."
+   ],
+   "points": [
+    "Listen to the story",
+    "Rainbow Sambar",
+    "Emotions in stories"
+   ],
+   "caption": "A story to listen to",
+   "picture": "A colourful story on screen about a girl cooking rainbow-coloured sambar with many vegetables in a big pot, a grandmother smiling."
+  },
+  {
+   "heading": "Activities",
+   "text": [
+    "Answer questions: how did Bhavya make the sambar, and what was special about it?",
+    "Match vegetables to their pictures and learn words like 'juicy' and 'crunchy'.",
+    "Put the recipe steps in the right order and submit to see your marks and improve."
+   ],
+   "points": [
+    "Answer questions",
+    "Match words and pictures",
+    "Order the recipe"
+   ],
+   "caption": "Learning by doing",
+   "picture": "Children doing activities on screen: matching vegetables to pictures, putting recipe steps in order shown as coloured cards (no text)."
+  },
+  {
+   "heading": "Record Your Voice",
+   "text": [
+    "You can share the recipe with friends by recording it.",
+    "Click the record button, speak clearly into the microphone and stop when done.",
+    "Listen to your recording, improve it and save it."
+   ],
+   "points": [
+    "Record the recipe",
+    "Speak clearly",
+    "Listen and improve"
+   ],
+   "caption": "Your voice, your story",
+   "picture": "A child speaking into a microphone to record the recipe, sound waves on the screen, friends listening with headphones."
+  }
+ ],
+ "rhyme": [
+  "Headphones on, the story's clear,",
+  "Rainbow Sambar, grandma near,",
+  "Juicy, crunchy, words we learn,",
+  "Record your voice, it's your turn!"
+ ],
+ "activity": "Record yourself telling the recipe of your favourite dish in English in three or four simple sentences. Listen and record again to improve.",
+ "talk": [
+  "Why do we need a user name and password in the lab?",
+  "What was special about Bhavya's sambar?",
+  "How can recording your voice help you learn?"
+ ],
+ "summary": "The E-Cube English Language Lab helps students learn English through stories and activities, using a user name and password to log in. Students listen to stories like Bhavya's Rainbow Sambar, answer questions, match words and pictures, put recipe steps in order and check their marks. They can record their own voice to tell the recipe and improve their speaking.",
+ "questions": [
+  {
+   "prompt": "The English language lab in the lesson is called —",
+   "options": [
+    "E-Cube",
+    "Scratch",
+    "Stellarium",
+    "GeoGebra"
+   ],
+   "correct_index": 0,
+   "explanation": "It is the E-Cube English Language Lab."
+  },
+  {
+   "prompt": "To enter the lab you need —",
+   "options": [
+    "A user name and password",
+    "A paintbrush",
+    "A compass",
+    "A ticket"
+   ],
+   "correct_index": 0,
+   "explanation": "Each student logs in."
+  },
+  {
+   "prompt": "Bhavya taught her grandma to cook —",
+   "options": [
+    "Rainbow Sambar",
+    "Pizza",
+    "Biryani",
+    "Payasam"
+   ],
+   "correct_index": 0,
+   "explanation": "Her sambar had many colourful vegetables."
+  },
+  {
+   "prompt": "Which word describes a crisp vegetable?",
+   "options": [
+    "Crunchy",
+    "Juicy",
+    "Sleepy",
+    "Noisy"
+   ],
+   "correct_index": 0,
+   "explanation": "Crunchy means crisp."
+  },
+  {
+   "prompt": "To share your recipe with friends, you can —",
+   "options": [
+    "Record it",
+    "Delete it",
+    "Hide it",
+    "Forget it"
+   ],
+   "correct_index": 0,
+   "explanation": "Recording lets others listen."
+  }
+ ]
+}

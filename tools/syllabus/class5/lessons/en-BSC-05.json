@@ -1,0 +1,168 @@
+{
+ "key": "en-BSC-05",
+ "grade": 5,
+ "subject": "Basic Science",
+ "chapter_no": 5,
+ "lang": "en",
+ "title": "The Chain of Life",
+ "subtitle": "Food webs, habitats and how plants make food",
+ "hero_picture": "A Kerala paddy field and pond full of life: a kingfisher diving for a fish, a crane standing in water, frogs, small fish, grasshoppers on grass, and children watching from the bund.",
+ "sections": [
+  {
+   "heading": "Who Eats What?",
+   "text": [
+    "The kingfisher lives near water and catches fish. The goat, deer and rabbit eat plants.",
+    "In a paddy field, small fish eat water plants, big fish eat small fish and cranes eat fish.",
+    "Living beings depend on one another for food. This network of food relationships is called a food web."
+   ],
+   "points": [
+    "Every creature needs food",
+    "Plant eaters and flesh eaters",
+    "Food web: linked food relationships"
+   ],
+   "caption": "Linked together by food",
+   "picture": "A food web in a paddy field: green plants, small fish eating water plants, a big fish chasing small fish, a crane catching a fish, a grasshopper on grass and a frog leaping at it."
+  },
+  {
+   "heading": "Habitat",
+   "text": [
+    "A fish in a pond needs water, sunlight, air and water plants.",
+    "A habitat is a place that has everything an organism needs to live, like a paddy field, pond, grassland or desert.",
+    "Living things can exist only by depending on non-living things like soil, water, air and sunlight."
+   ],
+   "points": [
+    "Habitat: a suitable home",
+    "Living and non-living parts",
+    "Paddy field, pond, forest, desert"
+   ],
+   "caption": "Every creature has a home",
+   "picture": "A school biodiversity garden as a habitat: trees, flowering plants, a small pond with fish, butterflies, birds, a squirrel, sunlight and soil, children writing notes."
+  },
+  {
+   "heading": "Food Chains and Balance",
+   "text": [
+    "One single sequence of food relationships from a food web is a food chain, like grass → deer → tiger.",
+    "If tigers disappear, deer will increase and eat up the grass. Every link keeps the balance.",
+    "Invasive animals like the African catfish eat our native fish, and nothing here eats them."
+   ],
+   "points": [
+    "Food chain: one sequence",
+    "Each link keeps the balance",
+    "Tiger conservation protects the forest"
+   ],
+   "caption": "Grass, deer and tiger",
+   "picture": "A forest food chain: grass, a deer eating grass, and a tiger watching from tall grass; a calm green forest."
+  },
+  {
+   "heading": "Plants Make Food",
+   "text": [
+    "All food chains begin with plants.",
+    "Plants make food from carbon dioxide and water using the energy of sunlight. This is photosynthesis. Chlorophyll gives leaves their green colour and helps make food.",
+    "Plants also breathe. Air enters through tiny pores in the leaves called stomata."
+   ],
+   "points": [
+    "Photosynthesis needs sunlight",
+    "Chlorophyll: the green pigment",
+    "Stomata: tiny leaf pores"
+   ],
+   "caption": "Leaves are food factories",
+   "picture": "Photosynthesis: a big green leaf in bright sunshine, a water drop going up the stem from the roots, soft arrows of air going into the leaf and out of it."
+  },
+  {
+   "heading": "Hosts and Guests",
+   "text": [
+    "The mango tree makes its own food.",
+    "Vanda (an orchid) makes its own food and only needs a place to grow. It is an epiphyte. Loranthus makes food but takes water and minerals from the host, so it is a semi-parasite.",
+    "Cuscuta cannot make food and takes everything from the host plant. It is a total parasite."
+   ],
+   "points": [
+    "Epiphyte: vanda, orchids",
+    "Semi-parasite: loranthus",
+    "Total parasite: cuscuta"
+   ],
+   "caption": "Plants on plants",
+   "picture": "Plants that live on other plants: a mango tree with a white orchid hanging on its branch with dangling roots, a loranthus with red flowers on a branch, and yellow thread-like cuscuta spread over a hedge."
+  }
+ ],
+ "rhyme": [
+  "The grass feeds the deer, the deer feeds the tiger,",
+  "The fish feed the crane by the river wider,",
+  "Sunlight and leaf make the food for all,",
+  "Every link matters, big or small!"
+ ],
+ "activity": "Watch one tree near your home for a few days. Write down every creature you see on it and draw a food web in your science diary.",
+ "talk": [
+  "What will happen to a forest if all the tigers disappear?",
+  "Why do all food chains begin with plants?",
+  "How is cuscuta different from vanda?"
+ ],
+ "summary": "Living beings depend on one another for food; their linked food relationships form a food web, and one sequence from it is a food chain. A habitat gives an organism everything it needs. Plants make food by photosynthesis using sunlight, carbon dioxide, water and chlorophyll, and take in air through stomata. Some plants grow on others: epiphytes like vanda, semi-parasites like loranthus and total parasites like cuscuta.",
+ "questions": [
+  {
+   "prompt": "What is the green pigment in leaves that helps make food?",
+   "options": [
+    "Chlorophyll",
+    "Stomata",
+    "Oxygen",
+    "Endosperm"
+   ],
+   "correct_index": 0,
+   "explanation": "Chlorophyll in leaves helps plants make food."
+  },
+  {
+   "prompt": "Which plant is a total parasite?",
+   "options": [
+    "Cuscuta",
+    "Vanda",
+    "Mango tree",
+    "Loranthus"
+   ],
+   "correct_index": 0,
+   "explanation": "Cuscuta takes all its food from the host plant."
+  },
+  {
+   "prompt": "Tiny pores on leaves through which air enters are called —",
+   "options": [
+    "Stomata",
+    "Roots",
+    "Veins",
+    "Cotyledons"
+   ],
+   "correct_index": 0,
+   "explanation": "Air enters and oxygen leaves through stomata."
+  },
+  {
+   "prompt": "Which is a correct food chain?",
+   "options": [
+    "Grass → deer → tiger",
+    "Tiger → grass → deer",
+    "Deer → tiger → grass",
+    "Grass → tiger → deer"
+   ],
+   "correct_index": 0,
+   "explanation": "Grass is eaten by the deer, and the deer by the tiger."
+  },
+  {
+   "prompt": "Plants use which gas to make food?",
+   "options": [
+    "Carbon dioxide",
+    "Argon",
+    "Nitrogen only",
+    "Smoke"
+   ],
+   "correct_index": 0,
+   "explanation": "Plants use carbon dioxide and water in sunlight."
+  },
+  {
+   "prompt": "Vanda, which only needs a place to grow on a tree, is an —",
+   "options": [
+    "Epiphyte",
+    "Total parasite",
+    "Animal",
+    "Insect"
+   ],
+   "correct_index": 0,
+   "explanation": "Epiphytes depend on the host only for a place to live."
+  }
+ ]
+}

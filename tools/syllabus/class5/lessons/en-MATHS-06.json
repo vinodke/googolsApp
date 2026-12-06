@@ -1,0 +1,153 @@
+{
+ "key": "en-MATHS-06",
+ "grade": 5,
+ "subject": "Mathematics",
+ "chapter_no": 6,
+ "lang": "en",
+ "title": "Tables and Graphs",
+ "subtitle": "Organising data in tables and bar graphs",
+ "hero_picture": "Children in a classroom making a large bar graph on chart paper with coloured paper strips of different heights, a cricket bat and ball nearby.",
+ "sections": [
+  {
+   "heading": "Short Tables",
+   "text": [
+    "A table can group 35 students by their grades in a maths exam: how many got A, B, C, D and E.",
+    "The short table does not show each student's grade, but gives general information about the class.",
+    "For example, we can see that the students with A, B or C are four times those with D or E."
+   ],
+   "points": [
+    "Group data in tables",
+    "Short table: general picture",
+    "Compare groups"
+   ],
+   "caption": "Organising information",
+   "picture": "A class register-style chart with coloured blocks grouping students by grades, shown as stacks of coloured cards without letters."
+  },
+  {
+   "heading": "Reading and Arranging Data",
+   "text": [
+    "The population of Kerala's districts by the 2011 census can be written in a table.",
+    "Rewriting in ascending order shows which district has the most people: Malappuram.",
+    "Arranging data helps us compare quickly."
+   ],
+   "points": [
+    "Population table",
+    "Ascending order",
+    "Compare quickly"
+   ],
+   "caption": "Arranging the data",
+   "picture": "A map of Kerala with districts in different soft colours and little crowds of people of different sizes on them showing population."
+  },
+  {
+   "heading": "Bar Graphs",
+   "text": [
+    "Runs scored in each over of a T20 match can be shown as bars.",
+    "Overs are marked equally along a horizontal line; runs along a vertical line.",
+    "The height of each bar shows the runs in that over. The tallest bar shows the most runs."
+   ],
+   "points": [
+    "Bars show amounts",
+    "Horizontal and vertical lines",
+    "Taller bar, more runs"
+   ],
+   "caption": "Data pictures",
+   "picture": "A cricket match on a green field with a scoreboard area left blank, children watching from the stands."
+  },
+  {
+   "heading": "Reading Graphs",
+   "text": [
+    "From a graph of cars made each year, we can find the year with the most and the least cars.",
+    "From a graph of electricity used each month, we can find the maximum, the minimum and the total.",
+    "Graphs help us see patterns and compare at a glance."
+   ],
+   "points": [
+    "Find maximum and minimum",
+    "Find differences and totals",
+    "See patterns"
+   ],
+   "caption": "What graphs tell us",
+   "picture": "A bar graph drawn as coloured vertical bars of different heights on squared paper, with no labels, a child pointing at the tallest bar."
+  }
+ ],
+ "rhyme": [
+  "Count and sort and make a table,",
+  "Draw the bars as tall as able,",
+  "Tallest bar shows the most,",
+  "Graphs help data tell its post!"
+ ],
+ "activity": "Ask 20 classmates their favourite fruit. Make a table and draw a bar graph with coloured paper strips.",
+ "talk": [
+  "Why do we shorten a long table?",
+  "What does the tallest bar in a graph tell us?",
+  "Where have you seen graphs in newspapers?"
+ ],
+ "summary": "Tables group data so that we can understand it quickly, though a short table hides individual details. Arranging data in order helps us compare, like the populations of districts. A bar graph shows data as bars of different heights along horizontal and vertical lines. From tables and graphs we can find the most, the least, differences and totals, and see patterns at a glance.",
+ "questions": [
+  {
+   "prompt": "In a bar graph, a taller bar means —",
+   "options": [
+    "A bigger amount",
+    "A smaller amount",
+    "No data",
+    "A mistake"
+   ],
+   "correct_index": 0,
+   "explanation": "Bar height shows the amount."
+  },
+  {
+   "prompt": "Which district of Kerala had the largest population in 2011?",
+   "options": [
+    "Malappuram",
+    "Wayanad",
+    "Idukki",
+    "Pathanamthitta"
+   ],
+   "correct_index": 0,
+   "explanation": "Malappuram had over 41 lakh people."
+  },
+  {
+   "prompt": "Arranging numbers from smallest to largest is —",
+   "options": [
+    "Ascending order",
+    "Descending order",
+    "Random order",
+    "No order"
+   ],
+   "correct_index": 0,
+   "explanation": "Ascending means going up."
+  },
+  {
+   "prompt": "A short table gives —",
+   "options": [
+    "General information",
+    "Every detail",
+    "No information",
+    "Only pictures"
+   ],
+   "correct_index": 0,
+   "explanation": "It groups the data."
+  },
+  {
+   "prompt": "In the T20 graph, the horizontal line shows —",
+   "options": [
+    "Overs",
+    "Runs",
+    "Players",
+    "Years"
+   ],
+   "correct_index": 0,
+   "explanation": "Overs are marked along the bottom."
+  },
+  {
+   "prompt": "To find the total electricity used in a year from a graph, we —",
+   "options": [
+    "Add all the months",
+    "Take the tallest bar",
+    "Take the shortest bar",
+    "Count the bars"
+   ],
+   "correct_index": 0,
+   "explanation": "The total is the sum of all months."
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-05",
+ "grade": 5,
+ "subject": "ICT",
+ "chapter_no": 5,
+ "lang": "en",
+ "title": "Searching the Internet",
+ "subtitle": "Finding reliable information and using the internet wisely",
+ "hero_picture": "A boy dreaming of becoming a javelin champion, searching on a computer with a web browser, a javelin thrower silhouette in a stadium behind him.",
+ "sections": [
+  {
+   "heading": "Let's Search",
+   "text": [
+    "Nivin wants to become a javelin star like Neeraj Chopra, who won an Olympic gold medal.",
+    "He wants to find information about javelin throw on the internet.",
+    "We type key words in a search engine to find web pages about a topic."
+   ],
+   "points": [
+    "Information from the internet",
+    "Neeraj Chopra and javelin",
+    "Search with key words"
+   ],
+   "caption": "A search begins",
+   "picture": "A computer screen with a web browser window showing a search box and result links as coloured bars (no text), a child typing."
+  },
+  {
+   "heading": "Web Browsers",
+   "text": [
+    "Software that lets us search and see web pages is called a web browser, like Firefox.",
+    "Reliable data comes from government websites, newspaper and magazine websites and encyclopedias like Wikipedia.",
+    "Always check who wrote the information and when."
+   ],
+   "points": [
+    "Web browser",
+    "Reliable sources",
+    "Check who and when"
+   ],
+   "caption": "Opening the web",
+   "picture": "Trusted sources shown as icons: a government building, a newspaper and an encyclopedia book, with a green tick glowing beside them."
+  },
+  {
+   "heading": "Fake News",
+   "text": [
+    "Not all news on social media is true.",
+    "Sharing false information is wrong and can be harmful.",
+    "Never share anything without checking it, and convince others not to spread false news."
+   ],
+   "points": [
+    "Social media can mislead",
+    "Don't spread false news",
+    "Verify before sharing"
+   ],
+   "caption": "Think before you share",
+   "picture": "A child pausing before sharing a message on a phone, a big question mark and a magnifying glass checking the message."
+  },
+  {
+   "heading": "Digital Well-being",
+   "text": [
+    "The internet informs and entertains us, but too much screen time is unhealthy.",
+    "Keep a record of how much time you spend on the mobile or computer.",
+    "Balance screen time with play, reading and family time; don't become an internet addict."
+   ],
+   "points": [
+    "Screen time in limits",
+    "Track your time",
+    "Play, read, talk"
+   ],
+   "caption": "A healthy balance",
+   "picture": "A family putting phones away at dinner time, a child reading a book and playing outdoors instead of staring at a screen."
+  }
+ ],
+ "rhyme": [
+  "Type a word and search the web,",
+  "Check the source before you spread,",
+  "Fake news? Stop and see,",
+  "Screens in limits, healthy and free!"
+ ],
+ "activity": "Search the internet with your teacher for three facts about Neeraj Chopra from reliable websites. Note the website name for each fact.",
+ "talk": [
+  "What is a web browser?",
+  "How can you tell if news is reliable?",
+  "How much time do you spend on screens each day?"
+ ],
+ "summary": "The internet helps us find information by searching with key words in a web browser like Firefox. Reliable information comes from government, newspaper and encyclopedia websites. News on social media can be false, so we must verify before sharing and stop fake news. Too much screen time is unhealthy, so we should balance it with play, reading and family time.",
+ "questions": [
+  {
+   "prompt": "Software used to search and see web pages is a —",
+   "options": [
+    "Web browser",
+    "Word processor",
+    "Painting tool",
+    "Calculator"
+   ],
+   "correct_index": 0,
+   "explanation": "Firefox is a web browser."
+  },
+  {
+   "prompt": "Which is a reliable source of information?",
+   "options": [
+    "Government websites",
+    "Unknown forwarded messages",
+    "Rumours",
+    "Anonymous posts"
+   ],
+   "correct_index": 0,
+   "explanation": "Official websites are trustworthy."
+  },
+  {
+   "prompt": "Before sharing news, we should —",
+   "options": [
+    "Check that it is true",
+    "Share it quickly",
+    "Add more rumours",
+    "Ignore the source"
+   ],
+   "correct_index": 0,
+   "explanation": "Never share without verifying."
+  },
+  {
+   "prompt": "Neeraj Chopra won an Olympic gold in —",
+   "options": [
+    "Javelin throw",
+    "Swimming",
+    "Chess",
+    "Football"
+   ],
+   "correct_index": 0,
+   "explanation": "He is a javelin thrower."
+  },
+  {
+   "prompt": "Spending too much time on screens is —",
+   "options": [
+    "Unhealthy",
+    "Always good",
+    "Necessary all day",
+    "Required for sleep"
+   ],
+   "correct_index": 0,
+   "explanation": "Balance screen time with other activities."
+  }
+ ]
+}

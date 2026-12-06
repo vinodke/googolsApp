@@ -1,0 +1,153 @@
+{
+ "key": "en-SS-01",
+ "grade": 5,
+ "subject": "Social Science",
+ "chapter_no": 1,
+ "lang": "en",
+ "title": "Transport and Communication Systems",
+ "subtitle": "How we travel and share messages",
+ "hero_picture": "A collage of transport through the ages: a bullock cart, an old steam train, a houseboat on backwaters, an aeroplane in the sky, and a family video-calling on a phone.",
+ "sections": [
+  {
+   "heading": "The Wheel and the Road",
+   "text": [
+    "People once walked or used animals to carry loads, but these could not meet growing needs.",
+    "The Mesopotamians are believed to have made wheels about 5000 years ago from three thick planks joined together.",
+    "Paths grew from mud tracks to stone-paved, concrete and tarred roads; Scottish engineer J. L. McAdam pioneered modern road-making."
+   ],
+   "points": [
+    "Wheel: about 5000 years ago",
+    "Mud paths to tarred roads",
+    "McAdam's roads"
+   ],
+   "caption": "Wheels changed everything",
+   "picture": "The evolution of the wheel: a solid wooden wheel made of planks, a spoked chariot wheel, a bicycle wheel and a car tyre in a row."
+  },
+  {
+   "heading": "Railways and Waterways",
+   "text": [
+    "The world's first railway (1825) linked Stockton and Darlington in England; George Stephenson built the locomotive 'Rocket'.",
+    "The British started railways in India to carry raw materials to ports.",
+    "Boats, canals like the Connolly Canal and ships carry goods and people along coasts and across oceans."
+   ],
+   "points": [
+    "First railway: 1825",
+    "Railways in India",
+    "Coastal and international waterways"
+   ],
+   "caption": "Tracks and waters",
+   "picture": "Rail and water transport: an old steam locomotive on tracks, and a canal with boats and a big cargo ship at a port."
+  },
+  {
+   "heading": "Air Transport",
+   "text": [
+    "Aviation began in 1783 with hot air balloons; later came airships and aeroplanes.",
+    "In India, a plane carried letters from Allahabad to Naini in 1911.",
+    "More vehicles also mean traffic jams, accidents and pollution, so we must use transport wisely."
+   ],
+   "points": [
+    "Balloons, 1783",
+    "India's first airmail, 1911",
+    "Problems of too many vehicles"
+   ],
+   "caption": "Taking to the skies",
+   "picture": "Air transport: a colourful hot air balloon, an early propeller plane and a modern jet flying over clouds."
+  },
+  {
+   "heading": "Communication",
+   "text": [
+    "Early humans used gestures, sounds, fire and smoke, and later symbols and paintings. Kings used messengers, horses and birds.",
+    "Interpersonal communication is between people, using letters, phones and messages.",
+    "Mass communication reaches many people through newspapers, radio, television, films and the internet."
+   ],
+   "points": [
+    "Signs and messengers",
+    "Interpersonal communication",
+    "Mass communication"
+   ],
+   "caption": "Sharing messages",
+   "picture": "Communication through ages: smoke signals on a hill, a pigeon carrying a message, a post box, and children using a tablet for a video call."
+  }
+ ],
+ "rhyme": [
+  "Bullock cart and steam train too,",
+  "Boats and planes go zooming through,",
+  "Smoke and pigeon, phone and mail,",
+  "Messages travel without fail!"
+ ],
+ "activity": "Make an album of pictures of old and new vehicles and communication tools. Arrange them in order from oldest to newest.",
+ "talk": [
+  "How did the wheel change transport?",
+  "Why did the British start railways in India?",
+  "What problems are caused by too many vehicles?"
+ ],
+ "summary": "The invention of the wheel about 5000 years ago changed transport, and roads developed from mud paths to tarred roads. The first railway opened in England in 1825, and the British began railways in India to carry raw materials. Boats, canals and ships use waterways, and aviation began with balloons in 1783; India's first airmail flew in 1911. Communication grew from signs and messengers to interpersonal tools like phones and mass media like newspapers, television and the internet.",
+ "questions": [
+  {
+   "prompt": "Who are believed to have first made wheels?",
+   "options": [
+    "Mesopotamians",
+    "Romans",
+    "Chinese",
+    "Americans"
+   ],
+   "correct_index": 0,
+   "explanation": "About 5000 years ago."
+  },
+  {
+   "prompt": "The world's first railway opened in —",
+   "options": [
+    "1825",
+    "1911",
+    "1783",
+    "1947"
+   ],
+   "correct_index": 0,
+   "explanation": "Between Stockton and Darlington."
+  },
+  {
+   "prompt": "Aviation began in 1783 with —",
+   "options": [
+    "Hot air balloons",
+    "Jet planes",
+    "Rockets",
+    "Helicopters"
+   ],
+   "correct_index": 0,
+   "explanation": "Balloons filled with hot air."
+  },
+  {
+   "prompt": "Television and newspapers are tools of —",
+   "options": [
+    "Mass communication",
+    "Interpersonal communication only",
+    "Transport",
+    "Farming"
+   ],
+   "correct_index": 0,
+   "explanation": "They reach large numbers of people."
+  },
+  {
+   "prompt": "India's first airmail flew in —",
+   "options": [
+    "1911",
+    "1853",
+    "1947",
+    "2000"
+   ],
+   "correct_index": 0,
+   "explanation": "From Allahabad to Naini."
+  },
+  {
+   "prompt": "A modern road-making method was pioneered by —",
+   "options": [
+    "J. L. McAdam",
+    "George Stephenson",
+    "Vasco da Gama",
+    "Galileo"
+   ],
+   "correct_index": 0,
+   "explanation": "McAdam was a Scottish engineer."
+  }
+ ]
+}

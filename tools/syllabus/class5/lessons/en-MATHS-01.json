@@ -1,0 +1,153 @@
+{
+ "key": "en-MATHS-01",
+ "grade": 5,
+ "subject": "Mathematics",
+ "chapter_no": 1,
+ "lang": "en",
+ "title": "Measure Math",
+ "subtitle": "Millimetres, centimetres, grams and decimals",
+ "hero_picture": "Children measuring things in a classroom: a pencil against a ruler, a table with a measuring tape, and a bag of vegetables on a weighing scale.",
+ "sections": [
+  {
+   "heading": "Millimetres in a Centimetre",
+   "text": [
+    "A pencil is a little more than 7 centimetres long: 7 centimetres and 3 millimetres.",
+    "1 centimetre is 10 millimetres, so 1 millimetre is one tenth (1/10) of a centimetre.",
+    "3 millimetres is 3/10 of a centimetre."
+   ],
+   "points": [
+    "1 cm = 10 mm",
+    "1 mm = 1/10 cm",
+    "3 mm = 3/10 cm"
+   ],
+   "caption": "Tiny parts of a centimetre",
+   "picture": "A close-up of a pencil lying along a ruler with tiny millimetre marks, a magnifying glass showing the small divisions."
+  },
+  {
+   "heading": "Decimal Form",
+   "text": [
+    "7 centimetres and 3 millimetres is 7 3/10 centimetres. In decimal form we write 7.3 centimetres.",
+    "The dot is the decimal point. The digit after it tells the tenths.",
+    "An 8 centimetre pencil can be written 8 centimetres or 8.0 centimetres."
+   ],
+   "points": [
+    "7 3/10 cm = 7.3 cm",
+    "Decimal point",
+    "Tenths after the point"
+   ],
+   "caption": "Writing with a decimal point",
+   "picture": "A ruler where one centimetre is shown split into ten tiny equal parts, a child counting them with the tip of a pencil."
+  },
+  {
+   "heading": "Metres and Millimetres",
+   "text": [
+    "1 metre is 1000 millimetres.",
+    "A table 1 metre 25 centimetres and 4 millimetres long is 1 metre and 254 millimetres, that is 1 254/1000 metres.",
+    "In decimal form it is 1.254 metres."
+   ],
+   "points": [
+    "1 m = 1000 mm",
+    "1 m 254 mm",
+    "1.254 m"
+   ],
+   "caption": "Long lengths",
+   "picture": "A carpenter measuring a wooden table with a long tape, a child writing in a notebook beside him."
+  },
+  {
+   "heading": "Kilograms and Grams",
+   "text": [
+    "1 kilogram is 1000 grams.",
+    "5 kilograms and 375 grams is 5 375/1000 kilograms, or 5.375 kilograms.",
+    "3.275 kilograms is 3 kilograms and 275 grams, which is 3275 grams."
+   ],
+   "points": [
+    "1 kg = 1000 g",
+    "5 kg 375 g = 5.375 kg",
+    "3.275 kg = 3275 g"
+   ],
+   "caption": "Weighing with decimals",
+   "picture": "A shop weighing scale with vegetables and a pack of sugar, kilogram and small gram weights placed beside it."
+  }
+ ],
+ "rhyme": [
+  "Ten tiny millimetres make a centimetre,",
+  "A thousand grams make a kilo, sweeter,",
+  "Put a dot and write it neat,",
+  "Decimals make measuring complete!"
+ ],
+ "activity": "Measure the lengths of five things in your bag in centimetres and millimetres. Write each length in decimal form, like 14.6 centimetres.",
+ "talk": [
+  "How many millimetres are there in 4.5 centimetres?",
+  "Write 2 kilograms and 500 grams in decimal form.",
+  "Why do we need millimetres?"
+ ],
+ "summary": "One centimetre is 10 millimetres, so a millimetre is one tenth of a centimetre. 7 centimetres and 3 millimetres can be written 7 3/10 cm or 7.3 cm in decimal form. A metre is 1000 millimetres and a kilogram is 1000 grams, so 1 metre 254 millimetres is 1.254 metres and 5 kilograms 375 grams is 5.375 kilograms.",
+ "questions": [
+  {
+   "prompt": "How many millimetres make 1 centimetre?",
+   "options": [
+    "10",
+    "100",
+    "1000",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "1 cm = 10 mm."
+  },
+  {
+   "prompt": "7 cm 3 mm in decimal form is —",
+   "options": [
+    "7.3 cm",
+    "73 cm",
+    "7.03 cm",
+    "0.73 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "3 mm is 3 tenths of a centimetre."
+  },
+  {
+   "prompt": "5 kg 375 g = ?",
+   "options": [
+    "5.375 kg",
+    "53.75 kg",
+    "5.0375 kg",
+    "537.5 kg"
+   ],
+   "correct_index": 0,
+   "explanation": "375 g is 375/1000 kg."
+  },
+  {
+   "prompt": "3.275 kg in grams is —",
+   "options": [
+    "3275 g",
+    "327.5 g",
+    "32750 g",
+    "3027 g"
+   ],
+   "correct_index": 0,
+   "explanation": "3 kg = 3000 g, plus 275 g."
+  },
+  {
+   "prompt": "1 metre is how many millimetres?",
+   "options": [
+    "1000",
+    "100",
+    "10",
+    "10000"
+   ],
+   "correct_index": 0,
+   "explanation": "1 m = 100 cm = 1000 mm."
+  },
+  {
+   "prompt": "1 mm is what part of 1 cm?",
+   "options": [
+    "1/10",
+    "1/100",
+    "1/2",
+    "1/1000"
+   ],
+   "correct_index": 0,
+   "explanation": "A centimetre has 10 equal millimetres."
+  }
+ ]
+}

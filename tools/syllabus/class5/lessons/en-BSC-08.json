@@ -1,0 +1,168 @@
+{
+ "key": "en-BSC-08",
+ "grade": 5,
+ "subject": "Basic Science",
+ "chapter_no": 8,
+ "lang": "en",
+ "title": "Seeds of Life",
+ "subtitle": "Germination, seed dispersal, roots and leaves",
+ "hero_picture": "A child holding a small pot with a fresh green seedling, surrounded by many kinds of seeds on a mat: beans, green gram, jackfruit seeds, cashew, corn, tamarind and a coconut.",
+ "sections": [
+  {
+   "heading": "What a Seed Needs",
+   "text": [
+    "Only living seeds germinate. Seeds of beans, green gram and jackfruit all carry new life.",
+    "Experiments with four glasses show that water is necessary for germination, but soil and sunlight are not.",
+    "Besides water, seeds also need air and a suitable temperature."
+   ],
+   "points": [
+    "Living seeds germinate",
+    "Water, air, right temperature",
+    "Soil and sunlight not needed to sprout"
+   ],
+   "caption": "Testing what seeds need",
+   "picture": "Seed germination experiment: four glasses of green gram seeds on a windowsill, one with soil, water and light growing well, one dry with no sprouts, one in a steel glass, one on wet cotton sprouting."
+  },
+  {
+   "heading": "Life Inside the Seed",
+   "text": [
+    "The seed soaks water and the seed coat bursts. First the radicle comes out and becomes the root; then the plumule becomes the stem and leaves.",
+    "Until the plant makes its own food, it uses food stored in the cotyledons. A pea has two cotyledons; corn has one and stores food in the endosperm.",
+    "Some plants grow without seeds: pagoda flower from roots and the miracle leaf plant from leaves. Hydroponics grows plants without soil."
+   ],
+   "points": [
+    "Radicle → root, plumule → shoot",
+    "Food stored in cotyledons",
+    "One or two cotyledons"
+   ],
+   "caption": "A seed wakes up",
+   "picture": "Inside a germinating seed: a big green gram sprout with a root going down and a shoot coming up, two fleshy seed halves (cotyledons) open, and a corn grain sprouting beside it."
+  },
+  {
+   "heading": "Seeds Travel",
+   "text": [
+    "Seed dispersal is how seeds reach new places away from the mother plant.",
+    "Birds eat fruits and drop seeds; coconuts float on water; milkweed seeds fly with silky hair; sticky seeds cling to animals and clothes; some pods burst open.",
+    "If all seeds fell under the mother plant, they would not get enough water, light and minerals."
+   ],
+   "points": [
+    "Seed dispersal",
+    "Animals, water, wind, bursting",
+    "Room to grow"
+   ],
+   "caption": "Seeds on a journey",
+   "picture": "Seed dispersal: a bird eating a ripe Malabar plum, a coconut floating on water, milkweed seeds with silky hair flying in the wind, sticky grass seeds on a child's dress, a pod bursting open."
+  },
+  {
+   "heading": "Leaves and Roots",
+   "text": [
+    "Leaves with a net of veins have reticulate venation; leaves with veins running side by side have parallel venation.",
+    "The jackfruit tree has a tap root system; grass has a fibrous root system.",
+    "Some roots grow from stems: prop roots, stilt roots, clinging roots and breathing roots (pneumatophores)."
+   ],
+   "points": [
+    "Reticulate and parallel venation",
+    "Tap root and fibrous root",
+    "Special roots from stems"
+   ],
+   "caption": "Veins and roots",
+   "picture": "Leaves and roots side by side: a leaf with a net of veins above a jackfruit sapling with a big tap root, and a long grass leaf with straight parallel veins above a clump of fibrous roots."
+  },
+  {
+   "heading": "Monocots, Dicots and Saving Plants",
+   "text": [
+    "Monocot plants have one cotyledon, fibrous roots, unbranched stems and parallel venation, like grass and coconut.",
+    "Dicot plants have two cotyledons, a tap root, branched stems and reticulate venation, like mango and jackfruit.",
+    "Plants such as thumba are becoming rare. Protecting their natural habitats saves them from extinction."
+   ],
+   "points": [
+    "Monocot: one cotyledon",
+    "Dicot: two cotyledons",
+    "Protect habitats from extinction"
+   ],
+   "caption": "Let us save our plants",
+   "picture": "Children planting saplings of rare native plants in a school biodiversity garden, a thumba plant with white flowers, butterflies around."
+  }
+ ],
+ "rhyme": [
+  "A little seed asleep in the ground,",
+  "Drinks some water without a sound,",
+  "Root goes down and shoot goes high,",
+  "Birds and wind will help it fly!"
+ ],
+ "activity": "Germinate green gram seeds on wet cotton. Record the changes for five days with drawings in your science diary, then plant the sprouts in soil.",
+ "talk": [
+  "Why don't all seeds fall and grow under the mother plant?",
+  "How is a monocot different from a dicot?",
+  "Which plants are becoming rare in your area?"
+ ],
+ "summary": "Seeds need water, air and a suitable temperature to germinate. The radicle becomes the root and the plumule the shoot, and the young plant feeds on food stored in the cotyledons or endosperm. Seeds are dispersed by animals, water, wind and bursting pods. Leaves have reticulate or parallel venation and roots are tap or fibrous; monocots have one cotyledon and dicots two. Protecting natural habitats saves plants from extinction.",
+ "questions": [
+  {
+   "prompt": "Which is necessary for a seed to germinate?",
+   "options": [
+    "Water",
+    "Soil",
+    "Sunlight",
+    "Fertiliser"
+   ],
+   "correct_index": 0,
+   "explanation": "Experiments show water is needed; soil and sunlight are not."
+  },
+  {
+   "prompt": "The part of the seed that becomes the root is the —",
+   "options": [
+    "Radicle",
+    "Plumule",
+    "Cotyledon",
+    "Endosperm"
+   ],
+   "correct_index": 0,
+   "explanation": "The radicle grows down into the root."
+  },
+  {
+   "prompt": "How does a coconut get dispersed?",
+   "options": [
+    "By floating on water",
+    "By bursting",
+    "With silky hair",
+    "By sticking to animals"
+   ],
+   "correct_index": 0,
+   "explanation": "Its air-filled husk helps it float."
+  },
+  {
+   "prompt": "Grass has which root system?",
+   "options": [
+    "Fibrous root",
+    "Tap root",
+    "Prop root",
+    "No roots"
+   ],
+   "correct_index": 0,
+   "explanation": "Grass has many fibre-like roots."
+  },
+  {
+   "prompt": "A plant with one cotyledon is a —",
+   "options": [
+    "Monocot",
+    "Dicot",
+    "Parasite",
+    "Epiphyte"
+   ],
+   "correct_index": 0,
+   "explanation": "Monocots have one cotyledon."
+  },
+  {
+   "prompt": "Leaves with a net of veins have —",
+   "options": [
+    "Reticulate venation",
+    "Parallel venation",
+    "No veins",
+    "Stomata only"
+   ],
+   "correct_index": 0,
+   "explanation": "A net-like arrangement is reticulate venation."
+  }
+ ]
+}

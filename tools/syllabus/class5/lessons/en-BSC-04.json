@@ -1,0 +1,168 @@
+{
+ "key": "en-BSC-04",
+ "grade": 5,
+ "subject": "Basic Science",
+ "chapter_no": 4,
+ "lang": "en",
+ "title": "Diverse Organisms",
+ "subtitle": "Insects, fishes, amphibians, reptiles, birds and mammals",
+ "hero_picture": "A lively Kerala garden and pond full of different creatures: butterflies on flowers, ants carrying food, a frog by the pond, fish in water, a lizard on a wall, birds in a tree and a cow nearby.",
+ "sections": [
+  {
+   "heading": "Eggs, Larvae and Nymphs",
+   "text": [
+    "Many worms hatch from insect eggs. A butterfly goes through egg, larva (caterpillar), pupa and adult stages.",
+    "The antlion larva makes funnel-shaped pits in sand to trap ants, then becomes a pupa and a winged adult.",
+    "A cockroach's young are nymphs. They shed their outer shell many times as they grow."
+   ],
+   "points": [
+    "Egg → larva → pupa → adult",
+    "Antlion traps ants",
+    "Cockroach nymphs moult"
+   ],
+   "caption": "Insects change as they grow",
+   "picture": "Life cycles of insects: a butterfly's eggs, caterpillar, pupa and adult; an antlion's funnel pit in sand; a cockroach with its small nymphs, arranged in gentle circles."
+  },
+  {
+   "heading": "Insects: Pests and Friends",
+   "text": [
+    "Some larvae, like the yellow stem borer, harm crops. Farmers grow marigolds between crops to keep pests away.",
+    "Plants make strong-smelling chemicals to protect themselves; that is why spices like pepper, clove and cardamom are aromatic.",
+    "Many small creatures clean our surroundings by eating dead matter. Butterflies need nectar plants and host plants for their caterpillars."
+   ],
+   "points": [
+    "Pests harm crops",
+    "Marigold keeps pests away",
+    "Butterflies need host plants"
+   ],
+   "caption": "Butterfly garden",
+   "picture": "A butterfly garden: a Common Crow and a Plain Tiger butterfly on nectar flowers, a caterpillar eating a host plant leaf, marigolds planted between vegetables."
+  },
+  {
+   "heading": "Ants Work Together",
+   "text": [
+    "Ants live as a community in colonies.",
+    "Different ants lay eggs, collect food and protect the colony. This is division of labour.",
+    "Winged male and female ants fly out of their colonies to start new ones. Insects have six legs, antennae and a hard outer covering."
+   ],
+   "points": [
+    "Ants live in colonies",
+    "Division of labour",
+    "Insects: six legs, antennae"
+   ],
+   "caption": "Teamwork in the ant colony",
+   "picture": "An ant colony: worker ants carrying food in a line, soldier ants guarding, a queen ant laying eggs inside a tunnel, and winged ants flying out."
+  },
+  {
+   "heading": "Fishes, Amphibians and Reptiles",
+   "text": [
+    "In the monsoon, fish swim into fields and streams to lay eggs. This is the floodplain breeding run (Oothakayattam); catching fish then is illegal.",
+    "A frog grows from eggs into tadpoles that breathe in water and then into a frog. Amphibians live both on land and in water; caecilians are amphibians too.",
+    "Reptiles like lizards, snakes and tortoises lay eggs. Most snakes are non-venomous; in case of a snakebite, keep calm and go to hospital immediately."
+   ],
+   "points": [
+    "Oothakayattam: fish breeding run",
+    "Frog: egg → tadpole → frog",
+    "Reptiles; snakebite first aid"
+   ],
+   "caption": "Water, land and both",
+   "picture": "Fishes, frogs and reptiles: fish swimming up into a flooded paddy field in the monsoon, a frog's life cycle from eggs and tadpoles to a frog, a tortoise and a harmless green vine snake."
+  },
+  {
+   "heading": "Birds, Mammals and Saving Creatures",
+   "text": [
+    "Birds have feathers and lay eggs. Mammals give birth to young ones and feed them milk; bats and whales are mammals too.",
+    "Fishes, amphibians, reptiles, birds and mammals have a backbone.",
+    "Human activities that destroy habitats push creatures like the pangolin towards extinction. Superstitions about owls and blind snakes harm them too. Let us protect their homes."
+   ],
+   "points": [
+    "Mammals feed milk",
+    "Animals with backbones",
+    "Protect habitats, avoid superstitions"
+   ],
+   "caption": "Let all creatures live",
+   "picture": "Children planting trees around a pond to protect creatures, a pangolin, a star tortoise and a barn owl peeping out safely, a forest in the background."
+  }
+ ],
+ "rhyme": [
+  "Caterpillar munches, then sleeps in a case,",
+  "Out comes a butterfly with colourful grace,",
+  "Ants share work and frogs hop free,",
+  "Every creature counts, for you and me!"
+ ],
+ "activity": "Observe ants near your home for ten minutes. Note how they carry food, where they go and how they meet each other. Make a small booklet with drawings.",
+ "talk": [
+  "Why is fishing banned during the floodplain breeding run?",
+  "How do ants share their work?",
+  "What should we do if someone is bitten by a snake?"
+ ],
+ "summary": "Many insects hatch as larvae and change through pupa to adult, while cockroach nymphs grow by moulting. Some larvae are pests, and farmers use plants like marigold to keep them away; butterflies need nectar and host plants. Ants live in colonies with division of labour. Fish migrate to breed in the monsoon (Oothakayattam), frogs grow from tadpoles, and reptiles lay eggs. Birds have feathers, mammals feed milk, and we must protect habitats and avoid superstitions to save creatures from extinction.",
+ "questions": [
+  {
+   "prompt": "The young one of a cockroach is called a —",
+   "options": [
+    "Nymph",
+    "Tadpole",
+    "Pupa",
+    "Calf"
+   ],
+   "correct_index": 0,
+   "explanation": "Cockroach young are nymphs."
+  },
+  {
+   "prompt": "Which plant is grown between crops to keep pests away?",
+   "options": [
+    "Marigold",
+    "Grass",
+    "Coconut",
+    "Lotus"
+   ],
+   "correct_index": 0,
+   "explanation": "Marigold's chemicals keep some pests away."
+  },
+  {
+   "prompt": "Mammals are animals that —",
+   "options": [
+    "Feed milk to their young",
+    "Lay eggs in water only",
+    "Have six legs",
+    "Have no backbone"
+   ],
+   "correct_index": 0,
+   "explanation": "Mammals give birth and feed milk."
+  },
+  {
+   "prompt": "The young one of a frog is a —",
+   "options": [
+    "Tadpole",
+    "Nymph",
+    "Caterpillar",
+    "Chick"
+   ],
+   "correct_index": 0,
+   "explanation": "Tadpoles live in water and grow into frogs."
+  },
+  {
+   "prompt": "Sharing of tasks among ants is called —",
+   "options": [
+    "Division of labour",
+    "Seed dispersal",
+    "Photosynthesis",
+    "Migration"
+   ],
+   "correct_index": 0,
+   "explanation": "Different ants do different jobs."
+  },
+  {
+   "prompt": "In case of a snakebite we should —",
+   "options": [
+    "Take the person to hospital quickly",
+    "Cut the bite site",
+    "Suck out the venom",
+    "Make the person run"
+   ],
+   "correct_index": 0,
+   "explanation": "Keep calm and get to hospital immediately."
+  }
+ ]
+}

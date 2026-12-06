@@ -1,0 +1,153 @@
+{
+ "key": "en-SS-03",
+ "grade": 5,
+ "subject": "Social Science",
+ "chapter_no": 3,
+ "lang": "en",
+ "title": "Towards Equality",
+ "subtitle": "Income differences, social inequality and schemes for equality",
+ "hero_picture": "A grandfather explaining to children why families have ration cards of different colours, a Kerala village with big and small houses in the background.",
+ "sections": [
+  {
+   "heading": "Different Incomes",
+   "text": [
+    "Families get ration cards of different colours based on their income.",
+    "Families can be grouped as high-income, moderate-income and low-income families.",
+    "Income depends on the kind of employment, education, assets and opportunities."
+   ],
+   "points": [
+    "Ration cards by income",
+    "High, moderate, low income",
+    "Causes of income difference"
+   ],
+   "caption": "Why incomes differ",
+   "picture": "Different families in a village: a large house with a car, a modest tiled house, and a small hut near the sea, with families in front of each."
+  },
+  {
+   "heading": "Social Inequality in History",
+   "text": [
+    "In the past, some social groups faced discrimination because of caste.",
+    "The Upper Cloth Protest (Melmundu Samaram) was led by women of South Travancore from the early nineteenth century for the right to wear upper cloth.",
+    "Such struggles helped change unjust customs."
+   ],
+   "points": [
+    "Caste discrimination",
+    "Upper Cloth Protest",
+    "Struggles for rights"
+   ],
+   "caption": "The fight for dignity",
+   "picture": "Women of South Travancore in the nineteenth century standing together bravely, symbolising the Upper Cloth Protest, a temple town behind them."
+  },
+  {
+   "heading": "Problems People Face",
+   "text": [
+    "Shanti's family lives near the sea and fears the rough sea because they have no safe house.",
+    "Lack of jobs, education, health care and housing keeps some families poor.",
+    "Equality means everyone gets equal opportunities and a dignified life."
+   ],
+   "points": [
+    "No safe house",
+    "Lack of opportunities",
+    "Equal opportunities for all"
+   ],
+   "caption": "Every family matters",
+   "picture": "A coastal family living near a rough sea worried about their house, and a new safe house being built under a housing scheme."
+  },
+  {
+   "heading": "Schemes for Equality",
+   "text": [
+    "Scholarships such as pre-matric scholarships help students study.",
+    "The LIFE Mission aims to give safe and decent houses to the homeless and landless in Kerala.",
+    "The National Rural Employment Guarantee Scheme gives work to rural adults above 18 years. Such schemes move society towards equality."
+   ],
+   "points": [
+    "Scholarships",
+    "LIFE Mission houses",
+    "Rural employment guarantee"
+   ],
+   "caption": "Help for those in need",
+   "picture": "Workers digging a pond under a rural employment scheme, children receiving scholarships at school, a smiling community."
+  }
+ ],
+ "rhyme": [
+  "Big house, small house, all the same,",
+  "Every family deserves its name,",
+  "Schools and homes and work for all,",
+  "Equality helps everyone stand tall!"
+ ],
+ "activity": "Interview a ward member about schemes in your panchayat that help poor families. Make a chart of the schemes and who they help.",
+ "talk": [
+  "Why do some families earn less than others?",
+  "What was the Upper Cloth Protest?",
+  "How does the LIFE Mission help people?"
+ ],
+ "summary": "Families have different incomes and are grouped as high-, moderate- and low-income families; ration cards differ by colour. Income depends on employment, education and assets. In the past, caste discrimination denied people rights, and women of South Travancore led the Upper Cloth Protest for the right to wear upper cloth. Some families lack safe houses and opportunities. Scholarships, the LIFE Mission and the rural employment guarantee scheme help society move towards equality.",
+ "questions": [
+  {
+   "prompt": "The Upper Cloth Protest was led by women of —",
+   "options": [
+    "South Travancore",
+    "Delhi",
+    "Assam",
+    "Goa"
+   ],
+   "correct_index": 0,
+   "explanation": "From the early nineteenth century."
+  },
+  {
+   "prompt": "The LIFE Mission gives —",
+   "options": [
+    "Safe houses",
+    "Free cars",
+    "Mobile phones",
+    "Holidays"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a complete housing scheme in Kerala."
+  },
+  {
+   "prompt": "Ration cards of different colours are based on —",
+   "options": [
+    "Family income",
+    "Favourite colour",
+    "Number of pets",
+    "House colour"
+   ],
+   "correct_index": 0,
+   "explanation": "Income decides the card type."
+  },
+  {
+   "prompt": "The rural employment guarantee scheme is for rural people aged —",
+   "options": [
+    "18 and above",
+    "Below 10",
+    "Only 60 and above",
+    "Only children"
+   ],
+   "correct_index": 0,
+   "explanation": "It gives work to rural adults."
+  },
+  {
+   "prompt": "Equality means —",
+   "options": [
+    "Equal opportunities for all",
+    "Some get everything",
+    "Only the rich get help",
+    "No one gets help"
+   ],
+   "correct_index": 0,
+   "explanation": "Everyone deserves a dignified life."
+  },
+  {
+   "prompt": "Which helps students continue studying?",
+   "options": [
+    "Scholarships",
+    "Traffic jams",
+    "Floods",
+    "Pollution"
+   ],
+   "correct_index": 0,
+   "explanation": "Scholarships support education."
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "key": "en-SS-11",
+ "grade": 5,
+ "subject": "Social Science",
+ "chapter_no": 11,
+ "lang": "en",
+ "title": "People, by the People",
+ "subtitle": "Democracy at home, school and in government",
+ "hero_picture": "A children's student parliament in a panchayat hall, children raising hands to speak, panchayat members listening, posters of a clean village on the wall.",
+ "sections": [
+  {
+   "heading": "A Student Parliament",
+   "text": [
+    "At Manchadimala, a student parliament of children from the panchayat asked for footpaths, drain covers, street lights and waste disposal.",
+    "Panchayats, municipalities and corporations discuss and decide on local development.",
+    "When people's needs are heard and acted upon, that is democracy at work."
+   ],
+   "points": [
+    "Children raise demands",
+    "Local bodies decide",
+    "People's voice matters"
+   ],
+   "caption": "Children speak up",
+   "picture": "Village development works: a new footpath, covered drains, street lights and a waste collection point, children and elders watching."
+  },
+  {
+   "heading": "Roots of Democracy",
+   "text": [
+    "Early democracy began in ancient Greece, where citizens gathered and decided together.",
+    "In a direct democracy, people take decisions themselves. Grama sabhas and ward sabhas let all people take part in local decisions.",
+    "In an indirect or representative democracy, people elect representatives who rule on their behalf, like members of the Kerala Legislative Assembly."
+   ],
+   "points": [
+    "Greece: early democracy",
+    "Direct: grama sabha",
+    "Representative: elected members"
+   ],
+   "caption": "Two types of democracy",
+   "picture": "A grama sabha meeting under a big tree in a Kerala village, people of all ages sitting and voicing their views."
+  },
+  {
+   "heading": "Elections",
+   "text": [
+    "Universal adult franchise gives the right to vote to every adult without discrimination.",
+    "In India the voting age was 21 until 1989; now it is 18.",
+    "Elections go through stages: notification, nominations, scrutiny, withdrawal, campaign, polling and counting of votes."
+   ],
+   "points": [
+    "Every adult can vote",
+    "Voting age: 18",
+    "Stages of election"
+   ],
+   "caption": "Your vote, your voice",
+   "picture": "An election day: people standing in a queue at a polling booth, a woman showing her inked finger, a child holding a parent's hand."
+  },
+  {
+   "heading": "Democracy in Daily Life",
+   "text": [
+    "Democracy at home means taking decisions after hearing everyone's opinion.",
+    "In school, it means considering children's opinions and giving equal opportunities, like choosing the study tour place together.",
+    "In public life, keeping public places clean and respecting others' rights is part of democracy."
+   ],
+   "points": [
+    "Family decisions together",
+    "Equal chances at school",
+    "Respect public places"
+   ],
+   "caption": "Living democratically",
+   "picture": "A family discussing a decision together at the dining table, and children raising hands to vote in a classroom."
+  }
+ ],
+ "rhyme": [
+  "Raise your hand and speak your mind,",
+  "Listen to others, be fair and kind,",
+  "Vote at eighteen, choose with care,",
+  "Democracy lives everywhere!"
+ ],
+ "activity": "Hold a class election for a class leader with nomination, campaign, secret ballot and counting. Then discuss how it felt.",
+ "talk": [
+  "How is a grama sabha different from the Legislative Assembly?",
+  "Why is the right to vote important?",
+  "How can your family make decisions democratically?"
+ ],
+ "summary": "A student parliament shows how people's demands lead to local development by panchayats and municipalities. Democracy began in ancient Greece. In direct democracy, people decide themselves, as in grama sabhas; in representative democracy, elected members rule for the people, as in the Kerala Legislative Assembly. Universal adult franchise gives every adult aged 18 or above the right to vote, and elections go through set stages. Democracy is practised at home, at school and in public life.",
+ "questions": [
+  {
+   "prompt": "The minimum voting age in India now is —",
+   "options": [
+    "18",
+    "21",
+    "16",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "It was lowered from 21 to 18 in 1989."
+  },
+  {
+   "prompt": "A meeting where all villagers take part in local decisions is the —",
+   "options": [
+    "Grama sabha",
+    "Parliament",
+    "Court",
+    "Cinema"
+   ],
+   "correct_index": 0,
+   "explanation": "Grama sabhas are direct democracy."
+  },
+  {
+   "prompt": "Democracy in which elected members rule for the people is —",
+   "options": [
+    "Representative democracy",
+    "Direct democracy",
+    "Monarchy",
+    "No democracy"
+   ],
+   "correct_index": 0,
+   "explanation": "Also called indirect democracy."
+  },
+  {
+   "prompt": "Early democracy began in —",
+   "options": [
+    "Greece",
+    "Antarctica",
+    "the Moon",
+    "the Sahara"
+   ],
+   "correct_index": 0,
+   "explanation": "Citizens of ancient Greece decided together."
+  },
+  {
+   "prompt": "The right of every adult to vote is —",
+   "options": [
+    "Universal adult franchise",
+    "Child labour",
+    "Taxation",
+    "Census"
+   ],
+   "correct_index": 0,
+   "explanation": "No one is left out."
+  },
+  {
+   "prompt": "Which is the last stage of an election?",
+   "options": [
+    "Counting of votes",
+    "Notification",
+    "Nomination",
+    "Campaign"
+   ],
+   "correct_index": 0,
+   "explanation": "Votes are counted at the end."
+  }
+ ]
+}

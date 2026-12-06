@@ -1,0 +1,153 @@
+{
+ "key": "en-SS-05",
+ "grade": 5,
+ "subject": "Social Science",
+ "chapter_no": 5,
+ "lang": "en",
+ "title": "The Law and The Society",
+ "subtitle": "Rules, laws, child rights, police and courts",
+ "hero_picture": "Children playing the traditional game 'Kulam Kara' in a school yard, a teacher watching, a zebra crossing and traffic signal outside the school gate.",
+ "sections": [
+  {
+   "heading": "Rules Everywhere",
+   "text": [
+    "Games like Kulam Kara have rules; if we break them, the game cannot go on fairly.",
+    "Schools have rules like following the timetable and wearing the uniform.",
+    "Long ago, social norms and customs guided society; many have changed over time into written laws."
+   ],
+   "points": [
+    "Games have rules",
+    "School rules",
+    "Norms became laws"
+   ],
+   "caption": "Why rules matter",
+   "picture": "Children following school rules: wearing uniforms, standing in line at the assembly, arriving on time with a clock in the background (no numbers)."
+  },
+  {
+   "heading": "Road Safety and Cyber Laws",
+   "text": [
+    "Road safety laws make traffic smooth: wear helmets and seatbelts, follow signals and use zebra crossings, foot-over bridges and underpasses.",
+    "Obeying traffic rules keeps us and others safe.",
+    "The Information Technology Act, 2000 protects people in the cyber world."
+   ],
+   "points": [
+    "Helmets and seatbelts",
+    "Cross at zebra crossings",
+    "IT Act 2000"
+   ],
+   "caption": "Safe on roads and online",
+   "picture": "Road safety: children crossing at a zebra crossing with the green walking signal, a rider wearing a helmet and a car driver with a seatbelt."
+  },
+  {
+   "heading": "Laws for Children",
+   "text": [
+    "The Right to Education Act, 2009 guarantees free and compulsory education for children aged 6 to 14.",
+    "The National and State Commissions for Protection of Child Rights protect children's rights.",
+    "The POCSO Act, 2012 protects all children from sexual offences. Children in trouble can call the Childline, 1098."
+   ],
+   "points": [
+    "RTE Act 2009: ages 6–14",
+    "Child rights commissions",
+    "POCSO Act and Childline 1098"
+   ],
+   "caption": "Laws that protect children",
+   "picture": "Children studying happily in a classroom, symbolising the right to education, a poster of a smiling child with books (no text)."
+  },
+  {
+   "heading": "Police and Courts",
+   "text": [
+    "The police maintain law and order.",
+    "Courts settle disputes and give punishments.",
+    "The Supreme Court is the highest court of India; the High Court is the highest court of a state."
+   ],
+   "points": [
+    "Police keep order",
+    "Courts give justice",
+    "Supreme Court and High Court"
+   ],
+   "caption": "Keeping justice",
+   "picture": "A police officer helping children cross a road and a grand court building with pillars in the background."
+  }
+ ],
+ "rhyme": [
+  "Games have rules and so do we,",
+  "Helmet on and zebra see,",
+  "Laws protect us, young and old,",
+  "Follow them, be safe and bold!"
+ ],
+ "activity": "Make placards and slogans about road safety rules and hold a small awareness rally in your school with your teacher.",
+ "talk": [
+  "What would happen if no one followed traffic rules?",
+  "Which law gives you the right to education?",
+  "Whom can a child call for help?"
+ ],
+ "summary": "Games, schools and society all need rules; old customs have changed into written laws. Road safety laws and the IT Act, 2000 keep us safe on roads and online. The Right to Education Act, 2009 gives free education to children aged 6 to 14, child rights commissions protect children, and the POCSO Act, 2012 protects them from abuse; Childline is 1098. The police maintain law and order, and courts give justice, with the Supreme Court as the highest court of India.",
+ "questions": [
+  {
+   "prompt": "The Right to Education Act guarantees free education for ages —",
+   "options": [
+    "6 to 14",
+    "1 to 5",
+    "15 to 18",
+    "20 to 25"
+   ],
+   "correct_index": 0,
+   "explanation": "It was passed in 2009."
+  },
+  {
+   "prompt": "The highest court of India is the —",
+   "options": [
+    "Supreme Court",
+    "High Court",
+    "Panchayat",
+    "Police station"
+   ],
+   "correct_index": 0,
+   "explanation": "The High Court is the highest in a state."
+  },
+  {
+   "prompt": "Which law protects people in the cyber world?",
+   "options": [
+    "IT Act, 2000",
+    "RTE Act, 2009",
+    "POCSO Act, 2012",
+    "No law"
+   ],
+   "correct_index": 0,
+   "explanation": "The Information Technology Act."
+  },
+  {
+   "prompt": "Where should we cross the road?",
+   "options": [
+    "At the zebra crossing",
+    "Anywhere",
+    "Between moving cars",
+    "On a bend"
+   ],
+   "correct_index": 0,
+   "explanation": "Use zebra crossings and signals."
+  },
+  {
+   "prompt": "The Childline number is —",
+   "options": [
+    "1098",
+    "100",
+    "101",
+    "108"
+   ],
+   "correct_index": 0,
+   "explanation": "Children in trouble can call 1098."
+  },
+  {
+   "prompt": "Who maintains law and order?",
+   "options": [
+    "The police",
+    "Shopkeepers",
+    "Farmers",
+    "Tourists"
+   ],
+   "correct_index": 0,
+   "explanation": "The police keep law and order."
+  }
+ ]
+}

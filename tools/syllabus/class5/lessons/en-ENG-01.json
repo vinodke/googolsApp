@@ -1,0 +1,142 @@
+{
+ "key": "en-ENG-01",
+ "grade": 5,
+ "subject": "English",
+ "chapter_no": 1,
+ "lang": "en",
+ "title": "The Healing Touch",
+ "subtitle": "Practice, courage and kindness heal hearts",
+ "hero_picture": "A small boy in basketball shoes on a park court looking up at tall players, his brothers cheering him on, evening sunlight.",
+ "sections": [
+  {
+   "heading": "Salt in His Shoes",
+   "text": [
+    "In the story 'Salt in His Shoes' by Deloris and Roslyn Jordan, little Michael loves basketball but is shorter than the other boys.",
+    "His mother puts salt in his shoes and tells him to pray and believe he will grow; his father tells him that practice and hard work matter more than height.",
+    "Michael practises every day, and in a close game he makes the winning shot. He grows up to be the great basketball player Michael Jordan."
+   ],
+   "points": [
+    "Michael wanted to be taller",
+    "Practice matters more",
+    "Hard work wins"
+   ],
+   "caption": "Believe and practise",
+   "picture": "The boy dribbling past a tall player and making the winning shot on a park court, his brothers jumping with joy."
+  },
+  {
+   "heading": "Heroes Who Never Gave Up",
+   "text": [
+    "Rajinder Singh Rahelu had polio as a baby, yet he became a world-class powerlifter for India.",
+    "Arunima Sinha lost a leg in an accident but became the first woman amputee to climb Mount Everest.",
+    "Their lives show that courage and effort can overcome any difficulty."
+   ],
+   "points": [
+    "Rajinder Singh Rahelu",
+    "Arunima Sinha",
+    "Courage beats difficulty"
+   ],
+   "caption": "Real-life heroes",
+   "picture": "A brave athlete on crutches climbing a snowy mountain and a weightlifter in a wheelchair lifting heavy weights, both smiling with determination."
+  },
+  {
+   "heading": "You Are Not Alone",
+   "text": [
+    "A poem by Vikram Seth comforts people who are far from their loved ones at night.",
+    "It tells them that many others feel the same and share their sorrow.",
+    "Knowing that someone cares helps heal a lonely heart."
+   ],
+   "points": [
+    "Comfort for lonely hearts",
+    "Sharing sorrow",
+    "Someone cares"
+   ],
+   "caption": "A poem of comfort",
+   "picture": "A mother and father at a family dinner table talking kindly with their son, a small pinch of salt being sprinkled into his shoes as a playful family secret."
+  },
+  {
+   "heading": "The Giving Tree",
+   "text": [
+    "In Shel Silverstein's picture story, a tree loves a little boy and gives him shade, fruit, branches and finally its trunk.",
+    "As the boy grows old, he comes back with nothing left to ask but a place to rest, and the tree's stump gives him that too.",
+    "The story makes us think about selfless love and about giving back to those who care for us."
+   ],
+   "points": [
+    "A tree that kept giving",
+    "Selfless love",
+    "Give back to those who care"
+   ],
+   "caption": "Love that gives",
+   "picture": "A big apple tree giving shade, apples and branches to a boy at different ages, ending with an old man resting on its stump."
+  }
+ ],
+ "rhyme": [
+  "Practise hard and don't give in,",
+  "Every effort helps you win,",
+  "Share a smile, lend a hand,",
+  "Kindness heals across the land!"
+ ],
+ "activity": "Write a short profile of a sportsperson you admire: name, sport, a challenge they faced and how they overcame it.",
+ "talk": [
+  "What did Michael's father tell him?",
+  "Why is Arunima Sinha an inspiration?",
+  "Is the tree in 'The Giving Tree' happy at the end? Why?"
+ ],
+ "summary": "This unit is about healing through effort and kindness. In 'Salt in His Shoes', little Michael learns that practice and hard work matter more than height and wins the game. Rajinder Singh Rahelu and Arunima Sinha overcame great difficulties with courage. A poem by Vikram Seth comforts lonely people, and 'The Giving Tree' shows selfless love and reminds us to give back.",
+ "questions": [
+  {
+   "prompt": "What did Michael want to be?",
+   "options": [
+    "Taller",
+    "Richer",
+    "Faster at swimming",
+    "A singer"
+   ],
+   "correct_index": 0,
+   "explanation": "He thought height would make him a better player."
+  },
+  {
+   "prompt": "According to Michael's father, what matters more than height?",
+   "options": [
+    "Practice and hard work",
+    "Expensive shoes",
+    "Luck only",
+    "Shouting"
+   ],
+   "correct_index": 0,
+   "explanation": "Practice makes a great player."
+  },
+  {
+   "prompt": "Arunima Sinha was the first woman amputee to —",
+   "options": [
+    "Climb Mount Everest",
+    "Swim the ocean",
+    "Fly a plane",
+    "Win a chess title"
+   ],
+   "correct_index": 0,
+   "explanation": "She climbed Everest after losing a leg."
+  },
+  {
+   "prompt": "In 'The Giving Tree', what does the tree finally give the old man?",
+   "options": [
+    "Its stump to sit on",
+    "A car",
+    "Money",
+    "A new house"
+   ],
+   "correct_index": 0,
+   "explanation": "The stump becomes a resting place."
+  },
+  {
+   "prompt": "'Salt in His Shoes' is about which famous player?",
+   "options": [
+    "Michael Jordan",
+    "Sachin Tendulkar",
+    "Neeraj Chopra",
+    "P. T. Usha"
+   ],
+   "correct_index": 0,
+   "explanation": "It was written by his mother and sister."
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "key": "hi-HIN-01",
+ "grade": 5,
+ "subject": "हिंदी",
+ "chapter_no": 1,
+ "lang": "hi",
+ "title": "दुलारे पल",
+ "subtitle": "सुबह, फूल, चिड़िया और प्यारा पिल्ला",
+ "hero_picture": "A sunny Kerala morning garden with blooming buds, birds chirping on branches, a girl playing with her fluffy brown puppy.",
+ "sections": [
+  {
+   "heading": "सुबह की धूप",
+   "text": [
+    "सुबह-सुबह धूप आ गई।",
+    "क्यारी-क्यारी में कलियाँ महकीं।",
+    "ठंडी-ठंडी हवा बह रही है।"
+   ],
+   "points": [
+    "सुबह की धूप",
+    "महकती कलियाँ",
+    "ठंडी हवा"
+   ],
+   "caption": "प्यारी सुबह",
+   "picture": "Morning sunlight falling on flower beds full of colourful buds, a cool breeze moving the leaves, birds hopping and chirping."
+  },
+  {
+   "heading": "चिड़ियाँ चहकीं",
+   "text": [
+    "उड़ती-उड़ती चिड़ियाँ आईं।",
+    "चिड़ियाँ फुदक-फुदककर चहकीं।",
+    "यह चिड़िया है। चिड़िया पेड़ पर बैठी है।"
+   ],
+   "points": [
+    "चिड़ियाँ उड़ती हैं",
+    "चिड़ियाँ चहकती हैं",
+    "चिड़िया पेड़ पर है"
+   ],
+   "caption": "चहकती चिड़ियाँ",
+   "picture": "Small birds flying in and hopping on flowering branches, chirping happily in the morning light."
+  },
+  {
+   "heading": "नीतू का पिल्ला",
+   "text": [
+    "नीतू का एक पिल्ला था।",
+    "उसकी टाँगें छोटी थीं और पूँछ लंबी थी।",
+    "उसे चाय के साथ बिस्कुट खाना बहुत पसंद था।"
+   ],
+   "points": [
+    "नीतू का पिल्ला",
+    "छोटी टाँगें, लंबी पूँछ",
+    "बिस्कुट पसंद"
+   ],
+   "caption": "प्यारा पिल्ला",
+   "picture": "A little girl and her small fluffy puppy with short legs and a long tail, the puppy eating a biscuit with tea on a table."
+  },
+  {
+   "heading": "साथ-साथ",
+   "text": [
+    "पिल्ला नीतू के साथ खेलता था और पंखे के नीचे सोता था।",
+    "नीतू का बाहर जाना उसे अच्छा नहीं लगता था।",
+    "जब दोनों साथ होते, तो बहुत खुश रहते।"
+   ],
+   "points": [
+    "साथ खेलना",
+    "पंखे के नीचे सोना",
+    "साथ में खुशी"
+   ],
+   "caption": "दोस्ती के पल",
+   "picture": "The girl reading a book under a ceiling fan while her puppy sleeps beside her on the floor."
+  }
+ ],
+ "rhyme": [
+  "धूप आई, कलियाँ खिलीं,",
+  "चिड़ियाँ चहकीं, डाली हिलीं,",
+  "छोटा पिल्ला दौड़ा आया,",
+  "नीतू के संग खेल रचाया!"
+ ],
+ "activity": "अपने पालतू जानवर या पसंद के जानवर का चित्र बनाइए और उसके बारे में तीन वाक्य हिंदी में लिखिए।",
+ "talk": [
+  "सुबह क्या-क्या होता है?",
+  "नीतू के पिल्ले को क्या पसंद था?",
+  "आपको कौन-सा जानवर पसंद है?"
+ ],
+ "summary": "सुबह की धूप में कलियाँ महकती हैं, ठंडी हवा बहती है और चिड़ियाँ चहकती हैं। नीतू का एक प्यारा पिल्ला था। उसकी टाँगें छोटी और पूँछ लंबी थी। उसे बिस्कुट खाना, खेलना और पंखे के नीचे सोना पसंद था। नीतू और पिल्ला साथ-साथ बहुत खुश रहते थे।",
+ "questions": [
+  {
+   "prompt": "सुबह-सुबह क्या आ गई?",
+   "options": [
+    "धूप",
+    "रात",
+    "बारिश",
+    "बर्फ़"
+   ],
+   "correct_index": 0,
+   "explanation": "कविता में सुबह की धूप आती है।"
+  },
+  {
+   "prompt": "पिल्ला किसका था?",
+   "options": [
+    "नीतू का",
+    "अम्मा का",
+    "चिड़िया का",
+    "भालू का"
+   ],
+   "correct_index": 0,
+   "explanation": "यह नीतू का पिल्ला था।"
+  },
+  {
+   "prompt": "पिल्ले को क्या खाना पसंद था?",
+   "options": [
+    "बिस्कुट",
+    "मछली",
+    "घास",
+    "संतरा"
+   ],
+   "correct_index": 0,
+   "explanation": "उसे चाय के साथ बिस्कुट पसंद था।"
+  },
+  {
+   "prompt": "पिल्ला कहाँ सोता था?",
+   "options": [
+    "पंखे के नीचे",
+    "पेड़ पर",
+    "नदी में",
+    "छत पर"
+   ],
+   "correct_index": 0,
+   "explanation": "वह पंखे के नीचे सोता था।"
+  },
+  {
+   "prompt": "चिड़ियाँ क्या करती हैं?",
+   "options": [
+    "चहकती हैं",
+    "भौंकती हैं",
+    "दहाड़ती हैं",
+    "रँभाती हैं"
+   ],
+   "correct_index": 0,
+   "explanation": "चिड़ियाँ चहकती हैं।"
+  }
+ ]
+}

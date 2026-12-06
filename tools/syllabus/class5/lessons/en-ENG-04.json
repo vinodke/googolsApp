@@ -1,0 +1,142 @@
+{
+ "key": "en-ENG-04",
+ "grade": 5,
+ "subject": "English",
+ "chapter_no": 4,
+ "lang": "en",
+ "title": "The Wings of Dreams",
+ "subtitle": "Trying hard, enjoying nature and chasing dreams",
+ "hero_picture": "A small blue toy train engine pulling a train full of toys up a steep mountain at dawn, a city with sleeping children on the other side.",
+ "sections": [
+  {
+   "heading": "The Little Engine That Could",
+   "text": [
+    "A little train full of toys and good food is going to the children in the city on the other side of a mountain.",
+    "Her engine breaks down. A shiny new engine and a big strong engine refuse to help.",
+    "A little blue engine has never crossed the mountain, but she says 'I think I can, I think I can' and pulls the train over to the city."
+   ],
+   "points": [
+    "Toys for the children",
+    "Big engines refused",
+    "'I think I can!'"
+   ],
+   "caption": "Never give up",
+   "picture": "The little train stuck at the foot of a mountain, toys waving at a shiny new engine and a big strong engine that pass by without helping."
+  },
+  {
+   "heading": "Helping Others",
+   "text": [
+    "The little blue engine helped even though she was small.",
+    "We can help people in trouble in our own small ways.",
+    "Believing in ourselves gives us the strength to try."
+   ],
+   "points": [
+    "Small helpers matter",
+    "Help those in trouble",
+    "Self-belief gives strength"
+   ],
+   "caption": "Lend a hand",
+   "picture": "A small blue engine bravely pulling the train up the mountain, puffing hard, the toys cheering."
+  },
+  {
+   "heading": "The Beauty of Rain",
+   "text": [
+    "Longfellow's poem 'Rain in Summer' celebrates rain after dust and heat.",
+    "Rain clatters on roofs, washes the streets and cools the fields.",
+    "There are many kinds of rain: drizzle, showers, downpour, rainstorm and hailstorm."
+   ],
+   "points": [
+    "Rain after heat",
+    "Rain washes and cools",
+    "Drizzle to downpour"
+   ],
+   "caption": "How beautiful is the rain",
+   "picture": "Rain falling on a busy street and green fields, children watching from a window as the dusty road gets washed clean."
+  },
+  {
+   "heading": "Arya in the Cockpit",
+   "text": [
+    "Arya always wanted to fly. As a little girl she wanted to be a trapeze artiste, and later an astronaut like Kalpana Chawla.",
+    "She learned about the first Indian women pilots and saved money for flying school.",
+    "She studied hard for years and finally became a pilot. Dreams come true with hard work."
+   ],
+   "points": [
+    "Arya's dreams",
+    "Kalpana Chawla and women pilots",
+    "Hard work makes dreams come true"
+   ],
+   "caption": "Wings for a dream",
+   "picture": "A girl dreaming of flying: in a trapeze costume as a child, in a space suit, and finally as a pilot in an aeroplane cockpit."
+  }
+ ],
+ "rhyme": [
+  "'I think I can,' the engine said,",
+  "Up the mountain, full speed ahead,",
+  "Dream like Arya, try and see,",
+  "Hard work sets your wishes free!"
+ ],
+ "activity": "Draw a timeline of your own dreams from when you were small to now, and write what you will do to make your biggest dream come true.",
+ "talk": [
+  "Why didn't the big engines help the little train?",
+  "What did the little blue engine keep saying?",
+  "What did Arya do to become a pilot?"
+ ],
+ "summary": "This unit is about dreams and effort. In 'The Little Engine That Could', a small blue engine believes in herself and pulls a train of toys over a mountain when bigger engines refuse. Longfellow's poem celebrates the beauty of rain after heat. Arya dreams of flying, learns about Kalpana Chawla and India's first women pilots, works hard and becomes a pilot.",
+ "questions": [
+  {
+   "prompt": "What did the little blue engine keep saying?",
+   "options": [
+    "I think I can",
+    "I cannot",
+    "I am too big",
+    "I am tired"
+   ],
+   "correct_index": 0,
+   "explanation": "Self-belief helped her climb."
+  },
+  {
+   "prompt": "What was the little train carrying?",
+   "options": [
+    "Toys and good food for children",
+    "Coal",
+    "Stones",
+    "Passengers only"
+   ],
+   "correct_index": 0,
+   "explanation": "It carried toys, fruits and milk."
+  },
+  {
+   "prompt": "Which engine helped the little train?",
+   "options": [
+    "The little blue engine",
+    "The shiny new engine",
+    "The big strong engine",
+    "No engine"
+   ],
+   "correct_index": 0,
+   "explanation": "The others refused."
+  },
+  {
+   "prompt": "Arya finally became a —",
+   "options": [
+    "Pilot",
+    "Trapeze artiste",
+    "Teacher",
+    "Doctor"
+   ],
+   "correct_index": 0,
+   "explanation": "She worked hard at flying school."
+  },
+  {
+   "prompt": "A very heavy fall of rain is a —",
+   "options": [
+    "Downpour",
+    "Drizzle",
+    "Sunshower",
+    "Mist"
+   ],
+   "correct_index": 0,
+   "explanation": "A drizzle is very light rain."
+  }
+ ]
+}

@@ -33,12 +33,16 @@ ENG_BY_TITLE = {}
 def key_for(medium, code, seq, title):
     if code == "MAL":
         return f"ml-MAL-{seq:02d}"
+    if code == "MAL-BT":   # Malayalam BT and Hindi: one book for both mediums, like Malayalam
+        return f"ml-MAL-BT-{seq:02d}"
+    if code == "HIN":
+        return f"hi-HIN-{seq:02d}"
     if code == "ENG":   # the Malayalam-medium English book skips some stories, so match the chapter by its title
         return ENG_BY_TITLE.get(norm(title), f"en-ENG-{seq:02d}")
     return f"{medium}-{code}-{seq:02d}"
 
 
-VIDEO_LABEL = {"ml": "വീഡിയോ: ", "en": "Video: "}
+VIDEO_LABEL = {"ml": "വീഡിയോ: ", "en": "Video: ", "hi": "वीडियो: "}
 
 
 def with_video(body, L, folder):
@@ -62,7 +66,7 @@ def main():
                    FROM curriculum.Subjects s JOIN curriculum.AcademicClasses k ON k.Id = s.ClassId
                    JOIN curriculum.Curricula c ON c.Id = k.CurriculumId JOIN curriculum.CurriculumBoards b ON b.Id = c.BoardId
                    JOIN curriculum.Chapters h ON h.SubjectId = s.Id
-                   WHERE b.Code = 'KL-SCERT' AND k.GradeNumber = %s AND s.Code IN ('MAL','ENG','MATHS','ICT','EVS')
+                   WHERE b.Code = 'KL-SCERT' AND k.GradeNumber = %s AND s.Code IN ('MAL','MAL-BT','ENG','HIN','MATHS','EVS','BSC','SS','ICT')
                    ORDER BY s.MediumLanguage, s.Sequence, h.Sequence""", (GRADE,))
     chapters = cur.fetchall()
     plan, missing = [], []

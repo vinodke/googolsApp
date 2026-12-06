@@ -1,0 +1,153 @@
+{
+ "key": "en-MATHS-03",
+ "grade": 5,
+ "subject": "Mathematics",
+ "chapter_no": 3,
+ "lang": "en",
+ "title": "Number Relations",
+ "subtitle": "Shortcuts using sums, differences and remainders",
+ "hero_picture": "A school stationery shop counter with pens, notebooks and coins, children doing quick mental calculations while buying pens.",
+ "sections": [
+  {
+   "heading": "Product of a Sum",
+   "text": [
+    "12 pens at 8 rupees: 10 pens cost 80, 2 pens cost 16, so 12 pens cost 96.",
+    "We wrote 12 × 8 = (10 + 2) × 8 = 10 × 8 + 2 × 8.",
+    "To multiply a sum by a number, multiply each part and add."
+   ],
+   "points": [
+    "Split the number",
+    "Multiply each part",
+    "Add the products"
+   ],
+   "caption": "Splitting to multiply",
+   "picture": "Twelve pens arranged as a group of ten and a group of two on a shop counter, coins grouped beside each group."
+  },
+  {
+   "heading": "Product of a Difference",
+   "text": [
+    "To find 9 × 7, think 10 × 7 = 70 and remove 1 × 7: 70 − 7 = 63.",
+    "19 × 6 = 20 × 6 − 1 × 6 = 120 − 6 = 114.",
+    "The product of a difference is the difference of the products."
+   ],
+   "points": [
+    "Round up and subtract",
+    "9 × 7 = 70 − 7",
+    "19 × 6 = 114"
+   ],
+   "caption": "Rounding to multiply",
+   "picture": "Rows of dots split into two coloured blocks showing a product split into a sum, a child drawing a line between them."
+  },
+  {
+   "heading": "Dividing a Sum",
+   "text": [
+    "78 rupees buys how many pens at 6 rupees? 60 rupees buys 10 pens and 18 rupees buys 3 more: 13 pens.",
+    "So 78 ÷ 6 = 60 ÷ 6 + 18 ÷ 6 = 10 + 3 = 13.",
+    "Similarly 108 ÷ 6 = 120 ÷ 6 − 12 ÷ 6 = 20 − 2 = 18."
+   ],
+   "points": [
+    "Split into easy parts",
+    "78 ÷ 6 = 13",
+    "Use differences too"
+   ],
+   "caption": "Splitting to divide",
+   "picture": "Pens being bought with money: piles of coins grouped into tens and a few extra, a child counting pens into thirteen."
+  },
+  {
+   "heading": "Remainders from Last Digits",
+   "text": [
+    "The remainder on dividing by 10 is the last digit: 425 = 42 × 10 + 5.",
+    "On dividing by 5: if the last digit is less than 5, it is the remainder; otherwise subtract 5 from it.",
+    "Numbers ending in 0, 2, 4, 6, 8 are divisible by 2. For division by 4, look at the last two digits."
+   ],
+   "points": [
+    "÷ 10: last digit",
+    "÷ 5 and ÷ 2: last digit",
+    "÷ 4: last two digits"
+   ],
+   "caption": "Quick remainder tricks",
+   "picture": "Numbers on blank tiles arranged in a long row, every tenth tile highlighted, a child noticing the last tile in each group of ten."
+  }
+ ],
+ "rhyme": [
+  "Split the number, multiply each,",
+  "Add them up, it's in your reach,",
+  "Look at the last digit, see,",
+  "Remainders come so easily!"
+ ],
+ "activity": "Without writing, find 15 × 8, 29 × 4 and 96 ÷ 8 using splitting. Then check with written working.",
+ "talk": [
+  "How would you find 21 × 9 in your head?",
+  "What is the remainder when 347 is divided by 10? By 5?",
+  "Is 1036 divisible by 4? How do you know quickly?"
+ ],
+ "summary": "To multiply a sum, multiply each part and add: 12 × 8 = 80 + 16 = 96. To multiply a difference, multiply each part and subtract: 19 × 6 = 120 − 6. A sum can also be divided part by part: 78 ÷ 6 = 10 + 3 = 13. The last digit gives the remainder on dividing by 10, and helps with 5 and 2; the last two digits give the remainder on dividing by 4.",
+ "questions": [
+  {
+   "prompt": "12 pens at 8 rupees cost —",
+   "options": [
+    "96 rupees",
+    "86 rupees",
+    "100 rupees",
+    "88 rupees"
+   ],
+   "correct_index": 0,
+   "explanation": "80 + 16 = 96."
+  },
+  {
+   "prompt": "19 × 6 = ?",
+   "options": [
+    "114",
+    "120",
+    "104",
+    "126"
+   ],
+   "correct_index": 0,
+   "explanation": "120 − 6 = 114."
+  },
+  {
+   "prompt": "78 ÷ 6 = ?",
+   "options": [
+    "13",
+    "12",
+    "14",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "10 + 3 = 13."
+  },
+  {
+   "prompt": "The remainder when 425 is divided by 10 is —",
+   "options": [
+    "5",
+    "2",
+    "4",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "The last digit is the remainder."
+  },
+  {
+   "prompt": "The remainder when 37 is divided by 5 is —",
+   "options": [
+    "2",
+    "3",
+    "7",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "7 − 5 = 2."
+  },
+  {
+   "prompt": "Which number is divisible by 2?",
+   "options": [
+    "38",
+    "37",
+    "39",
+    "41"
+   ],
+   "correct_index": 0,
+   "explanation": "It ends in 8, an even digit."
+  }
+ ]
+}

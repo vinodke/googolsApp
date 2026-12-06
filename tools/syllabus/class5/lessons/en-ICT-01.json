@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-01",
+ "grade": 5,
+ "subject": "ICT",
+ "chapter_no": 1,
+ "lang": "en",
+ "title": "Let's Draw and Paint",
+ "subtitle": "Drawing and colouring with KolourPaint",
+ "hero_picture": "Children in a school computer lab painting a river scene with a sailing boat on a computer screen, the same scene on paper pinned on the wall.",
+ "sections": [
+  {
+   "heading": "Painting Software",
+   "text": [
+    "Software like KolourPaint, GIMP and Krita help us draw and paint on a computer.",
+    "Dinu and friends want to draw a river with clear water, woods on its bank and a sailing boat.",
+    "Open KolourPaint and point at each tool in the Tool Box to see its name."
+   ],
+   "points": [
+    "KolourPaint, GIMP, Krita",
+    "Plan the picture",
+    "Learn the Tool Box"
+   ],
+   "caption": "Painting on the computer",
+   "picture": "A computer screen with a simple painting program showing a toolbox of icons (no text) and a blank canvas, a child holding the mouse."
+  },
+  {
+   "heading": "Draw the Frame",
+   "text": [
+    "Draw a rectangle as a frame and a line to separate the sky from the river.",
+    "Save the picture with a proper name in the right folder, or it will be lost when the computer is shut down.",
+    "Save often while you work."
+   ],
+   "points": [
+    "Rectangle frame",
+    "Line for the horizon",
+    "Save with a name"
+   ],
+   "caption": "Getting ready",
+   "picture": "A picture being drawn step by step on a screen: a horizon line, a sky area and a river area, a polygon-shaped boat outline."
+  },
+  {
+   "heading": "Draw the Boat",
+   "text": [
+    "Use the Polygon Tool to draw the boat and its sail.",
+    "The Curve Tool can curve the top of the boat and the stretched sail.",
+    "Use the Line Tool to draw lines on the sail."
+   ],
+   "points": [
+    "Polygon Tool",
+    "Curve Tool",
+    "Line Tool"
+   ],
+   "caption": "Lines and shapes",
+   "picture": "A sailing boat drawn with straight and curved lines and stripes on the sail, on a computer canvas."
+  },
+  {
+   "heading": "Light and Shade",
+   "text": [
+    "Artists use light and shade to make objects look three-dimensional.",
+    "Use the Spraycan with light colours where light is strong and darker colours where it is less.",
+    "Paint the sky, river and boat, then save your picture again."
+   ],
+   "points": [
+    "Light and shade: 3D look",
+    "Spraycan tool",
+    "Save the final picture"
+   ],
+   "caption": "Making it come alive",
+   "picture": "A painted scene with light and shade sprayed on the sky, river and boat to look three-dimensional, a child admiring it."
+  }
+ ],
+ "rhyme": [
+  "Click a tool and draw a line,",
+  "Polygon boat, a sail so fine,",
+  "Spray the light and spray the shade,",
+  "Save the picture you have made!"
+ ],
+ "activity": "Draw a sunrise over hills in KolourPaint using the Polygon, Curve and Spraycan tools. Save it with your name.",
+ "talk": [
+  "Why must we save our picture?",
+  "Which tool did you use to draw the boat?",
+  "How do light and shade help a picture?"
+ ],
+ "summary": "Painting software like KolourPaint lets us draw on a computer. We draw a frame and a horizon, save the picture with a proper name, and use the Polygon, Curve and Line tools to draw a boat. The Spraycan adds light and shade to make objects look three-dimensional.",
+ "questions": [
+  {
+   "prompt": "Which software is used for drawing and painting?",
+   "options": [
+    "KolourPaint",
+    "LibreOffice Writer",
+    "Stellarium",
+    "KGeography"
+   ],
+   "correct_index": 0,
+   "explanation": "KolourPaint is a painting program."
+  },
+  {
+   "prompt": "Which tool gives light and shade effects?",
+   "options": [
+    "Spraycan",
+    "Eraser",
+    "Text tool",
+    "Line tool"
+   ],
+   "correct_index": 0,
+   "explanation": "Spraycan sprays soft colour."
+  },
+  {
+   "prompt": "Why do we save our picture?",
+   "options": [
+    "So it is not lost when the computer is shut down",
+    "To delete it",
+    "To print automatically",
+    "To change colours"
+   ],
+   "correct_index": 0,
+   "explanation": "Unsaved work is lost."
+  },
+  {
+   "prompt": "Which tool can draw a boat with straight edges?",
+   "options": [
+    "Polygon Tool",
+    "Spraycan",
+    "Colour picker",
+    "Zoom"
+   ],
+   "correct_index": 0,
+   "explanation": "The Polygon Tool joins straight lines."
+  },
+  {
+   "prompt": "Light and shade make objects look —",
+   "options": [
+    "Three-dimensional",
+    "Invisible",
+    "Smaller",
+    "Black and white"
+   ],
+   "correct_index": 0,
+   "explanation": "They show depth."
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "key": "en-MATHS-05",
+ "grade": 5,
+ "subject": "Mathematics",
+ "chapter_no": 5,
+ "lang": "en",
+ "title": "Within Numbers",
+ "subtitle": "Multiples, factors and easy division",
+ "hero_picture": "Children exploring a big multiplication grid painted on the school wall without numbers, coloured rows and columns, a teacher pointing.",
+ "sections": [
+  {
+   "heading": "Multiples",
+   "text": [
+    "In a multiplication table, the second row has 2, 4, 6, 8 ... These are multiples of 2.",
+    "Multiples of a number are got by multiplying 1, 2, 3 ... by it.",
+    "Every natural number is a multiple of 1. 48 is a multiple of 6 because 6 × 8 = 48."
+   ],
+   "points": [
+    "Multiples: times table numbers",
+    "Multiples of 2, 3, 6...",
+    "48 = 6 × 8"
+   ],
+   "caption": "Rows of multiples",
+   "picture": "A multiplication grid of coloured squares where the second row and column are highlighted, children tracing them with fingers."
+  },
+  {
+   "heading": "Checking Multiples",
+   "text": [
+    "Is 102 a multiple of 6? Divide: 102 ÷ 6 = 17 with no remainder. Yes!",
+    "268 ÷ 6 leaves a remainder, because 44 × 6 = 264 and 45 × 6 = 270. So 268 is not a multiple of 6.",
+    "If a number divides without remainder, it is a multiple; if there is a remainder, it is not."
+   ],
+   "points": [
+    "Divide to check",
+    "No remainder: multiple",
+    "Remainder: not a multiple"
+   ],
+   "caption": "Is it a multiple?",
+   "picture": "Six children each holding eight beads in a line, showing a group of six eights, a child counting the total."
+  },
+  {
+   "heading": "Factors",
+   "text": [
+    "54 is a multiple of 6, so 6 is a factor of 54.",
+    "Factors are numbers that divide a number without remainder.",
+    "Splitting a number into factors makes multiplication easy: 16 = 2 × 2 × 2 × 2, so multiplying by 16 is doubling four times."
+   ],
+   "points": [
+    "6 is a factor of 54",
+    "Factors divide exactly",
+    "Doubling to multiply"
+   ],
+   "caption": "Numbers inside numbers",
+   "picture": "A tray of biscuits being split first into three groups and then each group shared among five children."
+  },
+  {
+   "heading": "Easy Division with Factors",
+   "text": [
+    "75 biscuits for 15 kids: 15 = 3 × 5. Divide into 3 groups (25 each), then share among 5 (5 each).",
+    "60 sweets in 12 packets: divide by 3, then by 4: 60 ÷ 3 = 20, 20 ÷ 4 = 5.",
+    "288 ÷ 16: halve four times: 144, 72, 36, 18."
+   ],
+   "points": [
+    "Divide by factors one by one",
+    "75 ÷ 15 = 5",
+    "288 ÷ 16 = 18"
+   ],
+   "caption": "Step by step",
+   "picture": "Sweets being packed into twelve packets, first split into three heaps and then each heap into four packets."
+  },
+  {
+   "heading": "Removing Common Factors",
+   "text": [
+    "To divide 90 by 18, note 90 = 9 × 2 × 5 and 18 = 9 × 2.",
+    "Remove the common factors 9 and 2 from both: the quotient is 5.",
+    "Common factors can be removed from both numbers to make division easy."
+   ],
+   "points": [
+    "Find common factors",
+    "Remove them from both",
+    "90 ÷ 18 = 5"
+   ],
+   "caption": "Cancel and divide",
+   "picture": "A child halving a pile of marbles again and again, four times, into smaller and smaller equal piles."
+  }
+ ],
+ "rhyme": [
+  "Multiples march in the times table rows,",
+  "Factors hide where the number grows,",
+  "Halve and halve, divide with ease,",
+  "Remove common factors, if you please!"
+ ],
+ "activity": "List the factors of 24 by arranging 24 beads into rectangles of different shapes. Then find 96 ÷ 12 by dividing by 3 and then by 4.",
+ "talk": [
+  "Is 91 a multiple of 7? How do you check?",
+  "Why is multiplying by 8 the same as doubling three times?",
+  "How would you divide 84 by 12 using factors?"
+ ],
+ "summary": "Multiples of a number are got by multiplying 1, 2, 3 ... by it, and every number is a multiple of 1. A number is a multiple of another if it divides without remainder. If 54 is a multiple of 6, then 6 is a factor of 54. Splitting numbers into factors makes multiplication and division easy: divide by each factor in turn, or remove common factors from both numbers.",
+ "questions": [
+  {
+   "prompt": "Which is a multiple of 6?",
+   "options": [
+    "102",
+    "100",
+    "268",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "102 ÷ 6 = 17 with no remainder."
+  },
+  {
+   "prompt": "6 is a factor of —",
+   "options": [
+    "54",
+    "50",
+    "40",
+    "34"
+   ],
+   "correct_index": 0,
+   "explanation": "54 = 6 × 9."
+  },
+  {
+   "prompt": "75 ÷ 15 = ?",
+   "options": [
+    "5",
+    "15",
+    "25",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "75 ÷ 3 = 25, then 25 ÷ 5 = 5."
+  },
+  {
+   "prompt": "288 ÷ 16 = ?",
+   "options": [
+    "18",
+    "16",
+    "24",
+    "36"
+   ],
+   "correct_index": 0,
+   "explanation": "Halve four times: 144, 72, 36, 18."
+  },
+  {
+   "prompt": "90 ÷ 18 = ?",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "Remove common factors 9 and 2."
+  },
+  {
+   "prompt": "Every natural number is a multiple of —",
+   "options": [
+    "1",
+    "2",
+    "10",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "Any number = number × 1."
+  }
+ ]
+}

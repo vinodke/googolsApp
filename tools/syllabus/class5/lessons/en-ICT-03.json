@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-03",
+ "grade": 5,
+ "subject": "ICT",
+ "chapter_no": 3,
+ "lang": "en",
+ "title": "Geometric Figures on the Computer",
+ "subtitle": "Drawing polygons with GeoGebra",
+ "hero_picture": "Children drawing geometric shapes on a computer with a maths software, a house made of polygons on the screen, a teacher smiling.",
+ "sections": [
+  {
+   "heading": "Why GeoGebra?",
+   "text": [
+    "Neena drew a house in her drawing class; it is hard to draw polygons with many sides in KolourPaint.",
+    "GeoGebra is software that helps us draw geometric figures with precise measurements.",
+    "It also helps explain mathematical ideas."
+   ],
+   "points": [
+    "Polygons are hard by hand",
+    "GeoGebra for geometry",
+    "Precise measurements"
+   ],
+   "caption": "A geometry helper",
+   "picture": "A drawing class board with a house made of triangles and rectangles, and the same house being drawn on a computer screen."
+  },
+  {
+   "heading": "Drawing Polygons",
+   "text": [
+    "The Polygon Tool draws triangles, quadrilaterals and pentagons by clicking corner points and returning to the first point.",
+    "Use the Distance or Length tool to measure the sides.",
+    "Save your constructions in order."
+   ],
+   "points": [
+    "Polygon Tool",
+    "Distance or Length tool",
+    "Save your work"
+   ],
+   "caption": "Clicking corners",
+   "picture": "A computer screen with a geometry canvas showing a triangle, a quadrilateral and a pentagon in different colours with dots at corners."
+  },
+  {
+   "heading": "Colour and Label",
+   "text": [
+    "Select a line and choose a colour from its settings.",
+    "Right-click a point and choose 'Show Label' to name it.",
+    "Colours and labels make figures clear."
+   ],
+   "points": [
+    "Change colours",
+    "Show labels",
+    "Clear figures"
+   ],
+   "caption": "Neat and clear",
+   "picture": "A coloured polygon house on a geometry screen with small measurement marks on its sides (no numbers), a child measuring with the mouse."
+  },
+  {
+   "heading": "Patterns",
+   "text": [
+    "New tiles in the school yard form beautiful geometric patterns.",
+    "Patterns need lines, circles and arcs drawn in a specific order.",
+    "Computers can create many such patterns easily."
+   ],
+   "points": [
+    "Tile patterns",
+    "Lines, circles, arcs",
+    "Computer patterns"
+   ],
+   "caption": "Beautiful patterns",
+   "picture": "Beautiful geometric tile patterns of circles and arcs on a school yard and the same patterns on a computer screen."
+  }
+ ],
+ "rhyme": [
+  "Click the corners, one by one,",
+  "Back to the first, the polygon's done,",
+  "Measure the sides, colour and name,",
+  "GeoGebra makes geometry a game!"
+ ],
+ "activity": "Draw a house in GeoGebra using the Polygon Tool. Colour it, label its corners and measure all its sides.",
+ "talk": [
+  "Why is GeoGebra better than KolourPaint for geometry?",
+  "How do you show the name of a point?",
+  "Where do you see geometric patterns around you?"
+ ],
+ "summary": "GeoGebra is software for drawing geometric figures with precise measurements. The Polygon Tool draws triangles, quadrilaterals and pentagons, and the Distance or Length tool measures sides. Lines can be coloured and points labelled with 'Show Label'. Lines, circles and arcs drawn in order make beautiful patterns.",
+ "questions": [
+  {
+   "prompt": "Which software helps draw geometric figures with precise measurements?",
+   "options": [
+    "GeoGebra",
+    "KolourPaint",
+    "LibreOffice Writer",
+    "Web browser"
+   ],
+   "correct_index": 0,
+   "explanation": "GeoGebra is for geometry."
+  },
+  {
+   "prompt": "Which GeoGebra tool draws polygons?",
+   "options": [
+    "Polygon Tool",
+    "Spraycan",
+    "Cursor",
+    "Sprite"
+   ],
+   "correct_index": 0,
+   "explanation": "Click the corners to make a polygon."
+  },
+  {
+   "prompt": "To name a point, we choose —",
+   "options": [
+    "Show Label",
+    "Delete",
+    "Print",
+    "Spraycan"
+   ],
+   "correct_index": 0,
+   "explanation": "Right-click and choose Show Label."
+  },
+  {
+   "prompt": "To measure a side, we use the —",
+   "options": [
+    "Distance or Length tool",
+    "Colour tool",
+    "Text tool",
+    "Eraser"
+   ],
+   "correct_index": 0,
+   "explanation": "It shows the length."
+  },
+  {
+   "prompt": "A five-sided polygon is a —",
+   "options": [
+    "Pentagon",
+    "Triangle",
+    "Quadrilateral",
+    "Circle"
+   ],
+   "correct_index": 0,
+   "explanation": "Penta means five."
+  }
+ ]
+}

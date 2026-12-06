@@ -1,0 +1,142 @@
+{
+ "key": "en-ENG-05",
+ "grade": 5,
+ "subject": "English",
+ "chapter_no": 5,
+ "lang": "en",
+ "title": "Tender Shoots",
+ "subtitle": "Nature, climate and planting hope",
+ "hero_picture": "A girl in Kenya planting tree saplings with her schoolmates on dry land, cattle and goats nearby, and an old Kerala man watering a mango sapling.",
+ "sections": [
+  {
+   "heading": "Nature Our Friend",
+   "text": [
+    "Nature is a good companion: birds, butterflies, trees and the moon make us happy.",
+    "In R. L. Stevenson's poem 'The Moon', the moon shines on gardens, streets, fields and harbours at night.",
+    "Cats, bats and mice enjoy the moonlight, while birds and children sleep."
+   ],
+   "points": [
+    "Nature is a friend",
+    "Stevenson's 'The Moon'",
+    "Night creatures"
+   ],
+   "caption": "Friends in nature",
+   "picture": "A child playing in moonlight in a garden with a cat, birds sleeping in trees and the moon shining on fields and harbour."
+  },
+  {
+   "heading": "Rebecca Plants Trees",
+   "text": [
+    "In a story by Olivia Wood, Rebecca lives in Maasai land in Kenya, where her family keeps cattle and farms.",
+    "When the rains fail and crops die, she learns at school about climate change.",
+    "Rebecca and her village plant trees and write to the President; her school honours her. Everyone must help protect the environment."
+   ],
+   "points": [
+    "Rains failed in Kenya",
+    "Climate change",
+    "Planting trees helps"
+   ],
+   "caption": "A girl who acted",
+   "picture": "Children planting many tree saplings around a school in Africa, elders and the principal clapping."
+  },
+  {
+   "heading": "Greta's Mission",
+   "text": [
+    "A newspaper report tells how a young girl from Stockholm, Greta, won hearts with her mission to save the planet.",
+    "Young people can raise their voices about global warming.",
+    "We can make placards and slogans for forest conservation and plant trees."
+   ],
+   "points": [
+    "Greta's mission",
+    "Young voices matter",
+    "Placards and slogans"
+   ],
+   "caption": "Speak up for the Earth",
+   "picture": "A young girl holding a placard about saving the planet, people listening to her at a gathering (no readable text on the placard)."
+  },
+  {
+   "heading": "The Honey-Mango Tree",
+   "text": [
+    "In a story by Vaikom Muhammad Basheer, a thirsty old man is given a pitcher of water.",
+    "Instead of drinking, he waters a withered mango sapling and then passes away.",
+    "The young couple care for the sapling, which grows into a tree with honey-sweet mangoes. When we plant a tree, we plant hope."
+   ],
+   "points": [
+    "The old man's last act",
+    "A sapling saved",
+    "Plant a tree, plant hope"
+   ],
+   "caption": "A tree of hope",
+   "picture": "An old man walking with great difficulty to water a withered mango sapling with a pitcher, a young couple watching in surprise."
+  }
+ ],
+ "rhyme": [
+  "The moon shines bright on field and tree,",
+  "Plant a sapling, one, two, three,",
+  "Rebecca, Greta, you and me,",
+  "Together we'll keep the Earth free!"
+ ],
+ "activity": "Plant a sapling at home or school, give it a name and record its growth every week in a diary.",
+ "talk": [
+  "What did Rebecca learn about climate change?",
+  "Why did the old man water the sapling instead of drinking?",
+  "How can children help the environment?"
+ ],
+ "summary": "This unit is about nature and hope. Stevenson's poem 'The Moon' shows nature at night. Rebecca in Kenya learns about climate change when the rains fail, and her village plants trees. Greta's mission inspires young people to speak for the planet. In Basheer's 'The Honey-Mango Tree', an old man waters a withered sapling that grows into a tree of sweet mangoes, reminding us that planting a tree is planting hope.",
+ "questions": [
+  {
+   "prompt": "Where did Rebecca live?",
+   "options": [
+    "In Kenya",
+    "In Kerala",
+    "In Sweden",
+    "In Japan"
+   ],
+   "correct_index": 0,
+   "explanation": "She lived in Maasai land in Kenya."
+  },
+  {
+   "prompt": "Who wrote 'The Honey-Mango Tree'?",
+   "options": [
+    "Vaikom Muhammad Basheer",
+    "R. L. Stevenson",
+    "Audrey Penn",
+    "Amelia Barr"
+   ],
+   "correct_index": 0,
+   "explanation": "Basheer is known as the Beypore Sultan."
+  },
+  {
+   "prompt": "What did the old man do with the water?",
+   "options": [
+    "Watered a mango sapling",
+    "Drank it all",
+    "Threw it away",
+    "Sold it"
+   ],
+   "correct_index": 0,
+   "explanation": "He saved the withered sapling."
+  },
+  {
+   "prompt": "Rebecca's village helped nature by —",
+   "options": [
+    "Planting trees",
+    "Cutting forests",
+    "Burning waste",
+    "Wasting water"
+   ],
+   "correct_index": 0,
+   "explanation": "Trees help bring back rain and shade."
+  },
+  {
+   "prompt": "Who wrote the poem 'The Moon' in this unit?",
+   "options": [
+    "R. L. Stevenson",
+    "Longfellow",
+    "Vikram Seth",
+    "Shel Silverstein"
+   ],
+   "correct_index": 0,
+   "explanation": "He also wrote Treasure Island."
+  }
+ ]
+}
