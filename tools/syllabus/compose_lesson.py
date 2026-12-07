@@ -13,6 +13,9 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont, features
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.environ.get("FONT_DIR", os.path.join(HERE, "fonts"))
+# (heading, body) fonts per script; Hindi lessons are typeset in Devanagari (Baloo 2 / Noto Sans Devanagari)
+FONT_FILES = {"mlm": ("BalooChettan2.ttf", "NotoSansMalayalam.ttf"), "deva": ("Baloo2.ttf", "NotoSansDevanagari.ttf")}
+SCRIPT = "mlm"
 assert features.check("raqm"), "Pillow needs raqm for correct Malayalam shaping"
 
 NAVY = (20, 48, 107)
@@ -22,7 +25,7 @@ ACCENTS = [((52, 120, 246), (230, 240, 255)), ((34, 160, 90), (228, 247, 236)), 
 
 
 def font(size, weight="Bold", body=False):
-    f = ImageFont.truetype(os.path.join(FONTS, "NotoSansMalayalam.ttf" if body else "BalooChettan2.ttf"), size,
+    f = ImageFont.truetype(os.path.join(FONTS, FONT_FILES[SCRIPT][1 if body else 0]), size,
                            layout_engine=ImageFont.Layout.RAQM)
     try:
         f.set_variation_by_name(weight.encode())
@@ -225,6 +228,8 @@ LABELS = {
                talk="പറയാമോ?", glance="ഒറ്റനോട്ടത്തിൽ"),
     "en": dict(key="Key points", remember="Remember", song="A song to remember", do="I will do", talk="Can you tell?",
                glance="At a glance"),
+    "hi": dict(key="मुख्य बातें", remember="याद रखें", song="याद रखने के लिए एक गीत", do="मैं करूँगा / करूँगी",
+               talk="बताओ तो?", glance="एक नज़र में"),
 }
 
 
@@ -258,6 +263,7 @@ def body_markdown(L):
 
 if __name__ == "__main__":
     L = json.load(open(sys.argv[1]))
+    SCRIPT = "deva" if L.get("lang") == "hi" else "mlm"
     out = sys.argv[3]
     os.makedirs(out, exist_ok=True)
     pics = split_grid(Image.open(sys.argv[2]))

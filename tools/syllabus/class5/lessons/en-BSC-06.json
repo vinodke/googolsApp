@@ -1,0 +1,168 @@
+{
+ "key": "en-BSC-06",
+ "grade": 5,
+ "subject": "Basic Science",
+ "chapter_no": 6,
+ "lang": "en",
+ "title": "Away from Diseases",
+ "subtitle": "Germs, vectors, hygiene and immunity",
+ "hero_picture": "A clean Kerala village street and home: a mother covering food, a child washing hands with soap at a tap, a health worker with a vaccine kit at a small health centre, and a mosquito-free tidy yard.",
+ "sections": [
+  {
+   "heading": "Communicable Diseases",
+   "text": [
+    "Some diseases spread from one person to another. They are communicable diseases, like viral fever, cold and chickenpox.",
+    "When a disease spreads across countries and affects very many people, it is a pandemic, like Covid-19.",
+    "Diseases like diabetes do not spread. They are non-communicable."
+   ],
+   "points": [
+    "Communicable: spreads",
+    "Pandemic: worldwide spread",
+    "Non-communicable: does not spread"
+   ],
+   "caption": "Some diseases spread",
+   "picture": "Tiny germs seen through a big microscope: friendly round cartoon bacteria and spiky cartoon virus shapes in a glowing circle, a child looking into the microscope."
+  },
+  {
+   "heading": "Pathogens and Helpful Microbes",
+   "text": [
+    "Most communicable diseases are caused by tiny bacteria, viruses and fungi that we cannot see with our eyes. They are pathogens.",
+    "Not all microorganisms are harmful. Good bacteria in our body help digest food.",
+    "Bacteria ferment dosa batter, and bacteria and fungi turn dead matter into soil nutrients."
+   ],
+   "points": [
+    "Pathogens cause diseases",
+    "Bacteria, viruses, fungi",
+    "Many microbes are helpful"
+   ],
+   "caption": "The tiny world of microbes",
+   "picture": "Ways diseases spread: a child coughing into a handkerchief, a housefly near uncovered sweets, a mosquito over a coconut shell with stagnant water, a puddle of dirty water."
+  },
+  {
+   "heading": "How Diseases Spread",
+   "text": [
+    "Germs spread through air, contact, food, water, soil and sewage.",
+    "Vectors like the housefly, mosquito, rat flea and bats carry germs to us.",
+    "Mosquitoes breed in plastic bags, bottles, coconut shells and stagnant water."
+   ],
+   "points": [
+    "Air, water, food, contact, soil",
+    "Vectors carry germs",
+    "Stop stagnant water"
+   ],
+   "caption": "Vectors carry germs",
+   "picture": "Children cleaning their school yard: turning over coconut shells, collecting plastic bottles into a bin, clearing a drain, a guppy fish pond nearby."
+  },
+  {
+   "heading": "Keep Clean, Stay Healthy",
+   "text": [
+    "Cover food, drink boiled water and wash fruits and vegetables before use.",
+    "Cover your nose and mouth when you cough or sneeze, use a mask and wash hands with soap.",
+    "Brush teeth at night, trim nails, bathe daily and wear footwear outside. Keep the home and school clean."
+   ],
+   "points": [
+    "Personal hygiene",
+    "Clean surroundings",
+    "Cover food, boil water"
+   ],
+   "caption": "Healthy habits every day",
+   "picture": "Good health habits: a child brushing teeth at night, trimming nails, wearing slippers outdoors, drinking boiled water from a steel glass, washing vegetables."
+  },
+  {
+   "heading": "Immunity and Vaccines",
+   "text": [
+    "Our body can fight some germs by itself. This is natural immunity.",
+    "For diseases like polio and hepatitis-B, we take vaccines to get acquired immunity.",
+    "Vaccines helped the world defeat smallpox and control polio. Healthy people are the wealth of a nation."
+   ],
+   "points": [
+    "Natural immunity",
+    "Acquired immunity through vaccines",
+    "Follow the vaccination chart"
+   ],
+   "caption": "Vaccines protect us",
+   "picture": "A cheerful vaccination day at a health centre: a nurse giving a vaccine to a smiling child, other children waiting with their parents, a vaccination card in hand."
+  }
+ ],
+ "rhyme": [
+  "Wash your hands and cover your sneeze,",
+  "Boil the water, if you please,",
+  "No still water, no mosquito's home,",
+  "Vaccines help, healthy we roam!"
+ ],
+ "activity": "Walk around your home and school. List every place where water collects and mosquitoes could breed, then clear them with an adult's help. Make a hygiene poster for your class.",
+ "talk": [
+  "Why should we cover our nose and mouth when we sneeze?",
+  "How do vectors spread diseases?",
+  "Why do we need vaccines?"
+ ],
+ "summary": "Communicable diseases spread from person to person; when they spread worldwide they become pandemics. They are caused by pathogens such as bacteria, viruses and fungi, though many microbes are helpful. Germs spread through air, contact, food, water and soil, and vectors such as mosquitoes and houseflies carry them. Personal and environmental hygiene prevent disease. Natural immunity and vaccines (acquired immunity) protect us.",
+ "questions": [
+  {
+   "prompt": "Disease-causing microorganisms are called —",
+   "options": [
+    "Pathogens",
+    "Vectors",
+    "Vaccines",
+    "Plankton"
+   ],
+   "correct_index": 0,
+   "explanation": "Pathogens cause diseases."
+  },
+  {
+   "prompt": "Which of these is a vector?",
+   "options": [
+    "Mosquito",
+    "Guppy fish",
+    "Cow",
+    "Butterfly"
+   ],
+   "correct_index": 0,
+   "explanation": "Mosquitoes carry germs to people."
+  },
+  {
+   "prompt": "Immunity we get through vaccines is —",
+   "options": [
+    "Acquired immunity",
+    "Natural immunity",
+    "Photosynthesis",
+    "Vapourisation"
+   ],
+   "correct_index": 0,
+   "explanation": "Vaccines give acquired immunity."
+  },
+  {
+   "prompt": "Where do mosquitoes breed?",
+   "options": [
+    "Stagnant water",
+    "Running hot water",
+    "Dry sand",
+    "Clean air"
+   ],
+   "correct_index": 0,
+   "explanation": "Mosquitoes lay eggs in still water."
+  },
+  {
+   "prompt": "A disease that spreads across countries is a —",
+   "options": [
+    "Pandemic",
+    "Vector",
+    "Habitat",
+    "Fungus"
+   ],
+   "correct_index": 0,
+   "explanation": "Covid-19 was a pandemic."
+  },
+  {
+   "prompt": "Which microbes help make dosa batter rise?",
+   "options": [
+    "Bacteria",
+    "Viruses",
+    "Mosquitoes",
+    "Rat fleas"
+   ],
+   "correct_index": 0,
+   "explanation": "Bacteria ferment the batter."
+  }
+ ]
+}

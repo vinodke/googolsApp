@@ -1,0 +1,168 @@
+{
+ "key": "en-MATHS-04",
+ "grade": 5,
+ "subject": "Mathematics",
+ "chapter_no": 4,
+ "lang": "en",
+ "title": "Rectangle Math",
+ "subtitle": "Perimeter and area of rectangles",
+ "hero_picture": "Children joining small coloured paper squares into rectangles on a classroom floor, some pasting coloured threads around the edges.",
+ "sections": [
+  {
+   "heading": "Width and Height",
+   "text": [
+    "Children make rectangles by joining small squares with 1 centimetre sides.",
+    "A rectangle 3 squares wide and 2 squares high has width 3 cm and height 2 cm.",
+    "Rectangles can be long and thin or nearly square."
+   ],
+   "points": [
+    "Small squares of 1 cm",
+    "Width and height",
+    "Many shapes of rectangles"
+   ],
+   "caption": "Building rectangles",
+   "picture": "Rectangles of different shapes made from small equal squares, laid in a row, a child measuring width and height with a ruler."
+  },
+  {
+   "heading": "Perimeter",
+   "text": [
+    "The length of thread needed to go around a rectangle is its perimeter.",
+    "A rectangle 6 cm by 1 cm needs 6 + 6 + 1 + 1 = 14 cm of thread.",
+    "The perimeter of a rectangle is twice the sum of its width and height: 2 × (10 + 5) = 30 cm."
+   ],
+   "points": [
+    "Perimeter: distance around",
+    "Add all four sides",
+    "2 × (width + height)"
+   ],
+   "caption": "Around the edge",
+   "picture": "A coloured thread pasted around the edge of a rectangle of squares, a child running a finger along the border."
+  },
+  {
+   "heading": "Area",
+   "text": [
+    "Two rectangles can both have perimeter 14 cm, but one has 6 squares and the other 12 inside.",
+    "The space inside is the area. A square of side 1 cm has area 1 square centimetre.",
+    "A rectangle 5 cm wide and 3 cm high holds 3 rows of 5 squares: area 15 square centimetres. Area = width × height."
+   ],
+   "points": [
+    "Area: space inside",
+    "1 square centimetre",
+    "Area = width × height"
+   ],
+   "caption": "Measuring insides",
+   "picture": "Two rectangles with the same border thread length but different numbers of small squares inside, a girl comparing them."
+  },
+  {
+   "heading": "Big Rectangles",
+   "text": [
+    "Playgrounds and rooms are measured in metres.",
+    "A square of side 1 metre has area 1 square metre.",
+    "A room 8 metres by 5 metres has area 40 square metres and perimeter 26 metres."
+   ],
+   "points": [
+    "Use metres for big things",
+    "1 square metre",
+    "8 m × 5 m = 40 sq m"
+   ],
+   "caption": "Rooms and playgrounds",
+   "picture": "A school playground marked out as a big rectangle with square tiles drawn on one corner, children standing on the tiles."
+  },
+  {
+   "heading": "Cutting and Joining",
+   "text": [
+    "An L-shape can be split into two rectangles; add their areas to get its area.",
+    "We can also cut a small rectangle from a corner of a big one and subtract the areas.",
+    "Cutting a corner reduces the area but keeps the same perimeter, as the eerkkil (coconut-leaf midrib) border shows."
+   ],
+   "points": [
+    "Split and add",
+    "Cut and subtract",
+    "Same perimeter, less area"
+   ],
+   "caption": "Shapes from rectangles",
+   "picture": "An L-shaped paper figure made by cutting a small rectangle from a bigger one, coconut-leaf midribs (eerkkil) laid along its border."
+  }
+ ],
+ "rhyme": [
+  "Around the edge, the perimeter goes,",
+  "Inside the squares, the area grows,",
+  "Width times height, count the space,",
+  "Rectangles fit in every place!"
+ ],
+ "activity": "Measure the length and width of your classroom door, table and notebook. Find the perimeter and area of each.",
+ "talk": [
+  "Can two rectangles have the same perimeter but different areas?",
+  "What is the area of a square with 10 cm sides?",
+  "How would you find the area of an L-shaped room?"
+ ],
+ "summary": "Rectangles have width and height. The distance around a rectangle is its perimeter, twice the sum of width and height. The space inside is its area, measured in square centimetres or square metres, and found by width × height. Rectangles with the same perimeter can have different areas. Shapes made from rectangles can be measured by adding or subtracting areas; cutting a corner can reduce the area without changing the perimeter.",
+ "questions": [
+  {
+   "prompt": "The perimeter of a rectangle 10 cm by 5 cm is —",
+   "options": [
+    "30 cm",
+    "15 cm",
+    "50 cm",
+    "25 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × (10 + 5) = 30."
+  },
+  {
+   "prompt": "The area of a rectangle 5 cm by 3 cm is —",
+   "options": [
+    "15 sq cm",
+    "16 sq cm",
+    "8 sq cm",
+    "30 sq cm"
+   ],
+   "correct_index": 0,
+   "explanation": "5 × 3 = 15."
+  },
+  {
+   "prompt": "The area of a square with side 1 metre is —",
+   "options": [
+    "1 square metre",
+    "4 metres",
+    "1 metre",
+    "2 square metres"
+   ],
+   "correct_index": 0,
+   "explanation": "It is the unit of area for big rectangles."
+  },
+  {
+   "prompt": "The distance around a shape is its —",
+   "options": [
+    "Perimeter",
+    "Area",
+    "Height",
+    "Width"
+   ],
+   "correct_index": 0,
+   "explanation": "Perimeter goes around the edge."
+  },
+  {
+   "prompt": "A room 8 m by 5 m has area —",
+   "options": [
+    "40 sq m",
+    "26 sq m",
+    "13 sq m",
+    "80 sq m"
+   ],
+   "correct_index": 0,
+   "explanation": "8 × 5 = 40."
+  },
+  {
+   "prompt": "Cutting a small rectangle from a corner of a bigger one —",
+   "options": [
+    "Reduces area, keeps perimeter same",
+    "Increases area",
+    "Reduces perimeter only",
+    "Changes nothing"
+   ],
+   "correct_index": 0,
+   "explanation": "The border length stays the same."
+  }
+ ]
+}

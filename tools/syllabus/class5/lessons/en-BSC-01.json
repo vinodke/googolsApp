@@ -1,0 +1,168 @@
+{
+ "key": "en-BSC-01",
+ "grade": 5,
+ "subject": "Basic Science",
+ "chapter_no": 1,
+ "lang": "en",
+ "title": "Sky Near at Hand",
+ "subtitle": "Stars, the solar system, satellites and space missions",
+ "hero_picture": "Children with a grandfather on a terrace at night looking at a starry sky with a crescent moon, a small telescope on a stand, coconut palms in silhouette.",
+ "sections": [
+  {
+   "heading": "Stories in the Stars",
+   "text": [
+    "People long ago joined nearby stars into shapes and made up stories, like the Greek story of Andromeda.",
+    "Astronomers like Galileo, Copernicus, Newton, Aryabhata and Bhaskaracharya searched for the truth behind the stories.",
+    "Farmers used the stars to know the seasons, and travellers used them to find their way."
+   ],
+   "points": [
+    "Star stories",
+    "Astronomers searched for truth",
+    "Stars guided farmers and travellers"
+   ],
+   "caption": "Stories and science of the sky",
+   "picture": "Stars joined by soft dotted lines into a hunter shape (Orion) and seven bright stars (the Saptharshi) in a deep blue night sky, children pointing up from a school star-watching camp."
+  },
+  {
+   "heading": "Constellations",
+   "text": [
+    "Groups of stars that form a shape are called constellations.",
+    "Orion, the Hunter, rises in the east at dusk in December. The Saptharshi (Great Bear) is clearly seen in the north in April.",
+    "In a star-watching camp, choose a dark place away from lights. Software like Stellarium helps us watch the sky."
+   ],
+   "points": [
+    "Constellations: star groups",
+    "Orion and Saptharshi",
+    "Watch from a dark place"
+   ],
+   "caption": "Join the stars",
+   "picture": "The Sun, the Earth and the Moon: a big glowing Sun, the blue-green Earth on its curved orbit, the grey Moon going around the Earth, faint planets further away on their orbits."
+  },
+  {
+   "heading": "The Solar System",
+   "text": [
+    "The Moon is the Earth's satellite. It has no light of its own; it reflects sunlight.",
+    "The Earth and the other planets revolve around the Sun along paths called orbits.",
+    "The Sun, its planets, their satellites and other bodies form the solar system."
+   ],
+   "points": [
+    "Moon: Earth's satellite",
+    "Planets move in orbits",
+    "The Sun is at the centre"
+   ],
+   "caption": "Our family in space",
+   "picture": "An artificial satellite with solar panels orbiting the Earth, thin signal waves reaching a mobile phone map and a weather screen below."
+  },
+  {
+   "heading": "Artificial Satellites and Rockets",
+   "text": [
+    "Human-made devices that go around the Earth are artificial satellites. They give us GPS, weather forecasts, telecommunication and maps of resources.",
+    "Rockets carry satellites into space. Thumba in Thiruvananthapuram was India's first rocket launching station (1963); Sriharikota has the Satish Dhawan Space Centre.",
+    "Vikram Sarabhai is the father of the Indian space programme."
+   ],
+   "points": [
+    "Satellites: GPS, weather, communication",
+    "Rockets launch satellites",
+    "Thumba and Sriharikota"
+   ],
+   "caption": "Satellites serve us",
+   "picture": "A rocket lifting off from a seaside launch pad with palm trees and smoke clouds, people watching from far away."
+  },
+  {
+   "heading": "Voyages to the Moon",
+   "text": [
+    "On 21 July 1969, Neil Armstrong and Buzz Aldrin of Apollo 11 first landed on the Moon.",
+    "India's Chandrayaan-1 (2008) studied the Moon. Chandrayaan-3 landed near the Moon's south pole on 23 August 2023, and its rover explored the surface.",
+    "India also has Aditya-L1 to study the Sun and Gaganyaan for human spaceflight."
+   ],
+   "points": [
+    "Apollo 11, 1969",
+    "Chandrayaan missions",
+    "Aditya-L1 and Gaganyaan"
+   ],
+   "caption": "India reaches the Moon",
+   "picture": "A lunar lander standing on the grey Moon surface near the south pole with a small six-wheeled rover rolling out, the Earth shining in the black sky."
+  }
+ ],
+ "rhyme": [
+  "Twinkle stars in patterns bright,",
+  "The Hunter rises in December's night,",
+  "Satellites circle, rockets soar,",
+  "Chandrayaan lands on the Moon's south shore!"
+ ],
+ "activity": "On a clear night, go out with an elder and find the Moon and three bright stars. Draw what you see in your Science Diary and note the date and time.",
+ "talk": [
+  "Why does the Moon glow at night?",
+  "How do artificial satellites help us every day?",
+  "Who is called the father of the Indian space programme?"
+ ],
+ "summary": "People joined stars into shapes and stories; astronomers searched for the truth. Groups of stars are constellations, like Orion and the Saptharshi. The Moon is the Earth's satellite and reflects sunlight; the planets revolve around the Sun in orbits. Artificial satellites give us GPS, weather forecasts and communication, and rockets launch them from places like Thumba and Sriharikota. Apollo 11 landed on the Moon in 1969, and India's Chandrayaan-3 landed near its south pole in 2023.",
+ "questions": [
+  {
+   "prompt": "The Moon shines because it —",
+   "options": [
+    "Reflects sunlight",
+    "Burns like a fire",
+    "Makes its own light",
+    "Is a star"
+   ],
+   "correct_index": 0,
+   "explanation": "The Moon reflects the Sun's light."
+  },
+  {
+   "prompt": "India's first rocket launching station is at —",
+   "options": [
+    "Thumba",
+    "Sriharikota",
+    "Delhi",
+    "Mumbai"
+   ],
+   "correct_index": 0,
+   "explanation": "Thumba, Thiruvananthapuram, from 1963."
+  },
+  {
+   "prompt": "Who is the father of the Indian space programme?",
+   "options": [
+    "Vikram Sarabhai",
+    "Neil Armstrong",
+    "Galileo",
+    "Newton"
+   ],
+   "correct_index": 0,
+   "explanation": "Vikram Sarabhai built India's space programme."
+  },
+  {
+   "prompt": "Which mission landed near the Moon's south pole?",
+   "options": [
+    "Chandrayaan-3",
+    "Apollo 11",
+    "Sputnik 1",
+    "Aditya-L1"
+   ],
+   "correct_index": 0,
+   "explanation": "Chandrayaan-3 landed on 23 August 2023."
+  },
+  {
+   "prompt": "A group of stars forming a shape is a —",
+   "options": [
+    "Constellation",
+    "Satellite",
+    "Rocket",
+    "Orbit"
+   ],
+   "correct_index": 0,
+   "explanation": "Orion is a constellation."
+  },
+  {
+   "prompt": "The path in which a planet moves around the Sun is its —",
+   "options": [
+    "Orbit",
+    "Satellite",
+    "Rocket",
+    "Telescope"
+   ],
+   "correct_index": 0,
+   "explanation": "Planets revolve in orbits."
+  }
+ ]
+}

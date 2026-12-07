@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-06",
+ "grade": 5,
+ "subject": "ICT",
+ "chapter_no": 6,
+ "lang": "en",
+ "title": "The Smile in the Sky",
+ "subtitle": "Watching the sky with Stellarium",
+ "hero_picture": "Children on a beach at night watching a crescent moon smiling with Venus and Jupiter beside it, a laptop showing a planetarium sky.",
+ "sections": [
+  {
+   "heading": "A Rare Sight",
+   "text": [
+    "Watching the moonlit sky is a wonderful experience.",
+    "Sometimes the crescent moon with Venus and Jupiter near it looks like a smiling face in the sky.",
+    "Rare events like eclipses do not happen every day and may not be seen from every place."
+   ],
+   "points": [
+    "Moonlit sky",
+    "The smiling sky",
+    "Rare sky events"
+   ],
+   "caption": "Wonders of the sky",
+   "picture": "A night sky with a thin crescent moon and two bright planets close together looking like a smiling face, people pointing from a rooftop."
+  },
+  {
+   "heading": "Stellarium",
+   "text": [
+    "Stellarium is desktop planetarium software that simulates the sky on a computer.",
+    "We can see the sky of any place, date and time.",
+    "It helps the whole class observe sky events together."
+   ],
+   "points": [
+    "Planetarium software",
+    "Any place, date, time",
+    "Observe together"
+   ],
+   "caption": "The sky on a computer",
+   "picture": "A laptop showing a planetarium program with a starry sky, the moon and planets on screen, children around it."
+  },
+  {
+   "heading": "Setting Place and Time",
+   "text": [
+    "Open the Location window and type the place name, like Aluva, then select it.",
+    "Use the Date/Time window to set the date and time of the event.",
+    "Search for the moon in the Search window and use 'Center on selected object' to bring it to the centre."
+   ],
+   "points": [
+    "Location window",
+    "Date/Time window",
+    "Search and centre"
+   ],
+   "caption": "Finding the smile",
+   "picture": "A computer sky simulation zooming in on the moon with a scroll wheel, the planets appearing larger on the screen."
+  },
+  {
+   "heading": "Watching an Eclipse",
+   "text": [
+    "Zoom with the mouse scroll wheel to see the moon and planets closer.",
+    "During a solar eclipse, the moon may completely hide the sun.",
+    "Change the place and time to see how an eclipse looks different from different places."
+   ],
+   "points": [
+    "Zoom with the scroll wheel",
+    "Solar eclipse",
+    "Changes with place and time"
+   ],
+   "caption": "Eclipse on screen",
+   "picture": "A solar eclipse shown on a computer screen with the moon covering the sun and a glowing ring, children watching with wonder."
+  }
+ ],
+ "rhyme": [
+  "Crescent moon and planets bright,",
+  "A smiling face in the sky at night,",
+  "Stellarium shows the sky so clear,",
+  "Place and time, the stars appear!"
+ ],
+ "activity": "Use Stellarium to see the sky over your town tonight at 8 pm. Find the moon and one bright planet and draw what you see.",
+ "talk": [
+  "What is Stellarium used for?",
+  "How do you set your own town in Stellarium?",
+  "Why can't everyone see an eclipse at the same time?"
+ ],
+ "summary": "The night sky shows wonders like the crescent moon with Venus and Jupiter looking like a smile, and rare events like eclipses. Stellarium is planetarium software that simulates the sky for any place, date and time. We set the location, date and time, search for and centre objects, zoom with the scroll wheel and watch events like a solar eclipse.",
+ "questions": [
+  {
+   "prompt": "Stellarium is —",
+   "options": [
+    "Planetarium software",
+    "A word processor",
+    "A painting tool",
+    "A game"
+   ],
+   "correct_index": 0,
+   "explanation": "It simulates the night sky."
+  },
+  {
+   "prompt": "To set your town in Stellarium, use the —",
+   "options": [
+    "Location window",
+    "Spraycan",
+    "Polygon tool",
+    "Pen down block"
+   ],
+   "correct_index": 0,
+   "explanation": "Type the place name in the Location window."
+  },
+  {
+   "prompt": "During a solar eclipse, the sun may be hidden by the —",
+   "options": [
+    "Moon",
+    "Earth",
+    "Clouds only",
+    "Stars"
+   ],
+   "correct_index": 0,
+   "explanation": "The moon comes in front of the sun."
+  },
+  {
+   "prompt": "Which tool brings a selected object to the centre?",
+   "options": [
+    "Center on selected object",
+    "Erase all",
+    "Show Label",
+    "Save as"
+   ],
+   "correct_index": 0,
+   "explanation": "It places the object in the centre."
+  },
+  {
+   "prompt": "The 'smile in the sky' was formed by the moon with —",
+   "options": [
+    "Venus and Jupiter",
+    "Two satellites",
+    "Two clouds",
+    "Two rockets"
+   ],
+   "correct_index": 0,
+   "explanation": "Two bright planets near the crescent moon."
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "key": "en-SS-04",
+ "grade": 5,
+ "subject": "Social Science",
+ "chapter_no": 4,
+ "lang": "en",
+ "title": "Wonders in the Sky and Splendours on the Earth",
+ "subtitle": "The solar system, day and night, seasons and climate",
+ "hero_picture": "Children lying on a mat in a village yard at night gazing at the moon, bright Venus and many stars, a glowing Earth-like globe beside them.",
+ "sections": [
+  {
+   "heading": "The Night Sky",
+   "text": [
+    "After the trip to Peeli's village, the friends talk about the moon and bright Venus in the night sky.",
+    "We cannot see stars in the daytime because the Sun's bright light hides them.",
+    "Planets revolve around the Sun. Dwarf planets and asteroids revolve too. Meteors are rocks that burn up as bright streaks when they enter our atmosphere."
+   ],
+   "points": [
+    "Sunlight hides the stars",
+    "Planets, dwarf planets, asteroids",
+    "Meteors: shooting stars"
+   ],
+   "caption": "Sky watching",
+   "picture": "The Sun with planets, dwarf planets and a belt of asteroids revolving around it on soft orbit lines, a meteor streaking across."
+  },
+  {
+   "heading": "Our Blue Planet",
+   "text": [
+    "Astronaut Sunita Williams said the Earth looked very beautiful from the space station.",
+    "The Earth looks blue from space because most of it is covered by water.",
+    "The Earth is spherical. As it rotates, the half facing the Sun has day and the other half has night."
+   ],
+   "points": [
+    "Earth looks blue",
+    "Earth is a sphere",
+    "Rotation: day and night"
+   ],
+   "caption": "The beautiful Earth",
+   "picture": "Day and night: the Earth half lit by the Sun and half in darkness, a child waking up on the sunny side and a child sleeping on the dark side."
+  },
+  {
+   "heading": "Seasons, Weather and Climate",
+   "text": [
+    "Kerala has rainy, winter and summer seasons; the Edavappathi rain begins with the school year.",
+    "Weather is the condition of the atmosphere at a place for a short time; climate is its average over many years.",
+    "Polar regions are snowy and very cold; tropical deserts are hot and dry. People there have adapted their food, clothes and homes."
+   ],
+   "points": [
+    "Seasons of Kerala",
+    "Weather and climate",
+    "Life in snow and desert"
+   ],
+   "caption": "Different lands, different lives",
+   "picture": "Seasons and places: monsoon rain in Kerala, snowy igloos in a polar region with people in fur clothes, and a desert with camels and an oasis."
+  },
+  {
+   "heading": "Climate Change",
+   "text": [
+    "Rising temperatures, melting ice, floods and droughts are signs of climate change.",
+    "Smoke from vehicles and factories, cutting forests and burning plastic add to it.",
+    "We can help by planting trees, using less plastic, saving electricity and using public transport or bicycles."
+   ],
+   "points": [
+    "Signs of climate change",
+    "Human causes",
+    "Actions we can take"
+   ],
+   "caption": "Let us protect the Earth",
+   "picture": "Climate change: melting ice, a flooded street and children planting trees, using bicycles and saying no to plastic."
+  }
+ ],
+ "rhyme": [
+  "Moon and Venus shining bright,",
+  "Earth turns round from day to night,",
+  "Rain and snow and desert sand,",
+  "Plant a tree and save our land!"
+ ],
+ "activity": "Keep an observation calendar for a month: note the weather each day and the shape of the moon each night.",
+ "talk": [
+  "Why can't we see stars in the daytime?",
+  "Why does the Earth look blue from space?",
+  "What can your family do to reduce climate change?"
+ ],
+ "summary": "Stars are hidden in daytime by sunlight. Planets, dwarf planets and asteroids revolve around the Sun, and meteors burn up in our atmosphere. The Earth is a blue, spherical planet, and its rotation causes day and night. Kerala has rainy, winter and summer seasons; weather is short-term while climate is the long-term average. People in polar and desert regions have adapted to their climates. Human activities cause climate change, and we can reduce it by planting trees, using less plastic and saving energy.",
+ "questions": [
+  {
+   "prompt": "Why does the Earth look blue from space?",
+   "options": [
+    "Most of it is covered by water",
+    "It is painted blue",
+    "The Sun is blue",
+    "It is made of glass"
+   ],
+   "correct_index": 0,
+   "explanation": "Oceans cover most of the Earth."
+  },
+  {
+   "prompt": "Day and night are caused by the Earth's —",
+   "options": [
+    "Rotation",
+    "Size",
+    "Colour",
+    "Moon"
+   ],
+   "correct_index": 0,
+   "explanation": "The half facing the Sun has day."
+  },
+  {
+   "prompt": "Shooting stars are actually —",
+   "options": [
+    "Meteors",
+    "Planets",
+    "Satellites",
+    "Clouds"
+   ],
+   "correct_index": 0,
+   "explanation": "They are rocks burning in the atmosphere."
+  },
+  {
+   "prompt": "The average weather of a place over many years is its —",
+   "options": [
+    "Climate",
+    "Weather",
+    "Season",
+    "Orbit"
+   ],
+   "correct_index": 0,
+   "explanation": "Weather is short-term; climate is long-term."
+  },
+  {
+   "prompt": "Which astronaut described the Earth from the space station?",
+   "options": [
+    "Sunita Williams",
+    "Vasco da Gama",
+    "Gandhiji",
+    "Newton"
+   ],
+   "correct_index": 0,
+   "explanation": "She said the Earth looked very beautiful."
+  },
+  {
+   "prompt": "Which action helps reduce climate change?",
+   "options": [
+    "Planting trees",
+    "Burning plastic",
+    "Cutting forests",
+    "Wasting electricity"
+   ],
+   "correct_index": 0,
+   "explanation": "Trees take in carbon dioxide."
+  }
+ ]
+}

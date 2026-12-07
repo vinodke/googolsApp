@@ -1,0 +1,168 @@
+{
+ "key": "en-BSC-07",
+ "grade": 5,
+ "subject": "Basic Science",
+ "chapter_no": 7,
+ "lang": "en",
+ "title": "Water and Life",
+ "subtitle": "Uses, properties and conservation of water",
+ "hero_picture": "A friendly Kerala river flowing past villages and paddy fields, children filling a pot at a well, a rainwater tank beside a house, and rain clouds over green hills.",
+ "sections": [
+  {
+   "heading": "Water for Our Homes",
+   "text": [
+    "River water is purified before it reaches our homes: debris is filtered out, waste is allowed to settle, water is strained through layers and disinfected.",
+    "Then it is stored in tanks and sent to houses.",
+    "One person uses about 120 litres of water a day for drinking, cooking, bathing, washing and sanitation."
+   ],
+   "points": [
+    "Filter, settle, strain, disinfect",
+    "Store and distribute",
+    "About 120 litres per person a day"
+   ],
+   "caption": "From river to tap",
+   "picture": "A simple water treatment plant by a river: screens catching debris, settling tanks, layered filter beds of sand and stones, a big storage tank and pipes reaching houses."
+  },
+  {
+   "heading": "Water Is Life",
+   "text": [
+    "Water is a major part of our body: blood is about 94% water and the brain about 73%.",
+    "Plants need water for photosynthesis, to carry minerals and food, and to stay firm.",
+    "Water may have no colour or smell and still have harmful bacteria. Get water tested to know it is safe."
+   ],
+   "points": [
+    "Our body is mostly water",
+    "Plants need water too",
+    "Clear water is not always pure"
+   ],
+   "caption": "All living beings need water",
+   "picture": "Water inside living things: a child drinking water, a cut-open watermelon, a green plant drawing water up from the soil, drops of water around."
+  },
+  {
+   "heading": "Float, Sink and Dissolve",
+   "text": [
+    "Wood, leaves and ice float; stone, coins and iron nails sink.",
+    "Sugar and salt dissolve in water, but oil and wax do not. The dissolving substance is the solute, water is the solvent, and together they form a solution.",
+    "Water dissolves so many things that it is called the universal solvent. Stirring, fine powder and heat make things dissolve faster."
+   ],
+   "points": [
+    "Some objects float, some sink",
+    "Solute + solvent = solution",
+    "Water: universal solvent"
+   ],
+   "caption": "Water dissolves many things",
+   "picture": "A science table experiment: glasses of water with sugar dissolving, oil floating on top in another glass, a paper boat floating, a coin sinking, a stone at the bottom."
+  },
+  {
+   "heading": "Water in Three States",
+   "text": [
+    "Ice is solid water. When heated, ice melts into water, and water boils into steam.",
+    "Wet clothes dry because water slowly turns into vapour. This is vapourisation, and it happens faster when it is hot.",
+    "Water is the only substance found naturally as solid, liquid and gas. It also keeps its level, which builders use in a level tube."
+   ],
+   "points": [
+    "Solid, liquid, gas",
+    "Vapourisation dries clothes",
+    "Water maintains its level"
+   ],
+   "caption": "Ice, water and steam",
+   "picture": "The three states of water: ice cubes melting on a plate, a steaming pot on a stove with drops under the lid, wet clothes drying on a line in the sun."
+  },
+  {
+   "heading": "Save Every Drop",
+   "text": [
+    "Most water on Earth is salty sea water. We depend on rain for fresh water.",
+    "Pollution and wasteful use are reducing fresh water. Wells dry up when water bodies dry up.",
+    "Harvest rainwater in tanks, pits and ponds so we have water even in summer. Pure water is precious; don't waste it."
+   ],
+   "points": [
+    "Fresh water comes from rain",
+    "Stop pollution and waste",
+    "Rainwater harvesting"
+   ],
+   "caption": "Pure water is precious",
+   "picture": "Rainwater harvesting: rain falling on a tiled roof, gutters leading into a covered tank and into a recharge pit beside a well, a pond with lotus flowers."
+  }
+ ],
+ "rhyme": [
+  "Rain on the roof, drip, drip, drop,",
+  "Catch it, save it, don't let it stop,",
+  "Ice and water, steam in the air,",
+  "Every drop is precious, use it with care!"
+ ],
+ "activity": "Find out how many litres of water your family uses in a day. Note one way to save water at home and try it for a week.",
+ "talk": [
+  "Why can't we drink sea water?",
+  "Why is water called the universal solvent?",
+  "How can your school harvest rainwater?"
+ ],
+ "summary": "River water is purified and distributed to homes, and each person uses about 120 litres a day. Water is essential for every life process in plants and animals, and clear water may still be unsafe. Some objects float and others sink; water dissolves many substances, so it is the universal solvent. Water exists as ice, water and vapour and keeps its level. Fresh water comes from rain, so we must prevent pollution and harvest rainwater.",
+ "questions": [
+  {
+   "prompt": "Why is water called the universal solvent?",
+   "options": [
+    "It dissolves many substances",
+    "It has no colour",
+    "It floats on oil",
+    "It is always cold"
+   ],
+   "correct_index": 0,
+   "explanation": "Water can dissolve a great many substances."
+  },
+  {
+   "prompt": "When sugar dissolves in water, the sugar is the —",
+   "options": [
+    "Solute",
+    "Solvent",
+    "Solution",
+    "Vapour"
+   ],
+   "correct_index": 0,
+   "explanation": "The substance that dissolves is the solute."
+  },
+  {
+   "prompt": "Wet clothes dry because of —",
+   "options": [
+    "Vapourisation",
+    "Photosynthesis",
+    "Freezing",
+    "Germination"
+   ],
+   "correct_index": 0,
+   "explanation": "Water slowly turns into vapour."
+  },
+  {
+   "prompt": "Which of these floats on water?",
+   "options": [
+    "Wood piece",
+    "Iron nail",
+    "Coin",
+    "Stone"
+   ],
+   "correct_index": 0,
+   "explanation": "Wood floats; the others sink."
+  },
+  {
+   "prompt": "Solid form of water is —",
+   "options": [
+    "Ice",
+    "Steam",
+    "Rain",
+    "Vapour"
+   ],
+   "correct_index": 0,
+   "explanation": "Ice is water in solid form."
+  },
+  {
+   "prompt": "Collecting rain in tanks and pits is called —",
+   "options": [
+    "Rainwater harvesting",
+    "Seed dispersal",
+    "Vaccination",
+    "Food chain"
+   ],
+   "correct_index": 0,
+   "explanation": "Rainwater harvesting saves water for summer."
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "key": "en-SS-08",
+ "grade": 5,
+ "subject": "Social Science",
+ "chapter_no": 8,
+ "lang": "en",
+ "title": "Diverse Employments",
+ "subtitle": "Work, income and self-employment",
+ "hero_picture": "A busy Kerala town street showing many kinds of work: a farmer with a plough, a fisherwoman, a teacher, a doctor, a shopkeeper and a woman making snacks at home.",
+ "sections": [
+  {
+   "heading": "Rewards for Work",
+   "text": [
+    "Keerti gets toffees for watering the garden; Tejas gets a storybook for folding clothes.",
+    "Some actions get gifts as rewards and some are paid with money.",
+    "Elders at home get wages or a salary for the work they do."
+   ],
+   "points": [
+    "Gifts and money as rewards",
+    "Wages and salary",
+    "Work at home"
+   ],
+   "caption": "Work and rewards",
+   "picture": "A girl watering a garden and getting toffees from her parents, and a boy folding clothes and getting a storybook, smiling family."
+  },
+  {
+   "heading": "What Is Employment?",
+   "text": [
+    "Employment is work done physically or mentally by a person to earn income.",
+    "Farmers, teachers, doctors, drivers and software engineers all have different jobs.",
+    "We choose our employment after studies based on our interests."
+   ],
+   "points": [
+    "Physical and mental work",
+    "Many kinds of jobs",
+    "Dream jobs"
+   ],
+   "caption": "Many kinds of work",
+   "picture": "People doing different work: a farmer in a paddy field, a carpenter, a nurse, a software worker at a computer and a bus driver."
+  },
+  {
+   "heading": "Sources of Income",
+   "text": [
+    "People earn from agriculture, business, bank deposits and other assets.",
+    "Labour or property that brings income is a source of income. Buildings and land are assets.",
+    "The incomes of all members together make the family income."
+   ],
+   "points": [
+    "Agriculture, business, deposits",
+    "Assets bring income",
+    "Family income"
+   ],
+   "caption": "Where money comes from",
+   "picture": "A family's sources of income shown simply: a farm, a small shop, a rented house and a bank building in the background."
+  },
+  {
+   "heading": "Agricultural and Self-Employment",
+   "text": [
+    "Agricultural work uses natural resources: growing crops, animal husbandry and fish farming. About 46.5 percent of India's workers are in agriculture.",
+    "Sibi's parents started a pickle unit; Anu started a snack-making business in a shed at her home in Malappuram.",
+    "Self-employment lets people earn without depending on others and helps the economy grow."
+   ],
+   "points": [
+    "Agriculture: crops, cattle, fish",
+    "Self-employed enterprises",
+    "Helps the economy"
+   ],
+   "caption": "Starting your own work",
+   "picture": "Agricultural work: paddy cultivation, a cowshed with cows, and a fish farm pond, workers busy in each."
+  }
+ ],
+ "rhyme": [
+  "Farmer, teacher, doctor too,",
+  "Many jobs for me and you,",
+  "Start a pickle unit small,",
+  "Work with pride, it helps us all!"
+ ],
+ "activity": "List the work done by the members of your family and neighbours. Group them as agricultural and non-agricultural employment.",
+ "talk": [
+  "What work would you like to do when you grow up? Why?",
+  "How is a gift different from wages?",
+  "Why is self-employment important?"
+ ],
+ "summary": "Some actions are rewarded with gifts and others with money. Employment is physical or mental work done to earn income, and there are many kinds of jobs. People earn from labour, agriculture, business, deposits and assets, and all members' incomes make the family income. Agricultural work uses natural resources, and nearly half of India's workers are in agriculture. Self-employment, like home pickle and snack units, helps people earn independently and helps the economy grow.",
+ "questions": [
+  {
+   "prompt": "Work done to earn income is called —",
+   "options": [
+    "Employment",
+    "Holiday",
+    "Hobby",
+    "Festival"
+   ],
+   "correct_index": 0,
+   "explanation": "Employment earns income."
+  },
+  {
+   "prompt": "Which is agricultural employment?",
+   "options": [
+    "Fish farming",
+    "Banking",
+    "Teaching",
+    "Driving a bus"
+   ],
+   "correct_index": 0,
+   "explanation": "Pisciculture uses natural resources."
+  },
+  {
+   "prompt": "About what percent of India's workforce is in agriculture?",
+   "options": [
+    "46.5%",
+    "5%",
+    "90%",
+    "20%"
+   ],
+   "correct_index": 0,
+   "explanation": "The textbook gives 46.5 percent."
+  },
+  {
+   "prompt": "Buildings and land that bring income are —",
+   "options": [
+    "Assets",
+    "Gifts",
+    "Wages",
+    "Hobbies"
+   ],
+   "correct_index": 0,
+   "explanation": "Assets are financial resources."
+  },
+  {
+   "prompt": "Starting your own business is —",
+   "options": [
+    "Self-employment",
+    "Unemployment",
+    "Salary",
+    "Taxation"
+   ],
+   "correct_index": 0,
+   "explanation": "You earn without depending on others."
+  },
+  {
+   "prompt": "The incomes of all members together make the —",
+   "options": [
+    "Family income",
+    "Individual income",
+    "Gift",
+    "Loan"
+   ],
+   "correct_index": 0,
+   "explanation": "Family income is the total."
+  }
+ ]
+}

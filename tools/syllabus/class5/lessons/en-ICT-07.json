@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-07",
+ "grade": 5,
+ "subject": "ICT",
+ "chapter_no": 7,
+ "lang": "en",
+ "title": "The Atlas on your Fingertips",
+ "subtitle": "Learning geography with KGeography",
+ "hero_picture": "Children exploring a colourful digital map of India and Kerala on a computer, a travel diary about Silent Valley open beside the keyboard.",
+ "sections": [
+  {
+   "heading": "Digital Maps",
+   "text": [
+    "Ramya S. Anand's travelogue describes the Silent Valley, rich in biodiversity, in the Western Ghats.",
+    "Besides printed maps, digital maps help us study geography.",
+    "KGeography is software with digital maps of countries, states and districts."
+   ],
+   "points": [
+    "Silent Valley travelogue",
+    "Digital maps",
+    "KGeography"
+   ],
+   "caption": "Maps on the computer",
+   "picture": "The lush Silent Valley forest with a lion-tailed macaque on a tree and a misty river, a traveller with a backpack on a trail."
+  },
+  {
+   "heading": "States of the Western Ghats",
+   "text": [
+    "Open the map of India in KGeography to see the location of states and union territories.",
+    "Find the states through which the Western Ghats pass: Gujarat, Maharashtra, Goa, Karnataka, Tamil Nadu and Kerala.",
+    "Make a table of these states and their capitals."
+   ],
+   "points": [
+    "Map of India",
+    "Western Ghats states",
+    "States and capitals"
+   ],
+   "caption": "Exploring India",
+   "picture": "A computer screen with a digital map of India with states in different colours, the Western Ghats region highlighted in green."
+  },
+  {
+   "heading": "A Map Quiz",
+   "text": [
+    "Open Kerala's map in KGeography and choose a quiz mode.",
+    "When the name of a district appears, click on that district on the map.",
+    "Repeat until all questions are over; enlarge the map with Ctrl and the mouse wheel."
+   ],
+   "points": [
+    "Kerala's districts",
+    "Click the right district",
+    "Zoom with Ctrl + wheel"
+   ],
+   "caption": "Play and learn",
+   "picture": "A map quiz game on a computer: a map of Kerala with districts in colours and a child clicking on one district, a smiling star appearing."
+  },
+  {
+   "heading": "More Facts",
+   "text": [
+    "KGeography maps have links to more information about countries and states.",
+    "Click on the map and then on the blue circle to open the page.",
+    "Use the 'Test Yourself' section to check what you have learned."
+   ],
+   "points": [
+    "Links to information",
+    "Blue circle links",
+    "Test Yourself"
+   ],
+   "caption": "Learn more",
+   "picture": "Children zooming into a digital map with the mouse and a keyboard, links on the map shown as small blue circles."
+  }
+ ],
+ "rhyme": [
+  "Click the map and zoom it near,",
+  "States and capitals, crystal clear,",
+  "Western Ghats from north to south,",
+  "Geography fun from fingertip to mouth!"
+ ],
+ "activity": "Use KGeography to find the states of India that have no sea coast. Make a list in your notebook.",
+ "talk": [
+  "What is KGeography?",
+  "Name the states through which the Western Ghats pass.",
+  "How do you zoom in on a digital map?"
+ ],
+ "summary": "Digital maps help us study geography, and KGeography has maps of countries, states and districts. We can locate states and union territories, find the states of the Western Ghats and their capitals, play quizzes on Kerala's districts, zoom with Ctrl and the mouse wheel, and follow links for more information.",
+ "questions": [
+  {
+   "prompt": "KGeography is software for —",
+   "options": [
+    "Learning geography with maps",
+    "Painting",
+    "Typing notices",
+    "Coding"
+   ],
+   "correct_index": 0,
+   "explanation": "It has digital maps."
+  },
+  {
+   "prompt": "Silent Valley is in the —",
+   "options": [
+    "Western Ghats",
+    "Himalayas",
+    "Thar Desert",
+    "Eastern Ghats only"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a biodiversity-rich forest in Kerala."
+  },
+  {
+   "prompt": "Which state is NOT on the Western Ghats?",
+   "options": [
+    "Bihar",
+    "Kerala",
+    "Karnataka",
+    "Maharashtra"
+   ],
+   "correct_index": 0,
+   "explanation": "Bihar is far from the Western Ghats."
+  },
+  {
+   "prompt": "To zoom the map in KGeography, hold Ctrl and —",
+   "options": [
+    "Scroll the mouse wheel",
+    "Press Delete",
+    "Click the green flag",
+    "Use the Spraycan"
+   ],
+   "correct_index": 0,
+   "explanation": "Ctrl plus scroll enlarges the map."
+  },
+  {
+   "prompt": "How many districts does Kerala have?",
+   "options": [
+    "14",
+    "10",
+    "20",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "Kerala has 14 districts."
+  }
+ ]
+}

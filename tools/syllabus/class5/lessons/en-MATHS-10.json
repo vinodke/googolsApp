@@ -1,0 +1,168 @@
+{
+ "key": "en-MATHS-10",
+ "grade": 5,
+ "subject": "Mathematics",
+ "chapter_no": 10,
+ "lang": "en",
+ "title": "Division Methods",
+ "subtitle": "Sharing equally, quotient and remainder",
+ "hero_picture": "A teacher and children sharing a big bowl of sweets equally into five small plates on a table, everyone smiling.",
+ "sections": [
+  {
+   "heading": "Sharing Equally",
+   "text": [
+    "To share 20 candies equally among 5 children, we try giving 1, 2, 3 each... Giving 4 each uses 5 × 4 = 20.",
+    "So 20 split into 5 equal parts gives 4 in each part. In maths we write 20 ÷ 5 = 4.",
+    "Division and multiplication are linked: 5 × 4 = 20 means 20 ÷ 5 = 4 and 20 ÷ 4 = 5."
+   ],
+   "points": [
+    "Equal parts",
+    "20 ÷ 5 = 4",
+    "Division is linked to multiplication"
+   ],
+   "caption": "Fair shares for all",
+   "picture": "Five children each receiving the same number of candies from a pile, a few given at a time until the pile is finished."
+  },
+  {
+   "heading": "Faster with Tens",
+   "text": [
+    "To divide 75 dots into rows of 5, place 10 rows at a time: 10 × 5 = 50 dots used, 25 left.",
+    "25 more makes 5 more rows. So there are 15 rows: 75 ÷ 5 = 15.",
+    "Taking tens first makes division quick."
+   ],
+   "points": [
+    "Take ten rows at once",
+    "Then the rest",
+    "75 ÷ 5 = 15"
+   ],
+   "caption": "Ten at a time",
+   "picture": "Dots arranged in rows of five, ten rows placed together as a block and a few more rows below, a child grouping them."
+  },
+  {
+   "heading": "Sharing Money",
+   "text": [
+    "96 rupees as 9 ten-rupee notes and 6 one-rupee coins is shared among 8 people.",
+    "Give one ten-rupee note each (80 rupees). Change the last note into ten coins: 16 coins, so 2 each. Each gets 12 rupees.",
+    "Similarly, 192 rupees among 8: 20 each uses 160, 32 left gives 4 more each. So 192 ÷ 8 = 24."
+   ],
+   "points": [
+    "Share big notes first",
+    "Change the rest into coins",
+    "192 ÷ 8 = 24"
+   ],
+   "caption": "Dividing money",
+   "picture": "Money being shared: ten-rupee notes and one-rupee coins spread on a table and divided into eight equal heaps (no printed numbers visible)."
+  },
+  {
+   "heading": "Quotient and Remainder",
+   "text": [
+    "20 pens in packets of 5: 20 = 4 × 5, so 4 packets and nothing left.",
+    "23 pens: 23 = 4 × 5 + 3. The quotient is 4 and the remainder is 3.",
+    "When dividing by 5, the remainder is always 0, 1, 2, 3 or 4, smaller than 5."
+   ],
+   "points": [
+    "Quotient: how many times",
+    "Remainder: what is left",
+    "Remainder < divisor"
+   ],
+   "caption": "What is left over?",
+   "picture": "Twenty pens being packed into packets of five, with packets lined up neatly and one child checking for any left over."
+  },
+  {
+   "heading": "Odd, Even and Patterns",
+   "text": [
+    "Numbers that leave remainder 0 when divided by 2 are even; those leaving 1 are odd.",
+    "When dividing by 3, the remainder can be only 0, 1 or 2.",
+    "School store problem: 1825 notebooks in packs of 25 needs 1825 ÷ 25 = 73 packs."
+   ],
+   "points": [
+    "Even: remainder 0",
+    "Odd: remainder 1",
+    "Remainders form patterns"
+   ],
+   "caption": "Patterns in remainders",
+   "picture": "Children arranged in lines of five in a playground for a drill, one or two extra children standing aside as the remainder."
+  }
+ ],
+ "rhyme": [
+  "Share the sweets, each gets the same,",
+  "Divide and check, that's the game,",
+  "What is left, the remainder's small,",
+  "Smaller than the divisor, after all!"
+ ],
+ "activity": "Take 50 beads. Share them equally among 4, then 6, then 7 people. Write each answer as quotient and remainder.",
+ "talk": [
+  "How does knowing 6 × 8 = 48 help you find 48 ÷ 6?",
+  "Why must the remainder be smaller than the divisor?",
+  "Is 37 odd or even? How do you know?"
+ ],
+ "summary": "Division means splitting into equal parts, and it is linked to multiplication: 5 × 4 = 20 so 20 ÷ 5 = 4. Taking tens first makes division faster. Money can be shared by dividing big notes first and changing the rest into smaller coins. Any number can be written as so many times the divisor plus a remainder, and the remainder is always smaller than the divisor. Even numbers leave remainder 0 on division by 2 and odd numbers leave 1.",
+ "questions": [
+  {
+   "prompt": "48 kg of rice is shared equally by 6 people. How much does each get?",
+   "options": [
+    "8 kg",
+    "6 kg",
+    "9 kg",
+    "7 kg"
+   ],
+   "correct_index": 0,
+   "explanation": "48 ÷ 6 = 8."
+  },
+  {
+   "prompt": "75 ÷ 5 = ?",
+   "options": [
+    "15",
+    "14",
+    "16",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "10 rows use 50, 5 more rows use 25."
+  },
+  {
+   "prompt": "23 divided by 5 gives remainder —",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "23 = 4 × 5 + 3."
+  },
+  {
+   "prompt": "192 rupees shared equally among 8 people: each gets —",
+   "options": [
+    "24 rupees",
+    "22 rupees",
+    "26 rupees",
+    "28 rupees"
+   ],
+   "correct_index": 0,
+   "explanation": "192 ÷ 8 = 24."
+  },
+  {
+   "prompt": "When dividing by 3, which remainder is NOT possible?",
+   "options": [
+    "3",
+    "0",
+    "1",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "The remainder must be smaller than 3."
+  },
+  {
+   "prompt": "7 pens cost 98 rupees. The price of one pen is —",
+   "options": [
+    "14 rupees",
+    "12 rupees",
+    "16 rupees",
+    "18 rupees"
+   ],
+   "correct_index": 0,
+   "explanation": "98 ÷ 7 = 14."
+  }
+ ]
+}

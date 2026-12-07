@@ -1,0 +1,168 @@
+{
+ "key": "en-MATHS-09",
+ "grade": 5,
+ "subject": "Mathematics",
+ "chapter_no": 9,
+ "lang": "en",
+ "title": "Multiplication Methods",
+ "subtitle": "Order, splitting, rectangles and squares",
+ "hero_picture": "Children arranging coloured beads and dots in neat rectangles of rows and columns on a classroom floor, a teacher smiling beside them.",
+ "sections": [
+  {
+   "heading": "Order Does Not Matter",
+   "text": [
+    "8 + 5 and 5 + 8 both give 13. In the same way, 5 × 8 and 8 × 5 both give 40.",
+    "A rectangle of 5 rows and 8 columns, turned around, becomes 8 rows and 5 columns, with the same number of dots.",
+    "So changing the order of numbers does not change the product."
+   ],
+   "points": [
+    "5 × 8 = 8 × 5",
+    "Turn the rectangle around",
+    "Same product"
+   ],
+   "caption": "Turn it around",
+   "picture": "Two rectangles of dots side by side, one with more rows and fewer columns, the other turned around, showing the same total, children comparing them."
+  },
+  {
+   "heading": "Compare Without Multiplying",
+   "text": [
+    "16 × 9 and 19 × 6: both have a block of 6 × 9 = 54 dots in common.",
+    "16 × 9 has an extra 10 × 9 = 90 dots; 19 × 6 has an extra 10 × 6 = 60 dots.",
+    "So 16 × 9 is bigger, by 30. Thinking in blocks helps us compare products in our head."
+   ],
+   "points": [
+    "Find the common block",
+    "Compare the extra blocks",
+    "Mental comparison"
+   ],
+   "caption": "Which is larger?",
+   "picture": "A big rectangle of dots split by soft lines into four smaller blocks of different colours, a child counting the blocks."
+  },
+  {
+   "heading": "Rectangle Multiplication",
+   "text": [
+    "To find 15 × 13, split 15 into 10 + 5 and 13 into 10 + 3.",
+    "Now there are four blocks: 10 × 10 = 100, 10 × 3 = 30, 5 × 10 = 50 and 5 × 3 = 15.",
+    "Add them: 100 + 30 + 50 + 15 = 195. In the same way, 18 × 12 = 100 + 20 + 80 + 16 = 216."
+   ],
+   "points": [
+    "Split into tens and ones",
+    "Multiply each block",
+    "Add the blocks"
+   ],
+   "caption": "Split and multiply",
+   "picture": "Mango trees planted in neat rows and columns in a farm, a farmer counting the rows, children walking between them."
+  },
+  {
+   "heading": "Square Numbers",
+   "text": [
+    "Arranging dots in equal rows and columns gives squares: 1, 4, 9, 16, 25, 36 ...",
+    "These numbers are square numbers. 36 = 6 × 6.",
+    "Each square is the sum of odd numbers from 1: 1 + 3 + 5 + 7 + 9 + 11 = 36."
+   ],
+   "points": [
+    "Equal rows and columns",
+    "1, 4, 9, 16, 25, 36",
+    "Sum of odd numbers"
+   ],
+   "caption": "Dots in squares",
+   "picture": "Square arrangements of marbles growing bigger: a small square, a bigger square and a larger square of marbles on a mat."
+  },
+  {
+   "heading": "Product of Squares",
+   "text": [
+    "4 and 9 are squares, and 4 × 9 = 36 is also a square.",
+    "25 × 16 = 5 × 5 × 4 × 4 = 20 × 20 = 400, a square again.",
+    "The product of two square numbers is always a square number."
+   ],
+   "points": [
+    "Squares multiplied",
+    "Rearrange the factors",
+    "Result is a square"
+   ],
+   "caption": "Squares make squares",
+   "picture": "Children stacking boxes in square towers and comparing them, a happy classroom with a chart of dot squares (no numbers)."
+  }
+ ],
+ "rhyme": [
+  "Rows and columns, dots in line,",
+  "Turn them round, the product's fine,",
+  "Split in tens and ones to see,",
+  "Add the blocks, it's easy for me!"
+ ],
+ "activity": "Use beans or buttons to make squares with 4, 9, 16 and 25 pieces. Then calculate 14 × 12 by splitting into blocks and check with your beans.",
+ "talk": [
+  "Why is 7 × 9 the same as 9 × 7?",
+  "How would you split 23 × 14 into blocks?",
+  "Is 49 a square number? How do you know?"
+ ],
+ "summary": "Changing the order of numbers does not change the product, as a turned rectangle of dots shows. We can compare products by finding the common block and the extra blocks. To multiply larger numbers, split them into tens and ones, multiply each block and add. Numbers like 1, 4, 9, 16, 25 and 36 are square numbers; each is a sum of odd numbers from 1, and the product of two squares is also a square.",
+ "questions": [
+  {
+   "prompt": "15 × 13 = ?",
+   "options": [
+    "195",
+    "185",
+    "165",
+    "205"
+   ],
+   "correct_index": 0,
+   "explanation": "100 + 30 + 50 + 15 = 195."
+  },
+  {
+   "prompt": "Which is a square number?",
+   "options": [
+    "36",
+    "35",
+    "18",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "36 = 6 × 6."
+  },
+  {
+   "prompt": "1 + 3 + 5 + 7 = ?",
+   "options": [
+    "16",
+    "15",
+    "12",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "The sum of the first four odd numbers is 16, a square."
+  },
+  {
+   "prompt": "Which is larger: 16 × 9 or 19 × 6?",
+   "options": [
+    "16 × 9",
+    "19 × 6",
+    "They are equal",
+    "Cannot say"
+   ],
+   "correct_index": 0,
+   "explanation": "16 × 9 = 144 and 19 × 6 = 114."
+  },
+  {
+   "prompt": "18 × 12 = ?",
+   "options": [
+    "216",
+    "206",
+    "196",
+    "226"
+   ],
+   "correct_index": 0,
+   "explanation": "100 + 20 + 80 + 16 = 216."
+  },
+  {
+   "prompt": "25 × 16 is the square of —",
+   "options": [
+    "20",
+    "40",
+    "16",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "25 × 16 = 400 = 20 × 20."
+  }
+ ]
+}

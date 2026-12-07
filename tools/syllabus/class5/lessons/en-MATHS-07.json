@@ -1,0 +1,168 @@
+{
+ "key": "en-MATHS-07",
+ "grade": 5,
+ "subject": "Mathematics",
+ "chapter_no": 7,
+ "lang": "en",
+ "title": "Lines and Circles",
+ "subtitle": "Drawing with a scale, set squares and a compass",
+ "hero_picture": "A Kerala classroom where children draw with a ruler, set squares and a compass on drawing sheets, colourful flower patterns made of circles pinned on the board.",
+ "sections": [
+  {
+   "heading": "Straight and Slanted",
+   "text": [
+    "Bridges, towers and tables are built with straight and slanted parts.",
+    "Before building them, people draw accurate plans with exact measurements.",
+    "We draw lines with a scale and use set squares to draw lines straight up from another line."
+   ],
+   "points": [
+    "Straight and slanted lines",
+    "Plans need exact drawings",
+    "Scale and set squares"
+   ],
+   "caption": "Lines all around us",
+   "picture": "A bridge with straight upright pillars and slanted supports over a river, and a tall straight tower beside a slightly leaning tower in the distance."
+  },
+  {
+   "heading": "Drawing a Rectangle",
+   "text": [
+    "Draw a bottom line 5 centimetres long with a scale.",
+    "From each end, draw a 3 centimetre line straight up using a set square, then join the tops.",
+    "If the sides are not straight up, the top line will not be 5 centimetres. Check with a set square."
+   ],
+   "points": [
+    "Bottom line first",
+    "Sides straight up with a set square",
+    "Opposite sides are equal"
+   ],
+   "caption": "A careful rectangle",
+   "picture": "A child drawing a rectangle on paper using a ruler and a set square, neat right-angled corners, a geometry box open beside the paper."
+  },
+  {
+   "heading": "Slanted Sides and Triangles",
+   "text": [
+    "Place a set square at the end of the line and draw a slanted line. Slide it 5 centimetres and draw another.",
+    "Mark 3 centimetres on both slanted lines and join their ends. The top side is again 5 centimetres.",
+    "If we extend the slanted sides until they meet, we get a triangle."
+   ],
+   "points": [
+    "Slide the set square",
+    "Equal slant keeps top side equal",
+    "Extended sides make a triangle"
+   ],
+   "caption": "Leaning shapes",
+   "picture": "Slanted shapes: a child sliding a set square along a ruler to draw parallel slanted lines making a leaning rectangle shape, and a triangle formed when two slanted sides meet."
+  },
+  {
+   "heading": "The Compass and the Circle",
+   "text": [
+    "We can draw small circles with coins or bottle caps, and bigger ones with bangles or lids.",
+    "A compass draws circles of any size. Keep the needle fixed and the gap between its legs the same.",
+    "A circle is the path of a point moving at the same distance from a fixed point. The fixed point is the centre and that distance is the radius."
+   ],
+   "points": [
+    "Compass draws any circle",
+    "Centre: fixed point",
+    "Radius: same distance"
+   ],
+   "caption": "Round and round",
+   "picture": "Drawing circles: a bangle, a bottle cap and a coin traced on paper, and a child using a compass with its needle fixed at the centre to draw a big circle."
+  },
+  {
+   "heading": "Patterns with Circles",
+   "text": [
+    "Draw a line. With its two ends as centres and its length as radius, draw two circles.",
+    "Join the ends to the points where the circles cut each other to get a triangle with equal sides.",
+    "Six points on a circle with the same radius make lovely flower patterns. Colour them!"
+   ],
+   "points": [
+    "Circles with equal radius",
+    "Points where circles cut",
+    "Flower designs"
+   ],
+   "caption": "Colourful circle patterns",
+   "picture": "Beautiful patterns made from overlapping circles of the same size, a six-petal flower design coloured in bright colours on a sheet of paper."
+  }
+ ],
+ "rhyme": [
+  "A ruler for lines both straight and long,",
+  "A set square keeps the corners strong,",
+  "A compass turns with its needle still,",
+  "Circles and flowers, draw with skill!"
+ ],
+ "activity": "Using a compass, draw a circle of radius 3 centimetres. Mark six points around it with the same radius and make a six-petal flower. Colour it and display it in class.",
+ "talk": [
+  "Why should the legs of a compass not move while drawing?",
+  "What happens to the top side of a rectangle if one side tilts?",
+  "Where do you see circles in your home?"
+ ],
+ "summary": "Bridges, towers and tables are planned with straight and slanted lines. We use a scale and set squares to draw rectangles, slanted shapes and triangles accurately. A circle is the path of a point moving at the same distance (the radius) from a fixed point (the centre), and a compass draws circles of any size. Circles of equal radius make beautiful patterns.",
+ "questions": [
+  {
+   "prompt": "Which tool draws circles of any size?",
+   "options": [
+    "Compass",
+    "Set square",
+    "Protractor",
+    "Eraser"
+   ],
+   "correct_index": 0,
+   "explanation": "A compass draws circles of any size."
+  },
+  {
+   "prompt": "The fixed point of a circle is its —",
+   "options": [
+    "Centre",
+    "Radius",
+    "Edge",
+    "Corner"
+   ],
+   "correct_index": 0,
+   "explanation": "The compass needle stays at the centre."
+  },
+  {
+   "prompt": "The distance from the centre to any point on the circle is the —",
+   "options": [
+    "Radius",
+    "Centre",
+    "Line",
+    "Square"
+   ],
+   "correct_index": 0,
+   "explanation": "All points of a circle are at the same distance, the radius."
+  },
+  {
+   "prompt": "To draw a line straight up from another line, we use a —",
+   "options": [
+    "Set square",
+    "Compass",
+    "Bangle",
+    "Coin"
+   ],
+   "correct_index": 0,
+   "explanation": "A set square has a corner for drawing straight up."
+  },
+  {
+   "prompt": "In a rectangle with a 5 cm bottom side, the top side is —",
+   "options": [
+    "5 cm",
+    "3 cm",
+    "8 cm",
+    "10 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "Opposite sides of a rectangle are equal."
+  },
+  {
+   "prompt": "Extending two slanted sides until they meet makes a —",
+   "options": [
+    "Triangle",
+    "Circle",
+    "Rectangle",
+    "Square"
+   ],
+   "correct_index": 0,
+   "explanation": "Three sides meeting make a triangle."
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "key": "en-SS-02",
+ "grade": 5,
+ "subject": "Social Science",
+ "chapter_no": 2,
+ "lang": "en",
+ "title": "Know Our Land",
+ "subtitle": "Physiography, climate, soil, rivers and people of Kerala",
+ "hero_picture": "A beautiful cross-section view of Kerala from the Western Ghats mountains in the east, through green midland hills, to the coastal plains, backwaters and the Arabian Sea in the west.",
+ "sections": [
+  {
+   "heading": "Three Regions of Kerala",
+   "text": [
+    "Kerala has three physiographic divisions: highland, midland and lowland (coastal region).",
+    "The highland is more than 75 metres above sea level; the midland is between 7.5 and 75 metres; the lowland is below 7.5 metres.",
+    "Panchayats like Vaniyamkulam have hills, plains and rivers, and these features shape how people live."
+   ],
+   "points": [
+    "Highland: above 75 m",
+    "Midland: 7.5 to 75 m",
+    "Lowland: below 7.5 m"
+   ],
+   "caption": "Mountains to the sea",
+   "picture": "Three regions of Kerala: misty highlands with tea gardens, rolling midland hills with rubber and coconut trees, and the flat coastal lowland with paddy fields and beaches."
+  },
+  {
+   "heading": "Rain, Soil and Rivers",
+   "text": [
+    "Kerala gets two monsoons: the southwest monsoon (Edavappathi) from June and the northeast monsoon (Thulavarsham) in October–November.",
+    "Soil forms very slowly; one inch takes more than a thousand years. 5 December is World Soil Day.",
+    "Kerala has 44 rivers starting in the highlands; 41 flow west to the sea and 3 flow east."
+   ],
+   "points": [
+    "Two monsoons",
+    "Soil forms slowly",
+    "44 rivers"
+   ],
+   "caption": "Water and soil",
+   "picture": "Monsoon in Kerala: heavy rain clouds over green fields, children with umbrellas walking to school, a river in full flow."
+  },
+  {
+   "heading": "Farming and Work",
+   "text": [
+    "Tea grows in Munnar and Peerumedu; cardamom and pepper in the hills; rubber in the midlands; paddy and coconut near the coast.",
+    "Crops depend on the land, soil, climate and water.",
+    "With education and technology, people of Kerala now work in many fields besides agriculture."
+   ],
+   "points": [
+    "Crops suit each region",
+    "Tea in Munnar",
+    "Many new employments"
+   ],
+   "caption": "Work on the land",
+   "picture": "Different crops of Kerala regions: tea and cardamom in the hills, rubber and pepper in the midlands, paddy and coconut near the coast, farmers at work."
+  },
+  {
+   "heading": "Facing Disasters",
+   "text": [
+    "Kerala faced big floods in 2018 and landslides at Kavalappara (2019) and Pettimudi (2020).",
+    "Government departments, volunteers, youth, traders and fishermen joined hands for rescue and relief.",
+    "We must protect soil, water and forests for future generations and prepare for disasters."
+   ],
+   "points": [
+    "Floods and landslides",
+    "Kerala joined hands",
+    "Protect nature, be prepared"
+   ],
+   "caption": "Standing together",
+   "picture": "Volunteers, fishermen and youth helping people in boats during a flood, relief camp with food and blankets."
+  }
+ ],
+ "rhyme": [
+  "Mountains high and midlands green,",
+  "Coastal plains where boats are seen,",
+  "Forty-four rivers run so free,",
+  "Kerala, our land, from hills to sea!"
+ ],
+ "activity": "Find out whether your village is in the highland, midland or lowland. List its rivers, crops and the main work people do.",
+ "talk": [
+  "In which region do you live? How do you know?",
+  "Why does Kerala get so much rain?",
+  "How did people help each other in the 2018 floods?"
+ ],
+ "summary": "Kerala has three divisions: highland (above 75 m), midland (7.5–75 m) and lowland (below 7.5 m). It receives the southwest and northeast monsoons. Soil forms very slowly and must be conserved; 5 December is World Soil Day. Kerala's 44 rivers start in the highlands, 41 flowing west. Crops like tea, rubber, paddy and coconut suit different regions, and people now work in many fields. Kerala united to face the 2018 floods and later landslides, and we must protect our land and water.",
+ "questions": [
+  {
+   "prompt": "How many rivers does Kerala have?",
+   "options": [
+    "44",
+    "14",
+    "41",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "41 flow west and 3 flow east."
+  },
+  {
+   "prompt": "The midland of Kerala lies between —",
+   "options": [
+    "7.5 m and 75 m",
+    "0 and 1 m",
+    "75 m and 750 m",
+    "1000 m and 2000 m"
+   ],
+   "correct_index": 0,
+   "explanation": "It is between the highland and lowland."
+  },
+  {
+   "prompt": "The southwest monsoon in Kerala is called —",
+   "options": [
+    "Edavappathi",
+    "Thulavarsham",
+    "Vishu",
+    "Onam"
+   ],
+   "correct_index": 0,
+   "explanation": "It begins in June."
+  },
+  {
+   "prompt": "World Soil Day is on —",
+   "options": [
+    "5 December",
+    "16 October",
+    "5 June",
+    "1 May"
+   ],
+   "correct_index": 0,
+   "explanation": "Soil takes very long to form."
+  },
+  {
+   "prompt": "Tea is widely grown in —",
+   "options": [
+    "Munnar",
+    "Alappuzha beach",
+    "Kochi city",
+    "Kuttanad"
+   ],
+   "correct_index": 0,
+   "explanation": "Munnar is in the highlands of Idukki."
+  },
+  {
+   "prompt": "Kerala had big floods in —",
+   "options": [
+    "2018",
+    "1918",
+    "1947",
+    "2001"
+   ],
+   "correct_index": 0,
+   "explanation": "The 2018 floods affected much of Kerala."
+  }
+ ]
+}

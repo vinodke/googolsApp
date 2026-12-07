@@ -1,0 +1,168 @@
+{
+ "key": "en-MATHS-12",
+ "grade": 5,
+ "subject": "Mathematics",
+ "chapter_no": 12,
+ "lang": "en",
+ "title": "With the Times",
+ "subtitle": "Clocks, am and pm, the 24-hour clock and calendars",
+ "hero_picture": "A school bus returning from a study trip at night with happy children, a big round clock without numbers on the school wall, the moon above.",
+ "sections": [
+  {
+   "heading": "A Day on a Trip",
+   "text": [
+    "The class left at 6 in the morning and came back at 9 at night.",
+    "From 6 am to 9 pm is 15 hours.",
+    "Writing the time of each activity helps us plan a day well."
+   ],
+   "points": [
+    "Start and end times",
+    "6 am to 9 pm = 15 hours",
+    "Plan with time"
+   ],
+   "caption": "Our study trip",
+   "picture": "A day trip timeline: children boarding a bus at sunrise, eating breakfast, visiting a museum at noon, and returning home under the stars."
+  },
+  {
+   "heading": "Hands of a Clock",
+   "text": [
+    "A clock has an hour hand, a minute hand and a second hand. The second hand moves fastest.",
+    "The second hand goes round once in a minute; the minute hand once in an hour; the hour hand once in 12 hours.",
+    "A day has 24 hours, 1440 minutes and 86400 seconds."
+   ],
+   "points": [
+    "Three hands",
+    "60 seconds = 1 minute, 60 minutes = 1 hour",
+    "24 hours in a day"
+   ],
+   "caption": "Tick, tock",
+   "picture": "A large wall clock with no numbers showing hour, minute and second hands in different colours, a child pointing at the fastest hand."
+  },
+  {
+   "heading": "Fractions of an Hour",
+   "text": [
+    "30 minutes is half an hour, so 1:30 is half past one.",
+    "15 minutes is a quarter of an hour: 5:15 is a quarter past five.",
+    "45 minutes is three quarters of an hour: 3:45 is a quarter to four."
+   ],
+   "points": [
+    "Half past",
+    "Quarter past",
+    "Quarter to"
+   ],
+   "caption": "Half and quarter hours",
+   "picture": "Clock faces without numbers showing half past, quarter past and quarter to, with coloured half and quarter segments shaded."
+  },
+  {
+   "heading": "am, pm and the 24-Hour Clock",
+   "text": [
+    "Time from 12 midnight to 12 noon is am (ante meridiem); from 12 noon to 12 midnight is pm (post meridiem).",
+    "Railways use the 24-hour clock: 20:50 means 8:50 pm.",
+    "An office open from 9 am to 5 pm works for 8 hours."
+   ],
+   "points": [
+    "am: before noon",
+    "pm: after noon",
+    "20:50 = 8:50 pm"
+   ],
+   "caption": "Before and after noon",
+   "picture": "A railway station platform at night with a long train, passengers waiting, a digital-style board area left blank, a station clock without numbers."
+  },
+  {
+   "heading": "Through the Calendar",
+   "text": [
+    "A year usually has 365 days, which is 52 weeks and 1 day.",
+    "A leap year has 366 days, with 29 days in February.",
+    "Besides the Gregorian calendar, calendars show other systems like the Malayalam calendar (Kollavarsham) and the Saka calendar."
+   ],
+   "points": [
+    "365 days = 52 weeks + 1 day",
+    "Leap year: 366 days",
+    "Many calendar systems"
+   ],
+   "caption": "Days, weeks and years",
+   "picture": "Different calendars hanging on a wall with blank date boxes, a child circling a day, festival lamps and flowers around."
+  }
+ ],
+ "rhyme": [
+  "Second hand runs, minute hand walks,",
+  "Hour hand slowly, quietly talks,",
+  "am at dawn and pm at night,",
+  "Twenty-four hours to get it right!"
+ ],
+ "activity": "Make a timetable of your Sunday from waking up to bedtime using am and pm. Then rewrite the times in the 24-hour clock.",
+ "talk": [
+  "Which hand of the clock moves fastest?",
+  "What is 17:30 in am/pm time?",
+  "How many days does February have in a leap year?"
+ ],
+ "summary": "We plan trips and days using time. A clock has hour, minute and second hands; a day has 24 hours, 1440 minutes and 86400 seconds. Half an hour is 30 minutes and a quarter hour is 15 minutes, so we say half past, quarter past and quarter to. Time before noon is am and after noon is pm, and railways use the 24-hour clock. A year has 365 days (52 weeks and a day) and a leap year 366, and there are many calendar systems.",
+ "questions": [
+  {
+   "prompt": "How many minutes are there in a day?",
+   "options": [
+    "1440",
+    "1400",
+    "1200",
+    "2400"
+   ],
+   "correct_index": 0,
+   "explanation": "24 × 60 = 1440."
+  },
+  {
+   "prompt": "20:50 in the 24-hour clock is —",
+   "options": [
+    "8:50 pm",
+    "8:50 am",
+    "10:50 pm",
+    "2:50 pm"
+   ],
+   "correct_index": 0,
+   "explanation": "Subtract 12 from 20."
+  },
+  {
+   "prompt": "A quarter past five is —",
+   "options": [
+    "5:15",
+    "5:45",
+    "5:30",
+    "4:45"
+   ],
+   "correct_index": 0,
+   "explanation": "A quarter hour is 15 minutes."
+  },
+  {
+   "prompt": "A leap year has —",
+   "options": [
+    "366 days",
+    "365 days",
+    "360 days",
+    "364 days"
+   ],
+   "correct_index": 0,
+   "explanation": "February has 29 days in a leap year."
+  },
+  {
+   "prompt": "An office works from 9 am to 5 pm. How many hours?",
+   "options": [
+    "8 hours",
+    "4 hours",
+    "14 hours",
+    "6 hours"
+   ],
+   "correct_index": 0,
+   "explanation": "9 am to 5 pm is 8 hours."
+  },
+  {
+   "prompt": "Which hand completes a round in one minute?",
+   "options": [
+    "Second hand",
+    "Minute hand",
+    "Hour hand",
+    "None"
+   ],
+   "correct_index": 0,
+   "explanation": "The second hand goes round in 60 seconds."
+  }
+ ]
+}

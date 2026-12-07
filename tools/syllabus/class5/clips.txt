@@ -1,0 +1,14 @@
+# AI motion clips (Kling V3 Pro via Foundry, silent, 5 s) placed after a lesson section. One line per clip:
+# <grid key> <section number> <motion prompt>     (ml lessons of the same chapter reuse the clip)
+en-BSC-01 4 The rocket slowly lifts off from the seaside launch pad with billowing smoke and climbs into the sky as palm trees sway.
+en-BSC-02 4 The dam gates release water that spins the big turbine wheel while windmill blades turn steadily on the hill.
+en-BSC-05 4 Soft arrows of air drift into the green leaf in the sunshine and a water drop rises slowly up the stem.
+en-BSC-07 4 Ice cubes slowly melt on the plate, the pot steams gently and the wet clothes flutter dry in the breeze.
+en-BSC-08 2 The green gram seed swells, a tiny root pushes down and a shoot rises up as the two seed halves open.
+en-BSC-08 3 Milkweed seeds with silky hair drift away on the wind while the coconut bobs gently on the water.
+en-BSC-04 4 Tadpoles wriggle in the pond water and a small frog hops onto a lily pad as fish swim by.
+en-MATHS-07 4 The compass needle stays fixed while the pencil leg sweeps smoothly round, drawing a complete circle.
+en-SS-04 2 The Earth slowly rotates, the sunlit side moving into darkness as night spreads across the globe.
+en-ICT-04 4 The beetle moves and turns step by step, leaving a coloured pen trail that grows into a star pattern.
+hi-HIN-03 3 Rain falls from dark clouds, raindrops dance on the pond and streams fill up and flow.
+ml-MAL-01 3 Rain drips from the forest leaves, then moonlight appears and fireflies begin to glow among the plants.

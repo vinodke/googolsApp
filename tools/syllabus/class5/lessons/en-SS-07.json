@@ -1,0 +1,153 @@
+{
+ "key": "en-SS-07",
+ "grade": 5,
+ "subject": "Social Science",
+ "chapter_no": 7,
+ "lang": "en",
+ "title": "Food and Human",
+ "subtitle": "How humans got food through the ages",
+ "hero_picture": "A colourful school food fest on World Food Day: tables with tubers, fruits, laddu, payasam and pickles, children sharing dishes.",
+ "sections": [
+  {
+   "heading": "Gathering and Hunting",
+   "text": [
+    "Early humans gathered fruits, roots and nuts and hunted animals for food.",
+    "They ate food raw because they did not know how to use fire.",
+    "Later they learned to make fire by rubbing dry wood or stones and began to cook."
+   ],
+   "points": [
+    "Food gathering",
+    "Hunting",
+    "Fire and cooking"
+   ],
+   "caption": "The first ways to eat",
+   "picture": "Early humans gathering fruits and roots in a forest and hunting with stone tools, a group sharing food by a cave."
+  },
+  {
+   "heading": "Farming and Pottery",
+   "text": [
+    "Early humans may have thought of farming when seeds from thrown-away food sprouted.",
+    "They domesticated animals and plants and began to settle near rivers.",
+    "They learned that baked clay pots hold water. As farming spread, many pots of different sizes were made."
+   ],
+   "points": [
+    "Agriculture began",
+    "Domestication of animals",
+    "Clay pots"
+   ],
+   "caption": "Settling down to farm",
+   "picture": "Early farming: seeds sprouting near a river, people sowing seeds and making clay pots by hand, a small settlement of huts."
+  },
+  {
+   "heading": "Exchange of Food",
+   "text": [
+    "Sangam literature shows that people in South India exchanged food items about 1500 years ago; coastal people gave salt and fish for grains.",
+    "Exchange of goods helped towns grow.",
+    "Trade with distant lands brought cashew, tapioca and potato to India."
+   ],
+   "points": [
+    "Exchange in Sangam age",
+    "Trade built towns",
+    "Foods from other lands"
+   ],
+   "caption": "Trading food",
+   "picture": "An old harbour with sailing ships exchanging goods: sacks of pepper going out and baskets of cashew, tapioca and potatoes coming in."
+  },
+  {
+   "heading": "Food for All",
+   "text": [
+    "Food is every human being's right, but many people in the world still starve.",
+    "Starvation is caused by poverty and unequal sharing of wealth. World Food Day is observed on 16 October.",
+    "The United Nations made 2023 the International Year of Millets to promote healthy millets like ragi."
+   ],
+   "points": [
+    "Food is a right",
+    "World Food Day: 16 October",
+    "Year of Millets: 2023"
+   ],
+   "caption": "No one should go hungry",
+   "picture": "Bowls of colourful millets like ragi and foxtail millet in a market basket, and people sharing food with hungry children at a community kitchen."
+  }
+ ],
+ "rhyme": [
+  "Gather and hunt in the forest deep,",
+  "Light a fire, warm food to keep,",
+  "Sow the seeds and share the grain,",
+  "Food for all, again and again!"
+ ],
+ "activity": "Ask your grandparents what they ate in their childhood. Compare with what you eat now and make a small magazine called 'Changes in Food Habits'.",
+ "talk": [
+  "How did fire change human life?",
+  "Which foods came to India from other countries?",
+  "Why do some people still go hungry?"
+ ],
+ "summary": "Early humans gathered and hunted food and ate it raw until they learned to make fire and cook. Farming began when they noticed seeds sprouting, and they domesticated animals and made clay pots. Food was exchanged in South India in the Sangam age, and trade with distant lands brought foods like cashew, tapioca and potato. Food is everyone's right, yet starvation still exists; World Food Day is 16 October and 2023 was the International Year of Millets.",
+ "questions": [
+  {
+   "prompt": "World Food Day is observed on —",
+   "options": [
+    "16 October",
+    "5 June",
+    "1 May",
+    "14 November"
+   ],
+   "correct_index": 0,
+   "explanation": "It is observed every year on 16 October."
+  },
+  {
+   "prompt": "2023 was the International Year of —",
+   "options": [
+    "Millets",
+    "Rice",
+    "Wheat",
+    "Fruits"
+   ],
+   "correct_index": 0,
+   "explanation": "The UN promoted millets in 2023."
+  },
+  {
+   "prompt": "Which food came to India through trade with distant lands?",
+   "options": [
+    "Tapioca",
+    "Coconut",
+    "Banana",
+    "Jackfruit"
+   ],
+   "correct_index": 0,
+   "explanation": "Tapioca, cashew and potato came from other lands."
+  },
+  {
+   "prompt": "Early humans at first ate food —",
+   "options": [
+    "Raw",
+    "Fried",
+    "Baked",
+    "Boiled"
+   ],
+   "correct_index": 0,
+   "explanation": "They did not know how to use fire."
+  },
+  {
+   "prompt": "Exchange of food in South India is mentioned in —",
+   "options": [
+    "Sangam literature",
+    "Comics",
+    "Newspapers",
+    "Films"
+   ],
+   "correct_index": 0,
+   "explanation": "Sangam works describe it."
+  },
+  {
+   "prompt": "One cause of starvation is —",
+   "options": [
+    "Unequal distribution of wealth",
+    "Too much rain only",
+    "Schools",
+    "Festivals"
+   ],
+   "correct_index": 0,
+   "explanation": "Some eat their fill while others starve."
+  }
+ ]
+}

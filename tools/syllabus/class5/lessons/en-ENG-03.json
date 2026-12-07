@@ -1,0 +1,142 @@
+{
+ "key": "en-ENG-03",
+ "grade": 5,
+ "subject": "English",
+ "chapter_no": 3,
+ "lang": "en",
+ "title": "The Warmth of Love",
+ "subtitle": "Love, friendship and believing in yourself",
+ "hero_picture": "A little raccoon at the edge of a forest at night with his mother, her hand pressed to his palm, a school among the trees and fireflies glowing.",
+ "sections": [
+  {
+   "heading": "The Kissing Hand",
+   "text": [
+    "In Audrey Penn's story, Chester Raccoon does not want to go to school; he wants to stay home and play.",
+    "His mother kisses the middle of his palm and tells him that whenever he feels lonely, he can press his hand to his cheek and feel her love.",
+    "Chester feels brave and goes to school. He then kisses his mother's palm too, so she will not feel lonely."
+   ],
+   "points": [
+    "Chester is scared of school",
+    "A kiss in his palm",
+    "Love gives courage"
+   ],
+   "caption": "A secret of love",
+   "picture": "A mother raccoon kissing the palm of her little son's hand at the edge of a forest at night, the little raccoon smiling."
+  },
+  {
+   "heading": "First Day at School",
+   "text": [
+    "New things may seem strange and scary at first.",
+    "At school we make new friends, play with new toys and read new books.",
+    "We introduce ourselves politely, follow the school rules and attend class regularly."
+   ],
+   "points": [
+    "New things can be scary",
+    "New friends and books",
+    "Introduce yourself"
+   ],
+   "caption": "A new beginning",
+   "picture": "A little raccoon pressing his hand to his cheek and feeling warm, then happily running across a tree branch into a forest school."
+  },
+  {
+   "heading": "A True Friend",
+   "text": [
+    "A poem in this unit says a true friend shares our sorrows and cares about us.",
+    "Good friends help in hard times, are honest and kind.",
+    "Knowing our friends' likes and dislikes makes friendships stronger."
+   ],
+   "points": [
+    "Friends share and care",
+    "Honest and kind",
+    "Know your friends"
+   ],
+   "caption": "What makes a friend",
+   "picture": "Two friends sharing an umbrella in the rain and helping each other, a heart shape formed by flowers around them."
+  },
+  {
+   "heading": "The Dot",
+   "text": [
+    "In Peter H. Reynolds' story, Vashti thinks she cannot draw. Her teacher asks her to just make a mark and sign it.",
+    "Vashti jabs a single dot. Next week she finds it framed above the teacher's desk! She starts painting many colourful dots.",
+    "Later, Vashti encourages a little boy who also thinks he cannot draw, just as her teacher did for her."
+   ],
+   "points": [
+    "Just make a mark",
+    "Vashti's colourful dots",
+    "Encourage others"
+   ],
+   "caption": "Believe you can",
+   "picture": "A girl in an art class painting colourful dots on paper, her teacher smiling, framed dot paintings on the wall."
+  }
+ ],
+ "rhyme": [
+  "A kiss in my palm when I'm away,",
+  "Keeps me brave throughout the day,",
+  "Make a dot and sign your name,",
+  "Love and courage light the flame!"
+ ],
+ "activity": "Draw a big dot in any colour, sign your name and turn it into a creative picture. Then write two lines about how you felt.",
+ "talk": [
+  "Why didn't Chester want to go to school?",
+  "What is the 'kissing hand'?",
+  "How did Vashti's teacher help her?"
+ ],
+ "summary": "This unit shows the warmth of love. In 'The Kissing Hand', Chester Raccoon's mother kisses his palm so he can feel her love at school, and he becomes brave. School may feel strange at first, but we make new friends. A true friend shares our sorrows and cares. In 'The Dot', Vashti's teacher helps her believe in herself, and Vashti later encourages another child.",
+ "questions": [
+  {
+   "prompt": "Who wrote 'The Kissing Hand'?",
+   "options": [
+    "Audrey Penn",
+    "Peter H. Reynolds",
+    "Shel Silverstein",
+    "Olivia Wood"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a story about Chester Raccoon."
+  },
+  {
+   "prompt": "Where did Chester's mother kiss him?",
+   "options": [
+    "In the middle of his palm",
+    "On his nose",
+    "On his ear",
+    "On his tail"
+   ],
+   "correct_index": 0,
+   "explanation": "She kissed his palm so he could keep her love."
+  },
+  {
+   "prompt": "What did Vashti draw first?",
+   "options": [
+    "A single dot",
+    "A tree",
+    "A house",
+    "A horse"
+   ],
+   "correct_index": 0,
+   "explanation": "She jabbed one dot on the paper."
+  },
+  {
+   "prompt": "What did the teacher do with Vashti's dot?",
+   "options": [
+    "Framed it above her desk",
+    "Threw it away",
+    "Coloured it black",
+    "Tore it"
+   ],
+   "correct_index": 0,
+   "explanation": "It was framed in a gold frame."
+  },
+  {
+   "prompt": "A true friend —",
+   "options": [
+    "Shares our sorrows and cares",
+    "Laughs at our problems",
+    "Never helps",
+    "Tells lies"
+   ],
+   "correct_index": 0,
+   "explanation": "True friends stand by us."
+  }
+ ]
+}

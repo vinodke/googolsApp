@@ -16,17 +16,21 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont, features
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.environ.get("FONT_DIR", os.path.join(HERE, "fonts"))
+# (heading, body) fonts per script; Hindi lessons are typeset in Devanagari (Baloo 2 / Noto Sans Devanagari)
+FONT_FILES = {"mlm": ("BalooChettan2.ttf", "NotoSansMalayalam.ttf"), "deva": ("Baloo2.ttf", "NotoSansDevanagari.ttf")}
+SCRIPT = "mlm"
 assert features.check("raqm"), "Pillow needs raqm for correct Malayalam shaping"
 W, H = 1920, 1080              # slides are drawn large and zoomed down to 1280x720, so the zoom stays sharp
 FPS = 25
 NAVY, INK = (20, 48, 107), (33, 37, 41)
 ACCENTS = [(52, 120, 246), (34, 160, 90), (245, 140, 30), (130, 80, 200), (20, 160, 170), (230, 70, 120)]
-VOICES = {"ml": ("ml-IN", "ml-IN-SobhanaNeural"), "en": ("en-IN", "en-IN-NeerjaNeural")}
-WORDS = {"ml": {"remember": "ഓർത്തുവയ്ക്കാം", "part": "ഭാഗം"}, "en": {"remember": "Remember", "part": "Part"}}
+VOICES = {"ml": ("ml-IN", "ml-IN-SobhanaNeural"), "en": ("en-IN", "en-IN-NeerjaNeural"), "hi": ("hi-IN", "hi-IN-SwaraNeural")}
+WORDS = {"ml": {"remember": "ഓർത്തുവയ്ക്കാം", "part": "ഭാഗം"}, "en": {"remember": "Remember", "part": "Part"},
+         "hi": {"remember": "याद रखें", "part": "भाग"}}
 
 
 def font(size, weight="Bold", body=False):
-    f = ImageFont.truetype(os.path.join(FONTS, "NotoSansMalayalam.ttf" if body else "BalooChettan2.ttf"), size,
+    f = ImageFont.truetype(os.path.join(FONTS, FONT_FILES[SCRIPT][1 if body else 0]), size,
                            layout_engine=ImageFont.Layout.RAQM)
     try:
         f.set_variation_by_name(weight.encode())
@@ -204,5 +208,6 @@ if __name__ == "__main__":
     if clipdir in args:
         args.remove(clipdir)
     L = json.load(open(args[0]))
+    SCRIPT = "deva" if L.get("lang") == "hi" else "mlm"
     out, secs = build(L, args[1], args[2], clipdir)
     print(f"{out} {secs:.0f}s {os.path.getsize(out) // 1024} KB")

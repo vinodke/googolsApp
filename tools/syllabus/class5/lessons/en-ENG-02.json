@@ -1,0 +1,142 @@
+{
+ "key": "en-ENG-02",
+ "grade": 5,
+ "subject": "English",
+ "chapter_no": 2,
+ "lang": "en",
+ "title": "Rural Vibes",
+ "subtitle": "Farms, farmers and the joy of village life",
+ "hero_picture": "A girl and her grandmother in a lush green Kerala paddy field with farmers planting seedlings, coconut palms and a blue sky.",
+ "sections": [
+  {
+   "heading": "Paru in the Paddy Fields",
+   "text": [
+    "In a story by Dr K. P. Sudheera, Parvathi, called Paru, loves the paddy fields around her house.",
+    "One day she goes to the fields with her grandmother, Echuvamma, and they help the farmers plant seedlings.",
+    "Echuvamma tells her how dear farmers are and sings a folk song in the field. Paru learns the value of farmers and Mother Earth."
+   ],
+   "points": [
+    "Paru loves the fields",
+    "Planting with grandma",
+    "Farmers are precious"
+   ],
+   "caption": "A day in the fields",
+   "picture": "A little girl joining her grandmother and farmers planting rice seedlings in a muddy paddy field, everyone smiling."
+  },
+  {
+   "heading": "The Farmer",
+   "text": [
+    "Amelia Barr's poem 'The Farmer' praises many workers: the sailor, merchant, teacher, writer, doctor and miner.",
+    "The poem says that whatever happens, from king to beggar, everyone depends on the farmer for food.",
+    "We can perform the poem as a dance and celebrate farmers."
+   ],
+   "points": [
+    "Many workers",
+    "All depend on farmers",
+    "Celebrate farmers"
+   ],
+   "caption": "Hail the farmer",
+   "picture": "A farmer working in a field while a sailor, a merchant and a teacher are shown smaller around him, the farmer shining in the centre."
+  },
+  {
+   "heading": "Kids on the Farm",
+   "text": [
+    "Two kids visit their grandfather's farm and help feed the animals.",
+    "Out of curiosity they go too close to a beehive, and the angry bees chase them; they jump into a shallow stream to escape.",
+    "Grandad helps them out and they learn to be careful and obey elders."
+   ],
+   "points": [
+    "Helping on the farm",
+    "Curiosity and danger",
+    "Listen to elders"
+   ],
+   "caption": "A buzzing adventure",
+   "picture": "Two kids helping their grandfather feed cows and hens on a farm, a beehive on a tree nearby and a small stream."
+  },
+  {
+   "heading": "Farmers' Days",
+   "text": [
+    "World Farmers Day reminds us to thank farmers; in Kerala, Chingam 1 is celebrated as Farmers Day.",
+    "Clubs prepare notices and programmes to honour farmers.",
+    "We can grow vegetables in school gardens, label trees in biodiversity parks and celebrate the harvest."
+   ],
+   "points": [
+    "Thank the farmers",
+    "Chingam 1: Farmers Day",
+    "Grow a school garden"
+   ],
+   "caption": "Honouring farmers",
+   "picture": "Children planting vegetables in a school garden and celebrating harvest with baskets of vegetables."
+  }
+ ],
+ "rhyme": [
+  "Green paddy sways in the breeze,",
+  "Grandma sings beneath the trees,",
+  "Farmers sow and farmers reap,",
+  "Thanks to them, our food we keep!"
+ ],
+ "activity": "Prepare a notice for a vegetable harvest festival in your school garden with the date, time, place and programme.",
+ "talk": [
+  "What did Paru learn in the fields?",
+  "Why does the poem say everyone depends on the farmer?",
+  "What mistake did the kids make on the farm?"
+ ],
+ "summary": "This unit celebrates rural life. Paru goes with her grandmother Echuvamma to plant paddy and learns how precious farmers are. Amelia Barr's poem 'The Farmer' says that everyone, from king to beggar, depends on farmers. Two kids on a farm learn to be careful after an adventure with bees. We honour farmers on Farmers Day and by growing our own vegetables.",
+ "questions": [
+  {
+   "prompt": "What did Paru call her grandmother?",
+   "options": [
+    "Echuvamma",
+    "Ammini",
+    "Grandma Rose",
+    "Nani"
+   ],
+   "correct_index": 0,
+   "explanation": "Her grandmother was Echuvamma."
+  },
+  {
+   "prompt": "Who wrote the story about Paru?",
+   "options": [
+    "Dr K. P. Sudheera",
+    "Shel Silverstein",
+    "Olivia Wood",
+    "R. L. Stevenson"
+   ],
+   "correct_index": 0,
+   "explanation": "She is a Malayalam writer."
+  },
+  {
+   "prompt": "According to the poem, everyone depends on the —",
+   "options": [
+    "Farmer",
+    "Sailor",
+    "Merchant",
+    "Miner"
+   ],
+   "correct_index": 0,
+   "explanation": "Farmers give us food."
+  },
+  {
+   "prompt": "How did the kids escape the bees?",
+   "options": [
+    "They jumped into a stream",
+    "They climbed a tree",
+    "They ran into a house",
+    "They hid in a car"
+   ],
+   "correct_index": 0,
+   "explanation": "The shallow stream saved them."
+  },
+  {
+   "prompt": "In Kerala, Farmers Day is celebrated on —",
+   "options": [
+    "Chingam 1",
+    "Vishu",
+    "Onam day only",
+    "Christmas"
+   ],
+   "correct_index": 0,
+   "explanation": "Chingam 1 is the first day of the Malayalam year."
+  }
+ ]
+}

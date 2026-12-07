@@ -1,0 +1,153 @@
+{
+ "key": "en-SS-10",
+ "grade": 5,
+ "subject": "Social Science",
+ "chapter_no": 10,
+ "lang": "en",
+ "title": "Let's Draw and Read",
+ "subtitle": "Directions, sketches, globes and maps",
+ "hero_picture": "A boy and his family at the Kerala School Arts Festival in Thrissur looking at a simple venue map, colourful festival arches and dancers around.",
+ "sections": [
+  {
+   "heading": "Finding Directions",
+   "text": [
+    "Aji comes to the Kerala School Arts Festival in Thrissur and needs to find his venue.",
+    "The direction where the sun rises is east. Facing the rising sun, west is behind, north is on the left and south is on the right.",
+    "A compass, with a freely moving magnetic needle that points north, helps us find direction. Mobile apps help too."
+   ],
+   "points": [
+    "Sun rises in the east",
+    "North left, south right",
+    "Compass points north"
+   ],
+   "caption": "Which way to go?",
+   "picture": "A boy facing the rising sun in the morning with arms stretched out, showing east in front, west behind, north to the left and south to the right."
+  },
+  {
+   "heading": "Drawing Sketches",
+   "text": [
+    "We can draw a sketch of our classroom showing the door, windows, table and benches.",
+    "A sketch of the school shows where the office, library and playground are.",
+    "To tell the exact position of something, we can use rows and columns, like 'second on the first bench'."
+   ],
+   "points": [
+    "Sketch the classroom",
+    "Sketch the school",
+    "Locate with rows and columns"
+   ],
+   "caption": "Drawing from above",
+   "picture": "A child drawing a sketch of a classroom from above: desks, blackboard, door and windows as simple shapes on paper."
+  },
+  {
+   "heading": "The Globe and Grids",
+   "text": [
+    "A globe is a model of the earth. The equator is an imaginary line that divides the earth into northern and southern halves.",
+    "Lines drawn on maps and globes help us find exact places.",
+    "Blue shows water; green and brown show land, plains and mountains."
+   ],
+   "points": [
+    "Globe: model of the earth",
+    "Equator divides the earth",
+    "Colours on maps"
+   ],
+   "caption": "The earth on a ball",
+   "picture": "A large globe with the equator and grid lines, children pointing at the blue oceans and green-brown continents."
+  },
+  {
+   "heading": "Reading Maps",
+   "text": [
+    "Every map has a title, a direction sign and an index (key).",
+    "In the map of India, the Bay of Bengal is to the east, the Arabian Sea to the west, and New Delhi is the capital.",
+    "Continents are vast landmasses and oceans are vast water bodies; India is in Asia and the Pacific is the largest ocean. Vasco da Gama sailed from Lisbon and reached Kerala in 1498."
+   ],
+   "points": [
+    "Title, direction, index",
+    "Map of India",
+    "Continents and oceans"
+   ],
+   "caption": "Maps tell stories",
+   "picture": "A colourful map of Kerala with districts in different colours, children fitting cut-out district pieces like a puzzle."
+  }
+ ],
+ "rhyme": [
+  "Face the sunrise, east is there,",
+  "North to the left, south to the right, I swear,",
+  "Title, index, arrow too,",
+  "Read the map, it guides you through!"
+ ],
+ "activity": "Draw a sketch of your house and its surroundings. Mark the four directions and show the road, well and trees using simple symbols with an index.",
+ "talk": [
+  "If the sun is behind you in the morning, which way are you facing?",
+  "What are the three essential parts of a map?",
+  "Which ocean is the largest?"
+ ],
+ "summary": "The sun rises in the east; facing it, west is behind, north on the left and south on the right. A compass's needle points north. Sketches show places from above, and rows and columns help locate exact positions. A globe is a model of the earth with the equator dividing it into halves. Every map has a title, direction and index, and colours show water and land. Maps of Kerala, India and the world show districts, states, continents and oceans.",
+ "questions": [
+  {
+   "prompt": "The sun rises in the —",
+   "options": [
+    "East",
+    "West",
+    "North",
+    "South"
+   ],
+   "correct_index": 0,
+   "explanation": "The direction of sunrise is east."
+  },
+  {
+   "prompt": "A compass needle points to the —",
+   "options": [
+    "North",
+    "South",
+    "East",
+    "West"
+   ],
+   "correct_index": 0,
+   "explanation": "A freely moving magnetic needle points north."
+  },
+  {
+   "prompt": "The essential parts of a map are —",
+   "options": [
+    "Title, direction and index",
+    "Only colours",
+    "Only pictures",
+    "Only names"
+   ],
+   "correct_index": 0,
+   "explanation": "These help us read any map."
+  },
+  {
+   "prompt": "The line dividing the earth into northern and southern halves is the —",
+   "options": [
+    "Equator",
+    "Coast",
+    "River",
+    "Road"
+   ],
+   "correct_index": 0,
+   "explanation": "The equator is an imaginary line."
+  },
+  {
+   "prompt": "The sea to the west of India is the —",
+   "options": [
+    "Arabian Sea",
+    "Bay of Bengal",
+    "Red Sea",
+    "Pacific Ocean"
+   ],
+   "correct_index": 0,
+   "explanation": "The Bay of Bengal is to the east."
+  },
+  {
+   "prompt": "The largest ocean is the —",
+   "options": [
+    "Pacific Ocean",
+    "Indian Ocean",
+    "Atlantic Ocean",
+    "Arctic Ocean"
+   ],
+   "correct_index": 0,
+   "explanation": "The Pacific is the largest."
+  }
+ ]
+}

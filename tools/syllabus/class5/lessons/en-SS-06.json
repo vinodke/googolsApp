@@ -1,0 +1,168 @@
+{
+ "key": "en-SS-06",
+ "grade": 5,
+ "subject": "Social Science",
+ "chapter_no": 6,
+ "lang": "en",
+ "title": "Peeli's Village",
+ "subtitle": "Friends, travel and life in a village",
+ "hero_picture": "Five school friends with backpacks walking along a green paddy-field bund towards a Kerala village with coconut palms, a small river and tiled houses, a girl leading them.",
+ "sections": [
+  {
+   "heading": "Getting to Know Each Other",
+   "text": [
+    "Peeli invites four classmates to her village before the summer holidays end.",
+    "The friends come from different places: a city flat, a family from Assam working in Kerala, a fishing village and more.",
+    "Knowing each other's homes, hobbies and dreams makes friendships stronger."
+   ],
+   "points": [
+    "Friends from many places",
+    "Share hobbies and dreams",
+    "Make a personal profile"
+   ],
+   "caption": "Friends from many places",
+   "picture": "Five children of different backgrounds introducing themselves in a circle in a classroom: a girl from the city, a girl from Assam, a boy from a fishing village, all smiling."
+  },
+  {
+   "heading": "Getting Ready to Travel",
+   "text": [
+    "Before a trip we prepare things and also prepare our minds, thinking of the place, purpose and transport.",
+    "Each child packs a bag with their needs and their own worries and hopes.",
+    "Travel songs make journeys joyful."
+   ],
+   "points": [
+    "Plan the trip",
+    "Pack what you need",
+    "Travel songs"
+   ],
+   "caption": "Ready for the trip",
+   "picture": "Children packing bags for a trip: water bottles, snacks, a cap, a notebook, and a parent waving goodbye at a doorstep."
+  },
+  {
+   "heading": "Food and Work in the Village",
+   "text": [
+    "Peeli's family eats rice from paddy grown in their own fields, tapioca and fish caught from the river.",
+    "The friends interview Peeli's father, a farmer, about his work.",
+    "Villagers grow and share much of their food."
+   ],
+   "points": [
+    "Home-grown food",
+    "Interview a farmer",
+    "Sharing food"
+   ],
+   "caption": "Village lunch",
+   "picture": "A village lunch: friends sitting on a mat eating rice, tapioca and fish curry on banana leaves with Peeli's family."
+  },
+  {
+   "heading": "Markets, Games and Festivals",
+   "text": [
+    "Villagers sell local produce at weekly, regular and evening markets. Handicrafts like coconut-frond hats and baskets are sold too.",
+    "Children play many traditional games, and bull-race competitions (kalapoottu) are held in ploughed fields.",
+    "Festivals, fairs and night skies bring the village together."
+   ],
+   "points": [
+    "Weekly markets",
+    "Traditional games",
+    "Festivals and fairs"
+   ],
+   "caption": "Fun in the village",
+   "picture": "A lively village scene: a weekly market with farmers selling vegetables and baskets, children playing traditional games under a tree, ploughed fields after harvest."
+  },
+  {
+   "heading": "What the Friends Learned",
+   "text": [
+    "Vicky thought only city life had fun; he learned villages have their own happiness.",
+    "Chameli feared being treated as an outsider, but everyone welcomed her.",
+    "Every place, village or city, has its own beauty and people who care."
+   ],
+   "points": [
+    "Villages have their own joys",
+    "Welcome everyone",
+    "Respect all places"
+   ],
+   "caption": "Happiness everywhere",
+   "picture": "A village festival at night with oil lamps, drums and colourful decorations, the friends watching the starry sky."
+  }
+ ],
+ "rhyme": [
+  "Pack your bag and off we go,",
+  "To Peeli's village, fields in a row,",
+  "Rice and fish and games to play,",
+  "Friends from everywhere, a happy day!"
+ ],
+ "activity": "Make an album of pictures showing features of villages and towns. Write a few lines about the fun and games in your own locality.",
+ "talk": [
+  "What would you pack for a trip to a village?",
+  "How is a village market different from a city shop?",
+  "Why did the friends change their minds after the trip?"
+ ],
+ "summary": "Peeli invites friends from different backgrounds to her village. They prepare for the trip and share hopes and worries. In the village they eat home-grown food, interview Peeli's father, visit markets, play traditional games and enjoy festivals. The friends learn that every place has its own happiness and that everyone should be welcomed.",
+ "questions": [
+  {
+   "prompt": "What did Peeli's family eat that they grew themselves?",
+   "options": [
+    "Rice from their fields",
+    "Burgers",
+    "Noodles",
+    "Pizza"
+   ],
+   "correct_index": 0,
+   "explanation": "They eat rice from their own paddy."
+  },
+  {
+   "prompt": "Markets held once a week are called —",
+   "options": [
+    "Weekly markets",
+    "Supermarkets",
+    "Online markets",
+    "Night clubs"
+   ],
+   "correct_index": 0,
+   "explanation": "Villagers sell produce at weekly markets."
+  },
+  {
+   "prompt": "Kalapoottu is a —",
+   "options": [
+    "Bull race in ploughed fields",
+    "Boat race",
+    "Dance",
+    "Song"
+   ],
+   "correct_index": 0,
+   "explanation": "It is held in fields ploughed after harvest."
+  },
+  {
+   "prompt": "What did Vicky learn?",
+   "options": [
+    "Villages have their own happiness",
+    "Only cities are fun",
+    "Travel is bad",
+    "Friends are not needed"
+   ],
+   "correct_index": 0,
+   "explanation": "He changed his view after the trip."
+  },
+  {
+   "prompt": "Before a trip we prepare —",
+   "options": [
+    "Our things and our minds",
+    "Nothing",
+    "Only food",
+    "Only clothes"
+   ],
+   "correct_index": 0,
+   "explanation": "We think about the place, purpose and transport."
+  },
+  {
+   "prompt": "Chameli's family came to Kerala from —",
+   "options": [
+    "Assam",
+    "Kashmir",
+    "Goa",
+    "Punjab"
+   ],
+   "correct_index": 0,
+   "explanation": "Her family is from Assam."
+  }
+ ]
+}

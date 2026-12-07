@@ -1,0 +1,168 @@
+{
+ "key": "en-BSC-02",
+ "grade": 5,
+ "subject": "Basic Science",
+ "chapter_no": 2,
+ "lang": "en",
+ "title": "Sources of Energy",
+ "subtitle": "Fuels, electricity and renewable energy",
+ "hero_picture": "A sunny Kerala village using many kinds of energy: solar panels on a roof, a windmill on a hill, a small dam with water flowing, a biogas plant beside a house, children playing below.",
+ "sections": [
+  {
+   "heading": "Energy and Fuels",
+   "text": [
+    "The ability to do work is energy. We cannot see energy, but we feel it as heat and light.",
+    "We cook using firewood, kerosene, LPG and electricity. Substances that give heat when burned are fuels.",
+    "Wood, kerosene, LPG, petrol, diesel and coal are fuels. They can be solid, liquid or gas."
+   ],
+   "points": [
+    "Energy: ability to do work",
+    "Fuels give heat when burned",
+    "Solid, liquid and gas fuels"
+   ],
+   "caption": "Energy in our kitchen",
+   "picture": "Different kitchen stoves side by side: a traditional firewood hearth, an LPG gas stove, an induction cooker and a smokeless chulha, with cooking pots on them."
+  },
+  {
+   "heading": "Air Helps Burning",
+   "text": [
+    "When a glass is placed over a burning candle, the candle soon goes out. Air is necessary for burning.",
+    "That is why we blow air with a pipe into a hearth to make firewood burn well.",
+    "To save fuel, reduce heat loss: keep the gap between the vessel and the hearth small and cover the pot."
+   ],
+   "points": [
+    "Air is needed for burning",
+    "Blow air to burn better",
+    "Reduce heat loss"
+   ],
+   "caption": "The candle experiment",
+   "picture": "A science experiment: two lit candles on a table, one covered with a glass jar and going out, the other burning brightly, a child observing."
+  },
+  {
+   "heading": "Fossil Fuels",
+   "text": [
+    "Petrol and diesel come from crude oil taken from the earth by oil rigs and processed in refineries.",
+    "Fossil fuels like coal and petroleum formed from remains of living things millions of years ago.",
+    "They run out as we use them, so they are non-renewable energy sources. Buses use diesel and aircraft use jet fuel."
+   ],
+   "points": [
+    "Crude oil → refinery",
+    "Fossil fuels formed long ago",
+    "Non-renewable: will run out"
+   ],
+   "caption": "From deep under the earth",
+   "picture": "An oil rig in the sea and a petroleum refinery with tall towers and pipes on the shore, a tanker truck carrying fuel towards a petrol pump."
+  },
+  {
+   "heading": "Making Electricity",
+   "text": [
+    "Trains changed from coal to diesel to electricity.",
+    "Hydroelectric power uses water from dams to turn turbines and generators.",
+    "Wind turns the blades of windmills to make electricity. Keralam produces wind power too."
+   ],
+   "points": [
+    "Hydroelectricity from dams",
+    "Windmills make electricity",
+    "Electricity replaces fuels"
+   ],
+   "caption": "Water and wind make power",
+   "picture": "A hydroelectric dam releasing water to turn a big turbine wheel, and windmills turning on a hill, power lines going to a town."
+  },
+  {
+   "heading": "Renewable Energy",
+   "text": [
+    "Sunlight heats things. Solar cookers and solar water heaters use this heat, and solar panels change sunlight into electricity.",
+    "Sunlight and wind never run out and do not pollute the air. They are renewable energy sources. Cochin Airport is the world's first fully solar-powered airport.",
+    "Biogas made from bio waste is a fuel. A hot box keeps food hot and saves fuel."
+   ],
+   "points": [
+    "Solar cooker and solar panels",
+    "Renewable: never runs out",
+    "Biogas and saving energy"
+   ],
+   "caption": "Clean energy for the future",
+   "picture": "Solar energy at work: a solar cooker with food in the sun, a solar water heater on a roof, solar street lights, and an electric scooter charging."
+  }
+ ],
+ "rhyme": [
+  "Wood and gas, petrol too,",
+  "Burn with air to cook for you,",
+  "Sun and wind will never end,",
+  "Clean, green energy, our best friend!"
+ ],
+ "activity": "Survey five houses near you: what fuels do they use for cooking, and what do they do to save fuel? Share your findings in class.",
+ "talk": [
+  "Why does a candle covered with a glass go out?",
+  "Why are petrol and coal called non-renewable?",
+  "How can your school use solar energy?"
+ ],
+ "summary": "Energy is the ability to do work. Fuels like wood, LPG, kerosene, petrol, diesel and coal give heat when burned, and air is needed for burning. Fossil fuels formed millions of years ago and are non-renewable. Electricity is made from water in dams and from wind. Sunlight and wind are renewable, clean energy sources; solar cookers, heaters and panels use the Sun's energy, and biogas comes from waste.",
+ "questions": [
+  {
+   "prompt": "What is necessary for burning?",
+   "options": [
+    "Air",
+    "Water",
+    "Sand",
+    "Ice"
+   ],
+   "correct_index": 0,
+   "explanation": "The covered candle goes out without air."
+  },
+  {
+   "prompt": "Which is a renewable energy source?",
+   "options": [
+    "Sunlight",
+    "Petrol",
+    "Coal",
+    "Diesel"
+   ],
+   "correct_index": 0,
+   "explanation": "Sunlight never runs out."
+  },
+  {
+   "prompt": "Fossil fuels are formed from —",
+   "options": [
+    "Remains of ancient living things",
+    "Sea water",
+    "Sunlight",
+    "Wind"
+   ],
+   "correct_index": 0,
+   "explanation": "They formed from remains of organisms millions of years ago."
+  },
+  {
+   "prompt": "The world's first fully solar-powered airport is —",
+   "options": [
+    "Cochin Airport",
+    "Delhi Airport",
+    "Mumbai Airport",
+    "Chennai Airport"
+   ],
+   "correct_index": 0,
+   "explanation": "Cochin Airport runs fully on solar power."
+  },
+  {
+   "prompt": "Electricity from water stored in dams is —",
+   "options": [
+    "Hydroelectricity",
+    "Wind energy",
+    "Biogas",
+    "Solar energy"
+   ],
+   "correct_index": 0,
+   "explanation": "Falling water turns turbines in hydroelectric plants."
+  },
+  {
+   "prompt": "Biogas is made from —",
+   "options": [
+    "Bio waste",
+    "Petrol",
+    "Stones",
+    "Plastic"
+   ],
+   "correct_index": 0,
+   "explanation": "Bio waste is turned into biogas."
+  }
+ ]
+}

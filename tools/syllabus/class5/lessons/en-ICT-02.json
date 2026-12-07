@@ -1,0 +1,142 @@
+{
+ "key": "en-ICT-02",
+ "grade": 5,
+ "subject": "ICT",
+ "chapter_no": 2,
+ "lang": "en",
+ "title": "Let's Write on the Computer",
+ "subtitle": "Making a notice with LibreOffice Writer",
+ "hero_picture": "Two children preparing a colourful notice for the school English Fest on a computer, a printed notice pinned on a notice board.",
+ "sections": [
+  {
+   "heading": "Word Processors",
+   "text": [
+    "Suhana and Piyush must prepare a notice for the school English Fest.",
+    "Software for typing and formatting documents is called a word processor.",
+    "LibreOffice Writer is a free word processor we use in school."
+   ],
+   "points": [
+    "Notice for the English Fest",
+    "Word processor",
+    "LibreOffice Writer"
+   ],
+   "caption": "Typing on the computer",
+   "picture": "A computer screen showing a word processor with a blank page and a blinking cursor, a child typing on the keyboard."
+  },
+  {
+   "heading": "Typing the Notice",
+   "text": [
+    "Open LibreOffice Writer and type the title first.",
+    "The blinking cursor shows where the letters will appear.",
+    "Then type the details: what, when and where, like 'English Fest 2023 at GHSS Pallippuram'."
+   ],
+   "points": [
+    "Type the title",
+    "Cursor shows the place",
+    "Add the details"
+   ],
+   "caption": "Writing the text",
+   "picture": "A notice being formatted on screen with a big centred title line and coloured lines of text shown as bars (no readable text)."
+  },
+  {
+   "heading": "Formatting",
+   "text": [
+    "Place the title in the centre and make it bold and big.",
+    "Use different colours and font styles to make the notice attractive.",
+    "Keep it neat and easy to read."
+   ],
+   "points": [
+    "Centre the title",
+    "Fonts and colours",
+    "Neat and readable"
+   ],
+   "caption": "Making it attractive",
+   "picture": "Children choosing font styles and colours from a menu shown as coloured blocks on the screen."
+  },
+  {
+   "heading": "Save and Use",
+   "text": [
+    "Save the document with a proper name.",
+    "Type a programme list for the fest: recitation, storytelling, one-act play, news reading and more.",
+    "The notice can be printed and displayed or shared."
+   ],
+   "points": [
+    "Save the document",
+    "Make a programme list",
+    "Print and display"
+   ],
+   "caption": "Ready to share",
+   "picture": "A finished colourful notice printed and pinned on the school board, children reading it happily."
+  }
+ ],
+ "rhyme": [
+  "Type the title, centre it bright,",
+  "Choose a font and colour right,",
+  "Save it with a proper name,",
+  "Our notice is ready for the fame!"
+ ],
+ "activity": "Use LibreOffice Writer to make a notice for your class library day with a centred title, coloured text and the date, time and place.",
+ "talk": [
+  "What is a word processor?",
+  "Why do we centre the title of a notice?",
+  "What details must a notice have?"
+ ],
+ "summary": "A word processor is software for typing and formatting documents, and LibreOffice Writer is a free one. To make a notice, we type the title and details, centre and enlarge the title, use colours and fonts to make it attractive, save it with a proper name and print or share it.",
+ "questions": [
+  {
+   "prompt": "Software for typing and formatting documents is a —",
+   "options": [
+    "Word processor",
+    "Web browser",
+    "Painting tool",
+    "Game"
+   ],
+   "correct_index": 0,
+   "explanation": "LibreOffice Writer is a word processor."
+  },
+  {
+   "prompt": "Which of these is a free word processor?",
+   "options": [
+    "LibreOffice Writer",
+    "Stellarium",
+    "Scratch",
+    "GeoGebra"
+   ],
+   "correct_index": 0,
+   "explanation": "It is free and open-source."
+  },
+  {
+   "prompt": "The blinking line that shows where text will appear is the —",
+   "options": [
+    "Cursor",
+    "Sprite",
+    "Spraycan",
+    "Polygon"
+   ],
+   "correct_index": 0,
+   "explanation": "The cursor marks the typing position."
+  },
+  {
+   "prompt": "To make the title stand out, we —",
+   "options": [
+    "Centre it and make it bold and big",
+    "Hide it",
+    "Delete it",
+    "Make it tiny"
+   ],
+   "correct_index": 0,
+   "explanation": "A clear title attracts readers."
+  },
+  {
+   "prompt": "A notice should tell —",
+   "options": [
+    "What, when and where",
+    "Only colours",
+    "Nothing",
+    "Only the font"
+   ],
+   "correct_index": 0,
+   "explanation": "These are the key details."
+  }
+ ]
+}

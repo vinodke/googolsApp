@@ -1,0 +1,153 @@
+{
+ "key": "en-MATHS-02",
+ "grade": 5,
+ "subject": "Mathematics",
+ "chapter_no": 2,
+ "lang": "en",
+ "title": "Fractions",
+ "subtitle": "Sharing things into equal fractional parts",
+ "hero_picture": "Three children around a table waiting to share two round cakes, a knife cutting the cakes into equal pieces, a milk can and a ribbon beside them.",
+ "sections": [
+  {
+   "heading": "Sharing Cakes",
+   "text": [
+    "4 cakes between 2 people: 2 each. 2 cakes between 2: 1 each. 1 cake between 2: half each.",
+    "1 cake shared among 3 people: each gets 1/3.",
+    "2 cakes among 3 people: cut each cake into 3 pieces and give one piece of each cake. Each gets 2/3 of a cake."
+   ],
+   "points": [
+    "1 cake ÷ 2 = 1/2",
+    "1 cake ÷ 3 = 1/3",
+    "2 cakes ÷ 3 = 2/3"
+   ],
+   "caption": "Fair shares of cake",
+   "picture": "Two cakes each cut into three equal pieces, and three children each receiving two pieces on their plates."
+  },
+  {
+   "heading": "Sharing Ribbons and Milk",
+   "text": [
+    "A 2 metre ribbon among 3 kids: fold each metre into three and cut pairs of parts. Each piece is 2/3 metre.",
+    "3 cakes among 4 people: each gets 3/4 of a cake.",
+    "3 litres of milk among 4 people: each gets 3/4 litre."
+   ],
+   "points": [
+    "2 m ÷ 3 = 2/3 m",
+    "3 ÷ 4 = 3/4",
+    "Same idea for milk"
+   ],
+   "caption": "Dividing lengths and liquids",
+   "picture": "A two-metre ribbon folded and cut into three equal pieces, children holding up their pieces to compare."
+  },
+  {
+   "heading": "More Than One",
+   "text": [
+    "3 cakes between 2 people: each gets one whole cake and half a cake, 1 1/2 cakes.",
+    "Half of 3 metres is half of 2 metres and half of 1 metre: 1 1/2 metres.",
+    "One part of 3 divided into 2 equal parts can be written 3/2, which is 1 1/2."
+   ],
+   "points": [
+    "3 ÷ 2 = 1 1/2",
+    "3/2 = 1 1/2",
+    "Whole and part together"
+   ],
+   "caption": "One and a half each",
+   "picture": "Three cakes shared between two children: each child gets one whole cake and one half."
+  },
+  {
+   "heading": "Fraction and Division",
+   "text": [
+    "6 litres of milk among 3 people: 6 ÷ 3 = 2 litres each.",
+    "7 litres between 2: 3 litres each with 1 litre left; share it as half a litre each. So each gets 3 1/2 litres.",
+    "So 7 ÷ 2 = 3 1/2, and a fraction like 7/2 also means 7 divided by 2."
+   ],
+   "points": [
+    "Division can give fractions",
+    "7 ÷ 2 = 3 1/2",
+    "7/2 means 7 divided by 2"
+   ],
+   "caption": "Fractions are divisions",
+   "picture": "Seven litres of milk in a big can being poured equally into two jugs, a smaller cup with the extra half litre shared."
+  }
+ ],
+ "rhyme": [
+  "Two cakes, three friends, what to do?",
+  "Cut in threes, two pieces for you,",
+  "Seven litres shared by two,",
+  "Three and a half for me and you!"
+ ],
+ "activity": "Share 3 chapatis equally among 4 family members by cutting them. Draw how you cut them and write each person's share as a fraction.",
+ "talk": [
+  "How would you share 2 dosas among 3 friends?",
+  "Why is 3/2 the same as 1 1/2?",
+  "15 litres of kerosene into 4 cans: how much in each?"
+ ],
+ "summary": "When things are shared equally, each share can be a fraction: 1 cake among 3 gives 1/3 each, 2 cakes among 3 gives 2/3 each and 3 among 4 gives 3/4 each. Sharing can also give more than one whole: 3 cakes between 2 gives 1 1/2 each, written 3/2. A fraction is a division: 7/2 means 7 divided by 2, which is 3 1/2.",
+ "questions": [
+  {
+   "prompt": "2 cakes shared equally among 3 people: each gets —",
+   "options": [
+    "2/3 cake",
+    "1/3 cake",
+    "1 1/2 cakes",
+    "3/2 cake"
+   ],
+   "correct_index": 0,
+   "explanation": "Each cake gives one third to everyone."
+  },
+  {
+   "prompt": "3 litres of milk among 4 people: each gets —",
+   "options": [
+    "3/4 litre",
+    "4/3 litre",
+    "1/4 litre",
+    "1 litre"
+   ],
+   "correct_index": 0,
+   "explanation": "3 ÷ 4 = 3/4."
+  },
+  {
+   "prompt": "3 cakes between 2 people: each gets —",
+   "options": [
+    "1 1/2 cakes",
+    "2/3 cake",
+    "3 cakes",
+    "1/2 cake"
+   ],
+   "correct_index": 0,
+   "explanation": "One whole and a half each."
+  },
+  {
+   "prompt": "7 ÷ 2 = ?",
+   "options": [
+    "3 1/2",
+    "3",
+    "4",
+    "2 1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "3 each and the last one halved."
+  },
+  {
+   "prompt": "3/2 is the same as —",
+   "options": [
+    "1 1/2",
+    "2/3",
+    "3",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "Three halves make one and a half."
+  },
+  {
+   "prompt": "A 2 metre ribbon cut into 3 equal pieces: each piece is —",
+   "options": [
+    "2/3 metre",
+    "3/2 metre",
+    "1/3 metre",
+    "1 metre"
+   ],
+   "correct_index": 0,
+   "explanation": "2 ÷ 3 = 2/3."
+  }
+ ]
+}
