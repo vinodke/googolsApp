@@ -1,0 +1,168 @@
+{
+ "key": "en-SS-04",
+ "grade": 6,
+ "subject": "Social Science",
+ "chapter_no": 4,
+ "lang": "en",
+ "title": "From the Globe to the Map",
+ "subtitle": "Latitudes, longitudes, map projections and GIS",
+ "hero_picture": "A child holding a globe in a Social Science lab, with a big world map on the wall and photos of the Earth taken from space.",
+ "sections": [
+  {
+   "heading": "The Shape of the Earth",
+   "text": [
+    "The Earth is the only known celestial body that supports life, with air, water and a suitable climate.",
+    "Photographs from space show the Earth's shape. It is slightly flattened at the poles and bulges at the middle; this shape is called a geoid.",
+    "A globe is a true model of the Earth and helps us find locations."
+   ],
+   "points": [
+    "Earth supports life",
+    "Geoid shape",
+    "Globe: a true model"
+   ],
+   "caption": "Our round home",
+   "picture": "A globe with horizontal lines of latitude: the equator in red, the Tropics of Cancer and Capricorn, the Arctic and Antarctic circles, and the poles at top and bottom."
+  },
+  {
+   "heading": "Lines of Latitude",
+   "text": [
+    "Lines of latitude are imaginary circles parallel to the equator. The equator (0°) is the largest circle and divides the Earth into Northern and Southern Hemispheres.",
+    "Circles get smaller towards the poles and end at 90° North (North Pole) and 90° South (South Pole).",
+    "Important latitudes are the Tropic of Cancer (23½° N), Tropic of Capricorn (23½° S), Arctic Circle (66½° N) and Antarctic Circle (66½° S). The Earth's axis is tilted at 23½°."
+   ],
+   "points": [
+    "Equator: 0°, the largest",
+    "Poles: 90° N and 90° S",
+    "Tropics and polar circles"
+   ],
+   "caption": "Lines across the globe",
+   "picture": "A globe with vertical lines of longitude meeting at the poles, the Prime Meridian through Greenwich highlighted and the tilted axis shown at 23½ degrees."
+  },
+  {
+   "heading": "Lines of Longitude",
+   "text": [
+    "Lines of longitude are imaginary half-circles joining the North and South Poles; they are all the same size. Time is decided by them.",
+    "The 0° line is the Prime Meridian or Greenwich Meridian; the International Date Line is based on 180° and is not straight.",
+    "The Prime Meridian divides the Earth into Eastern and Western Hemispheres. The network of latitudes and longitudes is the graticule, used to find exact locations."
+   ],
+   "points": [
+    "Pole to pole",
+    "Prime Meridian: 0°",
+    "Graticule finds places"
+   ],
+   "caption": "Lines from pole to pole",
+   "picture": "A grid of latitude and longitude lines (graticule) over a simple outline of India, showing how a location is found."
+  },
+  {
+   "heading": "Map Projections",
+   "text": [
+    "A map shows the Earth's surface on a flat sheet. Flattening a globe tears and stretches it, so we use map projections.",
+    "In the traditional method, a light inside a transparent globe casts the graticule onto a surface.",
+    "Cylindrical projections suit equatorial regions, zenithal (flat) projections suit polar regions, and conical projections suit mid-latitude regions."
+   ],
+   "points": [
+    "Flat maps of a round Earth",
+    "Light and shadow method",
+    "Cylindrical, zenithal, conical"
+   ],
+   "caption": "Round to flat",
+   "picture": "A glass jar with latitude and longitude lines drawn on it, a light inside casting the grid's shadow onto paper, beside cylinder, cone and flat sheets."
+  },
+  {
+   "heading": "Maps Today: GIS",
+   "text": [
+    "Today, maps are made accurately using mathematics and technology.",
+    "A Geographic Information System (GIS) collects, analyses and stores geographic information and shows it as maps, graphs and tables.",
+    "GIS is used in map making, resource conservation, disaster management, tourism and transport."
+   ],
+   "points": [
+    "Accurate modern maps",
+    "GIS stores geographic data",
+    "Many uses of GIS"
+   ],
+   "caption": "Digital maps",
+   "picture": "A city officer using a computer with a digital GIS map showing roads, rivers and buildings in layers."
+  }
+ ],
+ "rhyme": [
+  "Latitudes run round and round,",
+  "Longitudes from pole to ground,",
+  "Cross them all, a net we see,",
+  "To find a place for you and me!"
+ ],
+ "activity": "Cut a solid rubber ball in half, mark latitudes with a protractor, and draw latitude and longitude lines on it to make your own globe.",
+ "talk": [
+  "Why does a globe flattened into a map get distorted?",
+  "Which projection would you use to map the polar regions? Why?",
+  "How can GIS help during floods?"
+ ],
+ "summary": "The Earth is a geoid, and a globe is its true model. Lines of latitude are circles parallel to the equator, getting smaller towards the poles; lines of longitude join the poles, with the Prime Meridian at 0°. Together they form the graticule, used to find locations. Map projections transfer the graticule to flat surfaces: cylindrical, zenithal and conical. GIS uses computers to make and use digital maps.",
+ "questions": [
+  {
+   "prompt": "The largest line of latitude is the —",
+   "options": [
+    "Equator",
+    "Tropic of Cancer",
+    "Arctic Circle",
+    "Prime Meridian"
+   ],
+   "correct_index": 0,
+   "explanation": "The equator at 0° is the largest circle."
+  },
+  {
+   "prompt": "The 0° line of longitude is called the —",
+   "options": [
+    "Prime Meridian",
+    "Equator",
+    "International Date Line",
+    "Tropic of Capricorn"
+   ],
+   "correct_index": 0,
+   "explanation": "It passes through Greenwich."
+  },
+  {
+   "prompt": "The Earth's axis is tilted at —",
+   "options": [
+    "23½°",
+    "66½°",
+    "90°",
+    "0°"
+   ],
+   "correct_index": 0,
+   "explanation": "The axis is inclined at 23½°."
+  },
+  {
+   "prompt": "The network of latitudes and longitudes is called the —",
+   "options": [
+    "Graticule",
+    "Geoid",
+    "Hemisphere",
+    "Projection"
+   ],
+   "correct_index": 0,
+   "explanation": "The graticule helps find exact locations."
+  },
+  {
+   "prompt": "Which projection is best for equatorial regions?",
+   "options": [
+    "Cylindrical",
+    "Zenithal",
+    "Conical",
+    "Polar"
+   ],
+   "correct_index": 0,
+   "explanation": "A cylinder touches the globe at the equator."
+  },
+  {
+   "prompt": "The shape of the Earth is called —",
+   "options": [
+    "Geoid",
+    "Sphere",
+    "Cube",
+    "Disc"
+   ],
+   "correct_index": 0,
+   "explanation": "Flattened at the poles, bulging at the middle."
+  }
+ ]
+}

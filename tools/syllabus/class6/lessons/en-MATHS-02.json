@@ -1,0 +1,168 @@
+{
+ "key": "en-MATHS-02",
+ "grade": 6,
+ "subject": "Mathematics",
+ "chapter_no": 2,
+ "lang": "en",
+ "title": "One Fraction Many Forms",
+ "subtitle": "Equivalent fractions, lowest terms and fractions as division",
+ "hero_picture": "Children sharing a round cake cut into equal pieces, showing that half the cake is the same as two quarters and three sixths.",
+ "sections": [
+  {
+   "heading": "Same Part, Different Forms",
+   "text": [
+    "Half of a cake can be written as 1/2, 2/4 or 3/6. They are different forms of the same fraction.",
+    "If each half is cut into 2 equal parts, we get 4 parts and must take 2 of them: 1/2 = 2/4.",
+    "If each half is cut into 3 parts, we get 6 parts and take 3: 1/2 = 3/6, and so on."
+   ],
+   "points": [
+    "1/2 = 2/4 = 3/6",
+    "Cut equal parts again",
+    "Many forms of one fraction"
+   ],
+   "caption": "Half is half",
+   "picture": "Three same-size circles: one cut into 2 parts with 1 coloured, one into 4 parts with 2 coloured, one into 6 parts with 3 coloured — all showing the same half."
+  },
+  {
+   "heading": "Numerator and Denominator",
+   "text": [
+    "In 50/100, the lower number 100 is the denominator: it tells into how many equal parts the whole is divided.",
+    "The upper number 50 is the numerator: it tells how many of those parts are taken.",
+    "Forms of 1/3 are 2/6, 3/9, 4/12 …; the denominators are multiples of 3."
+   ],
+   "points": [
+    "Denominator: total equal parts",
+    "Numerator: parts taken",
+    "Forms of 1/3"
+   ],
+   "caption": "Top and bottom",
+   "picture": "A one-metre ribbon divided into 9 equal parts with 3 parts coloured, beside a ribbon divided into 3 parts with 1 part coloured, showing 1/3 = 3/9."
+  },
+  {
+   "heading": "Making New Forms",
+   "text": [
+    "Multiplying the numerator and denominator of a fraction by the same natural number gives another form of the same fraction.",
+    "For example, 2/3 = 4/6 = 6/9 = 8/12.",
+    "To add or compare fractions, we can change them into forms with the same denominator."
+   ],
+   "points": [
+    "Multiply top and bottom alike",
+    "2/3 = 8/12",
+    "Same denominator helps"
+   ],
+   "caption": "Growing the numbers",
+   "picture": "A chart of numerator and denominator: a pizza cut into 8 slices with 2 slices picked, and arrows showing both numbers multiplied by the same number."
+  },
+  {
+   "heading": "Lowest Terms",
+   "text": [
+    "If the numerator and denominator have a common factor, dividing both by it gives another form: 10/15 = 2/3.",
+    "18/24 = 9/12 = 3/4 after removing the common factors 2 and 3.",
+    "When no common factor other than 1 is left, the fraction is in its lowest terms."
+   ],
+   "points": [
+    "Divide by common factors",
+    "18/24 = 3/4",
+    "Lowest terms"
+   ],
+   "caption": "Smallest form",
+   "picture": "A fraction like 18/24 being simplified step by step by removing common factors 2 and 3 to reach 3/4, shown with stacked blocks."
+  },
+  {
+   "heading": "Fractions as Division",
+   "text": [
+    "Any division can be written as a fraction: 6 ÷ 3 = 6/3 = 2, and every natural number n is n/1.",
+    "If 6 cakes are shared among 4 children, each gets 6/4 = 3/2 = 1 1/2 cakes.",
+    "If 33 litres of milk are shared by 12 people, each gets 33/12 = 11/4 = 2 3/4 litres."
+   ],
+   "points": [
+    "Division as a fraction",
+    "Mixed numbers",
+    "Sharing problems"
+   ],
+   "caption": "Fair shares",
+   "picture": "Six cakes being shared equally among four children: each child gets one whole cake and half a cake."
+  }
+ ],
+ "rhyme": [
+  "Half a cake is two of four,",
+  "Three of six, and many more,",
+  "Multiply top and bottom the same,",
+  "A brand-new form of the same old name!"
+ ],
+ "activity": "Fold paper strips into halves, quarters and eighths. Colour the same length on each and write the matching fractions, like 1/2 = 2/4 = 4/8.",
+ "talk": [
+  "Why are 1/2 and 50/100 the same amount?",
+  "How do you know that 3/4 is in lowest terms?",
+  "Does 1/3 have a form with denominator 10? Why or why not?"
+ ],
+ "summary": "A fraction can be written in many forms. The denominator shows the number of equal parts and the numerator shows how many are taken. Multiplying or dividing the numerator and denominator by the same number gives another form of the same fraction. A fraction is in lowest terms when no common factor except 1 remains. Any division can be written as a fraction, and such fractions can also be simplified.",
+ "questions": [
+  {
+   "prompt": "Which fraction equals 1/2?",
+   "options": [
+    "3/6",
+    "2/3",
+    "1/3",
+    "3/4"
+   ],
+   "correct_index": 0,
+   "explanation": "3/6 is half of the whole."
+  },
+  {
+   "prompt": "In the fraction 5/8, the denominator is —",
+   "options": [
+    "8",
+    "5",
+    "13",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "The denominator is the bottom number."
+  },
+  {
+   "prompt": "What is 18/24 in lowest terms?",
+   "options": [
+    "3/4",
+    "9/12",
+    "6/8",
+    "2/3"
+   ],
+   "correct_index": 0,
+   "explanation": "Divide 18 and 24 by 6."
+  },
+  {
+   "prompt": "2/3 is the same as —",
+   "options": [
+    "8/12",
+    "4/9",
+    "6/8",
+    "3/2"
+   ],
+   "correct_index": 0,
+   "explanation": "Multiply 2 and 3 by 4."
+  },
+  {
+   "prompt": "If 6 cakes are shared equally by 4 children, each gets —",
+   "options": [
+    "1 1/2 cakes",
+    "2 cakes",
+    "1/2 cake",
+    "4/6 cake"
+   ],
+   "correct_index": 0,
+   "explanation": "6/4 = 3/2 = 1 1/2."
+  },
+  {
+   "prompt": "12 ÷ 4 written as a fraction is —",
+   "options": [
+    "12/4",
+    "4/12",
+    "1/3",
+    "16/4"
+   ],
+   "correct_index": 0,
+   "explanation": "a ÷ b = a/b."
+  }
+ ]
+}

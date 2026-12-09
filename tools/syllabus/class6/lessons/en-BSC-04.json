@@ -1,0 +1,168 @@
+{
+ "key": "en-BSC-04",
+ "grade": 6,
+ "subject": "Basic Science",
+ "chapter_no": 4,
+ "lang": "en",
+ "title": "Flowering and Fruiting",
+ "subtitle": "Parts of a flower, pollination, fertilisation and kinds of fruits",
+ "hero_picture": "A Kerala home garden in bloom: hibiscus, jasmine, rose and mukkutti flowers, bees and butterflies visiting them, and children with a hand lens.",
+ "sections": [
+  {
+   "heading": "Parts of a Flower",
+   "text": [
+    "Flowers differ in colour, smell and number of petals. Some grow singly and some in groups called inflorescences.",
+    "A flower has a pedicel and thalamus, a calyx of sepals that protects the bud, and a corolla of petals that attracts visitors.",
+    "The androecium (stamens) is the male part and the gynoecium (carpels) is the female part. A flower with calyx, corolla, androecium and gynoecium is a complete flower."
+   ],
+   "points": [
+    "Calyx and corolla",
+    "Androecium: male part",
+    "Gynoecium: female part"
+   ],
+   "caption": "A flower up close",
+   "picture": "A large hibiscus (shoe flower) cut open showing its parts: green sepals, red petals, a column of stamens with yellow pollen and the pistil, with a hand lens nearby."
+  },
+  {
+   "heading": "Male and Female",
+   "text": [
+    "A stamen has a filament and an anther; pollen grains in the anther carry male gametes. A carpel has a stigma, style and ovary; the egg is in the ovule.",
+    "Flowers with only stamens or only carpels are unisexual, like pumpkin flowers. Flowers with both, like lady's finger and hibiscus, are bisexual.",
+    "Papaya, nutmeg and date palm have male and female flowers on separate plants (dioecious). Pumpkin, cucumber and coconut have both on the same plant (monoecious)."
+   ],
+   "points": [
+    "Unisexual and bisexual flowers",
+    "Dioecious: papaya, nutmeg",
+    "Monoecious: pumpkin, coconut"
+   ],
+   "caption": "Two kinds of flowers",
+   "picture": "A pumpkin vine with separate male and female flowers and a lady's finger flower with both parts; a papaya tree and a date palm in the background."
+  },
+  {
+   "heading": "Pollination",
+   "text": [
+    "Transfer of pollen from the anther to the stigma is pollination.",
+    "Insects, birds, wind and water are pollinators. Wind-pollinated plants like rice have light pollen and no bright colours.",
+    "Pollen reaching the same flower or another flower on the same plant is self-pollination; pollen reaching a flower of another plant of the same kind is cross-pollination."
+   ],
+   "points": [
+    "Pollen to stigma",
+    "Insects, birds, wind, water",
+    "Self and cross-pollination"
+   ],
+   "caption": "Friends of flowers",
+   "picture": "Pollinators at work: a honeybee on a sunflower, a sunbird drinking nectar, a butterfly on lantana, wind blowing pollen from rice plants, a water lily on a pond."
+  },
+  {
+   "heading": "From Flower to Fruit",
+   "text": [
+    "After pollination, a pollen tube grows down the style and the male gamete joins the egg. This is fertilisation, and the fertilised egg is the zygote.",
+    "The zygote becomes the embryo, the ovule becomes the seed and the ovary becomes the fruit. The petals wither away.",
+    "Some plants like Neelakurinji flower only once in twelve years. Pine, cycas, ferns and algae are non-flowering plants."
+   ],
+   "points": [
+    "Fertilisation forms a zygote",
+    "Ovule → seed, ovary → fruit",
+    "Some plants never flower"
+   ],
+   "caption": "A flower becomes a fruit",
+   "picture": "A tomato flower changing step by step into a small green tomato and then a ripe red tomato, with petals withering away."
+  },
+  {
+   "heading": "Kinds of Fruits",
+   "text": [
+    "A fruit from one flower with one ovary, like mango, is a simple fruit. Custard apple, from one flower with many ovaries, is an aggregate fruit.",
+    "Jackfruit, pineapple and breadfruit form from a whole inflorescence and are multiple fruits. In cashew and apple, other parts grow into the fruit; these are pseudo fruits.",
+    "Banana and pineapple are seedless fruits. Flowers like rose and anthurium are grown commercially in floriculture."
+   ],
+   "points": [
+    "Simple and aggregate fruits",
+    "Multiple and pseudo fruits",
+    "Floriculture"
+   ],
+   "caption": "Fruits of many kinds",
+   "picture": "Different fruits on a table: mango (simple), custard apple (aggregate), jackfruit and pineapple (multiple), cashew apple with its nut (pseudo fruit), and a seedless banana."
+  }
+ ],
+ "rhyme": [
+  "Petals bright to call the bee,",
+  "Pollen flies from tree to tree,",
+  "Ovary swells and seeds are made,",
+  "A fruit appears where the flower fades!"
+ ],
+ "activity": "Take a hibiscus flower, separate its parts carefully with a hand lens and paste them on white paper. Label sepals, petals, stamens and carpel.",
+ "talk": [
+  "Is the coconut a monoecious or dioecious plant? Why?",
+  "Why do wind-pollinated flowers not need bright colours?",
+  "How is a jackfruit different from a mango as a fruit?"
+ ],
+ "summary": "A flower has calyx, corolla, androecium and gynoecium. Stamens make pollen with male gametes; the carpel has the egg inside the ovule. Flowers may be unisexual or bisexual, and plants may be monoecious or dioecious. Pollination carries pollen to the stigma, and fertilisation joins the male gamete and egg. The ovary becomes the fruit and the ovule the seed. Fruits can be simple, aggregate, multiple or pseudo fruits.",
+ "questions": [
+  {
+   "prompt": "Which is the male reproductive part of a flower?",
+   "options": [
+    "Androecium",
+    "Gynoecium",
+    "Calyx",
+    "Corolla"
+   ],
+   "correct_index": 0,
+   "explanation": "The androecium is made of stamens."
+  },
+  {
+   "prompt": "Transfer of pollen from anther to stigma is called —",
+   "options": [
+    "Pollination",
+    "Fertilisation",
+    "Germination",
+    "Respiration"
+   ],
+   "correct_index": 0,
+   "explanation": "Pollination carries pollen to the stigma."
+  },
+  {
+   "prompt": "After fertilisation, the ovary becomes the —",
+   "options": [
+    "Fruit",
+    "Seed",
+    "Petal",
+    "Root"
+   ],
+   "correct_index": 0,
+   "explanation": "The ovary develops into the fruit."
+  },
+  {
+   "prompt": "Which plant has male and female flowers on different plants?",
+   "options": [
+    "Papaya",
+    "Pumpkin",
+    "Coconut",
+    "Cucumber"
+   ],
+   "correct_index": 0,
+   "explanation": "Papaya is dioecious."
+  },
+  {
+   "prompt": "Jackfruit is an example of a —",
+   "options": [
+    "Multiple fruit",
+    "Simple fruit",
+    "Aggregate fruit",
+    "Seedless fruit"
+   ],
+   "correct_index": 0,
+   "explanation": "Jackfruit forms from a whole inflorescence."
+  },
+  {
+   "prompt": "In cashew, the part that grows into the fleshy 'fruit' is the —",
+   "options": [
+    "Pedicel",
+    "Ovary",
+    "Petal",
+    "Leaf"
+   ],
+   "correct_index": 0,
+   "explanation": "Cashew apple is a pseudo fruit formed from the pedicel."
+  }
+ ]
+}

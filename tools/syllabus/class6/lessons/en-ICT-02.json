@@ -1,0 +1,168 @@
+{
+ "key": "en-ICT-02",
+ "grade": 6,
+ "subject": "ICT",
+ "chapter_no": 2,
+ "lang": "en",
+ "title": "Drawings in Motion",
+ "subtitle": "Making animations with frames, onion skin, layers and FPS in Pencil2D",
+ "hero_picture": "Children in a computer lab watching a hand-drawn red ball bounce across an animation timeline on a screen, with a teacher smiling beside them.",
+ "sections": [
+  {
+   "heading": "Pictures that Move",
+   "text": [
+    "Cartoons and animated films are made from many pictures shown one after another quickly.",
+    "Pencil2D is free animation software made by volunteer programmers for creating animations from hand-drawn pictures.",
+    "Its main window has a drawing canvas, a toolbox, a colour palette, layers and a timeline."
+   ],
+   "points": [
+    "Animation is many pictures",
+    "Pencil2D is free",
+    "Canvas, tools, timeline"
+   ],
+   "caption": "How cartoons are made",
+   "picture": "A simple animation program window with a drawing canvas, a toolbox of pencil, eraser and brush icons, a colour palette and a timeline of frames below (generic, no logos)."
+  },
+  {
+   "heading": "Frames",
+   "text": [
+    "A single picture drawn on the canvas does not move, because animation needs many frames.",
+    "Each stage of a movement is drawn in a separate frame. Add Frame creates a new empty frame, Duplicate Frame copies a frame, and Delete Frame removes one.",
+    "For a ball falling and bouncing, we can draw about 24 frames, moving the ball a little in each."
+   ],
+   "points": [
+    "One stage per frame",
+    "Add, Duplicate, Delete",
+    "About 24 frames for a bounce"
+   ],
+   "caption": "Breathing life into pictures",
+   "picture": "A strip of film frames, each showing a ball a little lower, then bouncing up again, like a flipbook."
+  },
+  {
+   "heading": "Onion Skin and FPS",
+   "text": [
+    "Onion Skin shows the previous and next frames as faded outlines so we can place each new drawing correctly.",
+    "FPS means Frames Per Second: the number of frames shown in one second. Changing FPS changes the speed of the animation.",
+    "Pencil2D projects are saved with the .pclx extension."
+   ],
+   "points": [
+    "Onion Skin shows nearby frames",
+    "FPS controls speed",
+    "Saved as .pclx"
+   ],
+   "caption": "Seeing ahead and behind",
+   "picture": "Onion skin view: one bright ball with faded ghost balls before and after it, helping line up the next drawing."
+  },
+  {
+   "heading": "Layers for the Background",
+   "text": [
+    "A background should appear in every frame without covering the moving picture, so we draw it on a separate layer.",
+    "We add a new Bitmap Layer, name it Background, and paint sky, trees and ground with the Brush tool.",
+    "Layers can be dragged up or down; the background layer must be placed below the layer with the ball."
+   ],
+   "points": [
+    "Add a Bitmap Layer",
+    "Paint the background",
+    "Arrange layers in order"
+   ],
+   "caption": "Stacking layers",
+   "picture": "Two transparent sheets stacked like layers: the bottom one with sky, trees and ground, the top one with a bouncing ball."
+  },
+  {
+   "heading": "Imported Pictures and Export",
+   "text": [
+    "We can import a picture such as Car.png using File → Import → Image and animate it.",
+    "Using Duplicate Frame and moving the picture slightly in each frame makes the car travel across the screen.",
+    "To play the animation in any video player, export it as an MP4 movie using File → Export → Movie."
+   ],
+   "points": [
+    "Import an image",
+    "Duplicate and move",
+    "Export as MP4"
+   ],
+   "caption": "From picture to movie",
+   "picture": "A cartoon car moving across a road in several frames, with a play button and an arrow showing export to a video file."
+  }
+ ],
+ "rhyme": [
+  "Draw a ball, then draw again,",
+  "Move it down a little, then,",
+  "Frame by frame the pictures play,",
+  "Watch it bounce and roll away!"
+ ],
+ "activity": "Make a short animation of the sun rising over hills in Pencil2D. Draw the hills on a background layer, use onion skin, and export it as an MP4 video.",
+ "talk": [
+  "Why doesn't a picture drawn in only one frame move?",
+  "What happens to the animation when we increase the FPS?",
+  "Why should the background be drawn on a separate layer?"
+ ],
+ "summary": "Animations are made of many pictures shown quickly one after another. In Pencil2D, each stage of a movement is drawn in a separate frame using Add Frame or Duplicate Frame. Onion Skin shows nearby frames faintly, and FPS controls the speed. A background is drawn on a separate layer placed below the moving picture. Projects are saved as .pclx files and exported as MP4 videos.",
+ "questions": [
+  {
+   "prompt": "Pencil2D is a software for —",
+   "options": [
+    "2D animation",
+    "Audio editing",
+    "Spreadsheets",
+    "Web browsing"
+   ],
+   "correct_index": 0,
+   "explanation": "It makes hand-drawn animations."
+  },
+  {
+   "prompt": "The extension of a Pencil2D project file is —",
+   "options": [
+    ".pclx",
+    ".mp3",
+    ".ods",
+    ".txt"
+   ],
+   "correct_index": 0,
+   "explanation": "Pencil2D saves projects as .pclx."
+  },
+  {
+   "prompt": "FPS stands for —",
+   "options": [
+    "Frames Per Second",
+    "File Picture Size",
+    "Fast Play Speed",
+    "Frame Paint Style"
+   ],
+   "correct_index": 0,
+   "explanation": "It is the number of frames shown each second."
+  },
+  {
+   "prompt": "Which feature shows previous and next frames as faded outlines?",
+   "options": [
+    "Onion Skin",
+    "Zoom",
+    "Eraser",
+    "Export"
+   ],
+   "correct_index": 0,
+   "explanation": "It helps place drawings correctly."
+  },
+  {
+   "prompt": "Which option copies a frame along with its picture?",
+   "options": [
+    "Duplicate Frame",
+    "Add Frame",
+    "Delete Frame",
+    "New Layer"
+   ],
+   "correct_index": 0,
+   "explanation": "Add Frame creates an empty frame."
+  },
+  {
+   "prompt": "To play the animation in a video player, we —",
+   "options": [
+    "Export it as an MP4 movie",
+    "Save it as .pclx only",
+    "Delete the layers",
+    "Print it"
+   ],
+   "correct_index": 0,
+   "explanation": "Use File → Export → Movie."
+  }
+ ]
+}

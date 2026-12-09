@@ -1,0 +1,168 @@
+{
+ "key": "en-BSC-01",
+ "grade": 6,
+ "subject": "Basic Science",
+ "chapter_no": 1,
+ "lang": "en",
+ "title": "Food for Health",
+ "subtitle": "Nutrients, balanced diet and a healthy food plate",
+ "hero_picture": "A Kerala family at a dining table with a colourful balanced meal: rice, fish curry, thoran with green leaves, dal, curd, banana and a glass of water; a doctor's stethoscope on a shelf.",
+ "sections": [
+  {
+   "heading": "Why Do We Eat?",
+   "text": [
+    "Food gives us energy for every activity, like running, studying and even breathing.",
+    "The parts of food that help us grow, stay healthy and fight diseases are called nutrients: carbohydrates, proteins, fats, vitamins and minerals.",
+    "No single food has all nutrients in the right amount, so we eat a variety of foods."
+   ],
+   "points": [
+    "Food gives energy",
+    "Five main nutrients",
+    "Eat a variety of foods"
+   ],
+   "caption": "Energy for every activity",
+   "picture": "Children doing different activities that need energy: running, cycling, carrying books; beside them a plate of rice, tapioca, wheat chapatis and a bowl of millets."
+  },
+  {
+   "heading": "Energy and Growth",
+   "text": [
+    "Carbohydrates give most of our energy. Starch in rice, wheat and tapioca is a carbohydrate; iodine solution turns starch dark blue.",
+    "Proteins in egg, green gram, groundnut, fish and milk help us grow and build muscles. Lack of protein causes Kwashiorkor and Marasmus.",
+    "Fats in oil, ghee, coconut and groundnut give more energy than the same amount of carbohydrate. Too much cholesterol can block blood vessels."
+   ],
+   "points": [
+    "Iodine test for starch",
+    "Protein for growth",
+    "Fat: a rich energy store"
+   ],
+   "caption": "Fuel and building blocks",
+   "picture": "Foods that help us grow: eggs, green gram, groundnuts, fish, milk and paneer on a table, a tall smiling child measuring height on a wall chart."
+  },
+  {
+   "heading": "Vitamins",
+   "text": [
+    "Vitamins are needed only in small amounts, but they keep the eyes, skin, teeth, bones and nerves healthy.",
+    "Lack of vitamin A causes night blindness, vitamin C causes bleeding gums (scurvy) and vitamin D causes rickets.",
+    "Sunlight helps our body make vitamin D. Gooseberry, lemon, guava, papaya and moringa leaves are rich in vitamins."
+   ],
+   "points": [
+    "Small amounts, big work",
+    "Deficiency diseases",
+    "Sunlight gives vitamin D"
+   ],
+   "caption": "Colourful fruits, strong body",
+   "picture": "Fruits and vegetables full of vitamins: gooseberry, lemon, guava, papaya, mango, carrot, moringa leaves and spinach in a basket in the morning sunlight."
+  },
+  {
+   "heading": "Minerals, Fibre and Water",
+   "text": [
+    "Iron helps make haemoglobin, which carries oxygen in blood; its lack causes anaemia. Calcium builds bones and teeth. Iodine prevents goitre.",
+    "Fibre in banana stem, leafy vegetables and whole fruits cannot be digested, but it helps digestion and egestion.",
+    "About 70% of our body is water. Children should drink 10 to 12 glasses of clean water a day."
+   ],
+   "points": [
+    "Iron, calcium, iodine",
+    "Fibre helps digestion",
+    "Drink plenty of water"
+   ],
+   "caption": "Small things that matter",
+   "picture": "Minerals and fibre: green leafy vegetables, jaggery, a banana stem cut open showing fibres, a glass of milk and sea fish, with an iron-rich plate."
+  },
+  {
+   "heading": "A Balanced Diet",
+   "text": [
+    "A diet with all nutrients in the right amounts is a balanced diet.",
+    "A model food plate has cereals, plenty of vegetables, fruits, pulses or fish, milk or curd, nuts and a little fat. The school noon meal gives about 750 calories.",
+    "Washing vegetables after cutting them washes away nutrients. Nutritious food is our right."
+   ],
+   "points": [
+    "All nutrients together",
+    "My food plate",
+    "Save nutrients while cooking"
+   ],
+   "caption": "A plate for good health",
+   "picture": "A healthy food plate divided into parts: cereals, vegetables, fruits, pulses and fish, milk and curd, nuts and a little oil, with a glass of clean water."
+  }
+ ],
+ "rhyme": [
+  "Rice for energy, eggs to grow,",
+  "Greens and fruits make the body glow,",
+  "Milk for bones and water to drink,",
+  "A balanced plate is better than you think!"
+ ],
+ "activity": "Write down everything you eat in one day. Check which nutrients are missing and plan a balanced food chart for your family.",
+ "talk": [
+  "Why should we not eat only the food we like?",
+  "Why are iron tablets given in schools?",
+  "Why is it better to eat a whole mango than drink mango juice?"
+ ],
+ "summary": "Food gives energy and nutrients. Carbohydrates give energy, proteins help growth, and fats give stored energy. Vitamins and minerals are needed in small amounts; their lack causes deficiency diseases like night blindness, scurvy, rickets, anaemia and goitre. Fibre and water are also important. A balanced diet has all nutrients in the right amounts.",
+ "questions": [
+  {
+   "prompt": "Which nutrient gives most of the energy for our body?",
+   "options": [
+    "Carbohydrate",
+    "Vitamin",
+    "Mineral",
+    "Fibre"
+   ],
+   "correct_index": 0,
+   "explanation": "Carbohydrates like starch are the main source of energy."
+  },
+  {
+   "prompt": "Lack of iodine in food causes —",
+   "options": [
+    "Goitre",
+    "Rickets",
+    "Night blindness",
+    "Scurvy"
+   ],
+   "correct_index": 0,
+   "explanation": "Iodine is needed for the thyroid gland; its lack causes goitre."
+  },
+  {
+   "prompt": "Iodine solution turns starch into what colour?",
+   "options": [
+    "Dark blue",
+    "Red",
+    "Yellow",
+    "White"
+   ],
+   "correct_index": 0,
+   "explanation": "Starch with iodine gives a dark blue colour."
+  },
+  {
+   "prompt": "Which vitamin can our body get from sunlight?",
+   "options": [
+    "Vitamin D",
+    "Vitamin C",
+    "Vitamin K",
+    "Vitamin A"
+   ],
+   "correct_index": 0,
+   "explanation": "Sunlight helps the body make vitamin D."
+  },
+  {
+   "prompt": "Bleeding gums (scurvy) are caused by lack of —",
+   "options": [
+    "Vitamin C",
+    "Vitamin D",
+    "Protein",
+    "Fat"
+   ],
+   "correct_index": 0,
+   "explanation": "Vitamin C keeps the gums healthy."
+  },
+  {
+   "prompt": "Which mineral helps make haemoglobin in blood?",
+   "options": [
+    "Iron",
+    "Calcium",
+    "Iodine",
+    "Sodium"
+   ],
+   "correct_index": 0,
+   "explanation": "Iron is needed to make haemoglobin; its lack causes anaemia."
+  }
+ ]
+}

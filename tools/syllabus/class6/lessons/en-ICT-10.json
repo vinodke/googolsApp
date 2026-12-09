@@ -1,0 +1,168 @@
+{
+ "key": "en-ICT-10",
+ "grade": 6,
+ "subject": "ICT",
+ "chapter_no": 10,
+ "lang": "en",
+ "title": "The English Lab",
+ "subtitle": "Listening, reading, practising and recording English in the E-Cube Language Lab",
+ "hero_picture": "Children wearing headphones in a school language lab, listening to an animated English story on their computers while a teacher guides them.",
+ "sections": [
+  {
+   "heading": "The E-Cube Language Lab",
+   "text": [
+    "Language labs help us learn the four basic language skills: listening, speaking, reading and writing.",
+    "The E-Cube English Language Lab, made by KITE using free software, lets each student learn at their own pace.",
+    "Class 6 activities are in Level 3. A student's username and password follow the class, division and roll number, like 6a1."
+   ],
+   "points": [
+    "Four language skills",
+    "Learn at your own pace",
+    "Level 3 for Class 6"
+   ],
+   "caption": "A lab for language",
+   "picture": "A language-lab software main window with story tiles and level buttons, a login box for a student (generic, no logos)."
+  },
+  {
+   "heading": "Listening to a Story",
+   "text": [
+    "After logging in, we find the story of Akku, a girl who overcame her anger and stubbornness through drawing.",
+    "We can watch it with Play Story, listen with Listen Story and read it with Read Story.",
+    "Expressions, voice modulation, pauses and correct pronunciation make a story come alive."
+   ],
+   "points": [
+    "Akku's story",
+    "Play, Listen, Read",
+    "Voice and expression"
+   ],
+   "caption": "Story time",
+   "picture": "An animated story video playing on a screen: a cross little girl drawing pictures and slowly starting to smile."
+  },
+  {
+   "heading": "New Words",
+   "text": [
+    "If there are unfamiliar words, the Find New Words window explains them.",
+    "Clicking the speaker icon lets us hear how each word is pronounced.",
+    "Listening again and again helps us speak English better."
+   ],
+   "points": [
+    "Meanings of new words",
+    "Hear pronunciation",
+    "Listen repeatedly"
+   ],
+   "caption": "Building vocabulary",
+   "picture": "A 'find new words' window with a speaker icon next to words, and a child clicking to hear the pronunciation."
+  },
+  {
+   "heading": "Practice Activities",
+   "text": [
+    "In 'Choose the Appropriate', we complete sentences about Akku by picking answers from drop-down menus.",
+    "After 'Submit all and finish', the score is shown, and we can re-attempt to improve it.",
+    "The activity also teaches quantifiers: 'some' is used in positive sentences, 'any' in negative sentences and questions."
+   ],
+   "points": [
+    "Drop-down answers",
+    "Score and re-attempt",
+    "Some and any"
+   ],
+   "caption": "Practice makes perfect",
+   "picture": "A fill-in-the-blanks quiz with drop-down choices and a score card showing full marks with a star."
+  },
+  {
+   "heading": "Recording a Conversation",
+   "text": [
+    "We can write a short conversation between Akku and Bikku and then record it with a friend.",
+    "Using the microphone button, we record, save and attach the audio, then submit it to the teacher.",
+    "Speaking needs the right tone and feeling, which is different from just writing the words."
+   ],
+   "points": [
+    "Write, then speak",
+    "Record and submit",
+    "Tone and feeling"
+   ],
+   "caption": "Your turn to speak",
+   "picture": "Two children recording a short role-play conversation into a microphone, with a record button and an attach button on screen."
+  }
+ ],
+ "rhyme": [
+  "Put on headphones, log in too,",
+  "Listen to stories old and new,",
+  "Find new words and speak them right,",
+  "Record your voice and shine so bright!"
+ ],
+ "activity": "In the E-Cube Language Lab, finish Akku's story and its activities. Then, with a partner, write and record a four-line conversation where one friend helps another calm down.",
+ "talk": [
+  "Which is more interesting: watching, listening to or reading a story? Why?",
+  "How can a language lab help someone who feels shy about speaking English?",
+  "How did Akku manage her anger, and what do you do when you feel angry?"
+ ],
+ "summary": "The E-Cube English Language Lab, built by KITE with free software, helps students practise listening, speaking, reading and writing at their own pace. Class 6 activities are in Level 3. Students can watch, listen to and read stories like Akku's, check new words and their pronunciation, do activities such as 'Choose the Appropriate', see their scores and re-attempt them, and record conversations with a microphone to submit to the teacher.",
+ "questions": [
+  {
+   "prompt": "What is the purpose of the microphone button in the E-Cube Language Lab?",
+   "options": [
+    "To record audio",
+    "To record video",
+    "To print the story",
+    "To change the level"
+   ],
+   "correct_index": 0,
+   "explanation": "It records our voice."
+  },
+  {
+   "prompt": "Can a completed activity in the E-Cube Lab be improved?",
+   "options": [
+    "Yes, by re-attempting it",
+    "No, never",
+    "Only before logging in",
+    "Only by the teacher"
+   ],
+   "correct_index": 0,
+   "explanation": "Use Re-attempt quiz."
+  },
+  {
+   "prompt": "Class 6 activities are in —",
+   "options": [
+    "Level 3",
+    "Level 1",
+    "Level 6",
+    "Level 10"
+   ],
+   "correct_index": 0,
+   "explanation": "Each class has its own level."
+  },
+  {
+   "prompt": "Which word is used in negative sentences and questions?",
+   "options": [
+    "any",
+    "some",
+    "many",
+    "much"
+   ],
+   "correct_index": 0,
+   "explanation": "'Some' is used in positive sentences."
+  },
+  {
+   "prompt": "Which skills does a language lab help with?",
+   "options": [
+    "Listening, speaking, reading and writing",
+    "Only drawing",
+    "Only typing",
+    "Only singing"
+   ],
+   "correct_index": 0,
+   "explanation": "All four language skills."
+  },
+  {
+   "prompt": "The username of the first student in 6A is —",
+   "options": [
+    "6a1",
+    "a61",
+    "1a6",
+    "6a"
+   ],
+   "correct_index": 0,
+   "explanation": "Class, division and roll number."
+  }
+ ]
+}

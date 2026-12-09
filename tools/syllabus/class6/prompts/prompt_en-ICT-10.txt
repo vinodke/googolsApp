@@ -1,0 +1,7 @@
+A 3x2 grid of six separate square illustrations for a Class 6 children's lesson, each in its own panel, separated by wide plain white gutters, all six panels the same size. Consistent style across all panels: warm flat vector children's-book illustration, soft rounded shapes, bright friendly pastel colours, clean simple background, Kerala (South India) setting where relevant, cute and gentle, nothing scary. ABSOLUTELY NO text, letters, numbers, labels, captions or writing anywhere.
+Panel 1 (top-left): Children wearing headphones in a school language lab, listening to an animated English story on their computers while a teacher guides them.
+Panel 2 (top-middle): A language-lab software main window with story tiles and level buttons, a login box for a student (generic, no logos).
+Panel 3 (top-right): An animated story video playing on a screen: a cross little girl drawing pictures and slowly starting to smile.
+Panel 4 (bottom-left): A 'find new words' window with a speaker icon next to words, and a child clicking to hear the pronunciation.
+Panel 5 (bottom-middle): A fill-in-the-blanks quiz with drop-down choices and a score card showing full marks with a star.
+Panel 6 (bottom-right): Two children recording a short role-play conversation into a microphone, with a record button and an attach button on screen.

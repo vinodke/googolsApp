@@ -1,0 +1,168 @@
+{
+ "key": "en-ENG-05",
+ "grade": 6,
+ "subject": "English",
+ "chapter_no": 5,
+ "lang": "en",
+ "title": "Hearth and Home",
+ "subtitle": "Home, rain, family and the islands next door",
+ "hero_picture": "A Kerala village on a rainy day with children walking to school with umbrellas, a traditional house with a tiled roof, coconut palms and puddles.",
+ "sections": [
+  {
+   "heading": "Unnikkuttan Goes to School",
+   "text": [
+    "Nandanar's story describes little Unnikkuttan's first day at school on a rainy June morning in Kerala.",
+    "His elder brother Kuttettan teases him with a small piece of slate pencil, but Muthassan and Amma help him get ready.",
+    "Unnikkuttan walks barefoot through puddles with Achan and is amazed by the crowded verandah full of umbrellas and the iron bell."
+   ],
+   "points": [
+    "First day at school",
+    "Family helps him get ready",
+    "Walking through the rain"
+   ],
+   "caption": "A rainy first day",
+   "picture": "A small boy with a slate and schoolbag on his first day of school, his elder brother waiting, rain falling on the courtyard."
+  },
+  {
+   "heading": "A New World at School",
+   "text": [
+    "The school is full of new sights: hundreds of children, umbrellas of cloth and palm leaf, and a bell made of an iron disc and rod.",
+    "Unnikkuttan feels nervous when Achan leaves and the teacher takes him to a bench among new classmates.",
+    "The story captures the excitement, fear and wonder every child feels on the first day of school."
+   ],
+   "points": [
+    "Everything is new",
+    "Feeling nervous",
+    "Making new friends"
+   ],
+   "caption": "Wonder and worry",
+   "picture": "An old school verandah full of open cloth and palm-leaf umbrellas, a hanging iron disc bell and children peeping from classrooms."
+  },
+  {
+   "heading": "The Boat",
+   "text": [
+    "K. Satchidanandan's poem is about a family caught in a flood, with only a small boat to escape.",
+    "The family refuses to leave anyone behind and decides to stay together and help one another.",
+    "It reminds us of love, sacrifice and togetherness during disasters like the Kerala floods."
+   ],
+   "points": [
+    "A family in a flood",
+    "No one left behind",
+    "Stronger together"
+   ],
+   "caption": "Together in the flood",
+   "picture": "A family standing together in flood water beside a small rescue boat, holding hands and helping each other."
+  },
+  {
+   "heading": "Cousins From Across the Sea",
+   "text": [
+    "Sona Teacher plans a study tour to Lakshadweep. The class learns there are thirty-six islands, of which only ten are inhabited; Kavaratti is the capital.",
+    "Islanders speak a language like Malayalam and call Kerala 'Kara'; on Minicoy they speak Mahal. Fishing (especially tuna) and coir-making are main occupations.",
+    "The islands are coral atolls with blue lagoons, coconut palms and scuba diving. Ships go from Kochi, and Agathi has an airport."
+   ],
+   "points": [
+    "A study tour to Lakshadweep",
+    "Language, food and work",
+    "Coral atolls and lagoons"
+   ],
+   "caption": "Islands next door",
+   "picture": "A ship sailing to a ring of green coral islands in a turquoise lagoon, coconut palms and dolphins jumping nearby."
+  },
+  {
+   "heading": "Language Corner",
+   "text": [
+    "Prepositions like on, in, under and from show relationships between words.",
+    "Countable nouns (umbrellas, steps) can be counted; uncountable nouns (rain, mud, water) cannot.",
+    "Suffixes like -less make new words: home → homeless, sleep → sleepless. We use 'Let's' to make suggestions."
+   ],
+   "points": [
+    "Prepositions",
+    "Countable and uncountable nouns",
+    "Suffixes and Let's"
+   ],
+   "caption": "Learning with words",
+   "picture": "Children on a study tour at an island beach watching fishermen, a scuba diver underwater and colourful fish and turtles."
+  }
+ ],
+ "rhyme": [
+  "Pitter-patter on the tiles,",
+  "Puddles stretching miles and miles,",
+  "Home is warm and friends are near,",
+  "Islands wave from waters clear!"
+ ],
+ "activity": "Write a diary entry about your first day in Class 6 or a rainy day at school. Then plan a two-day trip itinerary to Lakshadweep with places to see and food to try.",
+ "talk": [
+  "Why was Unnikkuttan upset with Kuttettan?",
+  "What did the family in 'The Boat' decide, and why?",
+  "What would you most like to see in Lakshadweep?"
+ ],
+ "summary": "This unit is about home, family and neighbours. In 'Unnikkuttan Goes to School', a little boy experiences his first day at school on a rainy Kerala morning. The poem 'The Boat' shows a family choosing to stay together during a flood. 'Cousins From Across the Sea' takes us on a study tour to Lakshadweep, with its coral islands, lagoons, fishing and coir-making, and people who feel close to Kerala.",
+ "questions": [
+  {
+   "prompt": "When did Unnikkuttan go to school for the first time?",
+   "options": [
+    "On a rainy morning",
+    "On a hot summer day",
+    "At night",
+    "During a festival"
+   ],
+   "correct_index": 0,
+   "explanation": "It was raining in June."
+  },
+  {
+   "prompt": "Why did Muthassan tell Unnikkuttan to go barefoot?",
+   "options": [
+    "To avoid splashing mud on his clothes",
+    "Because he had no shoes",
+    "To run faster",
+    "Because it was hot"
+   ],
+   "correct_index": 0,
+   "explanation": "The path was full of puddles."
+  },
+  {
+   "prompt": "What was the school bell made of?",
+   "options": [
+    "An iron disc and a rod",
+    "A brass bell",
+    "A drum",
+    "A whistle"
+   ],
+   "correct_index": 0,
+   "explanation": "It hung near the verandah."
+  },
+  {
+   "prompt": "How many islands are there in Lakshadweep?",
+   "options": [
+    "Thirty-six",
+    "Ten",
+    "Twelve",
+    "Hundred"
+   ],
+   "correct_index": 0,
+   "explanation": "Only ten are inhabited."
+  },
+  {
+   "prompt": "What is the capital of Lakshadweep?",
+   "options": [
+    "Kavaratti",
+    "Minicoy",
+    "Agathi",
+    "Kochi"
+   ],
+   "correct_index": 0,
+   "explanation": "The marine museum is there."
+  },
+  {
+   "prompt": "Which of these is an uncountable noun?",
+   "options": [
+    "Rain",
+    "Umbrella",
+    "Step",
+    "Child"
+   ],
+   "correct_index": 0,
+   "explanation": "Rain cannot be counted one by one."
+  }
+ ]
+}

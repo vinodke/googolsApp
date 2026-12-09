@@ -1,0 +1,168 @@
+{
+ "key": "en-MATHS-10",
+ "grade": 6,
+ "subject": "Mathematics",
+ "chapter_no": 10,
+ "lang": "en",
+ "title": "Number Relations",
+ "subtitle": "Digit sums and divisibility by 9 and 3",
+ "hero_picture": "A blackboard full of numbers with a big friendly 9 in the middle, children adding the digits of numbers like 473 and 5798.",
+ "sections": [
+  {
+   "heading": "Nine Hidden Inside",
+   "text": [
+    "Every ten is 9 + 1, so 20 = 9 × 2 + 2 and 30 = 9 × 3 + 3.",
+    "Any two-digit number equals its first digit times 9 plus the sum of its digits: 32 = 9 × 3 + 5.",
+    "Since 100 = 99 + 1 and 1000 = 999 + 1, bigger numbers can also be split this way."
+   ],
+   "points": [
+    "10 = 9 + 1",
+    "32 = 9 × 3 + (3 + 2)",
+    "100 = 99 + 1"
+   ],
+   "caption": "Nines everywhere",
+   "picture": "Place-value blocks showing 10 as 9 + 1 and 100 as 99 + 1, with a two-digit number like 32 split into 9 × 3 + 5."
+  },
+  {
+   "heading": "Digit Sum Rule",
+   "text": [
+    "Any natural number equals a multiple of 9 plus the sum of its digits.",
+    "4827 = (multiple of 9) + 4 + 8 + 2 + 7.",
+    "So the remainder when a number is divided by 9 is the same as the remainder when its digit sum is divided by 9."
+   ],
+   "points": [
+    "Number = multiple of 9 + digit sum",
+    "Example: 4827",
+    "Remainder by 9"
+   ],
+   "caption": "Adding digits",
+   "picture": "A number like 4827 broken into 4000, 800 and 27, each written as a multiple of 9 plus a digit, with the digits added at the end."
+  },
+  {
+   "heading": "Testing for 9 and 3",
+   "text": [
+    "If the digit sum is a multiple of 9, the number is a multiple of 9: 954 has digit sum 18.",
+    "Since 9 is a multiple of 3, the same idea works for 3: a number is a multiple of 3 if its digit sum is.",
+    "876 has digit sum 21, so it leaves remainder 3 when divided by 9 and remainder 0 when divided by 3."
+   ],
+   "points": [
+    "Digit sum divisible by 9",
+    "Digit sum divisible by 3",
+    "Find remainders quickly"
+   ],
+   "caption": "Quick checks",
+   "picture": "A child checking whether 954 is a multiple of 9 by adding its digits 9 + 5 + 4 = 18 on a slate, with a tick mark."
+  },
+  {
+   "heading": "Playing with Nine",
+   "text": [
+    "A number minus its digit sum is always a multiple of 9.",
+    "Two numbers with the same digit sum differ by a multiple of 9: 51 − 24 = 27.",
+    "Reversing a two-digit number and subtracting gives 9 times the difference of the digits: 73 − 37 = 9 × 4 = 36."
+   ],
+   "points": [
+    "Number − digit sum",
+    "Same digit sum, difference of 9s",
+    "Reverse and subtract"
+   ],
+   "caption": "Nine's magic",
+   "picture": "Number cards being reversed: 73 and 37, 52 and 25, with their differences 36 and 27 shown as multiples of 9."
+  },
+  {
+   "heading": "Number Tricks",
+   "text": [
+    "Rearranging the digits of a number does not change its remainder on division by 9.",
+    "The difference of a three-digit number and its reverse is a multiple of 99.",
+    "Reverse a three-digit number, subtract, then add the reverse of the answer: you usually get 1089!"
+   ],
+   "points": [
+    "Rearranged digits",
+    "Multiples of 99",
+    "The 1089 trick"
+   ],
+   "caption": "Fun with digits",
+   "picture": "A fun number trick on a chalkboard: take a three-digit number, reverse it, subtract, reverse the answer and add, ending with 1089 inside a star."
+  }
+ ],
+ "rhyme": [
+  "Add the digits, one by one,",
+  "Is it nine? Then you're done,",
+  "Nine divides the number too,",
+  "Three works the same, it's true!"
+ ],
+ "activity": "Write ten numbers of your choice. Use digit sums to find which are multiples of 3 and 9, then check by dividing.",
+ "talk": [
+  "Why does 10 = 9 + 1 help us find remainders on division by 9?",
+  "Is 5798 a multiple of 9? How do you know without dividing?",
+  "Why is the difference of 73 and 37 a multiple of 9?"
+ ],
+ "summary": "Every natural number is a multiple of 9 plus the sum of its digits. So the remainder on dividing a number by 9 (or by 3) is the same as the remainder on dividing its digit sum by 9 (or 3). If the digit sum is a multiple of 9 or 3, the number is too. Numbers with the same digit sum differ by a multiple of 9, and a two-digit number minus its reverse is 9 times the difference of its digits.",
+ "questions": [
+  {
+   "prompt": "Which number is a multiple of 9?",
+   "options": [
+    "954",
+    "764",
+    "582",
+    "4808"
+   ],
+   "correct_index": 0,
+   "explanation": "9 + 5 + 4 = 18, a multiple of 9."
+  },
+  {
+   "prompt": "The remainder when 876 is divided by 9 is —",
+   "options": [
+    "3",
+    "6",
+    "0",
+    "21"
+   ],
+   "correct_index": 0,
+   "explanation": "Digit sum 21 leaves remainder 3."
+  },
+  {
+   "prompt": "A number is a multiple of 3 if —",
+   "options": [
+    "Its digit sum is a multiple of 3",
+    "It ends in 3",
+    "It is odd",
+    "Its last digit is 0"
+   ],
+   "correct_index": 0,
+   "explanation": "Use the digit sum test."
+  },
+  {
+   "prompt": "73 − 37 = ?",
+   "options": [
+    "36",
+    "27",
+    "45",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "9 × (7 − 3) = 36."
+  },
+  {
+   "prompt": "Any number minus its digit sum is always a multiple of —",
+   "options": [
+    "9",
+    "5",
+    "7",
+    "11"
+   ],
+   "correct_index": 0,
+   "explanation": "Number = multiple of 9 + digit sum."
+  },
+  {
+   "prompt": "32 can be written as —",
+   "options": [
+    "9 × 3 + 5",
+    "9 × 2 + 14",
+    "9 × 3 + 2",
+    "9 × 4 + 1"
+   ],
+   "correct_index": 0,
+   "explanation": "First digit × 9 + digit sum (3 + 2)."
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "key": "en-SS-05",
+ "grade": 6,
+ "subject": "Social Science",
+ "chapter_no": 5,
+ "lang": "en",
+ "title": "Culture and Cultural Diversities",
+ "subtitle": "What culture is, its features and how it changes",
+ "hero_picture": "Children from different Indian states in traditional clothes celebrating together on a school ground, with Kerala's Onam pookkalam and a Rajasthani swing for Teej.",
+ "sections": [
+  {
+   "heading": "Unity in Diversity",
+   "text": [
+    "India has many languages, foods, clothes, festivals and arts, yet there is a deep sense of unity.",
+    "The song 'Mile Sur Mera Tumhara' (1988) used many languages to celebrate this unity in diversity.",
+    "Rithi from Rajasthan celebrates Teej with swings and sweets, just as Kerala celebrates Onam with swings and a feast."
+   ],
+   "points": [
+    "Many languages and festivals",
+    "Unity in diversity",
+    "Onam and Teej"
+   ],
+   "caption": "One nation, many colours",
+   "picture": "A colourful brochure-style collage of an Indian state's language, clothing, food, dance and festivals, without any words."
+  },
+  {
+   "heading": "What Is Culture?",
+   "text": [
+    "E. B. Tylor defined culture as the whole of knowledge, belief, art, morals, law, customs and habits people learn as members of society.",
+    "We learn culture through socialisation from family, school, friends and media.",
+    "Material culture includes things we can touch, like food, clothes and tools; non-material culture includes beliefs, ideas and values."
+   ],
+   "points": [
+    "Tylor's definition",
+    "Learned through socialisation",
+    "Material and non-material"
+   ],
+   "caption": "Our way of life",
+   "picture": "Material and non-material culture: a shirt, a book, utensils and a house on one side, and a child respectfully greeting an elder with folded hands on the other."
+  },
+  {
+   "heading": "Features of Culture",
+   "text": [
+    "Culture is learned, not inborn; it is shared, like the Onam feast where everyone eats together.",
+    "Culture is symbolic: the national flag, national anthem, gestures and monuments are symbols.",
+    "Culture is customary, passed down through generations, like the rituals of Theyyam in northern Kerala."
+   ],
+   "points": [
+    "Learned and shared",
+    "Symbolic",
+    "Customary"
+   ],
+   "caption": "How culture works",
+   "picture": "A school Onam feast with children of all backgrounds sitting together on the floor eating from banana leaves."
+  },
+  {
+   "heading": "How Culture Changes",
+   "text": [
+    "Culture is dynamic; marriages, food, clothing and education have changed over time.",
+    "Cultural diffusion spreads features between cultures, like panipuri in Kerala. Acculturation is learning another culture while keeping your own, like Rithi.",
+    "Cultural assimilation is when one culture is fully absorbed into a dominant one, like Vinu's family adopting Australian ways."
+   ],
+   "points": [
+    "Culture keeps changing",
+    "Diffusion and acculturation",
+    "Assimilation"
+   ],
+   "caption": "Meeting of cultures",
+   "picture": "A Theyyam performer in bright red costume and headdress at a sacred grove (kaavu), with villagers watching respectfully."
+  },
+  {
+   "heading": "Innovation and Environment",
+   "text": [
+    "New technology brings cultural innovations, like changes in stoves and online food ordering.",
+    "Natural disasters, droughts, floods and rising seas force people to move and change their way of life.",
+    "Respecting different cultures and living together peacefully makes social life beautiful."
+   ],
+   "points": [
+    "Technology changes habits",
+    "Environment changes life",
+    "Respect all cultures"
+   ],
+   "caption": "Changing with the times",
+   "picture": "Cultural change: a row of stoves from a wood stove to a kerosene stove, gas stove and induction cooker, and a Kerala family enjoying panipuri with guest-worker friends."
+  }
+ ],
+ "rhyme": [
+  "Many tongues and many tunes,",
+  "Onam swings and Teej festoons,",
+  "We learn, we share, we grow and blend,",
+  "Culture is our lifelong friend!"
+ ],
+ "activity": "Interview an elder about festivals, food and clothing in their childhood. Make a 'then and now' chart showing how culture has changed.",
+ "talk": [
+  "How did you learn the customs you follow at home?",
+  "What is the difference between acculturation and assimilation?",
+  "Why should we respect cultures different from our own?"
+ ],
+ "summary": "India shows unity in diversity. Culture is the knowledge, beliefs, arts, customs and habits we learn as members of society through socialisation. It has material and non-material parts and is learned, shared, symbolic and customary. Culture is dynamic and changes through cultural diffusion, acculturation and assimilation, as well as through innovations and environmental changes.",
+ "questions": [
+  {
+   "prompt": "Who defined culture in the book 'Primitive Culture'?",
+   "options": [
+    "E. B. Tylor",
+    "Jawaharlal Nehru",
+    "Charles Darwin",
+    "Aristotle"
+   ],
+   "correct_index": 0,
+   "explanation": "Tylor gave the definition in 1871."
+  },
+  {
+   "prompt": "Which is an example of non-material culture?",
+   "options": [
+    "Respect for elders",
+    "A shirt",
+    "A house",
+    "Utensils"
+   ],
+   "correct_index": 0,
+   "explanation": "Beliefs and values cannot be touched."
+  },
+  {
+   "prompt": "The process through which we learn culture is —",
+   "options": [
+    "Socialisation",
+    "Assimilation",
+    "Evolution",
+    "Migration"
+   ],
+   "correct_index": 0,
+   "explanation": "We learn culture from family, school and society."
+  },
+  {
+   "prompt": "Panipuri becoming popular in Kerala is an example of —",
+   "options": [
+    "Cultural diffusion",
+    "Cultural assimilation",
+    "Feudalism",
+    "Socialisation"
+   ],
+   "correct_index": 0,
+   "explanation": "Features spread from one culture to another."
+  },
+  {
+   "prompt": "Theyyam shows that culture is —",
+   "options": [
+    "Customary",
+    "Inborn",
+    "Unchanging",
+    "Only material"
+   ],
+   "correct_index": 0,
+   "explanation": "Its rituals are passed down through generations."
+  },
+  {
+   "prompt": "Fully adopting a dominant culture and losing one's own is —",
+   "options": [
+    "Cultural assimilation",
+    "Acculturation",
+    "Cultural diffusion",
+    "Innovation"
+   ],
+   "correct_index": 0,
+   "explanation": "Vinu's family adopted Australian ways completely."
+  }
+ ]
+}

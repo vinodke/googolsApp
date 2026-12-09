@@ -1,0 +1,168 @@
+{
+ "key": "en-MATHS-07",
+ "grade": 6,
+ "subject": "Mathematics",
+ "chapter_no": 7,
+ "lang": "en",
+ "title": "Money Math",
+ "subtitle": "Percent, discount and interest",
+ "hero_picture": "A cheerful Kerala textile shop with a big board announcing a 30 percent discount, a family buying clothes and a cashier with a calculator.",
+ "sections": [
+  {
+   "heading": "What Is Percent?",
+   "text": [
+    "Percent means 'for each hundred'. The word comes from Latin per (for each) and centum (hundred).",
+    "A 30 percent (30%) discount means 30 rupees off for every 100 rupees.",
+    "So, on clothes worth 500 rupees, the discount is 5 × 30 = 150 rupees and we pay 350 rupees."
+   ],
+   "points": [
+    "Percent: for each hundred",
+    "30% off 100 is 30",
+    "Pay = price − discount"
+   ],
+   "caption": "For every hundred",
+   "picture": "A hundred-rupee note split into 100 small coins with 30 of them coloured, showing 30 percent of 100 rupees."
+  },
+  {
+   "heading": "Interest",
+   "text": [
+    "When we deposit money in a bank, we get back a little extra after some time. This extra is called interest.",
+    "At 9% interest, 100 rupees earns 9 rupees in a year. 1500 rupees earns 15 × 9 = 135 rupees, so we get back 1635 rupees.",
+    "When we take a loan, we pay interest to the bank: 25000 rupees at 6% means paying 25000 + 1500 = 26500 rupees after a year."
+   ],
+   "points": [
+    "Interest: the extra money",
+    "Deposit earns interest",
+    "Loan costs interest"
+   ],
+   "caption": "Money that grows",
+   "picture": "A friendly bank counter with a poster showing 9 percent interest, a girl depositing money in a savings book and getting a little more back after a year."
+  },
+  {
+   "heading": "Splitting the Amount",
+   "text": [
+    "To find 30% of 475 rupees, split 475 into 400 + 50 + 25.",
+    "30% of 400 is 120, of 50 is 15, and of 25 is 7 rupees 50 paise; together 142 rupees 50 paise.",
+    "For any amount, find the share for each hundred, each ten and each rupee, then add."
+   ],
+   "points": [
+    "Split into hundreds, tens, ones",
+    "Find each part's share",
+    "Add the shares"
+   ],
+   "caption": "Step by step",
+   "picture": "A farmer receiving an agricultural loan at a bank with 6 percent interest written on a board, and a calendar showing one year."
+  },
+  {
+   "heading": "Finding the Percent",
+   "text": [
+    "If a 2000-rupee purchase gets 300 rupees off, the discount for each hundred is 300 ÷ 20 = 15, so the discount is 15%.",
+    "If 150 rupees is deducted on 750 rupees, that is 2 rupees for every 10 rupees, which is 20%.",
+    "If 54 rupees is deducted on 450 rupees, that is 12 paise per rupee, which is 12%."
+   ],
+   "points": [
+    "Share for each hundred",
+    "Use tens when needed",
+    "Use paise per rupee"
+   ],
+   "caption": "Working backwards",
+   "picture": "A shopkeeper splitting a bill of 475 rupees into 400, 50 and 25 rupees on a chalkboard to calculate a discount step by step."
+  },
+  {
+   "heading": "Percent in Daily Life",
+   "text": [
+    "Shops give discounts, banks pay or charge interest, and companies give bonuses as a percent of salary.",
+    "Prices may go up or down by a percent; a 5% price cut on a 45000-rupee TV saves 2250 rupees.",
+    "Saving a percent of what we earn every month is a good habit."
+   ],
+   "points": [
+    "Discounts and bonuses",
+    "Price rise and fall",
+    "Save a part every month"
+   ],
+   "caption": "Smart with money",
+   "picture": "A bookstall at a book festival with a 15 percent discount banner and children holding books with price tags."
+  }
+ ],
+ "rhyme": [
+  "Percent means per hundred, you see,",
+  "Thirty off a hundred leaves seventy,",
+  "Save in a bank and interest will grow,",
+  "Count each hundred and soon you'll know!"
+ ],
+ "activity": "Collect three advertisements with discounts. For each, choose a price and calculate the discount and the amount to pay.",
+ "talk": [
+  "Why is percent useful for comparing discounts in different shops?",
+  "What is the difference between a deposit and a loan?",
+  "How would you find 15% of 540 rupees?"
+ ],
+ "summary": "Percent means 'for each hundred'. A discount reduces the price by a percent; interest is the extra money earned on a deposit or paid on a loan, usually a percent per year. To find a percent of any amount, split it into hundreds, tens and ones and find the share of each. To find what percent a discount is, work out how much it is for each hundred rupees.",
+ "questions": [
+  {
+   "prompt": "Percent means —",
+   "options": [
+    "For each hundred",
+    "For each ten",
+    "For each thousand",
+    "For each rupee"
+   ],
+   "correct_index": 0,
+   "explanation": "Per = for each, cent = hundred."
+  },
+  {
+   "prompt": "What is the discount on 500 rupees at 30%?",
+   "options": [
+    "150 rupees",
+    "30 rupees",
+    "350 rupees",
+    "300 rupees"
+   ],
+   "correct_index": 0,
+   "explanation": "5 × 30 = 150."
+  },
+  {
+   "prompt": "How much interest does 1500 rupees earn in a year at 9%?",
+   "options": [
+    "135 rupees",
+    "90 rupees",
+    "9 rupees",
+    "1635 rupees"
+   ],
+   "correct_index": 0,
+   "explanation": "15 × 9 = 135."
+  },
+  {
+   "prompt": "A loan of 25000 rupees at 6% must be repaid after a year with —",
+   "options": [
+    "26500 rupees",
+    "25600 rupees",
+    "31000 rupees",
+    "25060 rupees"
+   ],
+   "correct_index": 0,
+   "explanation": "Interest is 250 × 6 = 1500."
+  },
+  {
+   "prompt": "300 rupees off on 2000 rupees is a discount of —",
+   "options": [
+    "15%",
+    "30%",
+    "20%",
+    "3%"
+   ],
+   "correct_index": 0,
+   "explanation": "300 ÷ 20 = 15 for each hundred."
+  },
+  {
+   "prompt": "54 rupees off on 450 rupees is —",
+   "options": [
+    "12%",
+    "10%",
+    "54%",
+    "9%"
+   ],
+   "correct_index": 0,
+   "explanation": "5400 paise ÷ 450 = 12 paise per rupee."
+  }
+ ]
+}

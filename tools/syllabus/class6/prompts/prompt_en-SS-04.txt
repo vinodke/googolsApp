@@ -1,0 +1,7 @@
+A 3x2 grid of six separate square illustrations for a Class 6 children's lesson, each in its own panel, separated by wide plain white gutters, all six panels the same size. Consistent style across all panels: warm flat vector children's-book illustration, soft rounded shapes, bright friendly pastel colours, clean simple background, Kerala (South India) setting where relevant, cute and gentle, nothing scary. ABSOLUTELY NO text, letters, numbers, labels, captions or writing anywhere.
+Panel 1 (top-left): A child holding a globe in a Social Science lab, with a big world map on the wall and photos of the Earth taken from space.
+Panel 2 (top-middle): A globe with horizontal lines of latitude: the equator in red, the Tropics of Cancer and Capricorn, the Arctic and Antarctic circles, and the poles at top and bottom.
+Panel 3 (top-right): A globe with vertical lines of longitude meeting at the poles, the Prime Meridian through Greenwich highlighted and the tilted axis shown at 23½ degrees.
+Panel 4 (bottom-left): A grid of latitude and longitude lines (graticule) over a simple outline of India, showing how a location is found.
+Panel 5 (bottom-middle): A glass jar with latitude and longitude lines drawn on it, a light inside casting the grid's shadow onto paper, beside cylinder, cone and flat sheets.
+Panel 6 (bottom-right): A city officer using a computer with a digital GIS map showing roads, rivers and buildings in layers.

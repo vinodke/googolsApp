@@ -1,0 +1,7 @@
+A 3x2 grid of six separate square illustrations for a Class 6 children's lesson, each in its own panel, separated by wide plain white gutters, all six panels the same size. Consistent style across all panels: warm flat vector children's-book illustration, soft rounded shapes, bright friendly pastel colours, clean simple background, Kerala (South India) setting where relevant, cute and gentle, nothing scary. ABSOLUTELY NO text, letters, numbers, labels, captions or writing anywhere.
+Panel 1 (top-left): A Class 6 student wearing headphones recording her voice into a microphone at a computer, with a colourful sound waveform on the screen.
+Panel 2 (top-middle): A simple audio player window with play, pause, stop, next, previous, repeat and shuffle buttons (generic, no logos).
+Panel 3 (top-right): A computer sound-settings panel with an input volume slider and a speaker test showing left and right speakers.
+Panel 4 (bottom-left): An audio editor window with three stacked tracks: a voice track, a poem track and a soft background drone track, each with wavy waveforms.
+Panel 5 (bottom-middle): Sound clips being slid along a timeline with a hand-shaped time-shift tool so the introduction plays first and the poem after it.
+Panel 6 (bottom-right): A finished audio file icon with music notes, next to a fade-in and fade-out curve, and a child listening happily with headphones.

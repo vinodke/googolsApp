@@ -1,0 +1,168 @@
+{
+ "key": "en-SS-03",
+ "grade": 6,
+ "subject": "Social Science",
+ "chapter_no": 3,
+ "lang": "en",
+ "title": "State and Government",
+ "subtitle": "Components of the state, theories of its origin and the organs of government",
+ "hero_picture": "A girl writing in her diary by a small window in a hidden room, dreaming of freedom, with birds flying outside (a gentle, hopeful scene).",
+ "sections": [
+  {
+   "heading": "What Does a State Do?",
+   "text": [
+    "Anne Frank wrote in her diary about longing for freedom while hiding from Hitler's persecution. Every person wishes to live freely and without fear.",
+    "The state protects people's lives and property, provides food, health care, energy and security, and protects their rights.",
+    "Political Science is the study of the state. Aristotle, the Father of Political Science, first used the word 'politics'."
+   ],
+   "points": [
+    "Freedom without fear",
+    "Welfare and protection",
+    "Aristotle and politics"
+   ],
+   "caption": "The state cares for us",
+   "picture": "A collage of newspaper-style scenes: free ration being given out, soldiers guarding a border, a new solar power plant and a hospital, showing what a state does for its people."
+  },
+  {
+   "heading": "Components of the State",
+   "text": [
+    "A state is a group of people living permanently in a definite territory with a sovereign government.",
+    "Population, territory, government and sovereignty are its four components. South Sudan, formed in 2011, shows that a definite territory is needed.",
+    "Sovereignty is the supreme power of the state to make decisions without outside pressure. The state is permanent, but governments change."
+   ],
+   "points": [
+    "People and territory",
+    "Government",
+    "Sovereignty: supreme power"
+   ],
+   "caption": "Four building blocks",
+   "picture": "Four building blocks labelled with simple icons for people, land, government and a crown-like symbol for sovereignty, stacking up to make a state."
+  },
+  {
+   "heading": "How States Formed",
+   "text": [
+    "Tribal groups showed early signs of political life. River-valley civilizations had some features of modern states.",
+    "Greek city-states were most like modern states, and the Roman Empire had laws and infrastructure like today's states.",
+    "The theory of social evolution says the state was not made by anyone but grew over a long time."
+   ],
+   "points": [
+    "Tribal states",
+    "City-states and empires",
+    "Social evolution theory"
+   ],
+   "caption": "A long journey",
+   "picture": "A map-style picture of a new African country with a river flowing through it and borders with neighbouring countries (no text)."
+  },
+  {
+   "heading": "From Feudal to Nation States",
+   "text": [
+    "After the Roman Empire declined, feudal states arose, with power divided among the king, lords and farmers. The word 'feud' means a piece of land.",
+    "The Renaissance in the 14th and 15th centuries gave importance to humans and reason; thinkers and artists like Dante and Da Vinci influenced it.",
+    "Reason, science, the Industrial Revolution and national feeling led to modern nation states in Europe. Machiavelli first used the word 'state' in its modern sense."
+   ],
+   "points": [
+    "Feudalism",
+    "The Renaissance",
+    "Modern nation states"
+   ],
+   "caption": "Changing states",
+   "picture": "A timeline from tribal groups to river-valley kingdoms, Greek city-states, the Roman Empire, feudal castles and modern nation states with flags."
+  },
+  {
+   "heading": "Organs of Government",
+   "text": [
+    "The legislature makes and changes laws and controls the administration.",
+    "The executive carries out the laws and runs the day-to-day work of the government.",
+    "The judiciary explains the laws and settles disputes. The three organs must work together for good government."
+   ],
+   "points": [
+    "Legislature: makes laws",
+    "Executive: carries them out",
+    "Judiciary: settles disputes"
+   ],
+   "caption": "Three pillars",
+   "picture": "Three buildings side by side: a legislative assembly hall, a government secretariat office and a court of law with scales of justice."
+  }
+ ],
+ "rhyme": [
+  "People, land and government too,",
+  "Sovereignty makes a state that's true,",
+  "Laws are made, then carried out,",
+  "Courts decide what disputes are about!"
+ ],
+ "activity": "Collect five news headlines and decide whether each is about the legislature, the executive or the judiciary. Display them on a chart.",
+ "talk": [
+  "Why can't a state exist without sovereignty?",
+  "How is the state different from the government?",
+  "Why must the three organs of government work together?"
+ ],
+ "summary": "The state is the highest political institution formed by people. Its four components are population, territory, government and sovereignty. States developed over a long time from tribal states, through city-states, empires and feudal states, to modern nation states. The government has three organs: the legislature makes laws, the executive carries them out, and the judiciary interprets them and settles disputes.",
+ "questions": [
+  {
+   "prompt": "Which is NOT a component of the state?",
+   "options": [
+    "Language",
+    "Population",
+    "Territory",
+    "Sovereignty"
+   ],
+   "correct_index": 0,
+   "explanation": "The four components are population, territory, government and sovereignty."
+  },
+  {
+   "prompt": "Who is called the Father of Political Science?",
+   "options": [
+    "Aristotle",
+    "Machiavelli",
+    "Plato",
+    "Dante"
+   ],
+   "correct_index": 0,
+   "explanation": "Aristotle first used the word 'politics'."
+  },
+  {
+   "prompt": "The supreme power of the state to decide without outside pressure is —",
+   "options": [
+    "Sovereignty",
+    "Feudalism",
+    "Population",
+    "Territory"
+   ],
+   "correct_index": 0,
+   "explanation": "That is sovereignty."
+  },
+  {
+   "prompt": "Which organ of government makes laws?",
+   "options": [
+    "Legislature",
+    "Executive",
+    "Judiciary",
+    "Army"
+   ],
+   "correct_index": 0,
+   "explanation": "The legislature makes and changes laws."
+  },
+  {
+   "prompt": "Which organ settles disputes?",
+   "options": [
+    "Judiciary",
+    "Legislature",
+    "Executive",
+    "Panchayat"
+   ],
+   "correct_index": 0,
+   "explanation": "Courts interpret laws and resolve disputes."
+  },
+  {
+   "prompt": "The most widely accepted theory of state formation is —",
+   "options": [
+    "Social evolution theory",
+    "Feudal theory",
+    "Tribal theory",
+    "Roman theory"
+   ],
+   "correct_index": 0,
+   "explanation": "It says the state grew over a long time."
+  }
+ ]
+}

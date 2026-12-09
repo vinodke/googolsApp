@@ -1,0 +1,168 @@
+{
+ "key": "en-SS-01",
+ "grade": 6,
+ "subject": "Social Science",
+ "chapter_no": 1,
+ "lang": "en",
+ "title": "Early Humans and Civilizations",
+ "subtitle": "Human evolution, the Stone Age and Bronze Age civilizations",
+ "hero_picture": "Early humans at a rock shelter painting animals on the cave wall by firelight, with stone tools on the ground and a forest outside.",
+ "sections": [
+  {
+   "heading": "Tracing Our Ancestors",
+   "text": [
+    "Jawaharlal Nehru wrote to his daughter about an old skull found near Heidelberg in Germany, belonging to one of the earliest humans.",
+    "Fossils are the remains of ancient plants, animals and humans preserved in rocks. They help us learn about early humans.",
+    "History is divided into Before Common Era (BCE) and Common Era (CE)."
+   ],
+   "points": [
+    "Fossils tell history",
+    "Heidelberg man",
+    "BCE and CE"
+   ],
+   "caption": "Going back in time",
+   "picture": "A simple family tree going back many generations and fading into early humans, next to a museum case holding an old skull fossil."
+  },
+  {
+   "heading": "Human Evolution",
+   "text": [
+    "Charles Darwin explained in 'On the Origin of Species' (1859) that living beings change slowly over a long time. This is evolution.",
+    "Humans evolved from primates, a group of mammals, over millions of years.",
+    "Homo habilis, Homo erectus and Homo sapiens are stages of humans; we are Homo sapiens, the 'wise man'."
+   ],
+   "points": [
+    "Darwin and evolution",
+    "From primates",
+    "We are Homo sapiens"
+   ],
+   "caption": "How humans came to be",
+   "picture": "Three stages of stone tools on a table: rough stones, small sharp stone blades, and smooth polished stone axes, with a clay pot and a wooden wheel."
+  },
+  {
+   "heading": "The Stone Age",
+   "text": [
+    "Early humans gathered fruits and hunted animals, using stones as tools. This period is the Stone Age.",
+    "In the Palaeolithic Age they used rough stones; in the Mesolithic Age small fine tools; in the Neolithic Age polished tools, the wheel and pottery.",
+    "Farming began in the Neolithic Age, people settled in villages, and social life became organised. Cave paintings at Bhimbetka show their life."
+   ],
+   "points": [
+    "Palaeolithic, Mesolithic, Neolithic",
+    "Wheel and pottery",
+    "Farming and settled life"
+   ],
+   "caption": "Life with stone tools",
+   "picture": "Neolithic villagers farming near a river, building huts, keeping goats and cattle, and storing grain in clay pots."
+  },
+  {
+   "heading": "Bronze Age Civilizations",
+   "text": [
+    "Copper was the first metal used. Copper mixed with tin made bronze, a stronger metal.",
+    "Bronze tools increased farming and trade, and cities grew in river valleys.",
+    "Mesopotamia (between the Tigris and Euphrates) had cuneiform writing, ziggurats and Hammurabi's code. Egypt, the 'Gift of the Nile', had pharaohs, pyramids, mummies and hieroglyphics. China grew along the Hwang Ho."
+   ],
+   "points": [
+    "Copper, then bronze",
+    "Cities by rivers",
+    "Mesopotamia, Egypt, China"
+   ],
+   "caption": "Cities by great rivers",
+   "picture": "Ancient river-valley cities: a Mesopotamian ziggurat with clay tablets of wedge-shaped writing, and Egyptian pyramids by the Nile."
+  },
+  {
+   "heading": "The Harappan Civilization",
+   "text": [
+    "The Harappan or Indus Valley civilization existed from about 2600 to 1900 BCE; Harappa was the first city found.",
+    "It had planned towns, burnt-brick houses, covered drains, the Great Bath of Mohenjodaro and large granaries.",
+    "Harappans made seals, toys, beads and bronze statues and used a script of symbols. The cities declined around 1900 BCE."
+   ],
+   "points": [
+    "India's first cities",
+    "Town planning and drains",
+    "Seals and crafts"
+   ],
+   "caption": "India's first urbanisation",
+   "picture": "A Harappan city with straight streets, brick houses, covered drains and the Great Bath of Mohenjodaro with steps on both sides."
+  }
+ ],
+ "rhyme": [
+  "Stones in hand and fire bright,",
+  "Painting caves by flickering light,",
+  "Farms and villages, cities grew,",
+  "Bronze and bricks, our story's true!"
+ ],
+ "activity": "Make a clay tablet, press a simple script of your own into it with a stick, dry it, and display it in the Social Science corner.",
+ "talk": [
+  "Why did early civilizations grow up in river valleys?",
+  "How did farming change the way people lived?",
+  "What can fossils and cave paintings tell us about the past?"
+ ],
+ "summary": "Fossils help us learn about early humans. Charles Darwin explained that humans evolved over millions of years; we are Homo sapiens. In the Stone Age, people used stone tools; farming and settled life began in the Neolithic Age. In the Bronze Age, cities grew in river valleys in Mesopotamia, Egypt, China and the Indus Valley. The Harappan civilization was known for town planning, drains, the Great Bath and crafts.",
+ "questions": [
+  {
+   "prompt": "Who proposed the theory of evolution?",
+   "options": [
+    "Charles Darwin",
+    "Isaac Newton",
+    "Hammurabi",
+    "John Marshall"
+   ],
+   "correct_index": 0,
+   "explanation": "Darwin wrote 'On the Origin of Species' in 1859."
+  },
+  {
+   "prompt": "The human species we belong to is —",
+   "options": [
+    "Homo sapiens",
+    "Homo habilis",
+    "Homo erectus",
+    "Primate"
+   ],
+   "correct_index": 0,
+   "explanation": "Homo sapiens means 'wise man'."
+  },
+  {
+   "prompt": "Farming began in the —",
+   "options": [
+    "Neolithic Age",
+    "Palaeolithic Age",
+    "Bronze Age",
+    "Iron Age"
+   ],
+   "correct_index": 0,
+   "explanation": "People started farming and settling in the Neolithic Age."
+  },
+  {
+   "prompt": "Bronze is made by mixing copper and —",
+   "options": [
+    "Tin",
+    "Iron",
+    "Gold",
+    "Silver"
+   ],
+   "correct_index": 0,
+   "explanation": "Copper and tin make bronze."
+  },
+  {
+   "prompt": "The writing system of Mesopotamia was —",
+   "options": [
+    "Cuneiform",
+    "Hieroglyphics",
+    "Brahmi",
+    "Devanagari"
+   ],
+   "correct_index": 0,
+   "explanation": "Cuneiform was wedge-shaped writing on clay tablets."
+  },
+  {
+   "prompt": "The Great Bath was found in —",
+   "options": [
+    "Mohenjodaro",
+    "Ur",
+    "Cairo",
+    "Babylon"
+   ],
+   "correct_index": 0,
+   "explanation": "It is the special structure of Mohenjodaro."
+  }
+ ]
+}

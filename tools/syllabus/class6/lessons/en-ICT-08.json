@@ -1,0 +1,168 @@
+{
+ "key": "en-ICT-08",
+ "grade": 6,
+ "subject": "ICT",
+ "chapter_no": 8,
+ "lang": "en",
+ "title": "Let's Use Spreadsheets",
+ "subtitle": "Keeping store accounts with LibreOffice Calc",
+ "hero_picture": "Two students running a school store counter with notebooks, pens and pencils, and a laptop showing a neat spreadsheet table of sales.",
+ "sections": [
+  {
+   "heading": "What Is a Spreadsheet?",
+   "text": [
+    "A spreadsheet is software that organises, calculates and analyses numbers and text in tables, and can make charts.",
+    "LibreOffice Calc, MS Excel, Apple Numbers and Google Sheets are examples.",
+    "Ishana and Arun used Calc to keep the accounts of their school store instead of adding everything by hand."
+   ],
+   "points": [
+    "Tables that calculate",
+    "Examples of spreadsheets",
+    "Easier store accounts"
+   ],
+   "caption": "A smart table",
+   "picture": "A spreadsheet window with a grid of rows and columns, a cell highlighted, the cell address box and formula bar at the top (generic, no logos)."
+  },
+  {
+   "heading": "Rows, Columns and Cells",
+   "text": [
+    "A sheet is a grid: rows are numbered 1, 2, 3… and columns are lettered A, B, C….",
+    "The box where a row and column meet is a cell; its address joins the column and row, like C5.",
+    "The cell address box shows the selected cell, and the formula bar shows its content. People have kept tables since ancient Babylonian clay tablets."
+   ],
+   "points": [
+    "Rows numbered, columns lettered",
+    "Cell address like C5",
+    "Formula bar"
+   ],
+   "caption": "The grid",
+   "picture": "A handwritten notebook page of store accounts being turned into a neat digital table with headings like item, price and sold (shapes for text)."
+  },
+  {
+   "heading": "Entering Data",
+   "text": [
+    "We type headings in the first row, such as Sl. No., Item, Quantity in stock, Price, Number sold and Total.",
+    "Text is a label and lines up to the left; numbers are values and line up to the right.",
+    "Wrap Text shows long text inside a cell, and we can drag column borders to change width."
+   ],
+   "points": [
+    "Headings first",
+    "Labels and values",
+    "Wrap Text and width"
+   ],
+   "caption": "Filling the table",
+   "picture": "A cell with an equals sign and a multiplication formula, and a small fill handle being dragged down to fill the cells below."
+  },
+  {
+   "heading": "Formulas",
+   "text": [
+    "A formula starts with = . For the total of pens, we type =D2*E2, where * means multiply.",
+    "The Fill Handle copies the formula down to the other rows automatically.",
+    "The Sum (Σ) tool adds a range like F2:F8. If any number changes, the results update automatically."
+   ],
+   "points": [
+    "Start with =",
+    "Fill Handle copies",
+    "Σ adds a range"
+   ],
+   "caption": "Let Calc do the maths",
+   "picture": "A sum symbol (Σ) button adding up a column of numbers into a total at the bottom."
+  },
+  {
+   "heading": "Finishing the Sheet",
+   "text": [
+    "We can find the balance stock by subtracting the number sold from the quantity in stock.",
+    "To add a title, right-click the first row header and choose Insert Rows Above.",
+    "Select cells A1 to G1 and use Merge Cells so the title spans the table; then make it attractive with font size and colour."
+   ],
+   "points": [
+    "Balance stock",
+    "Insert a row above",
+    "Merge cells for the title"
+   ],
+   "caption": "A neat summary",
+   "picture": "An ancient clay tablet with a grid of marks beside a modern spreadsheet, showing that tables are very old."
+  }
+ ],
+ "rhyme": [
+  "Columns A, B, rows 1, 2, 3,",
+  "Where they meet, a cell you'll see,",
+  "Start with equals, add with sigma,",
+  "Calc solves sums without a dilemma!"
+ ],
+ "activity": "Make a Calc sheet of the marks of four classmates in four subjects. Use formulas to find each student's total and the class total for each subject, and add a merged title.",
+ "talk": [
+  "Why is a spreadsheet better than a notebook for store accounts?",
+  "What happens to the total when we change one price?",
+  "Where else in school could a spreadsheet be useful?"
+ ],
+ "summary": "A spreadsheet like LibreOffice Calc organises and calculates data in rows and columns. Each cell has an address such as C5. Text entries are labels and numbers are values. Formulas start with =, and * multiplies numbers. The Fill Handle copies formulas, and the Sum (Σ) tool adds a cell range like F2:F8. Results update automatically when data changes. Rows can be inserted and cells merged to add a title.",
+ "questions": [
+  {
+   "prompt": "Which of these is spreadsheet software?",
+   "options": [
+    "LibreOffice Calc",
+    "LibreOffice Writer",
+    "LibreOffice Impress",
+    "LibreOffice Draw"
+   ],
+   "correct_index": 0,
+   "explanation": "Calc is the spreadsheet."
+  },
+  {
+   "prompt": "What is Σ used for in Calc?",
+   "options": [
+    "To add numbers in cells",
+    "To multiply numbers",
+    "To change colour",
+    "To merge cells"
+   ],
+   "correct_index": 0,
+   "explanation": "Σ is the Sum tool."
+  },
+  {
+   "prompt": "Formulas in a spreadsheet begin with —",
+   "options": [
+    "=",
+    "#",
+    "*",
+    "@"
+   ],
+   "correct_index": 0,
+   "explanation": "Every formula starts with =."
+  },
+  {
+   "prompt": "In =SUM(F2:F8), F2:F8 is a —",
+   "options": [
+    "Cell range",
+    "Cell header",
+    "Font",
+    "Chart"
+   ],
+   "correct_index": 0,
+   "explanation": "It means cells F2 to F8."
+  },
+  {
+   "prompt": "The cell where column C and row 5 meet is —",
+   "options": [
+    "C5",
+    "5C",
+    "E3",
+    "CC5"
+   ],
+   "correct_index": 0,
+   "explanation": "Column letter, then row number."
+  },
+  {
+   "prompt": "Which feature copies a formula to the cells below?",
+   "options": [
+    "Fill Handle",
+    "Wrap Text",
+    "Merge Cells",
+    "Formula bar"
+   ],
+   "correct_index": 0,
+   "explanation": "Drag the fill handle down."
+  }
+ ]
+}

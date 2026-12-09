@@ -1,0 +1,168 @@
+{
+ "key": "en-MATHS-04",
+ "grade": 6,
+ "subject": "Mathematics",
+ "chapter_no": 4,
+ "lang": "en",
+ "title": "Arithmetic of Parts",
+ "subtitle": "Adding, subtracting and comparing fractions",
+ "hero_picture": "Two same-size circles cut into coloured fraction pieces being joined together on a table, and a jug of milk with measuring marks for quarter and half litres.",
+ "sections": [
+  {
+   "heading": "Joining Equal Parts",
+   "text": [
+    "Two quarters of a circle make a half: 1/4 + 1/4 = 1/2.",
+    "When parts are of the same size, just add the numbers of parts: 2/9 + 4/9 = 6/9 = 2/3.",
+    "Always reduce the answer to its lowest terms."
+   ],
+   "points": [
+    "1/4 + 1/4 = 1/2",
+    "Same denominator: add numerators",
+    "Reduce to lowest terms"
+   ],
+   "caption": "Putting pieces together",
+   "picture": "A circle cut into 8 equal slices with 1 slice red and 3 slices yellow, together making half of the circle."
+  },
+  {
+   "heading": "Adding Different Parts",
+   "text": [
+    "To add 3/10 metre and 2/5 metre, first see 2/5 as 4/10. Then 3/10 + 4/10 = 7/10 metre.",
+    "To add fractions, change them into forms with the same denominator, a common multiple of both denominators.",
+    "1/4 + 2/5 = 5/20 + 8/20 = 13/20, and 5/8 + 2/3 = 15/24 + 16/24 = 31/24 = 1 7/24."
+   ],
+   "points": [
+    "Make denominators equal",
+    "Use a common multiple",
+    "Improper to mixed number"
+   ],
+   "caption": "Same size pieces first",
+   "picture": "Two ribbons, 3/10 metre and 2/5 metre long, laid end to end next to a metre scale marked in tenths."
+  },
+  {
+   "heading": "Mixed Numbers",
+   "text": [
+    "3/4 litre + 1/2 litre = 3/4 + 1/4 + 1/4 = 1 1/4 litres.",
+    "For mixed numbers, add the whole numbers and the fractions separately: 1 1/2 + 2 1/4 = 3 3/4 metres.",
+    "Pairs like 1/3 + 2/3 and 2/5 + 3/5 make 1 whole."
+   ],
+   "points": [
+    "Make a whole first",
+    "Add wholes and parts",
+    "Parts that make 1"
+   ],
+   "caption": "Wholes and parts",
+   "picture": "Two water taps filling a tank at different speeds, with a clock showing minutes and fraction marks on the tank."
+  },
+  {
+   "heading": "Removing Parts",
+   "text": [
+    "From 3/4 metre of ribbon, cutting 1/4 metre leaves 2/4 = 1/2 metre.",
+    "To subtract, make the denominators equal: 1/2 − 1/3 = 3/6 − 2/6 = 1/6.",
+    "From 1 litre, using 1/4 litre leaves 3/4 litre; 2 1/4 − 1 1/2 = 3/4."
+   ],
+   "points": [
+    "Subtract like parts",
+    "Equal denominators first",
+    "Count up when needed"
+   ],
+   "caption": "Taking parts away",
+   "picture": "Anoop and his father at a cloth shop measuring one and a half metres and two and a quarter metres of the same cloth."
+  },
+  {
+   "heading": "Larger or Smaller?",
+   "text": [
+    "With the same denominator, the fraction with the larger numerator is larger: 3/5 > 2/5.",
+    "With the same numerator, the fraction with the larger denominator is smaller: 3/4 > 3/5.",
+    "Otherwise, change both to the same denominator and compare: 1/2 = 3/6 < 4/6 = 2/3."
+   ],
+   "points": [
+    "Same denominator: compare tops",
+    "Same numerator: compare bottoms",
+    "Use < and >"
+   ],
+   "caption": "Comparing fractions",
+   "picture": "Fraction strips arranged in order from smallest to largest, with 3/4, 3/5 and 3/6 strips side by side and < and > signs."
+  }
+ ],
+ "rhyme": [
+  "Make the bottoms all the same,",
+  "Then adding parts is just a game,",
+  "Bigger top means bigger piece,",
+  "Bigger bottom, pieces decrease!"
+ ],
+ "activity": "Cut paper circles into halves, thirds, quarters and sixths. Join pieces to show sums like 1/2 + 1/3 = 5/6 and write each one down.",
+ "talk": [
+  "Why can't we add 1/2 and 1/3 by just adding the numerators and denominators?",
+  "Which is larger, 3/4 or 3/5? How do you know?",
+  "If one tap fills 1/10 of a tank in a minute and another 1/15, how much do both fill together?"
+ ],
+ "summary": "Fractions with the same denominator are added or subtracted by working with the numerators. For different denominators, we first change the fractions to forms with a common denominator. Mixed numbers can be added and subtracted by working with the whole numbers and fractions. Fractions with the same denominator are compared by their numerators, and those with the same numerator by their denominators.",
+ "questions": [
+  {
+   "prompt": "1/4 + 1/4 = ?",
+   "options": [
+    "1/2",
+    "2/8",
+    "1/8",
+    "2/16"
+   ],
+   "correct_index": 0,
+   "explanation": "Two quarters make a half."
+  },
+  {
+   "prompt": "1/4 + 2/5 = ?",
+   "options": [
+    "13/20",
+    "3/9",
+    "3/20",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "5/20 + 8/20 = 13/20."
+  },
+  {
+   "prompt": "1/2 − 1/3 = ?",
+   "options": [
+    "1/6",
+    "0",
+    "1/5",
+    "2/5"
+   ],
+   "correct_index": 0,
+   "explanation": "3/6 − 2/6 = 1/6."
+  },
+  {
+   "prompt": "Which is larger?",
+   "options": [
+    "3/4",
+    "3/5",
+    "3/6",
+    "3/8"
+   ],
+   "correct_index": 0,
+   "explanation": "With the same numerator, the smaller denominator gives the larger fraction."
+  },
+  {
+   "prompt": "1 1/2 + 2 1/4 = ?",
+   "options": [
+    "3 3/4",
+    "3 2/6",
+    "3 1/4",
+    "4 1/4"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + 2 = 3 and 1/2 + 1/4 = 3/4."
+  },
+  {
+   "prompt": "What must be added to 3/8 to make 1?",
+   "options": [
+    "5/8",
+    "3/8",
+    "1/8",
+    "8/3"
+   ],
+   "correct_index": 0,
+   "explanation": "3/8 + 5/8 = 8/8 = 1."
+  }
+ ]
+}

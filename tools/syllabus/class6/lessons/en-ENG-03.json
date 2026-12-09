@@ -1,0 +1,168 @@
+{
+ "key": "en-ENG-03",
+ "grade": 6,
+ "subject": "English",
+ "chapter_no": 3,
+ "lang": "en",
+ "title": "Embracing Differences",
+ "subtitle": "Respecting and including everyone",
+ "hero_picture": "Children of different abilities playing together happily in a school garden, one child in a wheelchair, one reading a book with fingers, one holding a friend's hand.",
+ "sections": [
+  {
+   "heading": "Six Dots: Louis Braille's Childhood",
+   "text": [
+    "Louis Braille was a little boy in France who hurt his eye with his father's sharp tool; an infection spread and by five he was blind.",
+    "His family and village priest helped him learn by touch, sound and smell, but there were no books for blind children.",
+    "At ten he went to the Royal School for the Blind in Paris, but its books had huge raised letters that were slow to read."
+   ],
+   "points": [
+    "An accident and blindness",
+    "Learning by touch",
+    "Books too big to read"
+   ],
+   "caption": "A boy who wanted to read",
+   "picture": "A small French village boy with a bandaged eye sitting by a window, sparrows in the trees outside, his worried parents nearby."
+  },
+  {
+   "heading": "Inventing the Braille Code",
+   "text": [
+    "The headmaster showed the students a code of raised dots made by an army captain to send secret messages at night.",
+    "Louis worked for years to make the code simpler, using just six dots in two columns, like a domino.",
+    "By fifteen he had created a system where each dot pattern stood for a letter. Blind people could now read and write quickly. It is called Braille."
+   ],
+   "points": [
+    "A secret army code",
+    "Six dots in two columns",
+    "Reading by touch"
+   ],
+   "caption": "Six dots that changed the world",
+   "picture": "A boy feeling raised letters made of leather strips and nail heads on a wooden board, his family helping him learn."
+  },
+  {
+   "heading": "Hello, I'm a Wheelchair",
+   "text": [
+    "In Sarah Ismail's poem, a wheelchair talks about its close friendship with the child who uses it.",
+    "It shows that a wheelchair is a helper that gives freedom to move.",
+    "Ramps and accessible places help differently abled people take part in everything."
+   ],
+   "points": [
+    "A talking wheelchair",
+    "A helper and friend",
+    "Ramps make places accessible"
+   ],
+   "caption": "A friend on wheels",
+   "picture": "A teenage boy at night punching small dots into paper with a stylus and a slate, a candle beside him."
+  },
+  {
+   "heading": "A Friend Like Simon",
+   "text": [
+    "In Kate Gaynor's story, Mathew finds his new classmate Simon different: he likes things in order and gets upset by small changes.",
+    "On a school trip, Mathew and Simon sit together. Simon shares his sandwiches and stops a bully called Hettie from pushing in line.",
+    "Mathew learns that Simon is a wonderful friend and that no one should be left out for being different."
+   ],
+   "points": [
+    "A classmate who is different",
+    "A day at the funfair",
+    "A true friend"
+   ],
+   "caption": "Understanding Simon",
+   "picture": "A friendly wheelchair parked near a tree, watching a child climb, a ramp beside steps leading into a school."
+  },
+  {
+   "heading": "Language Corner",
+   "text": [
+    "Apostrophes show possession (Papa's awl) or short forms (didn't, I'm).",
+    "Invitations give details: the event, date, time, venue and who is inviting.",
+    "We can interview people by preparing good questions about their work and inspiration."
+   ],
+   "points": [
+    "Apostrophes",
+    "Writing invitations",
+    "Asking good questions"
+   ],
+   "caption": "Learning with words",
+   "picture": "Two boys sitting together on a school bus sharing sandwiches, a Ferris wheel and ice-cream van at a funfair outside."
+  }
+ ],
+ "rhyme": [
+  "Six small dots in two neat rows,",
+  "Fingers read where the story goes,",
+  "Wheels or crutches, quiet or loud,",
+  "Every friend should feel proud!"
+ ],
+ "activity": "Make a simple Braille card: draw the six-dot pattern for the letters of your name. Then list three ways to make your school easier for a child in a wheelchair.",
+ "talk": [
+  "Why did Louis Braille want to invent a new way of reading?",
+  "Why did Mathew stop playing with Simon at first, and what changed?",
+  "How can we make sure no one is left out in our class?"
+ ],
+ "summary": "This unit teaches us to embrace differences. Louis Braille, who became blind as a child, invented a six-dot reading and writing system that lets blind people read by touch. The poem 'Hello, I'm a Wheelchair' shows how a wheelchair gives freedom. In 'A Friend Like Simon', Mathew learns that his classmate Simon, who acts a little differently, is a kind and brave friend. Everyone deserves respect and inclusion.",
+ "questions": [
+  {
+   "prompt": "How did Louis Braille lose his sight?",
+   "options": [
+    "An accident with his father's sharp tool",
+    "He was born blind",
+    "A fall from a tree",
+    "A fever"
+   ],
+   "correct_index": 0,
+   "explanation": "An infection spread to both eyes."
+  },
+  {
+   "prompt": "How many dots does the Braille code use?",
+   "options": [
+    "Six",
+    "Four",
+    "Eight",
+    "Ten"
+   ],
+   "correct_index": 0,
+   "explanation": "Six dots in two columns."
+  },
+  {
+   "prompt": "The captain's code was first made for —",
+   "options": [
+    "Sending secret army messages",
+    "Teaching music",
+    "Writing letters home",
+    "Playing games"
+   ],
+   "correct_index": 0,
+   "explanation": "It could be read in the dark."
+  },
+  {
+   "prompt": "In the poem, who is speaking?",
+   "options": [
+    "A wheelchair",
+    "A bicycle",
+    "A teacher",
+    "A tree"
+   ],
+   "correct_index": 0,
+   "explanation": "The wheelchair talks about its friend."
+  },
+  {
+   "prompt": "What did Simon do when Hettie pushed into the queue?",
+   "options": [
+    "He shouted 'NO!'",
+    "He cried",
+    "He ran away",
+    "He gave her his ice cream"
+   ],
+   "correct_index": 0,
+   "explanation": "Hettie got a fright and ran off."
+  },
+  {
+   "prompt": "What lesson does 'A Friend Like Simon' teach?",
+   "options": [
+    "No one should be left out for being different",
+    "Always win games",
+    "Never share food",
+    "Stay alone"
+   ],
+   "correct_index": 0,
+   "explanation": "Mathew learned Simon was a great friend."
+  }
+ ]
+}

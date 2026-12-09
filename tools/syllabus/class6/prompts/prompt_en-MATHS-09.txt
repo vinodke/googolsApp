@@ -1,0 +1,7 @@
+A 3x2 grid of six separate square illustrations for a Class 6 children's lesson, each in its own panel, separated by wide plain white gutters, all six panels the same size. Consistent style across all panels: warm flat vector children's-book illustration, soft rounded shapes, bright friendly pastel colours, clean simple background, Kerala (South India) setting where relevant, cute and gentle, nothing scary. ABSOLUTELY NO text, letters, numbers, labels, captions or writing anywhere.
+Panel 1 (top-left): A geometry notebook with lines meeting and crossing, a protractor, a scale and set squares, and railway tracks stretching away in the background.
+Panel 2 (top-middle): A horizontal line with a slanted line standing on it, making a 50° angle on one side and a 130° angle on the other, with a dotted perpendicular in between.
+Panel 3 (top-right): Two lines crossing like an X, with the four angles coloured: two small equal angles in blue and two large equal angles in orange.
+Panel 4 (bottom-left): Railway tracks and the two edges of a scale drawn as parallel lines that never meet, with equal distance markers between them.
+Panel 5 (bottom-middle): A set square sliding along a fixed ruler to draw parallel lines 4 centimetres apart on paper.
+Panel 6 (bottom-right): Different parallelograms formed by two pairs of crossing parallel lines, with opposite sides in matching colours, and a rectangle as a special case.

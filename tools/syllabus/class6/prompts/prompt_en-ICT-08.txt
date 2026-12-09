@@ -1,0 +1,7 @@
+A 3x2 grid of six separate square illustrations for a Class 6 children's lesson, each in its own panel, separated by wide plain white gutters, all six panels the same size. Consistent style across all panels: warm flat vector children's-book illustration, soft rounded shapes, bright friendly pastel colours, clean simple background, Kerala (South India) setting where relevant, cute and gentle, nothing scary. ABSOLUTELY NO text, letters, numbers, labels, captions or writing anywhere.
+Panel 1 (top-left): Two students running a school store counter with notebooks, pens and pencils, and a laptop showing a neat spreadsheet table of sales.
+Panel 2 (top-middle): A spreadsheet window with a grid of rows and columns, a cell highlighted, the cell address box and formula bar at the top (generic, no logos).
+Panel 3 (top-right): A handwritten notebook page of store accounts being turned into a neat digital table with headings like item, price and sold (shapes for text).
+Panel 4 (bottom-left): A cell with an equals sign and a multiplication formula, and a small fill handle being dragged down to fill the cells below.
+Panel 5 (bottom-middle): A sum symbol (Σ) button adding up a column of numbers into a total at the bottom.
+Panel 6 (bottom-right): An ancient clay tablet with a grid of marks beside a modern spreadsheet, showing that tables are very old.

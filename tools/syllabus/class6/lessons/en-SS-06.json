@@ -1,0 +1,168 @@
+{
+ "key": "en-SS-06",
+ "grade": 6,
+ "subject": "Social Science",
+ "chapter_no": 6,
+ "lang": "en",
+ "title": "From Agriculture to Industry",
+ "subtitle": "Economic activities, sectors, factors of production and consumer rights",
+ "hero_picture": "A timeline mural showing people moving from stone tools to iron ploughs, farms, markets with coins, and finally factories and shops.",
+ "sections": [
+  {
+   "heading": "From Farming to Trade",
+   "text": [
+    "Iron tools helped people clear more land and grow more food.",
+    "Surplus food was stored and exchanged for other goods; this was called barter. Later, copper, silver and gold coins were used.",
+    "Trade spread to distant lands along routes like the Silk Route, which linked Asia, Europe and Africa."
+   ],
+   "points": [
+    "Iron tools, more food",
+    "Surplus and barter",
+    "The Silk Route"
+   ],
+   "caption": "Growing and exchanging",
+   "picture": "Early farmers clearing land with iron tools, a surplus harvest stored in granaries, and people exchanging goods (barter) in a village square."
+  },
+  {
+   "heading": "Economic Activities",
+   "text": [
+    "Kautilya said that economic activity is the root of prosperity.",
+    "Activities that earn income are economic activities.",
+    "They are made possible through production."
+   ],
+   "points": [
+    "Kautilya's idea",
+    "Earning income",
+    "Through production"
+   ],
+   "caption": "Work that earns",
+   "picture": "Camel caravans travelling along the ancient Silk Route across deserts and mountains, carrying silk, spices and textiles."
+  },
+  {
+   "heading": "Three Sectors",
+   "text": [
+    "The primary sector uses natural resources directly: farming, fishing and mining.",
+    "The secondary or industrial sector makes products from raw materials: factories, construction and electricity.",
+    "The tertiary or service sector provides services like transport, banking, health and communication. All three sectors are linked, as in tea's journey from plantation to cup."
+   ],
+   "points": [
+    "Primary: farming, fishing",
+    "Secondary: industry",
+    "Tertiary: services"
+   ],
+   "caption": "Three linked sectors",
+   "picture": "Tea's journey: tea pickers in a green Kerala plantation (primary), a tea factory processing leaves (secondary), and a delivery van and shop selling tea packets (tertiary)."
+  },
+  {
+   "heading": "Factors of Production",
+   "text": [
+    "Land includes all natural resources like water, air, sunlight, soil and minerals; its reward is rent.",
+    "Labour is the physical and mental work of workers; its reward is wages. Capital includes money, machines, buildings and raw materials; its reward is interest.",
+    "Organisation brings land, labour and capital together; the organiser or entrepreneur earns profit."
+   ],
+   "points": [
+    "Land: rent",
+    "Labour: wages; capital: interest",
+    "Organisation: profit"
+   ],
+   "caption": "What makes production possible",
+   "picture": "Factors of production: land with water and minerals, workers labouring, machines and buildings as capital, and an entrepreneur planning a new business."
+  },
+  {
+   "heading": "Consumers and Their Rights",
+   "text": [
+    "A consumer is a person who buys and uses goods or services for a price. Gandhiji said the customer is the most important visitor.",
+    "Consumers should check the MRP, expiry date, weights and quality, and expect proper after-sales service.",
+    "If rights are denied, consumers can approach consumer courts at district, state and national levels. National Consumer Day is on 24 December."
+   ],
+   "points": [
+    "Who is a consumer",
+    "Check MRP and expiry",
+    "Consumer courts"
+   ],
+   "caption": "Smart consumers",
+   "picture": "A family checking the MRP and expiry date on packets in a shop, and a consumer court building in the background."
+  }
+ ],
+ "rhyme": [
+  "Farms give grain and mines give ore,",
+  "Factories make things by the score,",
+  "Shops and banks serve you and me,",
+  "Check the price and expiry!"
+ ],
+ "activity": "Write the 'autobiography' of a product you use, like a notebook or a pair of slippers, showing its journey through the three sectors.",
+ "talk": [
+  "How are the primary, secondary and tertiary sectors connected?",
+  "What is the reward for each factor of production?",
+  "What would you do if a shop sold you an expired product?"
+ ],
+ "summary": "Iron tools and surplus production led to barter, money and long-distance trade like the Silk Route. Economic activities earn income and are grouped into primary, secondary and tertiary sectors, which are linked. Land, labour, capital and organisation are the factors of production, rewarded with rent, wages, interest and profit. Consumers have rights and can approach consumer courts if those rights are denied.",
+ "questions": [
+  {
+   "prompt": "Exchanging goods for goods is called —",
+   "options": [
+    "Barter",
+    "Banking",
+    "Trade route",
+    "Rent"
+   ],
+   "correct_index": 0,
+   "explanation": "Barter was the early form of exchange."
+  },
+  {
+   "prompt": "Fishing and mining belong to the —",
+   "options": [
+    "Primary sector",
+    "Secondary sector",
+    "Tertiary sector",
+    "Service sector"
+   ],
+   "correct_index": 0,
+   "explanation": "They use natural resources directly."
+  },
+  {
+   "prompt": "Banking and transport belong to the —",
+   "options": [
+    "Tertiary sector",
+    "Primary sector",
+    "Secondary sector",
+    "Agricultural sector"
+   ],
+   "correct_index": 0,
+   "explanation": "They provide services."
+  },
+  {
+   "prompt": "The reward for labour is —",
+   "options": [
+    "Wages",
+    "Rent",
+    "Interest",
+    "Profit"
+   ],
+   "correct_index": 0,
+   "explanation": "Workers earn wages."
+  },
+  {
+   "prompt": "The person who organises a business is called an —",
+   "options": [
+    "Entrepreneur",
+    "Consumer",
+    "Labourer",
+    "Landlord"
+   ],
+   "correct_index": 0,
+   "explanation": "The entrepreneur brings the factors together."
+  },
+  {
+   "prompt": "National Consumer Day is observed on —",
+   "options": [
+    "24 December",
+    "15 August",
+    "1 November",
+    "5 June"
+   ],
+   "correct_index": 0,
+   "explanation": "It is observed on 24 December."
+  }
+ ]
+}

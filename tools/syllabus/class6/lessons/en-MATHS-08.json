@@ -1,0 +1,168 @@
+{
+ "key": "en-MATHS-08",
+ "grade": 6,
+ "subject": "Mathematics",
+ "chapter_no": 8,
+ "lang": "en",
+ "title": "Unchanging Relations",
+ "subtitle": "Sums, differences, products and quotients that stay the same",
+ "hero_picture": "A girl named Mayukhi with a money box holding 100 rupees, buying a pen and counting the money left, with a chalkboard showing spent + left = 100.",
+ "sections": [
+  {
+   "heading": "Unchanging Sum",
+   "text": [
+    "Mayukhi has 100 rupees. The money spent and the money left can change, but their sum is always 100.",
+    "Rectangles with perimeter 20 cm can have different widths and heights, but width + height is always 10 cm.",
+    "Adding a number to one number and subtracting it from the other keeps the sum the same: 128 + 99 = 127 + 100 = 227."
+   ],
+   "points": [
+    "Spent + left = 100",
+    "Width + height stays same",
+    "Add here, subtract there"
+   ],
+   "caption": "The total stays",
+   "picture": "Several rectangles of different shapes drawn on squared paper, all with the same perimeter of 20 centimetres, the width and height labelled."
+  },
+  {
+   "heading": "Unchanging Difference",
+   "text": [
+    "Mary is 24 and Johnny is 28. Their ages change every year, but the difference is always 4.",
+    "Adding or subtracting the same number to both numbers keeps the difference: 285 − 198 = 287 − 200 = 87.",
+    "The difference of two even numbers is even, and the difference of two odd numbers is also even."
+   ],
+   "points": [
+    "Age gap stays the same",
+    "Shift both numbers",
+    "Even and odd differences"
+   ],
+   "caption": "The gap stays",
+   "picture": "A brother and sister standing beside a growing height chart over the years, their ages always 4 years apart."
+  },
+  {
+   "heading": "Unchanging Product",
+   "text": [
+    "With 120 rupees, Rafi can buy 8 notebooks at 15 rupees or 4 at 30 rupees: price × number is always 120.",
+    "If one number is multiplied by a number and the other divided by the same number, the product stays the same.",
+    "18 × 5 = 9 × 10 = 90; a 4 × 9 dot rectangle rearranged as 2 × 18 still has 36 dots."
+   ],
+   "points": [
+    "Price × number = 120",
+    "Multiply one, divide the other",
+    "18 × 5 = 9 × 10"
+   ],
+   "caption": "The product stays",
+   "picture": "A boy buying notebooks with 120 rupees: 8 notebooks at 15 rupees or 4 notebooks at 30 rupees, arranged in neat rows."
+  },
+  {
+   "heading": "Unchanging Quotient",
+   "text": [
+    "Pens cost 5 rupees each. Money ÷ number of pens is always 5.",
+    "Multiplying or dividing both numbers by the same number keeps the quotient the same.",
+    "135 ÷ 5 = 270 ÷ 10 = 27 and 315 ÷ 35 = 630 ÷ 70 = 63 ÷ 7 = 9."
+   ],
+   "points": [
+    "Money ÷ pens = price",
+    "Change both alike",
+    "Easy divisions"
+   ],
+   "caption": "The quotient stays",
+   "picture": "A rectangle of dots with 4 rows of 9 being rearranged into 2 rows of 18 and 12 rows of 3, the total always 36."
+  },
+  {
+   "heading": "Using These Ideas",
+   "text": [
+    "These rules make mental calculation quick and easy.",
+    "In four consecutive numbers, the sum of the first and last equals the sum of the middle two.",
+    "In 1, 2, 4, 8, 16 …, the product of the first and last of four in a row equals the product of the middle two."
+   ],
+   "points": [
+    "Quick mental maths",
+    "Patterns in consecutive numbers",
+    "Patterns in doubling"
+   ],
+   "caption": "Tricks that work",
+   "picture": "Children dividing 135 ÷ 5 by doubling both numbers to 270 ÷ 10 on a classroom board, with arrows showing the trick."
+  }
+ ],
+ "rhyme": [
+  "Add to one, take from the other,",
+  "The sum stays same, my sister, brother,",
+  "Double one and halve its mate,",
+  "The product stays, isn't that great!"
+ ],
+ "activity": "Mentally calculate 375 + 298, 700 − 387 and 18 × 25 using the unchanging rules. Explain to a friend how you did it.",
+ "talk": [
+  "Why does the difference between two people's ages never change?",
+  "How does 128 + 99 become easier as 127 + 100?",
+  "Why is 135 ÷ 5 the same as 270 ÷ 10?"
+ ],
+ "summary": "A sum stays the same if we add a number to one part and subtract it from the other. A difference stays the same if we add or subtract the same number to both. A product stays the same if we multiply one number and divide the other by the same number. A quotient stays the same if we multiply or divide both numbers by the same number. These ideas make calculations easier.",
+ "questions": [
+  {
+   "prompt": "128 + 99 is the same as —",
+   "options": [
+    "127 + 100",
+    "128 + 100",
+    "129 + 100",
+    "127 + 98"
+   ],
+   "correct_index": 0,
+   "explanation": "Take 1 from 128 and add it to 99."
+  },
+  {
+   "prompt": "285 − 198 is the same as —",
+   "options": [
+    "287 − 200",
+    "285 − 200",
+    "283 − 200",
+    "287 − 196"
+   ],
+   "correct_index": 0,
+   "explanation": "Add 2 to both numbers."
+  },
+  {
+   "prompt": "18 × 5 is the same as —",
+   "options": [
+    "9 × 10",
+    "18 × 10",
+    "36 × 10",
+    "9 × 5"
+   ],
+   "correct_index": 0,
+   "explanation": "Halve 18 and double 5."
+  },
+  {
+   "prompt": "135 ÷ 5 is the same as —",
+   "options": [
+    "270 ÷ 10",
+    "135 ÷ 10",
+    "270 ÷ 5",
+    "67 ÷ 10"
+   ],
+   "correct_index": 0,
+   "explanation": "Double both numbers."
+  },
+  {
+   "prompt": "The difference of two odd numbers is always —",
+   "options": [
+    "Even",
+    "Odd",
+    "Zero",
+    "Prime"
+   ],
+   "correct_index": 0,
+   "explanation": "Subtract 1 from each to get two even numbers."
+  },
+  {
+   "prompt": "Rectangles with perimeter 20 cm always have width + height equal to —",
+   "options": [
+    "10 cm",
+    "20 cm",
+    "5 cm",
+    "40 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "Perimeter = 2 × (width + height)."
+  }
+ ]
+}

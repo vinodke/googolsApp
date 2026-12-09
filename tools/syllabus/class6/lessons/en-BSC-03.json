@@ -1,0 +1,168 @@
+{
+ "key": "en-BSC-03",
+ "grade": 6,
+ "subject": "Basic Science",
+ "chapter_no": 3,
+ "lang": "en",
+ "title": "Let's Stand Straight",
+ "subtitle": "The skeleton, joints, fractures and bone health",
+ "hero_picture": "A child holding a cloth fish stiffened with coconut palm ribs standing upright, next to a limp cloth fish; a pond of colourful fish behind.",
+ "sections": [
+  {
+   "heading": "Why Do We Need a Skeleton?",
+   "text": [
+    "A cloth fish flops over, but a cloth fish stiffened with palm ribs stands straight.",
+    "Animals also have a framework of bones called the skeleton. It gives the body shape and support and protects organs inside.",
+    "Birds have air spaces inside their bones, so their skeleton is light and helps them fly."
+   ],
+   "points": [
+    "Skeleton: the body's framework",
+    "Shape, support, protection",
+    "Light bones help birds fly"
+   ],
+   "caption": "A frame that holds us up",
+   "picture": "Skeletons of a fish, a chicken and a cat side by side, and a bird with light hollow bones flying over a penguin standing on ice."
+  },
+  {
+   "heading": "The Human Skeleton",
+   "text": [
+    "The skull has 22 bones; only the lower jaw can move. It protects the brain, eyes, ears, nose and tongue, so we must wear a helmet on two-wheelers.",
+    "The vertebral column has 33 vertebrae. It helps us stand and move and protects the spinal cord. Twelve pairs of ribs guard the heart and lungs.",
+    "Each arm has 32 bones and each leg 31. The femur is the longest bone. A baby has about 300 bones, which join to become 206 in adults."
+   ],
+   "points": [
+    "Skull: 22 bones",
+    "Backbone: 33 vertebrae",
+    "206 bones in adults"
+   ],
+   "caption": "Bones that protect and move",
+   "picture": "A friendly human skeleton model in a school lab with the skull, backbone (vertebral column), ribs and sternum, arm and leg bones clearly shown."
+  },
+  {
+   "heading": "Joints",
+   "text": [
+    "A joint is where two or more bones meet. Some joints move and some do not. Cartilage, found in the ears, nose and between vertebrae, is softer than bone and bends.",
+    "Elbows and knees have hinge joints that move in only one direction, like a door hinge.",
+    "Shoulders and hips have ball and socket joints that move freely in all directions. The neck has a pivot joint that lets the head turn."
+   ],
+   "points": [
+    "Hinge joint: elbow, knee",
+    "Ball and socket: shoulder, hip",
+    "Pivot joint: neck"
+   ],
+   "caption": "How bones move",
+   "picture": "Three joints shown with simple models: a door hinge beside a bending elbow and knee, a ball fitting into a cup beside a shoulder, and a powder-tin lid turning like a neck."
+  },
+  {
+   "heading": "Fractures and Bone Health",
+   "text": [
+    "A fracture is a break or crack in a bone. In a compound fracture the bone pierces the muscle; X-rays show fractures.",
+    "First aid: keep the injured part still with a splint and bandage, do not move it, and take the person to hospital.",
+    "Calcium and vitamin D from milk, eggs, fish, leafy vegetables and sunlight keep bones and teeth strong. The tiny stapes in the ear is the smallest bone."
+   ],
+   "points": [
+    "Fracture: broken bone",
+    "Splint and hospital",
+    "Milk, eggs and sunlight"
+   ],
+   "caption": "Care for your bones",
+   "picture": "A child with an arm in a splint and sling, an X-ray sheet of a hand bone on a light box, a doctor kindly explaining; a glass of milk and eggs on the table."
+  },
+  {
+   "heading": "Skeletons Outside",
+   "text": [
+    "Crabs, snails, beetles, cockroaches and prawns have a hard covering outside the body called an exoskeleton.",
+    "Cats, frogs, cows and humans have a skeleton inside the body called an endoskeleton.",
+    "Turtles and crocodiles have both. Scales, feathers, hair, nails, horns and hooves are like parts of an exoskeleton."
+   ],
+   "points": [
+    "Exoskeleton: outside",
+    "Endoskeleton: inside",
+    "Turtle has both"
+   ],
+   "caption": "Armour and frames",
+   "picture": "Animals with skeletons outside: a crab, a snail, a beetle and a prawn; a turtle and a crocodile with both shells/scales and inner bones; seashell crafts on a shelf."
+  }
+ ],
+ "rhyme": [
+  "Bones inside help me stand so tall,",
+  "Hinges in knees so I don't fall,",
+  "Shoulders turn and necks can sway,",
+  "Milk and sunshine keep bones okay!"
+ ],
+ "activity": "Make a model of a hinge joint with two strips of cardboard and a paper fastener, and a pivot joint using a powder tin lid and a doll's head.",
+ "talk": [
+  "Why should we wear a helmet when riding a two-wheeler?",
+  "What first aid would you give a friend with a broken arm?",
+  "How can birds fly even though they have skeletons?"
+ ],
+ "summary": "The skeleton gives shape, support and protection to the body. The human skeleton has the skull, vertebral column, ribs, sternum, and the bones of arms and legs; adults have 206 bones. Joints such as hinge, ball and socket and pivot joints allow movement, and cartilage gives flexible support. A fracture is a break in a bone that needs a splint and hospital care. Some animals have exoskeletons, others endoskeletons, and some have both.",
+ "questions": [
+  {
+   "prompt": "Which is NOT a function of the skeleton?",
+   "options": [
+    "Giving energy",
+    "Giving shape",
+    "Giving support",
+    "Protecting organs"
+   ],
+   "correct_index": 0,
+   "explanation": "Energy comes from food, not from the skeleton."
+  },
+  {
+   "prompt": "Which joint is found in the elbow and knee?",
+   "options": [
+    "Hinge joint",
+    "Ball and socket joint",
+    "Pivot joint",
+    "Fixed joint"
+   ],
+   "correct_index": 0,
+   "explanation": "Hinge joints move in only one direction."
+  },
+  {
+   "prompt": "How many vertebrae are in the human vertebral column?",
+   "options": [
+    "33",
+    "12",
+    "22",
+    "206"
+   ],
+   "correct_index": 0,
+   "explanation": "The backbone has 33 vertebrae."
+  },
+  {
+   "prompt": "Which is the longest bone in the human body?",
+   "options": [
+    "Femur",
+    "Stapes",
+    "Rib",
+    "Skull"
+   ],
+   "correct_index": 0,
+   "explanation": "The femur in the thigh is the longest bone."
+  },
+  {
+   "prompt": "Which animal has an exoskeleton?",
+   "options": [
+    "Crab",
+    "Cat",
+    "Frog",
+    "Cow"
+   ],
+   "correct_index": 0,
+   "explanation": "A crab's hard covering is outside its body."
+  },
+  {
+   "prompt": "What is the first aid for a fracture?",
+   "options": [
+    "Keep the part still with a splint and go to hospital",
+    "Rub it hard",
+    "Pull the bone straight",
+    "Walk on it"
+   ],
+   "correct_index": 0,
+   "explanation": "The injured part must be kept still and treated in hospital."
+  }
+ ]
+}

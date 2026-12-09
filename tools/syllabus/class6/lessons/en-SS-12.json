@@ -1,0 +1,168 @@
+{
+ "key": "en-SS-12",
+ "grade": 6,
+ "subject": "Social Science",
+ "chapter_no": 12,
+ "lang": "en",
+ "title": "Japan: History and the Present",
+ "subtitle": "Japan's geography, culture, history and recovery",
+ "hero_picture": "A Japanese girl folding colourful paper cranes for peace in a garden, with strings of cranes hanging behind her and a calm blue sky.",
+ "sections": [
+  {
+   "heading": "Sadako's Paper Cranes",
+   "text": [
+    "On 6 August 1945, the USA dropped an atom bomb on Hiroshima and on 9 August on Nagasaki, causing terrible destruction.",
+    "Sadako Sasaki survived as a little girl but later fell ill from the radiation. She folded paper cranes hoping to make a thousand and get well; she made 644 before she died, and her friend completed the rest.",
+    "Paper cranes are now a symbol of hope and peace."
+   ],
+   "points": [
+    "Hiroshima and Nagasaki",
+    "Sadako Sasaki",
+    "Cranes of peace"
+   ],
+   "caption": "A wish for peace",
+   "picture": "Japan's islands in the Pacific with green mountains, a snow-capped volcano like Mount Fuji and a fast river flowing to the sea."
+  },
+  {
+   "heading": "The Land of Japan",
+   "text": [
+    "Japan is an archipelago of thousands of islands in the Pacific Ocean in East Asia; most people live on four main islands.",
+    "It has long coastlines, hills and mountains, and often faces earthquakes and volcanic eruptions.",
+    "Its rivers are steep and fast; the Shinano is the longest."
+   ],
+   "points": [
+    "An island nation",
+    "Earthquakes and volcanoes",
+    "Shinano River"
+   ],
+   "caption": "Islands of the rising sun",
+   "picture": "Traditional Japan: a person in a kimono, a bowl of rice (gohan), sushi and noodles, a Buddha statue and a Shinto shrine gate."
+  },
+  {
+   "heading": "Culture of Japan",
+   "text": [
+    "Chinese writing, philosophy and Buddhism reached Japan through Korea. Kojiki (8th century) tells Japan's traditional history, and 'The Tale of Genji' by Murasaki Shikibu is a famous work.",
+    "Shintoism, meaning 'the way of God', is Japan's traditional belief; the Sun Goddess Amaterasu was the chief deity.",
+    "Rice (gohan), fish and sushi are traditional foods, and the kimono is the traditional dress."
+   ],
+   "points": [
+    "Chinese and Korean influence",
+    "Shintoism",
+    "Gohan, sushi and kimono"
+   ],
+   "caption": "Traditions of Japan",
+   "picture": "Samurai warriors and a shogun's castle from long ago, and American ships arriving at a Japanese harbour in 1853."
+  },
+  {
+   "heading": "Shoguns to Meiji",
+   "text": [
+    "From the 12th century, military leaders called shoguns ruled in the emperor's name, with daimyo lords and samurai warriors.",
+    "In 1853, Commodore Matthew Perry of the USA arrived and opened Japan to trade.",
+    "In 1868 the Meiji Restoration returned power to the emperor; Edo became Tokyo. With the idea 'Rich Country, Strong Army', Japan started compulsory education, railways and industries."
+   ],
+   "points": [
+    "Shoguns, daimyo, samurai",
+    "Matthew Perry, 1853",
+    "Meiji Restoration, 1868"
+   ],
+   "caption": "A nation transformed",
+   "picture": "The Meiji era: Japan's first steam train between Tokyo and Yokohama, children in a new school, and weaving machines in a factory."
+  },
+  {
+   "heading": "Empire, War and Recovery",
+   "text": [
+    "Japan built an empire by conquering Taiwan and Korea and defeated China and Russia, but more wars followed.",
+    "In the Second World War, Japan attacked Pearl Harbor; the atom bombs destroyed Hiroshima and Nagasaki, and Japan's army was disbanded under a new constitution.",
+    "Japan recovered quickly in a 'post-war miracle': the 1964 Tokyo Olympics and bullet trains showed its progress, and by the 1970s it was a major economic power."
+   ],
+   "points": [
+    "Empire building",
+    "Second World War",
+    "Post-war miracle"
+   ],
+   "caption": "Rising again",
+   "picture": "Modern Japan rebuilt after the war: a bullet train speeding past cities, the Hiroshima peace memorial with paper cranes, and a bright skyline."
+  }
+ ],
+ "rhyme": [
+  "Fold a crane, make a wish,",
+  "Peace for all, that's our wish,",
+  "Japan rose from war's dark night,",
+  "Bullet trains now speed with light!"
+ ],
+ "activity": "Fold paper cranes in class and write a message of peace on each. Hang them in the classroom on Hiroshima Day.",
+ "talk": [
+  "What can we learn from Sadako Sasaki's story?",
+  "How did the Meiji Restoration change Japan?",
+  "How did Japan recover so quickly after the war?"
+ ],
+ "summary": "Japan is an island nation in the Pacific with mountains, volcanoes and frequent earthquakes. Its culture was influenced by China and Korea and includes Shintoism, the kimono and foods like rice and sushi. Shoguns ruled for centuries until the Meiji Restoration of 1868 modernised Japan. Japan's wars ended with the atom bombs on Hiroshima and Nagasaki, but it recovered rapidly to become a major economic power. Paper cranes are a symbol of peace.",
+ "questions": [
+  {
+   "prompt": "The atom bomb was dropped on Hiroshima on —",
+   "options": [
+    "6 August 1945",
+    "9 August 1945",
+    "15 August 1947",
+    "1 September 1939"
+   ],
+   "correct_index": 0,
+   "explanation": "Nagasaki was bombed on 9 August."
+  },
+  {
+   "prompt": "Japan is an —",
+   "options": [
+    "Archipelago",
+    "Inland country",
+    "Desert land",
+    "Continent"
+   ],
+   "correct_index": 0,
+   "explanation": "It is made of thousands of islands."
+  },
+  {
+   "prompt": "The traditional religious belief of Japan is —",
+   "options": [
+    "Shintoism",
+    "Jainism",
+    "Zoroastrianism",
+    "Charvaka"
+   ],
+   "correct_index": 0,
+   "explanation": "Shinto means 'the way of God'."
+  },
+  {
+   "prompt": "Military leaders who ruled Japan in the emperor's name were —",
+   "options": [
+    "Shoguns",
+    "Pharaohs",
+    "Satraps",
+    "Consuls"
+   ],
+   "correct_index": 0,
+   "explanation": "Shoguns ruled from the 12th century."
+  },
+  {
+   "prompt": "The Meiji Restoration took place in —",
+   "options": [
+    "1868",
+    "1853",
+    "1945",
+    "1964"
+   ],
+   "correct_index": 0,
+   "explanation": "Power returned to the emperor in 1868."
+  },
+  {
+   "prompt": "Which event in 1964 showed Japan's recovery?",
+   "options": [
+    "Tokyo Olympics",
+    "Arrival of Perry",
+    "Pearl Harbor",
+    "Meiji Restoration"
+   ],
+   "correct_index": 0,
+   "explanation": "Tokyo hosted the Olympics in 1964."
+  }
+ ]
+}

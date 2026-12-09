@@ -1,0 +1,7 @@
+A 3x2 grid of six separate square illustrations for a Class 6 children's lesson, each in its own panel, separated by wide plain white gutters, all six panels the same size. Consistent style across all panels: warm flat vector children's-book illustration, soft rounded shapes, bright friendly pastel colours, clean simple background, Kerala (South India) setting where relevant, cute and gentle, nothing scary. ABSOLUTELY NO text, letters, numbers, labels, captions or writing anywhere.
+Panel 1 (top-left): A child's desk with matchsticks arranged into a row of triangles and squares, and letters like t, m, l and r written on small cards.
+Panel 2 (top-middle): A 5 cm line drawn with a scale and a point marked 1 cm from the right end and 4 cm from the left, with the letters l and r above the two parts.
+Panel 3 (top-right): Polygons with 4, 5, 6, 7 and 8 sides, each with lines drawn from one corner splitting it into triangles, in different colours.
+Panel 4 (bottom-left): Separate matchstick triangles in a row, 3 sticks each, with a card saying m = 3t.
+Panel 5 (bottom-middle): Joined matchstick triangles sharing sides in a zigzag row, with a table of triangles and matchsticks 1→3, 2→5, 3→7 and the card m = 2t + 1.
+Panel 6 (bottom-right): Matchstick squares made separately and joined in a row, and a strip of unit squares with its perimeter marked.

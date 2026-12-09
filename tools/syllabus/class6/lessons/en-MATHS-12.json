@@ -1,0 +1,168 @@
+{
+ "key": "en-MATHS-12",
+ "grade": 6,
+ "subject": "Mathematics",
+ "chapter_no": 12,
+ "lang": "en",
+ "title": "Data Pictures",
+ "subtitle": "Line graphs and reading information from graphs",
+ "hero_picture": "A classroom wall chart with a colourful line graph of monthly temperatures rising to a peak and falling, and a thermometer and calendar beside it.",
+ "sections": [
+  {
+   "heading": "From Tables to Pictures",
+   "text": [
+    "Numbers can be shown in tables or as pictures called graphs.",
+    "A bar graph uses rectangles of different heights to show amounts.",
+    "For measures that change with time, like monthly temperatures, a line graph is often used."
+   ],
+   "points": [
+    "Tables and graphs",
+    "Bar graphs",
+    "Changes over time"
+   ],
+   "caption": "Seeing numbers",
+   "picture": "A table of maximum temperatures for each month of a year next to a bar graph of the same data with tall and short bars."
+  },
+  {
+   "heading": "Drawing a Line Graph",
+   "text": [
+    "Mark the months at equal gaps along a horizontal line and temperatures at equal gaps along a vertical line.",
+    "Instead of bars, mark a point above each month at the right height.",
+    "Join the points with lines to get a line graph or line chart."
+   ],
+   "points": [
+    "Equal gaps on both axes",
+    "A point for each value",
+    "Join the points"
+   ],
+   "caption": "Step by step",
+   "picture": "A line graph with months along the bottom and temperature up the side, points marked above each month and joined by a smooth line peaking in May."
+  },
+  {
+   "heading": "Reading a Line Graph",
+   "text": [
+    "A line graph shows at a glance when values rise, peak and fall.",
+    "From a temperature graph we can find the hottest month, the coldest month and the biggest rise between months.",
+    "A steeper line means a faster change."
+   ],
+   "points": [
+    "Rise, peak and fall",
+    "Highest and lowest",
+    "Steep means fast change"
+   ],
+   "caption": "What the line tells",
+   "picture": "Two line graphs on one chart, red for maximum and blue for minimum temperature, with the gap between them shaded lightly."
+  },
+  {
+   "heading": "Comparing Two Graphs",
+   "text": [
+    "Two line graphs can be drawn on the same picture to compare them, like maximum and minimum temperatures.",
+    "The gap between the lines shows the difference at each point.",
+    "Cricket score graphs show runs after each over for two teams; red dots show wickets, and we can see when one team overtook the other."
+   ],
+   "points": [
+    "Two lines, one picture",
+    "Gap shows difference",
+    "Cricket score graphs"
+   ],
+   "caption": "Side by side",
+   "picture": "A cricket score line graph showing runs after each over for two teams, with small red dots where wickets fell (no logos or real team badges)."
+  },
+  {
+   "heading": "Graphs on a Computer",
+   "text": [
+    "Graphs can be drawn using LibreOffice Calc in KITE GNU-Linux.",
+    "Type the data, click the chart icon, choose Column for a bar graph or Line with Points and Lines for a line graph, then click Finish.",
+    "Graphs also show things like vehicle sales over years or the distance a car travels over time."
+   ],
+   "points": [
+    "LibreOffice Calc",
+    "Choose the chart type",
+    "Graphs in daily life"
+   ],
+   "caption": "Charts with a click",
+   "picture": "A computer screen showing a spreadsheet with numbers and a chart wizard turning them into a line graph."
+  }
+ ],
+ "rhyme": [
+  "Mark the months along the floor,",
+  "Temperatures up the wall to soar,",
+  "Join the dots with a line so neat,",
+  "A line graph makes the story complete!"
+ ],
+ "activity": "Record the maximum temperature in your area for 10 days from a newspaper or weather report and draw a line graph. Mark the hottest and coolest days.",
+ "talk": [
+  "When is a line graph better than a bar graph?",
+  "How can you tell from a line graph which month had the biggest rise in temperature?",
+  "What does a flat part in a distance–time graph of a car trip mean?"
+ ],
+ "summary": "Data can be shown as tables, bar graphs or line graphs. A line graph is made by marking points for each value against time and joining them. It shows rises, peaks and falls at a glance. Two line graphs drawn together help us compare data, like maximum and minimum temperatures or the scores of two cricket teams. Graphs can be drawn on a computer using LibreOffice Calc.",
+ "questions": [
+  {
+   "prompt": "A graph made by joining points with lines is a —",
+   "options": [
+    "Line graph",
+    "Bar graph",
+    "Pie chart",
+    "Table"
+   ],
+   "correct_index": 0,
+   "explanation": "Points joined by lines make a line graph."
+  },
+  {
+   "prompt": "A line graph is especially useful for showing —",
+   "options": [
+    "Changes over time",
+    "Only one number",
+    "Colours",
+    "Shapes of objects"
+   ],
+   "correct_index": 0,
+   "explanation": "It shows how values change over time."
+  },
+  {
+   "prompt": "In a temperature line graph, the highest point shows —",
+   "options": [
+    "The hottest month",
+    "The coldest month",
+    "The longest month",
+    "The rainy season"
+   ],
+   "correct_index": 0,
+   "explanation": "The highest point is the maximum temperature."
+  },
+  {
+   "prompt": "In a cricket score graph, red dots usually show —",
+   "options": [
+    "Wickets",
+    "Sixes",
+    "Overs",
+    "Catches"
+   ],
+   "correct_index": 0,
+   "explanation": "Red dots mark the overs where wickets fell."
+  },
+  {
+   "prompt": "Which application in KITE GNU-Linux can draw graphs?",
+   "options": [
+    "LibreOffice Calc",
+    "Paint only",
+    "Calculator",
+    "Music player"
+   ],
+   "correct_index": 0,
+   "explanation": "LibreOffice Calc has a chart tool."
+  },
+  {
+   "prompt": "A steeper line on a graph means —",
+   "options": [
+    "A faster change",
+    "No change",
+    "A slower change",
+    "A mistake"
+   ],
+   "correct_index": 0,
+   "explanation": "Steep lines show quick changes."
+  }
+ ]
+}
