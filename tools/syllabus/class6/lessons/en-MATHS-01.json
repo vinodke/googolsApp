@@ -1,0 +1,168 @@
+{
+ "key": "en-MATHS-01",
+ "grade": 6,
+ "subject": "Mathematics",
+ "chapter_no": 1,
+ "lang": "en",
+ "title": "Angles",
+ "subtitle": "Measuring and drawing angles with a protractor",
+ "hero_picture": "A child at a desk with a geometry box: a protractor, set square and pencil, drawing angles on paper; a window frame and a door showing square corners.",
+ "sections": [
+  {
+   "heading": "When Lines Meet",
+   "text": [
+    "A figure formed by two lines meeting at a point is called an angle. A square, a kite and a rectangle each have four angles.",
+    "If the lines are more spread out, the angle is larger.",
+    "Sometimes two angles look almost the same, so we need a tool to measure them exactly."
+   ],
+   "points": [
+    "Angle: two lines meeting",
+    "More spread, larger angle",
+    "Measure to compare"
+   ],
+   "caption": "Corners everywhere",
+   "picture": "Three corners of a kite, a window frame and a slanting roof, each showing two lines meeting at a point to form an angle of a different size."
+  },
+  {
+   "heading": "The Protractor",
+   "text": [
+    "A protractor is a half-circle with lines marked from 0 to 180. Angles are measured in degrees (°).",
+    "Place its centre on the corner and the 0 line on one side; read the number where the other side passes.",
+    "The small marks divide each 10° gap into ten 1° parts, so we can read angles like 55°."
+   ],
+   "points": [
+    "Angles in degrees",
+    "Place, align, read",
+    "Small marks show 1°"
+   ],
+   "caption": "A tool for angles",
+   "picture": "A clear semicircle protractor placed on an angle drawn on paper, with the base line on 0 and the slanted line passing the 50 mark."
+  },
+  {
+   "heading": "Right Angles",
+   "text": [
+    "The angle at the square corner of a set square is 90°. It is called a right angle and is marked with a small square.",
+    "A line making 90° with another line is perpendicular to it.",
+    "In a rectangle, any two sides that meet are perpendicular."
+   ],
+   "points": [
+    "Right angle = 90°",
+    "Perpendicular lines",
+    "Rectangles have right angles"
+   ],
+   "caption": "The square corner",
+   "picture": "A set square's square corner fitting a right angle, with two lines drawn perpendicular to each other and a small square mark at the corner."
+  },
+  {
+   "heading": "Drawing Angles",
+   "text": [
+    "To draw a 40° angle, draw a line, place the protractor at one end, mark a point at 40 and join it to the end.",
+    "The second row of numbers on the protractor helps draw angles that open to the left.",
+    "With practice we can draw angles of any size using the protractor."
+   ],
+   "points": [
+    "Draw a base line",
+    "Mark the degree",
+    "Join the points"
+   ],
+   "caption": "Draw it yourself",
+   "picture": "A circle divided by 6 equally spaced radii 60° apart, with the ends joined to make a hexagon; a five-pointed star figure drawn using 72° angles."
+  },
+  {
+   "heading": "Dividing a Circle",
+   "text": [
+    "A full circle can be divided into 360 equal parts by radii 1° apart; a full turn is 360°.",
+    "Radii 60° apart divide a circle into 360 ÷ 60 = 6 equal parts; joining their ends makes a six-sided figure.",
+    "For a five-sided figure we use 360° ÷ 5 = 72°. Parts of a circle can show fractions like 3/8."
+   ],
+   "points": [
+    "A full turn is 360°",
+    "Six parts of 60°",
+    "Five parts of 72°"
+   ],
+   "caption": "Circles and angles",
+   "picture": "A colourful circle with yellow and green parts like a pie chart showing fractions of the circle, drawn with a protractor and compass."
+  }
+ ],
+ "rhyme": [
+  "Two lines meet and an angle is made,",
+  "Measure in degrees, don't be afraid,",
+  "Ninety's a corner, square and right,",
+  "Three-sixty's a circle, round and tight!"
+ ],
+ "activity": "Use a protractor to measure the angles at the corners of your notebook, a triangle set square and the hands of a clock at 2 o'clock. Then draw a 72° star pattern in a circle.",
+ "talk": [
+  "Why do we need a protractor to compare some angles?",
+  "How many 10° angles make a right angle?",
+  "Into how many equal parts do radii 30° apart divide a circle?"
+ ],
+ "summary": "An angle is formed when two lines meet at a point. Angles are measured in degrees using a protractor. A right angle is 90°, and lines meeting at 90° are perpendicular. We can draw angles of any size with a protractor. A full circle is 360°, so radii at equal angles divide a circle into equal parts, like 6 parts of 60° or 5 parts of 72°.",
+ "questions": [
+  {
+   "prompt": "What is the size of a right angle?",
+   "options": [
+    "90°",
+    "180°",
+    "45°",
+    "360°"
+   ],
+   "correct_index": 0,
+   "explanation": "A square corner is 90°."
+  },
+  {
+   "prompt": "Which instrument is used to measure angles?",
+   "options": [
+    "Protractor",
+    "Ruler only",
+    "Compass only",
+    "Thermometer"
+   ],
+   "correct_index": 0,
+   "explanation": "A protractor measures angles in degrees."
+  },
+  {
+   "prompt": "How many degrees make a full circle?",
+   "options": [
+    "360°",
+    "180°",
+    "90°",
+    "100°"
+   ],
+   "correct_index": 0,
+   "explanation": "A full turn is 360°."
+  },
+  {
+   "prompt": "Radii 60° apart divide a circle into how many equal parts?",
+   "options": [
+    "6",
+    "60",
+    "5",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "360 ÷ 60 = 6."
+  },
+  {
+   "prompt": "Two lines meeting at 90° are called —",
+   "options": [
+    "Perpendicular",
+    "Parallel",
+    "Curved",
+    "Equal"
+   ],
+   "correct_index": 0,
+   "explanation": "Lines at a right angle are perpendicular."
+  },
+  {
+   "prompt": "To draw a five-sided figure in a circle, the angle between radii is —",
+   "options": [
+    "72°",
+    "60°",
+    "90°",
+    "50°"
+   ],
+   "correct_index": 0,
+   "explanation": "360 ÷ 5 = 72."
+  }
+ ]
+}

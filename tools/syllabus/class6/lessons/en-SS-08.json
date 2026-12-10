@@ -1,0 +1,168 @@
+{
+ "key": "en-SS-08",
+ "grade": 6,
+ "subject": "Social Science",
+ "chapter_no": 8,
+ "lang": "en",
+ "title": "Towards South Indian History",
+ "subtitle": "Megaliths, the Sangam Age, the Perumals and Naduvazhi Swaroopams",
+ "hero_picture": "Schoolchildren on a study tour climbing a Kerala hillside to see ancient umbrella-shaped stone monuments (kudakkallu) among bushes, with their teacher explaining.",
+ "sections": [
+  {
+   "heading": "The Megalithic Age",
+   "text": [
+    "Umbrella stones (kudakkallu), cap stones (thoppikkallu) and dolmens (muniyara) made of huge stones are megalithic monuments.",
+    "They were built to bury the remains of the dead, along with ornaments, weapons, tools, pots and coins.",
+    "Many iron tools were found in them, so this period is also called the Iron Age. Sites include Marayoor in Kerala, Adichanallur in Tamil Nadu and Brahmagiri in Karnataka."
+   ],
+   "points": [
+    "Huge stone monuments",
+    "Burial customs",
+    "The Iron Age"
+   ],
+   "caption": "Stones that tell stories",
+   "picture": "Megalithic monuments: an umbrella stone, a cap stone and a cave-like dolmen (muniyara) made of laterite and granite, with iron tools, pots and beads displayed nearby."
+  },
+  {
+   "heading": "The Sangam Age",
+   "text": [
+    "Ancient South India was called Tamizhakam. We learn about it from ancient Tamil songs, coins, travelogues and inscriptions.",
+    "The Sangams were groups of Tamil poets centred around Madurai who collected the songs of their time; Purananuru is one such work.",
+    "Other Tamil works are Tirukural by Thiruvalluvar, Silappadikaram by Ilango Adigal and Manimekalai by Chithalai Chathanar."
+   ],
+   "points": [
+    "Tamizhakam",
+    "Sangam poets of Madurai",
+    "Tirukural and Silappadikaram"
+   ],
+   "caption": "The age of poets",
+   "picture": "Ancient Tamizhakam: Tamil poets gathered at Madurai reading palm-leaf manuscripts, with ships trading pepper at a busy port."
+  },
+  {
+   "heading": "Life in the Sangam Age",
+   "text": [
+    "Agriculture was the main livelihood, along with cattle rearing, fishing and hunting. Pepper and spices were traded with foreign countries for gold, silver and copper.",
+    "Tamizhakam had five landscapes called Aintinais: Kurinchi (hills), Mullai (grasslands), Palai (dry land), Marutham (farmland) and Neythal (coast).",
+    "Goods were exchanged at markets called Angadis; Nalangadi were day markets and Allalavanam evening markets. The Chera, Chola and Pandya kings were called the Muvendar."
+   ],
+   "points": [
+    "Farming and spice trade",
+    "Five tinais",
+    "Muvendar"
+   ],
+   "caption": "Five landscapes",
+   "picture": "The five landscapes (tinais): hills and forest, grassland with cattle, dry land, paddy fields, and a seashore with fishing boats and salt pans."
+  },
+  {
+   "heading": "The Perumals of Mahodayapuram",
+   "text": [
+    "In the 9th century CE, the Perumals (Later Cheras) ruled from Mahodayapuram near Kodungallur.",
+    "The kingdom was divided into Nadus, Desams and Karas, ruled by Naduvazhis, Desavazhis and panchayats.",
+    "Spice trade and trading groups like Anchuvannam and Manigramam made the economy strong; temples became cultural centres where Koothu and Koodiyattam grew."
+   ],
+   "points": [
+    "Later Cheras",
+    "Nadu, Desam, Kara",
+    "Temples and arts"
+   ],
+   "caption": "Kerala's early kingdom",
+   "picture": "A Perumal-era temple at Mahodayapuram with Koodiyattam and Koothu performers on a temple stage, and traders at a market."
+  },
+  {
+   "heading": "Naduvazhi Swaroopams",
+   "text": [
+    "When Perumal rule ended in the 12th century, Nadus became independent Naduvazhi Swaroopams, often following Marumakkathayam (inheritance through the sister's sons).",
+    "Important ones were Kolathunadu (Kannur), Nediyiruppu (Kozhikode, ruled by the Zamorin), Perumpadappu (Kochi) and Venad.",
+    "Marthanda Varma made Venad into Travancore and performed Thrippadidanam in 1750; Sakthan Thampuran built the Kochi kingdom and started Thrissur Pooram. These princely states later joined to form Kerala."
+   ],
+   "points": [
+    "Swaroopams and Janmi system",
+    "Zamorin and Mamankam",
+    "Travancore and Kochi"
+   ],
+   "caption": "Towards modern Kerala",
+   "picture": "A medieval Kerala scene with a king of Travancore surrendering his sword before a temple deity, and the Thrissur Pooram elephants in the distance."
+  }
+ ],
+ "rhyme": [
+  "Umbrella stones on hillsides stand,",
+  "Sangam songs from Tamil land,",
+  "Perumals ruled by Periyar's shore,",
+  "Kerala's story, we explore!"
+ ],
+ "activity": "Make clay models of an umbrella stone, a cap stone and a dolmen, and display them with a short note on the Megalithic Age.",
+ "talk": [
+  "What can megalithic monuments tell us about people's lives long ago?",
+  "How did the five tinais shape people's livelihoods?",
+  "How did Kerala change after the Perumal rule ended?"
+ ],
+ "summary": "Megalithic monuments like umbrella stones and dolmens were burial places from the Iron Age. Ancient South India, called Tamizhakam, is known from Sangam literature; people lived in five tinais and traded spices abroad, ruled by the Chera, Chola and Pandya kings. The Perumals ruled from Mahodayapuram from the 9th century. After them, Naduvazhi Swaroopams arose, and later Travancore and Kochi grew into princely states that formed modern Kerala.",
+ "questions": [
+  {
+   "prompt": "Umbrella stones and dolmens are —",
+   "options": [
+    "Megalithic monuments",
+    "Temples",
+    "Palaces",
+    "Forts"
+   ],
+   "correct_index": 0,
+   "explanation": "They are made of huge stones."
+  },
+  {
+   "prompt": "The Sangams were groups of Tamil poets centred around —",
+   "options": [
+    "Madurai",
+    "Kodungallur",
+    "Kozhikode",
+    "Thrissur"
+   ],
+   "correct_index": 0,
+   "explanation": "Sangam poets gathered at Madurai."
+  },
+  {
+   "prompt": "Who wrote Tirukural?",
+   "options": [
+    "Thiruvalluvar",
+    "Ilango Adigal",
+    "Chithalai Chathanar",
+    "Kautilya"
+   ],
+   "correct_index": 0,
+   "explanation": "Tirukural is Thiruvalluvar's work."
+  },
+  {
+   "prompt": "The coastal tinai where people fished and made salt was —",
+   "options": [
+    "Neythal",
+    "Kurinchi",
+    "Mullai",
+    "Marutham"
+   ],
+   "correct_index": 0,
+   "explanation": "Neythal was the coastal region."
+  },
+  {
+   "prompt": "The capital of the Perumals was —",
+   "options": [
+    "Mahodayapuram",
+    "Madurai",
+    "Kannur",
+    "Thanjavur"
+   ],
+   "correct_index": 0,
+   "explanation": "Mahodayapuram was near Kodungallur."
+  },
+  {
+   "prompt": "Who performed Thrippadidanam in 1750?",
+   "options": [
+    "Marthanda Varma",
+    "Sakthan Thampuran",
+    "The Zamorin",
+    "Kolathiri"
+   ],
+   "correct_index": 0,
+   "explanation": "He surrendered his sword to Sree Padmanabha."
+  }
+ ]
+}

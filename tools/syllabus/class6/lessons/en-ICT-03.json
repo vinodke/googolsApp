@@ -1,0 +1,168 @@
+{
+ "key": "en-ICT-03",
+ "grade": 6,
+ "subject": "ICT",
+ "chapter_no": 3,
+ "lang": "en",
+ "title": "Tuning the Song",
+ "subtitle": "Making melodies with MuseScore and rhythms on the computer",
+ "hero_picture": "Children gathered around a computer showing a music staff with notes, one child singing while another taps a rhythm on the desk.",
+ "sections": [
+  {
+   "heading": "Music on the Computer",
+   "text": [
+    "We can give a tune to a children's poem and sing it along with music made on a computer.",
+    "MuseScore is a free software for writing music notes and arranging melodies.",
+    "In earlier classes we made music and rhythm with GCompris and other tools."
+   ],
+   "points": [
+    "Tunes for poems",
+    "MuseScore arranges notes",
+    "Building on earlier classes"
+   ],
+   "caption": "Let's make a tune",
+   "picture": "A music-notation program window with a blank five-line staff, a toolbar with note symbols and play and stop buttons (generic, no logos)."
+  },
+  {
+   "heading": "Adding Notes",
+   "text": [
+    "In MuseScore, choose Notes and turn on Note Input (press N) to place notes on the staff by clicking.",
+    "Clicking a note plays its sound, so we can check it. Press Delete to remove a wrong note.",
+    "The Play button plays the melody, and the same button stops it."
+   ],
+   "points": [
+    "Note Input with N",
+    "Click to hear a note",
+    "Play and stop"
+   ],
+   "caption": "Placing notes",
+   "picture": "Musical notes being placed one by one on a staff, each glowing as it plays, with sound waves coming from the screen."
+  },
+  {
+   "heading": "Notes and Their Length",
+   "text": [
+    "Musical notes are symbols for sounds; they are the language of music.",
+    "The basic notes are Sa, Ri, Ga, Ma, Pa, Dha, Ni, written in Western music as C, D, E, F, G, A, B.",
+    "The shape of a note shows how long it is played: whole, half, quarter and eighth notes. A melody is made by arranging notes by position and length."
+   ],
+   "points": [
+    "Notes are music's language",
+    "Sa Ri Ga = C D E",
+    "Shapes show length"
+   ],
+   "caption": "Reading music",
+   "picture": "A friendly chart of note symbols — whole, half, quarter and eighth notes — with little clocks showing how long each lasts."
+  },
+  {
+   "heading": "Saving the Melody",
+   "text": [
+    "When the melody is ready, we can save it as a sound file.",
+    "Use File → Export, type a name and add .mp3 to make an mp3 file.",
+    "We can then play the file and sing the poem along with it."
+   ],
+   "points": [
+    "File → Export",
+    "Save as .mp3",
+    "Sing along"
+   ],
+   "caption": "From notes to sound",
+   "picture": "Indian sargam syllables Sa Ri Ga Ma Pa Dha Ni matched with Western letters C D E F G A B on a colourful keyboard."
+  },
+  {
+   "heading": "Adding Rhythm",
+   "text": [
+    "Music is a mix of melody and rhythm.",
+    "Using rhythm software such as Thaalam, we can make a beat pattern on a grid.",
+    "We can try making a rhythm that matches the melody we composed, or compose a new tune for the same poem."
+   ],
+   "points": [
+    "Melody plus rhythm",
+    "Beat patterns on a grid",
+    "Match rhythm to melody"
+   ],
+   "caption": "Keeping the beat",
+   "picture": "A rhythm program grid with drum beats lit up, next to an mp3 file icon and children singing together in class."
+  }
+ ],
+ "rhyme": [
+  "Sa Ri Ga Ma, notes in a row,",
+  "Click on the staff and watch them glow,",
+  "Add a beat and press to play,",
+  "Our class song is ready today!"
+ ],
+ "activity": "Choose a short poem from your textbook, compose a simple melody for its first two lines in MuseScore, export it as mp3 and sing along with your group.",
+ "talk": [
+  "Why are notes called the language of music?",
+  "How does the shape of a note change how we play it?",
+  "How can a computer help someone who is learning music?"
+ ],
+ "summary": "MuseScore is free software for writing notes and making melodies. With Note Input (N) turned on, we click on the staff to add notes, listen with the Play button and remove notes with Delete. The basic notes Sa, Ri, Ga, Ma, Pa, Dha, Ni are written as C, D, E, F, G, A, B, and note shapes show their length. A melody is exported as mp3 through File → Export, and rhythm software adds a matching beat.",
+ "questions": [
+  {
+   "prompt": "Which key turns on Note Input in MuseScore?",
+   "options": [
+    "N",
+    "P",
+    "Delete",
+    "Enter"
+   ],
+   "correct_index": 0,
+   "explanation": "Press N to add notes."
+  },
+  {
+   "prompt": "How is a melody exported as an mp3 file?",
+   "options": [
+    "File → Export",
+    "Edit → Export",
+    "View → Export",
+    "Note → Export"
+   ],
+   "correct_index": 0,
+   "explanation": "Add .mp3 to the file name."
+  },
+  {
+   "prompt": "In Western music, 'Sa' is written as —",
+   "options": [
+    "C",
+    "A",
+    "G",
+    "B"
+   ],
+   "correct_index": 0,
+   "explanation": "Sa Ri Ga Ma Pa Dha Ni = C D E F G A B."
+  },
+  {
+   "prompt": "The shape of a note shows —",
+   "options": [
+    "How long it is played",
+    "Its colour",
+    "The singer's name",
+    "The file size"
+   ],
+   "correct_index": 0,
+   "explanation": "Whole, half, quarter, eighth notes differ in length."
+  },
+  {
+   "prompt": "Which key removes a note from the sheet?",
+   "options": [
+    "Delete",
+    "Shift",
+    "Tab",
+    "Space"
+   ],
+   "correct_index": 0,
+   "explanation": "Select the note and press Delete."
+  },
+  {
+   "prompt": "Music is a combination of —",
+   "options": [
+    "Melody and rhythm",
+    "Colour and shape",
+    "Words and pictures",
+    "Files and folders"
+   ],
+   "correct_index": 0,
+   "explanation": "We add a rhythm to the melody."
+  }
+ ]
+}

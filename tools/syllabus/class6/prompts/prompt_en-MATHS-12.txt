@@ -1,0 +1,7 @@
+A 3x2 grid of six separate square illustrations for a Class 6 children's lesson, each in its own panel, separated by wide plain white gutters, all six panels the same size. Consistent style across all panels: warm flat vector children's-book illustration, soft rounded shapes, bright friendly pastel colours, clean simple background, Kerala (South India) setting where relevant, cute and gentle, nothing scary. ABSOLUTELY NO text, letters, numbers, labels, captions or writing anywhere.
+Panel 1 (top-left): A classroom wall chart with a colourful line graph of monthly temperatures rising to a peak and falling, and a thermometer and calendar beside it.
+Panel 2 (top-middle): A table of maximum temperatures for each month of a year next to a bar graph of the same data with tall and short bars.
+Panel 3 (top-right): A line graph with months along the bottom and temperature up the side, points marked above each month and joined by a smooth line peaking in May.
+Panel 4 (bottom-left): Two line graphs on one chart, red for maximum and blue for minimum temperature, with the gap between them shaded lightly.
+Panel 5 (bottom-middle): A cricket score line graph showing runs after each over for two teams, with small red dots where wickets fell (no logos or real team badges).
+Panel 6 (bottom-right): A computer screen showing a spreadsheet with numbers and a chart wizard turning them into a line graph.

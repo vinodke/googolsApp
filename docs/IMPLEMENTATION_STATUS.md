@@ -197,6 +197,13 @@ All Class 1 KL-SCERT lessons (Malayalam 16, English 7, Maths 11, ICT 15; both me
 - Published 98 lessons (both mediums) with videos, 528 questions, 930 AI-teacher chunks; 734 pictures and 98 videos in `lesson-files`. Rollback files: blob `deploy/rollbacks/class4_publish_rollback_20261203073402.json` (the `...071428` file is the dry run).
 - Cloud Shell resets wipe `~/w`, so `~/w/run4.sh` copied grids, clips and finished videos to `exports/c4work/` as it went (deleted after publishing). Fresh Cloud Shells also need `pip install --user pillow` and libfribidi in `~/lib` before composing.
 
+## Class 6 picture lessons, lesson videos and AI motion clips (10 Dec 2026) - published live
+- 101 hand-written Class 6 lessons (`tools/syllabus/class6/lessons`): Malayalam 5, English 5, Hindi 5, Maths 12 + 12, Basic Science 9 + 9, Social Science 12 + 12, ICT 10 + 10 (en + ml), from the 2025 SCERT textbooks. Textbook poems are replaced by original rhymes; stories are retold. `check_lessons.py` validates them.
+- 58 grid prompts (ml Maths/BSC/SS/ICT reuse the en grids), 12 Kling clips in `class6/clips.txt`. No real people's likeness in picture prompts.
+- Published 116 lessons (both mediums) with 116 videos, 696 questions, 1160 AI-teacher chunks; 928 pictures. The OCR-garbled chapter titles (e.g. ml-SS-04, ml-ICT-07, MAL units) were replaced by the printed titles. Rollback: blob `deploy/rollbacks/class6_publish_rollback_20261210043502.json` (final; `...004843` was the first publish without most videos, `...003540` and `...043132` are dry runs).
+- `gen_grid.py` now backs off longer on HTTP 429 and never writes an empty grid (5 grids came out as 0-byte files under the image rate limit).
+- The videos ran on Cloud Shell over two sessions (the browser disconnected); checkpoints in `exports/c6work` were deleted after publishing.
+
 ## Class 5 picture lessons, lesson videos and AI motion clips (7 Dec 2026) - published live
 - 96 hand-written Class 5 lessons (`tools/syllabus/class5/lessons`): Malayalam 5, Malayalam BT 3, English 5, Hindi 5, Maths 12 + 12, Basic Science 8 + 8, Social Science 11 + 11, ICT 8 + 8 (en + ml), from the 2025 SCERT textbooks. Textbook poems and rhymes are replaced by original rhymes; stories are retold, not copied. `check_lessons.py` validates them.
 - Hindi is new: Devanagari posters (Baloo 2 + Noto Sans Devanagari; `compose_lesson.py`/`make_video.py` switch `SCRIPT` to `deva` when `lang` is `hi`) and hi-IN-SwaraNeural narration. `publish_class.py` now maps MAL-BT (`ml-MAL-BT-NN`), HIN (`hi-HIN-NN`), BSC and SS.

@@ -1,0 +1,168 @@
+{
+ "key": "en-ENG-04",
+ "grade": 6,
+ "subject": "English",
+ "chapter_no": 4,
+ "lang": "en",
+ "title": "For Half the Sky",
+ "subtitle": "Girls and women who dared to ask, dream and achieve",
+ "hero_picture": "A confident young woman holding a camera beside a bicycle on a city street long ago, with a girl in a village asking questions and stars in the sky above.",
+ "sections": [
+  {
+   "heading": "The Why-Why Girl",
+   "text": [
+    "In Mahasweta Devi's story, Moyna is a poor tribal girl who looks after the landlords' goats and asks endless questions.",
+    "She asks why she must work so hard, why she must walk far for water and why she should thank the landlord, earning the name 'why-why girl'.",
+    "When she learns that books have answers to her 'why's, she decides to learn to read."
+   ],
+   "points": [
+    "A girl full of questions",
+    "Asking about fairness",
+    "Books have answers"
+   ],
+   "caption": "Always asking why",
+   "picture": "A curious tribal village girl with goats asking many questions to a smiling woman at a village learning centre."
+  },
+  {
+   "heading": "Moyna Grows Up",
+   "text": [
+    "Moyna shares what she learns with other children: some stars are bigger than the sun, fish have their own silent language and the earth is round.",
+    "She becomes the first girl from her community to attend the village school.",
+    "At eighteen she teaches at the Samiti and encourages children to keep asking 'why'."
+   ],
+   "points": [
+    "Sharing knowledge",
+    "Going to school",
+    "Becoming a teacher"
+   ],
+   "caption": "From learner to teacher",
+   "picture": "The girl reading a book by lamplight, then teaching other children under a tree about stars, fish and the round earth."
+  },
+  {
+   "heading": "The Heart of a Woman",
+   "text": [
+    "In Georgia Douglas Johnson's poem, a woman's heart is compared to a bird that flies out at dawn full of dreams.",
+    "At night it returns to a cage and must forget its dreams of the stars.",
+    "The poem shows how women's dreams were often held back, and makes us think about freedom and equality."
+   ],
+   "points": [
+    "A heart like a bird",
+    "Dreams held back",
+    "A call for freedom"
+   ],
+   "caption": "Dreams in a cage",
+   "picture": "A lone bird flying at dawn over hills and towers, and returning at night to a small cage, in soft dreamy colours."
+  },
+  {
+   "heading": "The Story of Dalda 13",
+   "text": [
+    "Homai Vyarawalla, born in 1913 in Gujarat, became India's first woman photojournalist when even men photographers were rare.",
+    "She rode around Delhi on a bicycle with her camera; her car number DLD 13 gave her the pen name 'Dalda 13'.",
+    "She photographed great leaders and historic events, valued media ethics and respected people's privacy."
+   ],
+   "points": [
+    "India's first woman photojournalist",
+    "The name Dalda 13",
+    "Pictures of history"
+   ],
+   "caption": "A woman behind the camera",
+   "picture": "A woman photographer on a bicycle with a big old camera in Delhi in the 1940s, people turning to look in surprise."
+  },
+  {
+   "heading": "Language Corner",
+   "text": [
+    "We compare things using -er and -est (bigger, biggest) or more and most (more beautiful, most beautiful).",
+    "Poems use rhyme (dawn – on, roam – home) and comparisons (a heart like a bird).",
+    "Notices give clear information about an event: what, when, where and who."
+   ],
+   "points": [
+    "Comparing words",
+    "Rhyme and comparison",
+    "Writing a notice"
+   ],
+   "caption": "Learning with words",
+   "picture": "A black-and-white style photo album with pictures of crowds, leaders' silhouettes and historic moments (no real faces)."
+  }
+ ],
+ "rhyme": [
+  "Ask why, why, and why again,",
+  "Learn and grow like falling rain,",
+  "Girls can dream and girls can fly,",
+  "Holding up half the sky!"
+ ],
+ "activity": "Write five 'why' questions about the world around you. Find the answer to one of them in a library book and share it with your class.",
+ "talk": [
+  "Why do you think Moyna's questions were important?",
+  "What does the bird in 'The Heart of a Woman' stand for?",
+  "Why was it difficult for a woman to be a photographer in the 1940s?"
+ ],
+ "summary": "This unit honours girls and women. In 'The Why-Why Girl', Moyna, a curious tribal girl, learns to read, goes to school and becomes a teacher who encourages questions. The poem 'The Heart of a Woman' compares a woman's dreams to a bird kept in a cage. 'The Story of Dalda 13' tells how Homai Vyarawalla became India's first woman photojournalist. Women deserve equal chances to dream and achieve.",
+ "questions": [
+  {
+   "prompt": "Why was Moyna called the 'why-why girl'?",
+   "options": [
+    "She asked many questions",
+    "She cried a lot",
+    "She sang songs",
+    "She was very quiet"
+   ],
+   "correct_index": 0,
+   "explanation": "The postmaster gave her the name."
+  },
+  {
+   "prompt": "What was Moyna's job as a child?",
+   "options": [
+    "Tending the landlords' goats",
+    "Selling vegetables",
+    "Fishing",
+    "Weaving cloth"
+   ],
+   "correct_index": 0,
+   "explanation": "She also fetched water and firewood."
+  },
+  {
+   "prompt": "What did Moyna become at eighteen?",
+   "options": [
+    "A teacher at the Samiti",
+    "A doctor",
+    "A pilot",
+    "A farmer"
+   ],
+   "correct_index": 0,
+   "explanation": "She teaches children to ask why."
+  },
+  {
+   "prompt": "In the poem, the heart of a woman is compared to —",
+   "options": [
+    "A lone bird",
+    "A flower",
+    "A river",
+    "A star"
+   ],
+   "correct_index": 0,
+   "explanation": "It flies out at dawn."
+  },
+  {
+   "prompt": "Homai Vyarawalla was India's first woman —",
+   "options": [
+    "Photojournalist",
+    "Astronaut",
+    "Pilot",
+    "Prime Minister"
+   ],
+   "correct_index": 0,
+   "explanation": "She photographed history."
+  },
+  {
+   "prompt": "How did Homai get the name 'Dalda 13'?",
+   "options": [
+    "From her car's number DLD 13",
+    "From a newspaper",
+    "From her school",
+    "From a film"
+   ],
+   "correct_index": 0,
+   "explanation": "Her photographs were published under it."
+  }
+ ]
+}

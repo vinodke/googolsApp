@@ -1,0 +1,168 @@
+{
+ "key": "en-ICT-01",
+ "grade": 6,
+ "subject": "ICT",
+ "chapter_no": 1,
+ "lang": "en",
+ "title": "Malayalam Computing",
+ "subtitle": "Switching keyboard language, the Inscript layout and typing Malayalam",
+ "hero_picture": "A Class 6 student typing Malayalam letters on a computer in a bright school lab, with a colourful name slip in Malayalam on the screen (letters shown as soft shapes).",
+ "sections": [
+  {
+   "heading": "Typing in Malayalam",
+   "text": [
+    "We can type Malayalam on a computer just like English, to make name slips, notices and diaries.",
+    "To switch, click the Keyboard Layout Indicator on the top panel and choose Malayalam (Poorna, extended InScript) instead of English (India).",
+    "A quick shortcut is to hold the Super key and press the Spacebar to switch between languages."
+   ],
+   "points": [
+    "Keyboard Layout Indicator",
+    "Choose Malayalam InScript",
+    "Super + Space to switch"
+   ],
+   "caption": "Changing the keyboard language",
+   "picture": "A computer screen's top panel with a small keyboard-language menu open, switching from English to Malayalam (generic desktop, no brand logos)."
+  },
+  {
+   "heading": "The Inscript Keyboard",
+   "text": [
+    "On the Inscript keyboard, most keys show an English letter and two Malayalam characters.",
+    "The lower character is typed by pressing the key; the upper character is typed while holding Shift.",
+    "Vowels (except ഋ) are on the left side and consonants are on the right. Related letters like ക, ഖ, ഗ, ഘ sit close together, and rarely used letters are placed away from the centre."
+   ],
+   "points": [
+    "Two Malayalam letters per key",
+    "Shift for the upper letter",
+    "Vowels left, consonants right"
+   ],
+   "caption": "A keyboard made for Malayalam",
+   "picture": "A colourful keyboard where each key shows an English letter and two Malayalam letters, with vowels on the left side and consonants on the right side."
+  },
+  {
+   "heading": "Fingers in the Right Place",
+   "text": [
+    "The keyboard layout picture uses colours to show which finger should press which key.",
+    "Practising with the correct fingers helps us type faster and more accurately.",
+    "With regular practice we can type without looking at the keyboard at all."
+   ],
+   "points": [
+    "Colour-coded fingers",
+    "Correct fingers, faster typing",
+    "Practise every day"
+   ],
+   "caption": "Touch typing",
+   "picture": "Two hands resting on a keyboard with each finger tinted a different colour matching coloured key groups, showing correct touch-typing posture."
+  },
+  {
+   "heading": "Compound Letters and Chillu",
+   "text": [
+    "Compound letters (കൂട്ടക്ഷരങ്ങൾ) are made by joining letters with the Chandrakkala ( ് ).",
+    "Vowel signs are typed after the consonant, even if they appear before it when written, so for 'കെ' we type ക and then െ.",
+    "Chillu letters have their own keys. If two letters join when we don't want them to, we insert a Zero Width Non-Joiner after the Chandrakkala."
+   ],
+   "points": [
+    "Join with Chandrakkala",
+    "Vowel sign after consonant",
+    "Zero Width Non-Joiner"
+   ],
+   "caption": "Joining letters correctly",
+   "picture": "A big friendly chalkboard showing Malayalam letters joined by a small crescent mark to form a compound letter, with a smiling child pointing."
+  },
+  {
+   "heading": "Many Ways to Type",
+   "text": [
+    "We can type diary entries, news headlines and poems in LibreOffice Writer and decorate them with fonts and colours.",
+    "Writer offers many beautiful Malayalam fonts in its formatting toolbar.",
+    "There are other ways too: typing in English and converting to Malayalam, voice typing and handwriting input on phones."
+   ],
+   "points": [
+    "Diary in Writer",
+    "Beautiful Malayalam fonts",
+    "Voice and handwriting input"
+   ],
+   "caption": "Typing your own way",
+   "picture": "A child typing a diary entry in a word processor with pretty Malayalam fonts, and a phone beside it showing voice and handwriting input icons."
+  }
+ ],
+ "rhyme": [
+  "Shift up, press down, letters appear,",
+  "Vowels on the left, consonants near,",
+  "Chandrakkala joins two as one,",
+  "Malayalam typing is so much fun!"
+ ],
+ "activity": "Type a short diary entry about your morning in Malayalam in LibreOffice Writer. Use at least five compound letters and two different Malayalam fonts.",
+ "talk": [
+  "Why are vowels and consonants placed on different sides of the Inscript keyboard?",
+  "Why should we type a vowel sign after the consonant?",
+  "What is the use of the Zero Width Non-Joiner?"
+ ],
+ "summary": "We can type Malayalam on a computer by switching the keyboard layout to Malayalam InScript, or by pressing Super + Space. On the Inscript keyboard, vowels are on the left and consonants on the right, and Shift gives the upper character. Compound letters are formed with the Chandrakkala, vowel signs are typed after the consonant, and the Zero Width Non-Joiner keeps letters apart. Regular practice with the correct fingers makes typing fast.",
+ "questions": [
+  {
+   "prompt": "Which key combination quickly switches the keyboard language?",
+   "options": [
+    "Super + Spacebar",
+    "Ctrl + S",
+    "Alt + F4",
+    "Shift + Enter"
+   ],
+   "correct_index": 0,
+   "explanation": "Hold Super and press Spacebar."
+  },
+  {
+   "prompt": "On the Inscript keyboard, consonants are mostly on the —",
+   "options": [
+    "Right side",
+    "Left side",
+    "Top row only",
+    "Number keys"
+   ],
+   "correct_index": 0,
+   "explanation": "Vowels are on the left and consonants on the right."
+  },
+  {
+   "prompt": "Compound letters are formed using the —",
+   "options": [
+    "Chandrakkala ( ് )",
+    "Full stop",
+    "Comma",
+    "Space bar"
+   ],
+   "correct_index": 0,
+   "explanation": "The Chandrakkala joins letters."
+  },
+  {
+   "prompt": "To type 'കെ', we type —",
+   "options": [
+    "ക first, then െ",
+    "െ first, then ക",
+    "Only െ",
+    "Shift + Space"
+   ],
+   "correct_index": 0,
+   "explanation": "Vowel signs are typed after the consonant."
+  },
+  {
+   "prompt": "What keeps two letters from joining into a compound letter?",
+   "options": [
+    "Zero Width Non-Joiner",
+    "Caps Lock",
+    "Tab key",
+    "Delete key"
+   ],
+   "correct_index": 0,
+   "explanation": "Insert it after the Chandrakkala."
+  },
+  {
+   "prompt": "How is the upper character on a key typed?",
+   "options": [
+    "By holding Shift and pressing the key",
+    "By pressing the key twice",
+    "By pressing Ctrl",
+    "By pressing Tab"
+   ],
+   "correct_index": 0,
+   "explanation": "Shift gives the upper character."
+  }
+ ]
+}

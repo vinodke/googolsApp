@@ -1,0 +1,168 @@
+{
+ "key": "en-ENG-01",
+ "grade": 6,
+ "subject": "English",
+ "chapter_no": 1,
+ "lang": "en",
+ "title": "Of Many Hues",
+ "subtitle": "Different names, colours and talents make our world beautiful",
+ "hero_picture": "Children from many countries holding hands in a circle in a school playground, each wearing different traditional clothes, colourful leaves falling.",
+ "sections": [
+  {
+   "heading": "Names and Names",
+   "text": [
+    "Kunhichirutha, a girl from Kerala, moves to New Jersey in the USA and quickly picks up English at her new school.",
+    "Her classmates come from many countries, but no one can say her name correctly — until Prakash, an old shopkeeper from Kerala, says it perfectly and asks about it.",
+    "When Antoinette from France joins the class, the two girls learn to say each other's names correctly and become good friends."
+   ],
+   "points": [
+    "A new life in a new country",
+    "A name with a family story",
+    "Friends who respect names"
+   ],
+   "caption": "What's in a name?",
+   "picture": "A Kerala girl in a winter coat standing at a gate on a quiet American street at dusk, watching cars and people pass by."
+  },
+  {
+   "heading": "The Colours of Earth",
+   "text": [
+    "This song by Sarah Pirtle celebrates the many colours of people and nature.",
+    "The singer sees the colours of the sea, rivers, wheat, fruit and trees in the eyes and hands of friends.",
+    "It reminds us that every colour is different and every colour is beautiful."
+   ],
+   "points": [
+    "A song of many colours",
+    "People and nature share colours",
+    "Every colour is true"
+   ],
+   "caption": "A colourful song",
+   "picture": "An elderly Indian shopkeeper in a small sweet shop smiling and patting a little girl's head, jars of candy on the shelves."
+  },
+  {
+   "heading": "Crow Boy",
+   "text": [
+    "In Taro Yashima's story, Chibi is a tiny, shy boy in a Japanese village school who is left alone and called 'slowpoke'.",
+    "A kind new teacher, Mr. Isobe, discovers that Chibi knows where wild grapes grow, loves flowers and draws well.",
+    "At the talent show, Chibi imitates the calls of crows he learned on his long walk to school for six years, and everyone realises how wrong they were. He becomes 'Crow Boy'."
+   ],
+   "points": [
+    "A lonely, shy boy",
+    "A teacher who noticed",
+    "Everyone has a special talent"
+   ],
+   "caption": "The boy who knew the crows",
+   "picture": "Two girls, one Indian and one French, laughing together as they practise saying each other's names in a classroom."
+  },
+  {
+   "heading": "Language Corner",
+   "text": [
+    "Phrasal verbs are word pairs with special meanings: 'picked up' means learned, 'come across' means found by chance, 'switched over' means changed.",
+    "We use words like Indian, French and Italian for people from different countries.",
+    "We can describe people with positive words such as kind, curious and helpful, and use will, shall and can to say how we would help."
+   ],
+   "points": [
+    "Phrasal verbs",
+    "Words for nationalities",
+    "Describing qualities"
+   ],
+   "caption": "Learning with words",
+   "picture": "A painted landscape full of colours: blue sea, brown river, green fields, purple eggplants and orange peaches under a morning sun."
+  },
+  {
+   "heading": "Living Together",
+   "text": [
+    "Our classrooms and towns have people of many languages, cultures and colours.",
+    "Saying someone's name correctly and learning about their country shows respect.",
+    "Like Mr. Isobe, we should look for the hidden talents of quiet friends and include everyone."
+   ],
+   "points": [
+    "Respect every name",
+    "Learn about other cultures",
+    "Include quiet friends"
+   ],
+   "caption": "Unity in diversity",
+   "picture": "A small shy boy on a school stage imitating crows, eyes closed, while classmates and a kind teacher watch in amazement."
+  }
+ ],
+ "rhyme": [
+  "Every name has a story to share,",
+  "Say it right to show you care,",
+  "Many colours, many ways,",
+  "Together we brighten all our days!"
+ ],
+ "activity": "Make a name poster: write each letter of your name and a positive word starting with it. Add a sentence on what your name means or who chose it.",
+ "talk": [
+  "Why was Kunhichirutha so happy when Prakash said her name correctly?",
+  "How did Mr. Isobe help Chibi?",
+  "How would you help a new student from another state or country?"
+ ],
+ "summary": "This unit celebrates diversity. In 'Names and Names', Kunhichirutha, a girl from Kerala in America, finds friendship and respect when people learn to say her name correctly. 'The Colours of Earth' is a song about the beauty of all colours in people and nature. In 'Crow Boy', a shy boy named Chibi surprises everyone with his talent for imitating crows, teaching us to value every person.",
+ "questions": [
+  {
+   "prompt": "Where did Kunhichirutha move to?",
+   "options": [
+    "New Jersey, USA",
+    "London, UK",
+    "Paris, France",
+    "Dubai, UAE"
+   ],
+   "correct_index": 0,
+   "explanation": "She went to school in New Jersey."
+  },
+  {
+   "prompt": "Who first said Kunhichirutha's name perfectly outside her family?",
+   "options": [
+    "Prakash, the shopkeeper",
+    "Ms. Hopkins",
+    "Kate",
+    "Antoinette"
+   ],
+   "correct_index": 0,
+   "explanation": "He was also from Kerala."
+  },
+  {
+   "prompt": "Antoinette came from —",
+   "options": [
+    "France",
+    "Italy",
+    "China",
+    "Mexico"
+   ],
+   "correct_index": 0,
+   "explanation": "She came from Marseilles."
+  },
+  {
+   "prompt": "What was Chibi's special talent?",
+   "options": [
+    "Imitating the calls of crows",
+    "Singing songs",
+    "Running fast",
+    "Doing maths quickly"
+   ],
+   "correct_index": 0,
+   "explanation": "He learned the calls on his long walk to school."
+  },
+  {
+   "prompt": "Who discovered Chibi's talents?",
+   "options": [
+    "Mr. Isobe, his teacher",
+    "His classmates",
+    "The headmaster",
+    "His brother"
+   ],
+   "correct_index": 0,
+   "explanation": "The teacher noticed what Chibi knew."
+  },
+  {
+   "prompt": "'Picked up' in 'She picked up English quickly' means —",
+   "options": [
+    "Learned",
+    "Lifted",
+    "Dropped",
+    "Forgot"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a phrasal verb meaning learned."
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "key": "en-SS-11",
+ "grade": 6,
+ "subject": "Social Science",
+ "chapter_no": 11,
+ "lang": "en",
+ "title": "Let's Save for the Future",
+ "subtitle": "Banks, accounts, deposits, types of banks and digital banking",
+ "hero_picture": "Two schoolchildren with their mother at a friendly bank counter opening a savings account, holding a passbook and a small piggy bank.",
+ "sections": [
+  {
+   "heading": "What Is a Bank?",
+   "text": [
+    "Banks are financial institutions that accept deposits from the public and give loans to those in need.",
+    "Money lenders who lent surplus money began accepting deposits, and this grew into banks. The word 'bank' comes from the Italian 'banca' and French 'banque', meaning 'bench'.",
+    "Banks act as intermediaries between depositors and borrowers; they pay interest on deposits and charge interest on loans."
+   ],
+   "points": [
+    "Deposits and loans",
+    "From benches to banks",
+    "Interest on both sides"
+   ],
+   "caption": "Where money is safe",
+   "picture": "The story of banks: merchants on benches in an old Italian street lending coins, turning into a modern bank building over time (no real bank names or logos)."
+  },
+  {
+   "heading": "Banks in India",
+   "text": [
+    "The Bank of Hindustan (1770) was the first bank in India; the Nedungadi Bank (1899) at Kozhikode was the first in Kerala.",
+    "The Reserve Bank of India, set up in 1935, is the central bank. It is the 'banker's bank' and the government's banker, and it issues all currency notes except the one-rupee note.",
+    "Banks helped more people get loans, reduced exploitation by money lenders and increased the habit of saving."
+   ],
+   "points": [
+    "First banks",
+    "Reserve Bank of India",
+    "Saving habit grew"
+   ],
+   "caption": "History of banking",
+   "picture": "A bank as a middle-man: one person depositing money and another taking a loan for a house, with arrows going through the bank between them."
+  },
+  {
+   "heading": "Accounts and Deposits",
+   "text": [
+    "A bank account is an arrangement for money transactions between a bank and a customer, recorded in a passbook. Anyone above ten can open one; younger children can have a joint account with a guardian.",
+    "Accounts can be individual, joint or institutional.",
+    "Savings deposits build the saving habit; current deposits suit traders; fixed deposits earn higher interest for a fixed period; recurring deposits collect a fixed amount regularly."
+   ],
+   "points": [
+    "Passbook",
+    "Individual, joint, institutional",
+    "Savings, current, fixed, recurring"
+   ],
+   "caption": "Ways to save",
+   "picture": "Different kinds of deposits shown as jars: a savings jar, a current account for a shop owner, a locked fixed-deposit box and a monthly recurring-deposit calendar."
+  },
+  {
+   "heading": "Types of Banks",
+   "text": [
+    "Commercial banks, public or private, offer deposits, loans, lockers, cards and online banking; the State Bank of India is the largest public sector bank.",
+    "Co-operative banks give low-interest loans to farmers and small workers and protect them from money lenders; Kerala Bank is one.",
+    "Development banks like NABARD and IFCI give long-term loans for industry, trade and agriculture. Schools run savings schemes for students."
+   ],
+   "points": [
+    "Commercial banks",
+    "Co-operative banks",
+    "Development banks"
+   ],
+   "caption": "Banks for every need",
+   "picture": "Modern banking: an ATM machine, a phone scanning a QR code to pay, and debit and credit cards (generic, without brand names)."
+  },
+  {
+   "heading": "Banking Today",
+   "text": [
+    "ATMs let us withdraw money anytime, and cash deposit machines let us deposit it.",
+    "UPI lets us send money with a mobile phone using QR codes; debit cards use money in our account, while credit cards give short-term loans.",
+    "Online frauds are common, so we must never share passwords or PINs and should report frauds to helplines."
+   ],
+   "points": [
+    "ATMs and UPI",
+    "Debit and credit cards",
+    "Beware of online fraud"
+   ],
+   "caption": "Banking in your pocket",
+   "picture": "A poster warning about online fraud with a padlock, a warning sign and a child telling a parent about a suspicious phone message."
+  }
+ ],
+ "rhyme": [
+  "A rupee saved is a rupee grown,",
+  "Keep it safe, don't leave it alone,",
+  "In the bank it earns some more,",
+  "Save today for what's in store!"
+ ],
+ "activity": "Find out which type of deposit suits each person: a pensioner, a shopkeeper, a parent saving for a child's education and someone saving every month for a house.",
+ "talk": [
+  "Why is the interest on loans higher than on deposits?",
+  "How is a debit card different from a credit card?",
+  "What precautions should we take while using UPI or online banking?"
+ ],
+ "summary": "Banks accept deposits and give loans, acting as intermediaries and earning interest. India's first bank was the Bank of Hindustan, and the Reserve Bank of India is the central bank. Bank accounts may be individual, joint or institutional, and deposits may be savings, current, fixed or recurring. Banks can be commercial, co-operative or development banks. Digital banking through ATMs, UPI and cards is convenient, but we must guard against online fraud.",
+ "questions": [
+  {
+   "prompt": "The central bank of India is the —",
+   "options": [
+    "Reserve Bank of India",
+    "State Bank of India",
+    "Kerala Bank",
+    "NABARD"
+   ],
+   "correct_index": 0,
+   "explanation": "The RBI was set up in 1935."
+  },
+  {
+   "prompt": "The first bank in Kerala was the —",
+   "options": [
+    "Nedungadi Bank",
+    "Bank of Hindustan",
+    "Kerala Bank",
+    "State Bank of Travancore"
+   ],
+   "correct_index": 0,
+   "explanation": "It was started at Kozhikode in 1899."
+  },
+  {
+   "prompt": "Which deposit earns higher interest for a fixed period?",
+   "options": [
+    "Fixed deposit",
+    "Savings deposit",
+    "Current deposit",
+    "Locker"
+   ],
+   "correct_index": 0,
+   "explanation": "Money is kept for a fixed time."
+  },
+  {
+   "prompt": "Which account suits traders who make many transactions a day?",
+   "options": [
+    "Current account",
+    "Fixed deposit",
+    "Recurring deposit",
+    "Joint savings account"
+   ],
+   "correct_index": 0,
+   "explanation": "There are no limits on transactions."
+  },
+  {
+   "prompt": "Kerala Bank is a —",
+   "options": [
+    "Co-operative bank",
+    "Development bank",
+    "Private bank",
+    "Foreign bank"
+   ],
+   "correct_index": 0,
+   "explanation": "It was formed by merging co-operative banks."
+  },
+  {
+   "prompt": "UPI lets us —",
+   "options": [
+    "Send money using a mobile phone",
+    "Print currency",
+    "Open a locker",
+    "Avoid all banks forever"
+   ],
+   "correct_index": 0,
+   "explanation": "Transactions can be made with QR codes or mobile numbers."
+  }
+ ]
+}

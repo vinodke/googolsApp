@@ -1,0 +1,14 @@
+# AI motion clips (Kling V3 Pro via Foundry, silent, 5 s) placed after a lesson section. One line per clip:
+# <grid key> <section number> <motion prompt>     (ml lessons of the same chapter reuse the clip)
+en-BSC-02 5 The battery current flows, the iron nail becomes a magnet and pins jump up and stick to it as the train glides past.
+en-BSC-04 3 The honeybee and butterfly move from flower to flower, the sunbird sips nectar and pollen drifts from the rice plants in the breeze.
+en-BSC-07 2 The wax in the spoon slowly melts, thin vapour rises from it and the ice cubes slowly turn into water.
+en-BSC-08 2 The balloon rocket zooms along the string, the top spins steadily and the clock's second hand sweeps round.
+en-SS-10 4 Waves roll gently onto the beach, the water slowly rises up the sand as the tide comes in under the moon.
+en-SS-12 5 The bullet train speeds smoothly past the city while paper cranes sway gently in the breeze at the memorial.
+en-ICT-02 2 The ball drops frame by frame, squashes slightly on the ground and bounces back up again.
+en-ENG-02 4 The aeroplane glides smoothly through the clouds as the lark flaps its wings and flies alongside it.
+en-ENG-02 5 The little mouse floats and gently somersaults in weightlessness inside the shuttle as Earth turns slowly outside.
+hi-HIN-02 2 The sun warms the water, vapour slowly rises, clouds gather and rain begins to fall on the green fields.
+ml-MAL-04 4 The young seagull dives towards the sea, then spreads its wings wide and soars upward over the waves.
+hi-HIN-04 1 The tiny seed splits, a green shoot pushes up through the soil and slowly grows into a small flowering plant.

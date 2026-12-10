@@ -1,0 +1,168 @@
+{
+ "key": "en-MATHS-06",
+ "grade": 6,
+ "subject": "Mathematics",
+ "chapter_no": 6,
+ "lang": "en",
+ "title": "Multiples and Factors",
+ "subtitle": "Multiples of multiples, prime numbers and prime factors",
+ "hero_picture": "A number chart from 1 to 50 on a classroom wall with multiples of 2 circled in blue and multiples of 3 in green, and children pointing at numbers like 6 and 12.",
+ "sections": [
+  {
+   "heading": "Multiples of Multiples",
+   "text": [
+    "Multiples of a number are got by multiplying it by 1, 2, 3, … : multiples of 4 are 4, 8, 12, 16, …",
+    "Since 4 = 2 × 2, every multiple of 4 is also a multiple of 2. Every multiple of 6 is a multiple of both 2 and 3.",
+    "All multiples of the multiple of a number are multiples of that number too."
+   ],
+   "points": [
+    "Multiples of 4",
+    "Multiples of 6 are multiples of 2 and 3",
+    "A general rule"
+   ],
+   "caption": "Multiples inside multiples",
+   "picture": "Rows of counters arranged in groups of 4 and groups of 2, showing every multiple of 4 is also a multiple of 2."
+  },
+  {
+   "heading": "Factors",
+   "text": [
+    "'4 is a multiple of 2' can also be said as '2 is a factor of 4'.",
+    "2 and 3 are factors of 6.",
+    "All multiples of a number are also multiples of any of its factors."
+   ],
+   "points": [
+    "Factor and multiple",
+    "2 and 3 divide 6",
+    "Factors pass on"
+   ],
+   "caption": "Two sides of one idea",
+   "picture": "A factor tree for 60 branching into 2 × 30, then 2 × 15, then 3 × 5, with prime numbers in coloured circles at the ends."
+  },
+  {
+   "heading": "Prime Numbers",
+   "text": [
+    "The numbers 2, 3, 5, 7, 11, 13, 17, 19 have no factors other than 1 and themselves.",
+    "A natural number greater than 1 with no factors other than 1 and itself is a prime number. Numbers greater than 1 that are not prime are composite.",
+    "2 is the only even prime. Twin primes like 41 and 43 differ by 2."
+   ],
+   "points": [
+    "Prime: only 1 and itself",
+    "Composite: more factors",
+    "2 is the only even prime"
+   ],
+   "caption": "Special numbers",
+   "picture": "Prime numbers 2, 3, 5, 7, 11, 13 shown as lonely single rows of beads that can't be arranged into rectangles, while 6 and 12 form rectangles."
+  },
+  {
+   "heading": "Product of Primes",
+   "text": [
+    "Every composite number can be written as a product of primes.",
+    "60 = 2 × 2 × 3 × 5 and 84 = 2 × 2 × 3 × 7; a factor tree shows the steps.",
+    "If 12 = 2 × 2 × 3 and 30 = 2 × 3 × 5, then 360 = 12 × 30 = 2 × 2 × 2 × 3 × 3 × 5."
+   ],
+   "points": [
+    "Factor trees",
+    "60 = 2 × 2 × 3 × 5",
+    "Multiply prime lists"
+   ],
+   "caption": "Breaking into primes",
+   "picture": "All factors of 30 arranged neatly: 1; the primes 2, 3, 5; their products 6, 10, 15; and 30."
+  },
+  {
+   "heading": "All Factors and the Sieve",
+   "text": [
+    "From prime factors we can find all factors. 30 = 2 × 3 × 5 has factors 1, 2, 3, 5, 6, 10, 15 and 30.",
+    "To list primes below 50, write 1 to 50, strike off 1, then strike off multiples of 2, 3, 5 and 7 (except the numbers themselves).",
+    "The numbers left are the primes less than 50."
+   ],
+   "points": [
+    "Factors from primes",
+    "Strike off multiples",
+    "Primes below 50"
+   ],
+   "caption": "Finding all factors",
+   "picture": "The sieve method: a 1–50 grid where multiples of 2, 3, 5 and 7 are crossed out in different colours, leaving the prime numbers highlighted."
+  }
+ ],
+ "rhyme": [
+  "Two, three, five and seven,",
+  "Primes from earth to heaven,",
+  "Only one and itself divide,",
+  "Every number has primes inside!"
+ ],
+ "activity": "Make a 1–100 number grid. Use the sieve method to cross out multiples of 2, 3, 5 and 7, and circle all the prime numbers left.",
+ "talk": [
+  "Is every multiple of 15 a multiple of 5? Why?",
+  "Can the sum of two primes be a prime? Give examples.",
+  "How can you find all factors of 42 using its prime factors?"
+ ],
+ "summary": "Multiples of a number are got by multiplying it by natural numbers, and multiples of a multiple are also multiples of the number. A factor divides a number exactly. A prime number has only 1 and itself as factors; other numbers greater than 1 are composite. Every composite number can be written as a product of primes, and from these we can find all its factors. The sieve method lists primes up to a given number.",
+ "questions": [
+  {
+   "prompt": "Which is a prime number?",
+   "options": [
+    "13",
+    "15",
+    "21",
+    "27"
+   ],
+   "correct_index": 0,
+   "explanation": "13 has only 1 and 13 as factors."
+  },
+  {
+   "prompt": "60 as a product of primes is —",
+   "options": [
+    "2 × 2 × 3 × 5",
+    "6 × 10",
+    "2 × 30",
+    "4 × 15"
+   ],
+   "correct_index": 0,
+   "explanation": "All factors must be prime."
+  },
+  {
+   "prompt": "The only even prime number is —",
+   "options": [
+    "2",
+    "4",
+    "0",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "Every other even number has 2 as a factor."
+  },
+  {
+   "prompt": "Every multiple of 6 is also a multiple of —",
+   "options": [
+    "2 and 3",
+    "4",
+    "5",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "2 and 3 are factors of 6."
+  },
+  {
+   "prompt": "Which is a composite number?",
+   "options": [
+    "21",
+    "17",
+    "19",
+    "23"
+   ],
+   "correct_index": 0,
+   "explanation": "21 = 3 × 7."
+  },
+  {
+   "prompt": "How many factors does 30 have?",
+   "options": [
+    "8",
+    "3",
+    "6",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "1, 2, 3, 5, 6, 10, 15, 30."
+  }
+ ]
+}

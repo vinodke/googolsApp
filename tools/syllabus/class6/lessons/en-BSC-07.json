@@ -1,0 +1,168 @@
+{
+ "key": "en-BSC-07",
+ "grade": 6,
+ "subject": "Basic Science",
+ "chapter_no": 7,
+ "lang": "en",
+ "title": "The World of Changes",
+ "subtitle": "Physical changes, chemical changes and energy changes",
+ "hero_picture": "A fluffy yellow chick just hatched from an egg next to the broken shell, with a ripe mango and a cloud dropping rain in the background, showing changes all around.",
+ "sections": [
+  {
+   "heading": "Changes All Around",
+   "text": [
+    "A chick hatches from an egg, a mango ripens, jaggery crumbles and clouds bring rain. Changes happen all around us.",
+    "When we make shapes with clay or paper, only the shape changes; the substance stays the same.",
+    "Water changes into ice and vapour, but it is still water."
+   ],
+   "points": [
+    "Changes everywhere",
+    "Shape changes, substance stays",
+    "States of water"
+   ],
+   "caption": "Nothing stays the same",
+   "picture": "Children making craft items from colour clay, coloured paper and chart paper on a classroom table: clay animals, paper boats and cut-out stars."
+  },
+  {
+   "heading": "Physical Changes",
+   "text": [
+    "Shape, size and state are physical properties. Changes in them are physical changes, like cutting, melting, freezing or tearing.",
+    "Wax melts on heating, turns to vapour on more heating, and becomes solid again on cooling. No new substance forms, and the change can be undone.",
+    "Recycling plastic and metals uses physical changes. Burning plastic releases poisonous gases, so we should reuse and recycle instead."
+   ],
+   "points": [
+    "Size, shape, state",
+    "Temporary, no new substance",
+    "Reuse and recycle"
+   ],
+   "caption": "Melting and freezing",
+   "picture": "A candle piece melting in a spoon over a small lamp, wax vapour rising, and solid wax drops on cotton at the mouth of a test tube; ice melting into water and steam beside it."
+  },
+  {
+   "heading": "Chemical Changes",
+   "text": [
+    "When paper burns, ash forms. When sugar is heated long, it turns black and tastes different. A burning magnesium ribbon forms a white powder. These are new substances.",
+    "Changes that form new substances are chemical changes. They are permanent, and energy is absorbed or released.",
+    "Ripening of mango, curdling of milk, digestion, rusting of iron, verdigris on copper and cooking food are chemical changes."
+   ],
+   "points": [
+    "New substances form",
+    "Permanent changes",
+    "Ripening, curdling, rusting"
+   ],
+   "caption": "Changes that can't go back",
+   "picture": "Sugar in a spoon heated over a lamp turning from white crystals to golden caramel to black charcoal, and a magnesium ribbon burning with a bright white flame (safely, with a teacher)."
+  },
+  {
+   "heading": "Controlling Changes",
+   "text": [
+    "Iron rusts when it reacts with moisture and oxygen in air. Oiling or painting iron keeps air away and prevents rust.",
+    "Food spoils because of bacteria; refrigerating, drying and salting slow this down.",
+    "Eggshell in vinegar and baking soda in vinegar both make bubbles of gas: new substances form."
+   ],
+   "points": [
+    "Paint and oil stop rust",
+    "Refrigerate to prevent spoiling",
+    "Kitchen experiments"
+   ],
+   "caption": "Useful and harmful changes",
+   "picture": "Everyday chemical changes: a ripening mango, milk turning into curd, a rusty iron gate being painted, a sliced apple turning brown, and a sparkler glowing with light and sound."
+  },
+  {
+   "heading": "Energy Changes",
+   "text": [
+    "A lit sparkler turns chemical energy into light, heat and sound. In photosynthesis, plants store light energy as chemical energy in glucose. Fireflies turn chemical energy into light.",
+    "A mixer grinder turns electrical energy into mechanical energy, with some sound and heat.",
+    "Heat from a filament bulb is wasted energy. LED bulbs give the same light with much less electricity, helping to save energy."
+   ],
+   "points": [
+    "Chemical → light, heat, sound",
+    "Electrical → mechanical",
+    "LED bulbs save energy"
+   ],
+   "caption": "Energy changes its form",
+   "picture": "Three bulbs side by side — an old filament bulb glowing hot, a CFL and a cool LED bulb — and a mixer grinder and fan showing electrical energy turning into motion, sound and heat."
+  }
+ ],
+ "rhyme": [
+  "Melt the wax, it cools again,",
+  "That's a physical change, it's plain,",
+  "Burn the paper, ash is new,",
+  "A chemical change, it's true!"
+ ],
+ "activity": "Watch your kitchen for one day. List the physical changes (like grinding, melting butter) and chemical changes (like cooking rice, curdling milk) you see.",
+ "talk": [
+  "Is melting of ice a physical or chemical change? Why?",
+  "Why do we paint iron gates?",
+  "Why does the electricity board encourage LED bulbs?"
+ ],
+ "summary": "Changes in size, shape and state are physical changes; no new substance forms and they are usually temporary. Changes in which new substances form are chemical changes; they are permanent, like burning, ripening, curdling and rusting. Energy is absorbed or released during changes. Chemical energy changes into light, heat and sound in a sparkler, and electrical energy into mechanical energy in a mixer. LED bulbs reduce energy loss.",
+ "questions": [
+  {
+   "prompt": "Which is a chemical change?",
+   "options": [
+    "Burning of paper",
+    "Melting of wax",
+    "Breaking a bottle",
+    "Tearing paper"
+   ],
+   "correct_index": 0,
+   "explanation": "Burning forms new substances like ash."
+  },
+  {
+   "prompt": "Which is a physical change?",
+   "options": [
+    "Ice melting into water",
+    "Milk turning into curd",
+    "Iron rusting",
+    "Cooking rice"
+   ],
+   "correct_index": 0,
+   "explanation": "No new substance forms when ice melts."
+  },
+  {
+   "prompt": "Rust forms when iron reacts with —",
+   "options": [
+    "Moisture and oxygen",
+    "Sunlight only",
+    "Salt only",
+    "Sound"
+   ],
+   "correct_index": 0,
+   "explanation": "Air and moisture make iron rust."
+  },
+  {
+   "prompt": "When a sparkler burns, chemical energy changes into —",
+   "options": [
+    "Light, heat and sound",
+    "Only electricity",
+    "Only motion",
+    "Nothing"
+   ],
+   "correct_index": 0,
+   "explanation": "A sparkler gives light, heat and sound."
+  },
+  {
+   "prompt": "Which bulb gives light with the least electricity?",
+   "options": [
+    "LED bulb",
+    "Filament bulb",
+    "Candle",
+    "Kerosene lamp"
+   ],
+   "correct_index": 0,
+   "explanation": "LED bulbs waste the least energy as heat."
+  },
+  {
+   "prompt": "Chemical changes are usually —",
+   "options": [
+    "Permanent",
+    "Temporary",
+    "Only changes of shape",
+    "Only changes of size"
+   ],
+   "correct_index": 0,
+   "explanation": "New substances cannot easily change back."
+  }
+ ]
+}

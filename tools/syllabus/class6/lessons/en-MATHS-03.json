@@ -1,0 +1,168 @@
+{
+ "key": "en-MATHS-03",
+ "grade": 6,
+ "subject": "Mathematics",
+ "chapter_no": 3,
+ "lang": "en",
+ "title": "Volume",
+ "subtitle": "Volume of rectangular blocks, capacity and litres",
+ "hero_picture": "A girl named Athira arranging boxes, sticks, rectangles and wooden blocks of different sizes on a table, wondering which is biggest.",
+ "sections": [
+  {
+   "heading": "Which Is Bigger?",
+   "text": [
+    "To compare sticks we measure length; to compare rectangles we find area.",
+    "To compare solid blocks, we must find how much space they take up.",
+    "If blocks are made of equal small cubes, we just count the cubes."
+   ],
+   "points": [
+    "Length for sticks",
+    "Area for rectangles",
+    "Space for solids"
+   ],
+   "caption": "Comparing sizes",
+   "picture": "A rectangular block built from small identical cubes, with rows and layers clearly visible so they can be counted quickly."
+  },
+  {
+   "heading": "Measuring Volume",
+   "text": [
+    "The space taken up by an object is its volume.",
+    "A cube of side 1 centimetre has a volume of 1 cubic centimetre.",
+    "A block made of 30 such cubes has a volume of 30 cubic centimetres."
+   ],
+   "points": [
+    "Volume: space taken up",
+    "1 cm cube = 1 cubic cm",
+    "Count the cubes"
+   ],
+   "caption": "Counting cubes",
+   "picture": "A single 1 cm cube labelled as 1 cubic centimetre, beside a block of 5 × 3 × 2 cubes stacked in two layers."
+  },
+  {
+   "heading": "Volume of a Rectangular Block",
+   "text": [
+    "The volume of a rectangular block is length × width × height.",
+    "A brick 21 cm × 15 cm × 7 cm has volume 21 × 15 × 7 = 2205 cubic centimetres.",
+    "If the volume and two measures are known, divide to find the third: 180 ÷ (9 × 4) = 5 cm."
+   ],
+   "points": [
+    "V = l × w × h",
+    "Brick example",
+    "Find a missing side"
+   ],
+   "caption": "A quick rule",
+   "picture": "A brick, a sand truck load and a wooden plank with their length, width and height shown by arrows."
+  },
+  {
+   "heading": "Large Measures",
+   "text": [
+    "A cube of side 1 metre has a volume of 1 cubic metre.",
+    "1 cubic metre = 100 × 100 × 100 = 1000000 cubic centimetres.",
+    "Sand, wood and water tanks are often measured in cubic metres."
+   ],
+   "points": [
+    "1 cubic metre",
+    "= 10 lakh cubic cm",
+    "Big things in cubic metres"
+   ],
+   "caption": "Bigger units",
+   "picture": "A thick wooden box with its inner length, width and height marked, and a cube-shaped vessel of side 10 cm holding exactly 1 litre of water."
+  },
+  {
+   "heading": "Capacity and Litres",
+   "text": [
+    "The volume of the space inside a box is its capacity; we use the inner measurements.",
+    "A cube of inner side 10 cm holds 1000 cubic centimetres of water, which is 1 litre. So 1 cubic metre = 1000 litres.",
+    "A stone dropped in water pushes out water equal to its own volume."
+   ],
+   "points": [
+    "Capacity: space inside",
+    "1 litre = 1000 cubic cm",
+    "1 cubic metre = 1000 litres"
+   ],
+   "caption": "How much it holds",
+   "picture": "A rectangular swimming pool and a water tank being filled, with a stone dropped into an aquarium making the water level rise."
+  }
+ ],
+ "rhyme": [
+  "Length times width times height,",
+  "Gives the volume, done just right,",
+  "A ten-centimetre cube of water fine,",
+  "Holds one litre every time!"
+ ],
+ "activity": "Measure the inner length, width and height of a shoe box or lunch box and find its capacity in cubic centimetres and litres.",
+ "talk": [
+  "Why do we use cubes to measure volume?",
+  "What happens to the volume if the length, width and height are all doubled?",
+  "How many litres of water can a tank of 2 cubic metres hold?"
+ ],
+ "summary": "Volume is the space an object takes up. A 1 cm cube has a volume of 1 cubic centimetre. The volume of a rectangular block is length × width × height. 1 cubic metre is 1000000 cubic centimetres. Capacity is the volume of the space inside a container; 1 litre is 1000 cubic centimetres and 1 cubic metre is 1000 litres.",
+ "questions": [
+  {
+   "prompt": "The volume of a rectangular block is —",
+   "options": [
+    "Length × width × height",
+    "Length + width + height",
+    "Length × width",
+    "2 × (length + width)"
+   ],
+   "correct_index": 0,
+   "explanation": "Multiply all three measures."
+  },
+  {
+   "prompt": "What is the volume of a block 5 cm × 3 cm × 2 cm?",
+   "options": [
+    "30 cubic cm",
+    "10 cubic cm",
+    "15 cubic cm",
+    "25 cubic cm"
+   ],
+   "correct_index": 0,
+   "explanation": "5 × 3 × 2 = 30."
+  },
+  {
+   "prompt": "1 litre equals —",
+   "options": [
+    "1000 cubic centimetres",
+    "100 cubic centimetres",
+    "10 cubic centimetres",
+    "1 cubic metre"
+   ],
+   "correct_index": 0,
+   "explanation": "A 10 cm cube holds 1 litre."
+  },
+  {
+   "prompt": "1 cubic metre equals how many litres?",
+   "options": [
+    "1000",
+    "100",
+    "10",
+    "10000"
+   ],
+   "correct_index": 0,
+   "explanation": "1 cubic metre = 1000000 cc = 1000 litres."
+  },
+  {
+   "prompt": "A cube of side 8 cm has a volume of —",
+   "options": [
+    "512 cubic cm",
+    "64 cubic cm",
+    "24 cubic cm",
+    "96 cubic cm"
+   ],
+   "correct_index": 0,
+   "explanation": "8 × 8 × 8 = 512."
+  },
+  {
+   "prompt": "A block of length 9 cm, width 4 cm and volume 180 cc has height —",
+   "options": [
+    "5 cm",
+    "4 cm",
+    "20 cm",
+    "9 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "180 ÷ 36 = 5."
+  }
+ ]
+}

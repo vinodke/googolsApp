@@ -1,0 +1,168 @@
+{
+ "key": "en-BSC-09",
+ "grade": 6,
+ "subject": "Basic Science",
+ "chapter_no": 9,
+ "lang": "en",
+ "title": "Better Lifestyle for a Brighter Tomorrow",
+ "subtitle": "Food habits, exercise, sleep and lifestyle diseases",
+ "hero_picture": "A grandfather and a grandchild at a school gate: the grandfather remembers walking five kilometres to school while the child stands near a waiting school bus.",
+ "sections": [
+  {
+   "heading": "Changing Lifestyles",
+   "text": [
+    "Long ago, children walked to school; today school buses reach the gate. Science and technology have made life easier.",
+    "Grandparents ate kappa, chakka, kanji, leafy vegetables, banana stem and fresh fish; many children now prefer bakery snacks and fried food.",
+    "Eating fewer vegetables and fruits, reusing cooking oil and eating too much sugar, salt and fat are unhealthy changes."
+   ],
+   "points": [
+    "Easier life, less walking",
+    "Food then and food now",
+    "Unhealthy food habits"
+   ],
+   "caption": "Then and now",
+   "picture": "Food then and now: a banana leaf with kappa puzhukku, kanji, chakka and fish curry on one side, and burgers, fried chips, soft drinks and packaged snacks on the other."
+  },
+  {
+   "heading": "Healthy Weight",
+   "text": [
+    "Body Mass Index (BMI) = weight in kg ÷ (height in m × height in m). It shows if weight suits height.",
+    "A BMI between 18.5 and 24.9 is normal; below 18.5 is underweight and above 25 is overweight.",
+    "Good habits: eat on time, eat with the family, include fruits and vegetables, drink enough water, and avoid eating while watching TV or phones."
+   ],
+   "points": [
+    "BMI checks growth",
+    "Under, normal, over weight",
+    "Good food habits"
+   ],
+   "caption": "Weight that suits height",
+   "picture": "A child measuring height against a wall chart and weight on a scale, with a simple BMI chart showing underweight, normal and overweight in friendly colours."
+  },
+  {
+   "heading": "Exercise and Play",
+   "text": [
+    "Most jobs today need little physical work, so we must exercise regularly.",
+    "Running, football, badminton, swimming, cycling and farm work give exercise; video games and watching TV do not.",
+    "Exercise keeps weight under control and raises good cholesterol."
+   ],
+   "points": [
+    "Exercise every day",
+    "Outdoor games are best",
+    "Exercise helps the heart"
+   ],
+   "caption": "Let's go and play",
+   "picture": "Children playing football, badminton, swimming and cycling outdoors, while one child sits alone indoors with a video game, looking tired."
+  },
+  {
+   "heading": "Sleep Well",
+   "text": [
+    "During night sleep, cells repair themselves and muscles rest. Children of your age need 7–8 hours of sleep.",
+    "The sleep hormone melatonin increases in darkness; using phones late at night disturbs sleep.",
+    "Too much screen time causes vision problems, weight gain, anxiety and loss of appetite. Avoid tea, coffee and cola before bed."
+   ],
+   "points": [
+    "7–8 hours of sleep",
+    "Melatonin: sleep hormone",
+    "Less screen time"
+   ],
+   "caption": "Rest for a healthy body",
+   "picture": "A child sleeping peacefully at night under a starry window with the phone kept away, a clock showing bedtime, and a sleepy owl outside."
+  },
+  {
+   "heading": "Lifestyle Diseases",
+   "text": [
+    "Diabetes (high blood sugar), high blood pressure, high bad cholesterol, obesity and some heart diseases are lifestyle diseases caused by unhealthy habits.",
+    "Normal blood pressure is 120/80 mmHg. Exercise, less salt and fried food, and more fruits, vegetables and pulses help prevent these diseases.",
+    "Smoking, alcohol and drugs harm the body, mind and society. Let's say 'No to Drugs'."
+   ],
+   "points": [
+    "Diabetes, BP, cholesterol",
+    "Prevention through habits",
+    "Say no to drugs"
+   ],
+   "caption": "Healthy habits, happy life",
+   "picture": "A doctor checking blood pressure with a sphygmomanometer and a glucose meter on the table; a poster with icons for exercise, less salt, fruits and saying no to drugs."
+  }
+ ],
+ "rhyme": [
+  "Walk and run and play outside,",
+  "Fruits and greens on your plate with pride,",
+  "Sleep on time, keep phones away,",
+  "Healthy habits every day!"
+ ],
+ "activity": "Measure your height and weight with an adult's help and calculate your BMI. Make a chart of good food, exercise and sleep habits for your family.",
+ "talk": [
+  "Why should we not eat while watching TV or a phone?",
+  "Why can't sleeping in the day make up for lost sleep at night?",
+  "What changes can your family make to prevent lifestyle diseases?"
+ ],
+ "summary": "Comfortable modern life has changed our food, exercise and sleep habits. BMI tells whether weight suits height. Healthy food habits, regular exercise and 7–8 hours of sleep keep us healthy. Lifestyle diseases like diabetes, high blood pressure, high cholesterol and obesity come from unhealthy habits and can be prevented by a healthy lifestyle. Smoking, alcohol and drugs must be avoided.",
+ "questions": [
+  {
+   "prompt": "BMI is weight in kg divided by —",
+   "options": [
+    "Height in metres × height in metres",
+    "Age in years",
+    "Height in centimetres",
+    "Weight in grams"
+   ],
+   "correct_index": 0,
+   "explanation": "BMI = weight ÷ (height × height), with height in metres."
+  },
+  {
+   "prompt": "How many hours of sleep do children of your age need?",
+   "options": [
+    "7–8 hours",
+    "2–3 hours",
+    "12–14 hours",
+    "4–5 hours"
+   ],
+   "correct_index": 0,
+   "explanation": "Children need 7–8 hours of sleep."
+  },
+  {
+   "prompt": "Which activity gives good exercise?",
+   "options": [
+    "Playing football",
+    "Playing video games",
+    "Watching TV",
+    "Playing chess"
+   ],
+   "correct_index": 0,
+   "explanation": "Football keeps the body moving."
+  },
+  {
+   "prompt": "Normal blood pressure is about —",
+   "options": [
+    "120/80 mmHg",
+    "200/150 mmHg",
+    "50/30 mmHg",
+    "170 mg/dL"
+   ],
+   "correct_index": 0,
+   "explanation": "120/80 mmHg is normal blood pressure."
+  },
+  {
+   "prompt": "Which is a lifestyle disease?",
+   "options": [
+    "Type 2 diabetes",
+    "Chickenpox",
+    "Common cold",
+    "Malaria"
+   ],
+   "correct_index": 0,
+   "explanation": "Type 2 diabetes is linked to unhealthy habits."
+  },
+  {
+   "prompt": "The sleep hormone that increases in darkness is —",
+   "options": [
+    "Melatonin",
+    "Insulin",
+    "Haemoglobin",
+    "Glucose"
+   ],
+   "correct_index": 0,
+   "explanation": "Melatonin helps us sleep at night."
+  }
+ ]
+}

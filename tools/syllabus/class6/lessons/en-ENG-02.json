@@ -1,0 +1,168 @@
+{
+ "key": "en-ENG-02",
+ "grade": 6,
+ "subject": "English",
+ "chapter_no": 2,
+ "lang": "en",
+ "title": "Towards New Horizons",
+ "subtitle": "Dreams, inventions and the courage to try",
+ "hero_picture": "A boy in an African village standing proudly beside a home-made windmill built from bicycle parts and wooden poles, a light bulb glowing at dusk.",
+ "sections": [
+  {
+   "heading": "The Boy Who Harnessed the Wind",
+   "text": [
+    "William Kamkwamba lived in a poor village in Malawi, where people had no electricity and went to bed at nightfall.",
+    "When drought dried the maize fields, his family could eat only one meal a day, and William had to leave school.",
+    "In a library book he saw a windmill, a machine that could make electricity and pump water. He decided to make an 'electric wind'."
+   ],
+   "points": [
+    "A curious boy in Malawi",
+    "Drought and hunger",
+    "A dream from a library book"
+   ],
+   "caption": "A big dream",
+   "picture": "Dry, cracked maize fields under a blazing sun and a worried farming family sharing one small meal by lantern light."
+  },
+  {
+   "heading": "Building the Windmill",
+   "text": [
+    "William collected a tractor fan, pipes, bolts, bottle caps and his father's bicycle wheel from the junkyard.",
+    "Neighbours called him crazy, but his cousin Geoffrey and friend Gilbert helped him build a tall wooden tower.",
+    "When the wind turned the blades, a bulb glowed brightly. This was just the beginning — next he dreamed of pumping water for the fields."
+   ],
+   "points": [
+    "Scrap becomes treasure",
+    "Friends help",
+    "The bulb glows!"
+   ],
+   "caption": "From junk to light",
+   "picture": "A boy reading a science book in a small library, a picture of a tall windmill with big blades shining on the page."
+  },
+  {
+   "heading": "The Aeroplane and Mousetronaut",
+   "text": [
+    "In Jeannie Kirby's poem, an aeroplane is compared to a lark, a bird that soars high in the sky.",
+    "In Mark Kelly's story 'Mousetronaut', the smallest mouse, Meteor, is chosen for a space mission and loves floating in space.",
+    "When a key gets stuck behind a panel, only tiny Meteor can squeeze in and pull it out. He saves the mission and becomes a hero."
+   ],
+   "points": [
+    "A plane like a bird",
+    "The smallest mouse in space",
+    "Being small can be useful"
+   ],
+   "caption": "Up in the sky",
+   "picture": "The boy and two friends carrying scrap parts from a junkyard and cutting wooden poles in a forest to build a tower."
+  },
+  {
+   "heading": "Language Corner",
+   "text": [
+    "Regular verbs form the past tense by adding -d or -ed (look → looked); irregular verbs change differently (keep → kept, take → took).",
+    "Sound words like squawked, howled, bang, splash, hiss and buzz make writing lively.",
+    "A news report tells what happened, where and when, and how people were affected."
+   ],
+   "points": [
+    "Regular and irregular verbs",
+    "Sound words",
+    "Writing a report"
+   ],
+   "caption": "Words in action",
+   "picture": "A paper aeroplane and a real aeroplane flying high like a bird among clouds, with a lark flying beside it."
+  },
+  {
+   "heading": "Inventors Everywhere",
+   "text": [
+    "Young people like Vinisha Umashankar, who invented a solar ironing cart, show that anyone can invent.",
+    "Inventions often begin with a problem and a dream to solve it.",
+    "Hard work, friends' help and never giving up turn ideas into reality."
+   ],
+   "points": [
+    "Anyone can invent",
+    "Problems spark ideas",
+    "Never give up"
+   ],
+   "caption": "Believe in yourself",
+   "picture": "A tiny brave mouse in a small space suit floating happily inside a space shuttle, Earth visible through the window."
+  }
+ ],
+ "rhyme": [
+  "Spin, spin, windmill high,",
+  "Catch the wind up in the sky,",
+  "Light a bulb and pump a stream,",
+  "Hard work makes a real dream!"
+ ],
+ "activity": "Think of a problem in your village or town. Draw a simple invention that could solve it, label its parts and explain how it works in five sentences.",
+ "talk": [
+  "Why did the villagers call William crazy? Were they right?",
+  "What did Meteor learn about being small?",
+  "What would you like to invent, and why?"
+ ],
+ "summary": "This unit is about dreams and new horizons. William Kamkwamba, a boy from a drought-hit village in Malawi, read about windmills and built one from scrap with his friends to make electricity. The poem 'The Aeroplane' compares a plane to a soaring lark. In 'Mousetronaut', the smallest mouse saves a space mission. These stories show that imagination, hard work and teamwork can overcome any obstacle.",
+ "questions": [
+  {
+   "prompt": "Where did William Kamkwamba live?",
+   "options": [
+    "Malawi in Africa",
+    "Kerala in India",
+    "Japan",
+    "Brazil"
+   ],
+   "correct_index": 0,
+   "explanation": "He lived in a small village in Malawi."
+  },
+  {
+   "prompt": "What did William want to build?",
+   "options": [
+    "A windmill",
+    "A boat",
+    "A radio",
+    "A car"
+   ],
+   "correct_index": 0,
+   "explanation": "He called it an 'electric wind'."
+  },
+  {
+   "prompt": "What did William's father give him for the windmill?",
+   "options": [
+    "A bicycle wheel",
+    "A tractor",
+    "A television",
+    "A generator"
+   ],
+   "correct_index": 0,
+   "explanation": "It was a big sacrifice for the family."
+  },
+  {
+   "prompt": "In the poem, the aeroplane is compared to a —",
+   "options": [
+    "Lark",
+    "Fish",
+    "Snake",
+    "Tiger"
+   ],
+   "correct_index": 0,
+   "explanation": "Both soar high in the sky."
+  },
+  {
+   "prompt": "How did Meteor save the mission?",
+   "options": [
+    "He pulled out a stuck key",
+    "He flew the shuttle",
+    "He fixed the engine",
+    "He called Earth"
+   ],
+   "correct_index": 0,
+   "explanation": "Only he was small enough to reach it."
+  },
+  {
+   "prompt": "Which is the past tense of 'keep'?",
+   "options": [
+    "kept",
+    "keeped",
+    "keeps",
+    "keeping"
+   ],
+   "correct_index": 0,
+   "explanation": "Keep is an irregular verb."
+  }
+ ]
+}

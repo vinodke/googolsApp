@@ -1,0 +1,168 @@
+{
+ "key": "en-BSC-05",
+ "grade": 6,
+ "subject": "Basic Science",
+ "chapter_no": 5,
+ "lang": "en",
+ "title": "Association of Substances",
+ "subtitle": "Mixtures, solutions, molecules and separation",
+ "hero_picture": "A Kerala kitchen table with a bowl of crunchy mixture snack, a salad of onion and tomato, a jar of mango pickle, and children wondering what is inside.",
+ "sections": [
+  {
+   "heading": "Mixtures Around Us",
+   "text": [
+    "Mixture snack, salad, mango pickle, concrete and compost are all made by mixing more than one substance.",
+    "A combination of more than one substance is a mixture.",
+    "We can make mixtures of a solid in a liquid (salt water), two solids (rava and salt), or many solids in a liquid."
+   ],
+   "points": [
+    "Mixture: more than one substance",
+    "Food, concrete, compost",
+    "Many kinds of mixtures"
+   ],
+   "caption": "Everything mixed",
+   "picture": "Different mixtures in glass tumblers on a lab table: salt water, chalk powder in water, purple potassium permanganate solution, rava with salt, and green gram with bengal gram."
+  },
+  {
+   "heading": "Solutions and Same-Everywhere Mixtures",
+   "text": [
+    "When a solute dissolves in a solvent, a solution is formed. Vinegar, soda water and air are solutions too; gold, brass and bronze are solid-in-solid solutions.",
+    "Well-stirred sugar water tastes equally sweet everywhere; it is a homogeneous mixture.",
+    "Chalk in water or unstirred sugar shows different properties in different parts; it is a heterogeneous mixture. All solutions are mixtures, but not all mixtures are solutions."
+   ],
+   "points": [
+    "Solute + solvent = solution",
+    "Homogeneous: same throughout",
+    "Heterogeneous: differs in parts"
+   ],
+   "caption": "Sweet everywhere?",
+   "picture": "Two glasses of water: one with sugar fully stirred and clear, one with sugar settled at the bottom unstirred; a child tasting with a straw."
+  },
+  {
+   "heading": "Air Is a Mixture",
+   "text": [
+    "Air contains about 78% nitrogen, 21% oxygen, 0.04% carbon dioxide and small amounts of other gases.",
+    "Breathing and photosynthesis use oxygen and carbon dioxide, so this balance is important.",
+    "Smoke from burning plastic adds poisonous substances to air and harms living things."
+   ],
+   "points": [
+    "Nitrogen 78%, oxygen 21%",
+    "Balance of gases",
+    "Don't burn plastic"
+   ],
+   "caption": "The air we breathe",
+   "picture": "A big jar of gravel with green gram and rava settling into the gaps, beside a sugar crystal shown magnified many times until a tiny molecule appears."
+  },
+  {
+   "heading": "Molecules and Pure Substances",
+   "text": [
+    "Green gram and rava fit into the gaps between gravel; in the same way, sugar particles hide between water particles.",
+    "The smallest particle of a substance that has all its properties is a molecule. Molecules are made of atoms; a water molecule has two hydrogen atoms and one oxygen atom.",
+    "A substance made of only one kind of molecule, like pure water, gold or sugar, is a pure substance. Mixtures have different kinds of molecules."
+   ],
+   "points": [
+    "Molecule: smallest particle",
+    "Molecules are made of atoms",
+    "Pure substance: one kind"
+   ],
+   "caption": "Tiny building blocks",
+   "picture": "Molecules in solids packed close, in liquids a little apart and flowing, in gases far apart and spreading, shown as coloured balls in three boxes."
+  },
+  {
+   "heading": "Separating Mixtures",
+   "text": [
+    "We separate mixtures by using the properties of their parts.",
+    "We pick stones from rice by hand, pull iron from sand with a magnet, get salt by drying sea water, winnow chaff from paddy and churn butter from curd.",
+    "Our kidneys filter waste from blood all the time; when they fail, dialysis does this work."
+   ],
+   "points": [
+    "Use the properties of parts",
+    "Picking, magnet, drying, winnowing",
+    "Kidneys: natural filters"
+   ],
+   "caption": "Taking mixtures apart",
+   "picture": "Ways of separating mixtures: picking stones from rice, a magnet pulling iron powder from sand, salt pans drying sea water, winnowing paddy, churning butter from curd."
+  }
+ ],
+ "rhyme": [
+  "Salt in water hides from view,",
+  "Sugar sweetens through and through,",
+  "Molecules small, too small to see,",
+  "Mix and separate, one, two, three!"
+ ],
+ "activity": "Make five mixtures from salt, sugar, chalk, rava and green gram with water. Sort them into homogeneous and heterogeneous mixtures and find a way to separate each one.",
+ "talk": [
+  "Why does stirred sugar water taste equally sweet everywhere?",
+  "Is 'pure coconut oil' a pure substance in science? Why?",
+  "How would you separate iron nails from sawdust and salt from sea water?"
+ ],
+ "summary": "A mixture is a combination of more than one substance. A solution forms when a solute dissolves in a solvent. Mixtures with the same properties throughout are homogeneous; those that differ in parts are heterogeneous. Air is a mixture of gases. A molecule is the smallest particle with all the properties of a substance, and molecules are made of atoms. Pure substances have one kind of molecule. Mixtures are separated using the properties of their parts.",
+ "questions": [
+  {
+   "prompt": "Well-stirred sugar water is a —",
+   "options": [
+    "Homogeneous mixture",
+    "Heterogeneous mixture",
+    "Pure substance",
+    "Solid"
+   ],
+   "correct_index": 0,
+   "explanation": "It has the same properties everywhere."
+  },
+  {
+   "prompt": "Which is a pure substance?",
+   "options": [
+    "Pure water",
+    "Air",
+    "Soda water",
+    "Buttermilk"
+   ],
+   "correct_index": 0,
+   "explanation": "Pure water has only water molecules."
+  },
+  {
+   "prompt": "About how much of air is nitrogen?",
+   "options": [
+    "78%",
+    "21%",
+    "0.04%",
+    "50%"
+   ],
+   "correct_index": 0,
+   "explanation": "Nitrogen makes up about 78% of air."
+  },
+  {
+   "prompt": "The smallest particle of a substance with all its properties is a —",
+   "options": [
+    "Molecule",
+    "Mixture",
+    "Solution",
+    "Crystal"
+   ],
+   "correct_index": 0,
+   "explanation": "A molecule has all the properties of the substance."
+  },
+  {
+   "prompt": "Which method separates iron powder from sand?",
+   "options": [
+    "Using a magnet",
+    "Winnowing",
+    "Churning",
+    "Drying in the sun"
+   ],
+   "correct_index": 0,
+   "explanation": "Iron is attracted by a magnet."
+  },
+  {
+   "prompt": "Chalk powder in water is a —",
+   "options": [
+    "Heterogeneous mixture",
+    "Homogeneous mixture",
+    "Pure substance",
+    "Molecule"
+   ],
+   "correct_index": 0,
+   "explanation": "Its parts are visible and settle down."
+  }
+ ]
+}

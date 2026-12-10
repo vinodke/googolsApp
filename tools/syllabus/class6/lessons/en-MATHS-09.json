@@ -1,0 +1,168 @@
+{
+ "key": "en-MATHS-09",
+ "grade": 6,
+ "subject": "Mathematics",
+ "chapter_no": 9,
+ "lang": "en",
+ "title": "Lines and Angles",
+ "subtitle": "Angles on a line, intersecting lines, parallel lines and parallelograms",
+ "hero_picture": "A geometry notebook with lines meeting and crossing, a protractor, a scale and set squares, and railway tracks stretching away in the background.",
+ "sections": [
+  {
+   "heading": "When Lines Meet",
+   "text": [
+    "When a line is drawn from a point on another line, two angles are formed on either side.",
+    "If the line stands straight up, both angles are right angles. If it slants, one angle is less than 90° and the other is more.",
+    "The larger angle is as much more than 90° as the smaller is less than 90°, so together they make 180°."
+   ],
+   "points": [
+    "Two angles on a line",
+    "Right angles when straight",
+    "Sum is 180°"
+   ],
+   "caption": "Angles on a straight line",
+   "picture": "A horizontal line with a slanted line standing on it, making a 50° angle on one side and a 130° angle on the other, with a dotted perpendicular in between."
+  },
+  {
+   "heading": "When Lines Cross",
+   "text": [
+    "When two lines cross, four angles are formed.",
+    "Angles next to each other are adjacent angles; their sum is 180°.",
+    "Angles facing each other are opposite angles; they are equal. If one angle is 50°, the others are 130°, 50° and 130°."
+   ],
+   "points": [
+    "Four angles",
+    "Adjacent angles add to 180°",
+    "Opposite angles are equal"
+   ],
+   "caption": "An X of angles",
+   "picture": "Two lines crossing like an X, with the four angles coloured: two small equal angles in blue and two large equal angles in orange."
+  },
+  {
+   "heading": "Parallel Lines",
+   "text": [
+    "Some lines will never meet however far we extend them, like the two edges of a scale.",
+    "Lines that stay the same distance apart and never meet are parallel lines.",
+    "Railway tracks and the opposite edges of a notebook are examples."
+   ],
+   "points": [
+    "Never meet",
+    "Same distance apart",
+    "Tracks and edges"
+   ],
+   "caption": "Lines that never meet",
+   "picture": "Railway tracks and the two edges of a scale drawn as parallel lines that never meet, with equal distance markers between them."
+  },
+  {
+   "heading": "Drawing Parallel Lines",
+   "text": [
+    "To draw a line parallel to another at 3 cm, draw perpendiculars of height 3 cm and join their tops.",
+    "A quicker way is to keep a scale fixed and slide a set square along it.",
+    "A line through a point parallel to a slanted line must make the same angle with the base line."
+   ],
+   "points": [
+    "Perpendiculars of equal height",
+    "Slide a set square",
+    "Same slant, same angle"
+   ],
+   "caption": "Drawing with tools",
+   "picture": "A set square sliding along a fixed ruler to draw parallel lines 4 centimetres apart on paper."
+  },
+  {
+   "heading": "Parallelograms",
+   "text": [
+    "Any four-sided figure is a quadrilateral.",
+    "When two pairs of parallel lines cross, they form a parallelogram: a quadrilateral whose opposite sides are parallel.",
+    "If the lines meet at right angles, the parallelogram becomes a rectangle."
+   ],
+   "points": [
+    "Quadrilateral: four sides",
+    "Parallelogram: opposite sides parallel",
+    "Rectangle: a special one"
+   ],
+   "caption": "Shapes from parallel lines",
+   "picture": "Different parallelograms formed by two pairs of crossing parallel lines, with opposite sides in matching colours, and a rectangle as a special case."
+  }
+ ],
+ "rhyme": [
+  "On a straight line, angles two,",
+  "Add to one-eighty, it's always true,",
+  "Cross the lines, opposites match,",
+  "Parallel lines will never catch!"
+ ],
+ "activity": "Draw two crossing lines, measure one angle and calculate the other three. Then draw a parallelogram using a scale and a set square.",
+ "talk": [
+  "If one angle on a straight line is 70°, what is the other? Why?",
+  "Why are opposite angles equal when two lines cross?",
+  "How can you check whether two lines are parallel?"
+ ],
+ "summary": "When a line meets another, the two angles formed add up to 180°. When two lines cross, four angles are formed: adjacent angles add up to 180° and opposite angles are equal. Lines that stay the same distance apart and never meet are parallel lines; we draw them using a scale and set square or equal angles. A quadrilateral with both pairs of opposite sides parallel is a parallelogram.",
+ "questions": [
+  {
+   "prompt": "The two angles formed when a line meets another add up to —",
+   "options": [
+    "180°",
+    "90°",
+    "360°",
+    "100°"
+   ],
+   "correct_index": 0,
+   "explanation": "Angles on a straight line add to 180°."
+  },
+  {
+   "prompt": "If one angle on a line is 50°, the other is —",
+   "options": [
+    "130°",
+    "50°",
+    "40°",
+    "310°"
+   ],
+   "correct_index": 0,
+   "explanation": "180 − 50 = 130."
+  },
+  {
+   "prompt": "When two lines cross, opposite angles are —",
+   "options": [
+    "Equal",
+    "Always 90°",
+    "Different",
+    "Always 180°"
+   ],
+   "correct_index": 0,
+   "explanation": "Opposite angles are equal."
+  },
+  {
+   "prompt": "Lines that never meet and stay the same distance apart are —",
+   "options": [
+    "Parallel",
+    "Perpendicular",
+    "Crossing",
+    "Curved"
+   ],
+   "correct_index": 0,
+   "explanation": "They are parallel lines."
+  },
+  {
+   "prompt": "A quadrilateral with both pairs of opposite sides parallel is a —",
+   "options": [
+    "Parallelogram",
+    "Triangle",
+    "Circle",
+    "Pentagon"
+   ],
+   "correct_index": 0,
+   "explanation": "That is the definition of a parallelogram."
+  },
+  {
+   "prompt": "Adjacent angles formed by two crossing lines add up to —",
+   "options": [
+    "180°",
+    "90°",
+    "360°",
+    "45°"
+   ],
+   "correct_index": 0,
+   "explanation": "Adjacent angles lie on a straight line."
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "key": "en-BSC-02",
+ "grade": 6,
+ "subject": "Basic Science",
+ "chapter_no": 2,
+ "lang": "en",
+ "title": "Marvel of the Magnetic Realm",
+ "subtitle": "Magnetic substances, poles, compass and electromagnets",
+ "hero_picture": "Children in a Kerala classroom playing with magnets: a chain of gem clips hanging from a bar magnet, a paper butterfly moving on chart paper over a hidden magnet.",
+ "sections": [
+  {
+   "heading": "What Does a Magnet Attract?",
+   "text": [
+    "A magnet can hold a long chain of gem clips and move a hidden pin under paper like magic.",
+    "Substances attracted by a magnet, like iron, nickel and cobalt, are magnetic substances.",
+    "Paper, plastic, wood and gold are not attracted; they are non-magnetic substances."
+   ],
+   "points": [
+    "Magnetic: iron, nickel, cobalt",
+    "Non-magnetic: paper, wood, gold",
+    "Magnets pick out iron"
+   ],
+   "caption": "Attracted or not?",
+   "picture": "A table with objects sorted into two trays: iron nails, pins and a steel spoon stuck to a red-and-blue bar magnet; paper, plastic, wood and a gold ring in the other tray."
+  },
+  {
+   "heading": "Poles and the Magnetic Field",
+   "text": [
+    "Iron filings stick most at the two ends of a magnet. These ends with the strongest force are the magnetic poles; every magnet has two poles.",
+    "The region around a magnet where its force is felt is the magnetic field. It is invisible, but iron filings on a glass sheet show its field lines.",
+    "Magnets come in many shapes: bar, U, horseshoe, ring, disc, cylinder and needle."
+   ],
+   "points": [
+    "Strongest at the poles",
+    "Invisible magnetic field",
+    "Many shapes of magnets"
+   ],
+   "caption": "Patterns of force",
+   "picture": "Iron filings on a glass sheet forming curved field lines around a bar magnet underneath, more filings bunched at the two ends of the magnet."
+  },
+  {
+   "heading": "North, South and the Compass",
+   "text": [
+    "A freely hanging magnet always rests in the north–south direction. Its north-pointing end is the north pole (N) and the other is the south pole (S).",
+    "This happens because the Earth itself behaves like a giant magnet.",
+    "A magnetic compass uses this property to find directions. A needle rubbed with a magnet and floated on a cork makes a simple compass."
+   ],
+   "points": [
+    "Directional property",
+    "The Earth is a magnet",
+    "Make your own compass"
+   ],
+   "caption": "Finding the way",
+   "picture": "A bar magnet hanging from a thread on a stand pointing north-south, and a home-made compass: a magnetised needle on a cork floating in a bowl of water."
+  },
+  {
+   "heading": "Attraction and Repulsion",
+   "text": [
+    "Like poles repel each other and unlike poles attract.",
+    "Natural magnets called lodestones were found long ago; a story tells of the shepherd Magnus whose iron-tipped staff stuck to a rock.",
+    "Gem clips touching a magnet become temporary magnets; bar magnets keep their magnetism for a long time and are permanent magnets."
+   ],
+   "points": [
+    "Like poles repel",
+    "Lodestone: a natural magnet",
+    "Temporary and permanent"
+   ],
+   "caption": "Push and pull",
+   "picture": "Two pairs of bar magnets: like poles pushing apart and unlike poles pulling together, and an old shepherd whose iron-tipped staff is stuck to a dark lodestone rock."
+  },
+  {
+   "heading": "Electromagnets and Uses",
+   "text": [
+    "Heating, hammering or dropping magnets weakens them. Store bar magnets in pairs with unlike poles side by side and soft iron keepers at the ends.",
+    "Copper wire wound round an iron nail and connected to a battery makes an electromagnet; it loses its magnetism when the current stops.",
+    "Magnets are used in loudspeakers, door latches, MRI machines, debit cards and Maglev trains."
+   ],
+   "points": [
+    "Store magnets carefully",
+    "Electromagnet: magnet by electricity",
+    "Magnets all around us"
+   ],
+   "caption": "Magnets at work",
+   "picture": "An electromagnet made of copper wire wound around an iron nail connected to a 9V battery picking up pins, with a fast Maglev train in the background."
+  }
+ ],
+ "rhyme": [
+  "North and south, the needle knows,",
+  "Like poles push and away it goes,",
+  "Unlike poles will hug so tight,",
+  "A magnet's force, though out of sight!"
+ ],
+ "activity": "Make a compass with a needle, a magnet, a cork and a bowl of water. Use it to find the direction of your front door and the kitchen at home.",
+ "talk": [
+  "How can you pick nails out of sawdust easily?",
+  "Why does a hanging magnet always point north–south?",
+  "How is an electromagnet different from a bar magnet?"
+ ],
+ "summary": "Magnets attract magnetic substances like iron, nickel and cobalt. Every magnet has two poles where its force is strongest, and an invisible magnetic field around it. A freely hanging magnet points north–south because the Earth is a magnet; compasses use this. Like poles repel and unlike poles attract. Magnets can be natural (lodestone), permanent or temporary, and an electromagnet works only when current flows.",
+ "questions": [
+  {
+   "prompt": "Which of these is a magnetic substance?",
+   "options": [
+    "Iron nail",
+    "Paper",
+    "Wood",
+    "Copper wire"
+   ],
+   "correct_index": 0,
+   "explanation": "Iron is attracted by a magnet."
+  },
+  {
+   "prompt": "Where is the force of a bar magnet strongest?",
+   "options": [
+    "At its two poles",
+    "In the middle",
+    "Everywhere equally",
+    "Nowhere"
+   ],
+   "correct_index": 0,
+   "explanation": "The poles at the ends have the strongest force."
+  },
+  {
+   "prompt": "What happens when two north poles are brought close?",
+   "options": [
+    "They repel",
+    "They attract",
+    "Nothing",
+    "They become one magnet"
+   ],
+   "correct_index": 0,
+   "explanation": "Like poles repel each other."
+  },
+  {
+   "prompt": "A freely suspended magnet rests in which direction?",
+   "options": [
+    "North–south",
+    "East–west",
+    "Up–down",
+    "Any direction"
+   ],
+   "correct_index": 0,
+   "explanation": "This is the directional property of a magnet."
+  },
+  {
+   "prompt": "A natural magnet found in rocks is called —",
+   "options": [
+    "Lodestone",
+    "Alnico",
+    "Electromagnet",
+    "Compass"
+   ],
+   "correct_index": 0,
+   "explanation": "Lodestones are natural magnets."
+  },
+  {
+   "prompt": "An electromagnet loses its magnetism when —",
+   "options": [
+    "The current is switched off",
+    "It is painted",
+    "It is cooled",
+    "It is kept in water"
+   ],
+   "correct_index": 0,
+   "explanation": "An electromagnet is a magnet only while current flows."
+  }
+ ]
+}

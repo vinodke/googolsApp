@@ -1,0 +1,7 @@
+A 3x2 grid of six separate square illustrations for a Class 6 children's lesson, each in its own panel, separated by wide plain white gutters, all six panels the same size. Consistent style across all panels: warm flat vector children's-book illustration, soft rounded shapes, bright friendly pastel colours, clean simple background, Kerala (South India) setting where relevant, cute and gentle, nothing scary. ABSOLUTELY NO text, letters, numbers, labels, captions or writing anywhere.
+Panel 1 (top-left): A blackboard full of numbers with a big friendly 9 in the middle, children adding the digits of numbers like 473 and 5798.
+Panel 2 (top-middle): Place-value blocks showing 10 as 9 + 1 and 100 as 99 + 1, with a two-digit number like 32 split into 9 × 3 + 5.
+Panel 3 (top-right): A number like 4827 broken into 4000, 800 and 27, each written as a multiple of 9 plus a digit, with the digits added at the end.
+Panel 4 (bottom-left): A child checking whether 954 is a multiple of 9 by adding its digits 9 + 5 + 4 = 18 on a slate, with a tick mark.
+Panel 5 (bottom-middle): Number cards being reversed: 73 and 37, 52 and 25, with their differences 36 and 27 shown as multiples of 9.
+Panel 6 (bottom-right): A fun number trick on a chalkboard: take a three-digit number, reverse it, subtract, reverse the answer and add, ending with 1089 inside a star.

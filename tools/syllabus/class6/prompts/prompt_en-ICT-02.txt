@@ -1,0 +1,7 @@
+A 3x2 grid of six separate square illustrations for a Class 6 children's lesson, each in its own panel, separated by wide plain white gutters, all six panels the same size. Consistent style across all panels: warm flat vector children's-book illustration, soft rounded shapes, bright friendly pastel colours, clean simple background, Kerala (South India) setting where relevant, cute and gentle, nothing scary. ABSOLUTELY NO text, letters, numbers, labels, captions or writing anywhere.
+Panel 1 (top-left): Children in a computer lab watching a hand-drawn red ball bounce across an animation timeline on a screen, with a teacher smiling beside them.
+Panel 2 (top-middle): A simple animation program window with a drawing canvas, a toolbox of pencil, eraser and brush icons, a colour palette and a timeline of frames below (generic, no logos).
+Panel 3 (top-right): A strip of film frames, each showing a ball a little lower, then bouncing up again, like a flipbook.
+Panel 4 (bottom-left): Onion skin view: one bright ball with faded ghost balls before and after it, helping line up the next drawing.
+Panel 5 (bottom-middle): Two transparent sheets stacked like layers: the bottom one with sky, trees and ground, the top one with a bouncing ball.
+Panel 6 (bottom-right): A cartoon car moving across a road in several frames, with a play button and an arrow showing export to a video file.

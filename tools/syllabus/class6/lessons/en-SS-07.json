@@ -1,0 +1,168 @@
+{
+ "key": "en-SS-07",
+ "grade": 6,
+ "subject": "Social Science",
+ "chapter_no": 7,
+ "lang": "en",
+ "title": "Through the Continents",
+ "subtitle": "Landforms, climate, plants, animals and people of the seven continents",
+ "hero_picture": "A sailor on a sailboat crossing a vast ocean with a globe-like view of continents around, inspired by a round-the-world voyage.",
+ "sections": [
+  {
+   "heading": "Asia: The Largest Continent",
+   "text": [
+    "Commander Abhilash Tomy was the first Indian to sail non-stop around the world, crossing oceans past continents.",
+    "Asia covers about one-third of the Earth's land. The Ural Mountains separate it from Europe; it has the Himalayas with Mount Everest, deserts, plains, plateaus and the Yangtze, its longest river.",
+    "Asia has 60% of the world's people and is the largest producer of paddy. Its climate ranges from cold Siberia to rainy Mawsynram."
+   ],
+   "points": [
+    "Largest continent",
+    "Himalayas and Everest",
+    "Most people, most paddy"
+   ],
+   "caption": "The giant continent",
+   "picture": "Asia: snowy Himalayan peaks, the Thar desert with camels, terraced paddy fields and a busy modern city skyline."
+  },
+  {
+   "heading": "Africa",
+   "text": [
+    "Africa, the second largest continent, lies almost equally on both sides of the equator; the equator and both tropics pass through it.",
+    "It has the Sahara, the largest hot desert, the Nile, the longest river, Mount Kilimanjaro and the rainforests of the Congo basin.",
+    "Savannah grasslands support huge animal migrations in the Serengeti; the ancient Egyptian civilization arose here."
+   ],
+   "points": [
+    "Sahara and Nile",
+    "Rainforests and savannahs",
+    "Serengeti migration"
+   ],
+   "caption": "Land of the Sahara",
+   "picture": "Africa: the Sahara's sand dunes, a dense Congo rainforest, a baobab tree on the savannah and zebras migrating across the Serengeti."
+  },
+  {
+   "heading": "North and South America",
+   "text": [
+    "North America has the Rocky and Appalachian Mountains, the Great Plains, prairies, the Mississippi and Missouri rivers, the Five Great Lakes and the Grand Canyon carved by the Colorado River.",
+    "South America has the Andes, the longest mountain range, the Amazon, the largest river, and the Amazon rainforest called the 'Lungs of the Earth'.",
+    "The Atacama is the driest desert, and the Pantanal is a huge wetland home to the capybara."
+   ],
+   "points": [
+    "Rockies and Grand Canyon",
+    "Andes and Amazon",
+    "Lungs of the Earth"
+   ],
+   "caption": "The Americas",
+   "picture": "North and South America: the Rocky Mountains and Grand Canyon in the north, the Amazon rainforest with a giant water lily and the Andes with llamas in the south."
+  },
+  {
+   "heading": "Antarctica: The White Continent",
+   "text": [
+    "About 98% of Antarctica is covered by ice, holding most of the Earth's fresh water. It is a cold desert surrounded by the ocean.",
+    "The Transantarctic Mountains divide it; Vinson Massif is its highest peak.",
+    "Penguins and seals live on the coasts. India has research stations called Maitri and Bharati there."
+   ],
+   "points": [
+    "98% ice",
+    "Cold desert",
+    "Maitri and Bharati"
+   ],
+   "caption": "The frozen south",
+   "picture": "Antarctica: a white ice-covered land with penguins and seals, and two research stations standing in the snow."
+  },
+  {
+   "heading": "Europe and Australia",
+   "text": [
+    "Europe has the Alps, the Danube, Volga and Rhine rivers, the Steppe grasslands and fjords on Norway's coast. Vasco da Gama sailed from Europe to India.",
+    "Australia, the smallest continent, lies wholly in the Southern Hemisphere and is surrounded by ocean. It has the Great Dividing Range, the Great Victoria Desert and the Great Barrier Reef.",
+    "Australia's isolation led to unique animals like kangaroos and koalas (marsupials) and egg-laying platypus and echidna."
+   ],
+   "points": [
+    "Alps and fjords",
+    "Great Barrier Reef",
+    "Marsupials"
+   ],
+   "caption": "Two very different lands",
+   "picture": "Europe and Australia: snowy Alps and Norway's fjords on one side, kangaroos, koalas and the Great Barrier Reef corals on the other."
+  }
+ ],
+ "rhyme": [
+  "Asia's high and Africa's wide,",
+  "The Americas with forests inside,",
+  "Europe old and Australia small,",
+  "Antarctica's ice, we love them all!"
+ ],
+ "activity": "Make an identity card for one continent with its size, mountains, rivers, deserts, climate, plants, animals and people. Display all seven in class.",
+ "talk": [
+  "Why is the Amazon rainforest called the 'Lungs of the Earth'?",
+  "Why does Australia have animals found nowhere else?",
+  "Why do very few people live in Antarctica?"
+ ],
+ "summary": "Asia is the largest and most populous continent, with the Himalayas and Mount Everest. Africa has the Sahara, the Nile and savannahs. North America has the Rockies, Great Plains and Grand Canyon; South America has the Andes, the Amazon and its rainforest. Antarctica is an icy cold desert with research stations. Europe has the Alps and fjords, and Australia, the smallest continent, has the Great Barrier Reef and marsupials.",
+ "questions": [
+  {
+   "prompt": "The largest continent is —",
+   "options": [
+    "Asia",
+    "Africa",
+    "Europe",
+    "Australia"
+   ],
+   "correct_index": 0,
+   "explanation": "Asia covers about one-third of the land."
+  },
+  {
+   "prompt": "The largest hot desert in the world is the —",
+   "options": [
+    "Sahara",
+    "Thar",
+    "Atacama",
+    "Great Victoria"
+   ],
+   "correct_index": 0,
+   "explanation": "The Sahara is in Africa."
+  },
+  {
+   "prompt": "Which forest is called the 'Lungs of the Earth'?",
+   "options": [
+    "Amazon rainforest",
+    "Congo forest",
+    "Sequoia forest",
+    "Black Forest"
+   ],
+   "correct_index": 0,
+   "explanation": "The Amazon produces huge amounts of oxygen."
+  },
+  {
+   "prompt": "India's research stations in Antarctica are —",
+   "options": [
+    "Maitri and Bharati",
+    "Maitri and Mangal",
+    "Bharati and Ganga",
+    "Himadri and Maitri"
+   ],
+   "correct_index": 0,
+   "explanation": "Maitri and Bharati are in Antarctica."
+  },
+  {
+   "prompt": "Kangaroos and koalas are —",
+   "options": [
+    "Marsupials",
+    "Egg-laying mammals",
+    "Reptiles",
+    "Birds"
+   ],
+   "correct_index": 0,
+   "explanation": "They carry their young in pouches."
+  },
+  {
+   "prompt": "The mountains separating Asia and Europe are the —",
+   "options": [
+    "Urals",
+    "Alps",
+    "Andes",
+    "Rockies"
+   ],
+   "correct_index": 0,
+   "explanation": "The Ural Mountains lie on Asia's western side."
+  }
+ ]
+}

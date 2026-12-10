@@ -1,0 +1,168 @@
+{
+ "key": "en-SS-09",
+ "grade": 6,
+ "subject": "Social Science",
+ "chapter_no": 9,
+ "lang": "en",
+ "title": "An Introduction to Constitution",
+ "subtitle": "What a constitution is, its history, types and the Indian Constitution",
+ "hero_picture": "Children reading a large book of the Indian Constitution together in a school library, with the Preamble shown as a decorative scroll without readable words.",
+ "sections": [
+  {
+   "heading": "Why Rules and Laws?",
+   "text": [
+    "To live freely, peacefully and progressively, people must follow laws and rules, just as we follow school rules.",
+    "A large, diverse country like India needs a common set of laws to function.",
+    "A constitution is an authentic document containing the fundamental laws, principles and rules for organising and running a country's government."
+   ],
+   "points": [
+    "Rules help us live together",
+    "Diverse country, common laws",
+    "What a constitution is"
+   ],
+   "caption": "Living by rules",
+   "picture": "Children following school rules and traffic rules: crossing at a zebra crossing, wearing helmets, and standing in a neat queue."
+  },
+  {
+   "heading": "Steps Towards Constitutions",
+   "text": [
+    "The Code of Hammurabi of ancient Babylon is one of the oldest legal codes.",
+    "In 1215, the Magna Carta in England said that the king was not above the law; the Glorious Revolution of 1688 increased the power of Parliament.",
+    "The American Declaration of Independence (1776) led to the first written constitution, and the French Revolution (1789) declared 'Liberty, Equality, Fraternity'."
+   ],
+   "points": [
+    "Code of Hammurabi",
+    "Magna Carta, 1215",
+    "American and French revolutions"
+   ],
+   "caption": "Struggles for good laws",
+   "picture": "Milestones of law: an ancient Babylonian stone tablet, an English king signing a charter in a meadow, and people with flags at a revolution."
+  },
+  {
+   "heading": "Types of Constitutions",
+   "text": [
+    "A written constitution is codified in a document, like India's and the USA's; an unwritten one, like the UK's, is not.",
+    "A rigid constitution is hard to amend, like the USA's; a flexible one can be changed easily.",
+    "An enacted constitution is drafted by an assembly; an evolved one grows from traditions, laws and court decisions."
+   ],
+   "points": [
+    "Written and unwritten",
+    "Rigid and flexible",
+    "Enacted and evolved"
+   ],
+   "caption": "Many kinds",
+   "picture": "Types of constitutions shown as icons: a thick written book, a pile of traditions and court decisions, a locked book (rigid) and a bendable book (flexible)."
+  },
+  {
+   "heading": "Constitutionalism",
+   "text": [
+    "Even people in power must obey the law, just like a cyclist must follow traffic rules.",
+    "Constitutionalism limits the powers of the government through a constitution, ensures the rule of law and defines citizens' rights.",
+    "Aristotle was the first to discuss the constitution and constitutionalism."
+   ],
+   "points": [
+    "No one above the law",
+    "Limits on power",
+    "Rule of law"
+   ],
+   "caption": "Power with limits",
+   "picture": "The Constituent Assembly in session in a grand hall, with leaders discussing and signing a large book."
+  },
+  {
+   "heading": "The Constitution of India",
+   "text": [
+    "The Constituent Assembly formed in 1946 after the Cabinet Mission; Dr. Rajendra Prasad was its chairman and Dr. B. R. Ambedkar chaired the Drafting Committee.",
+    "It adopted the Constitution on 26 November 1949 (Constitution Day), and it came into force on 26 January 1950. India has the largest written constitution in the world.",
+    "The Preamble, the soul of the Constitution, declares India a sovereign, socialist, secular, democratic republic and promises justice, liberty, equality and fraternity."
+   ],
+   "points": [
+    "Constituent Assembly",
+    "26 November and 26 January",
+    "The Preamble"
+   ],
+   "caption": "Our Constitution",
+   "picture": "Republic Day celebrations on 26 January: children holding the Indian flag at a school parade."
+  }
+ ],
+ "rhyme": [
+  "Laws for all, both great and small,",
+  "The Constitution guides us all,",
+  "Liberty, equality, fraternity too,",
+  "Justice for me and justice for you!"
+ ],
+ "activity": "Make a wall magazine titled 'Milestones in the Making of the Indian Constitution' with dates and pictures.",
+ "talk": [
+  "Why should rulers also obey the law?",
+  "What is the difference between a written and an unwritten constitution?",
+  "Why do we celebrate Constitution Day and Republic Day?"
+ ],
+ "summary": "A constitution contains the fundamental laws for governing a country. Struggles like the Magna Carta, the Glorious Revolution, the American Declaration of Independence and the French Revolution led to constitutions. Constitutions may be written or unwritten, rigid or flexible, enacted or evolved. Constitutionalism limits government power. India's Constitution was adopted on 26 November 1949 and came into force on 26 January 1950; its Preamble states its main ideals.",
+ "questions": [
+  {
+   "prompt": "The Magna Carta was signed in —",
+   "options": [
+    "1215",
+    "1688",
+    "1776",
+    "1789"
+   ],
+   "correct_index": 0,
+   "explanation": "King John signed it in 1215."
+  },
+  {
+   "prompt": "The world's first written constitution was that of —",
+   "options": [
+    "The United States of America",
+    "The United Kingdom",
+    "France",
+    "India"
+   ],
+   "correct_index": 0,
+   "explanation": "It followed the American Declaration of Independence."
+  },
+  {
+   "prompt": "Who chaired the Drafting Committee of the Indian Constitution?",
+   "options": [
+    "Dr. B. R. Ambedkar",
+    "Dr. Rajendra Prasad",
+    "Jawaharlal Nehru",
+    "Mahatma Gandhi"
+   ],
+   "correct_index": 0,
+   "explanation": "Dr. Ambedkar led the drafting."
+  },
+  {
+   "prompt": "Constitution Day is observed on —",
+   "options": [
+    "26 November",
+    "26 January",
+    "15 August",
+    "2 October"
+   ],
+   "correct_index": 0,
+   "explanation": "The Constitution was adopted on 26 November 1949."
+  },
+  {
+   "prompt": "The UK has an —",
+   "options": [
+    "Unwritten constitution",
+    "Enacted constitution",
+    "Rigid written constitution",
+    "No laws"
+   ],
+   "correct_index": 0,
+   "explanation": "Its constitution has evolved over time."
+  },
+  {
+   "prompt": "The slogan of the French Revolution was —",
+   "options": [
+    "Liberty, Equality, Fraternity",
+    "Rich Country, Strong Army",
+    "No taxation",
+    "All roads lead to Rome"
+   ],
+   "correct_index": 0,
+   "explanation": "It was raised in 1789."
+  }
+ ]
+}

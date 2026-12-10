@@ -1,0 +1,168 @@
+{
+ "key": "en-BSC-06",
+ "grade": 6,
+ "subject": "Basic Science",
+ "chapter_no": 6,
+ "lang": "en",
+ "title": "Tiny Chambers of Life",
+ "subtitle": "Cells, the microscope and how cells build living bodies",
+ "hero_picture": "A child building a toy house from small colourful blocks beside a real house being built from bricks, with a big microscope on a school table nearby.",
+ "sections": [
+  {
+   "heading": "Building Blocks of Life",
+   "text": [
+    "Houses are built from bricks and toy houses from small blocks. Living bodies are also built from tiny units called cells.",
+    "Cells are the basic units of all living things. The human body has millions of cells.",
+    "Cells are too small to see with our eyes or even a hand lens, so we use a microscope."
+   ],
+   "points": [
+    "Cell: the basic unit of life",
+    "Millions of cells in us",
+    "Too small for the naked eye"
+   ],
+   "caption": "Tiny bricks of life",
+   "picture": "A school microscope with its parts clearly shown: eyepiece, objective lens, stage with clips, knobs, mirror and condenser; a child looking through it."
+  },
+  {
+   "heading": "Looking Through a Microscope",
+   "text": [
+    "A microscope has an eyepiece, objective lens, stage with clips, knobs, mirror and condenser.",
+    "Cheek cells scraped with a toothpick and stained with methylene blue show a cell membrane, cytoplasm and nucleus. Onion peel cells stained with safranin look like tiny bricks.",
+    "Robert Hooke discovered cells in 1665 while looking at cork; he named them after the Latin word 'cella', meaning a small room."
+   ],
+   "points": [
+    "Parts of a microscope",
+    "Cheek and onion cells",
+    "Robert Hooke, 1665"
+   ],
+   "caption": "Seeing the unseen",
+   "picture": "Cheek cells stained blue and onion peel cells stained pink seen through a microscope eyepiece circle, side by side."
+  },
+  {
+   "heading": "One Cell or Many?",
+   "text": [
+    "A drop of pond water holds tiny living things like amoeba, paramecium and euglena. Each has just one cell; they are unicellular organisms.",
+    "Elephants, fish, frogs, cockroaches and humans have many cells; they are multicellular organisms.",
+    "In a unicellular organism, one cell does all the life processes: moving, feeding, breathing and growing."
+   ],
+   "points": [
+    "Unicellular: amoeba, paramecium",
+    "Multicellular: many cells",
+    "One cell does everything"
+   ],
+   "caption": "Life in a drop of water",
+   "picture": "A drop of pond water under a microscope showing tiny single-celled creatures like amoeba, paramecium and euglena, with an elephant, a fish and a frog shown as many-celled animals."
+  },
+  {
+   "heading": "Inside the Cell",
+   "text": [
+    "Cell organelles do special jobs, like the things in a classroom. The cell membrane covers the cell, and cytoplasm holds the parts.",
+    "The nucleus controls the cell. Mitochondria make energy, ribosomes make proteins, the endoplasmic reticulum is a pathway, and vacuoles store water and wastes.",
+    "Plant cells also have a cell wall for protection and chloroplasts for photosynthesis."
+   ],
+   "points": [
+    "Nucleus: the controller",
+    "Mitochondria: the powerhouse",
+    "Plant cells: wall and chloroplasts"
+   ],
+   "caption": "A busy little room",
+   "picture": "A large friendly drawing of a plant cell and an animal cell side by side: nucleus, cytoplasm, cell membrane, mitochondria, vacuole, and the plant cell's green chloroplasts and thick cell wall."
+  },
+  {
+   "heading": "From Cells to Organisms",
+   "text": [
+    "We grow because the number of our cells increases, not their size. There are about 200 kinds of cells in our body, like nerve, blood and muscle cells.",
+    "Similar cells doing the same work form tissues. Tissues form organs like the heart and lungs.",
+    "Organs working together form organ systems, like the respiratory system, and organ systems make up an organism."
+   ],
+   "points": [
+    "Cells → tissues → organs",
+    "Organs → organ systems",
+    "Many kinds of cells"
+   ],
+   "caption": "Growing step by step",
+   "picture": "A step-by-step path from cells to tissues to organs (lungs and heart) to organ systems to a whole smiling child, drawn as a flowing chain."
+  }
+ ],
+ "rhyme": [
+  "Tiny cells, too small to see,",
+  "Build the elephant, the fish and me,",
+  "Nucleus leads and mitochondria power,",
+  "Cells keep working every hour!"
+ ],
+ "activity": "Make a model of a plant cell and an animal cell using cardboard, beads, coloured thread and coconut leaf midribs. Label each part and show the differences.",
+ "talk": [
+  "Why can't we see cells with our naked eyes?",
+  "How is a plant cell different from an animal cell?",
+  "Do bigger animals have bigger cells or more cells?"
+ ],
+ "summary": "Cells are the basic units of all living things and are seen with a microscope. Robert Hooke discovered cells in 1665. Unicellular organisms have one cell that does all life processes; multicellular organisms have many cells. Cells have a cell membrane, cytoplasm, nucleus and organelles like mitochondria, ribosomes, endoplasmic reticulum and vacuoles; plant cells also have a cell wall and chloroplasts. Cells form tissues, tissues form organs, organs form organ systems and organ systems form organisms.",
+ "questions": [
+  {
+   "prompt": "Who discovered the cell?",
+   "options": [
+    "Robert Hooke",
+    "Isaac Newton",
+    "Charles Darwin",
+    "Louis Pasteur"
+   ],
+   "correct_index": 0,
+   "explanation": "Robert Hooke saw cells in cork in 1665."
+  },
+  {
+   "prompt": "Which part controls the activities of a cell?",
+   "options": [
+    "Nucleus",
+    "Vacuole",
+    "Cell wall",
+    "Cytoplasm"
+   ],
+   "correct_index": 0,
+   "explanation": "The nucleus is the control centre of the cell."
+  },
+  {
+   "prompt": "Which organelle is the 'powerhouse' of the cell?",
+   "options": [
+    "Mitochondrion",
+    "Ribosome",
+    "Chloroplast",
+    "Vacuole"
+   ],
+   "correct_index": 0,
+   "explanation": "Mitochondria make energy."
+  },
+  {
+   "prompt": "Which part is found in plant cells but not animal cells?",
+   "options": [
+    "Cell wall",
+    "Nucleus",
+    "Cell membrane",
+    "Cytoplasm"
+   ],
+   "correct_index": 0,
+   "explanation": "Plant cells have a cell wall and chloroplasts."
+  },
+  {
+   "prompt": "Which is a unicellular organism?",
+   "options": [
+    "Amoeba",
+    "Frog",
+    "Cockroach",
+    "Fish"
+   ],
+   "correct_index": 0,
+   "explanation": "An amoeba has only one cell."
+  },
+  {
+   "prompt": "Which is the correct order?",
+   "options": [
+    "Cells → tissues → organs → organ systems → organism",
+    "Organs → cells → tissues → organism",
+    "Tissues → cells → organs → organism",
+    "Organism → organs → cells → tissues"
+   ],
+   "correct_index": 0,
+   "explanation": "Cells group into tissues, then organs, organ systems and the organism."
+  }
+ ]
+}

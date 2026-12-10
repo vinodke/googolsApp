@@ -1,0 +1,168 @@
+{
+ "key": "en-ICT-09",
+ "grade": 6,
+ "subject": "ICT",
+ "chapter_no": 9,
+ "lang": "en",
+ "title": "Aerial Distance",
+ "subtitle": "Finding places, latitude, longitude and air distance with Marble",
+ "hero_picture": "A girl looking up at an aeroplane flying over her house, with a glowing digital globe showing a straight air route between two cities.",
+ "sections": [
+  {
+   "heading": "How Do Planes Find Their Way?",
+   "text": [
+    "Soorya wonders how a plane reaches each place without roads in the sky.",
+    "Pilots use digital maps that record the exact location of every place, along with other navigation systems.",
+    "Marble is a virtual globe software that shows the Earth and some planets in 3D."
+   ],
+   "points": [
+    "No roads in the sky",
+    "Digital maps guide pilots",
+    "Marble virtual globe"
+   ],
+   "caption": "Soorya's question",
+   "picture": "A virtual globe software window showing the Earth in 3D with a search box and zoom slider (generic, no logos)."
+  },
+  {
+   "heading": "Getting to Know Marble",
+   "text": [
+    "Drag the globe with the mouse to see it from all sides, and use the scroll wheel or zoom slider to make it bigger or smaller.",
+    "Marble can find places, show latitude and longitude, plan routes and measure air distance.",
+    "Use the Search tab to find a place such as Thiruvananthapuram and zoom in."
+   ],
+   "points": [
+    "Drag and zoom",
+    "Many uses",
+    "Search for a place"
+   ],
+   "caption": "Exploring the globe",
+   "picture": "A globe with lines of longitude running from pole to pole and lines of latitude circling it parallel to the equator."
+  },
+  {
+   "heading": "Latitude and Longitude",
+   "text": [
+    "The globe has imaginary lines. Lines of latitude circle the Earth parallel to the equator, and lines of longitude run from the North Pole to the South Pole.",
+    "The position of any place is given by where its latitude and longitude meet.",
+    "In Marble, the details beside a searched place show its latitude and longitude."
+   ],
+   "points": [
+    "Latitude circles the Earth",
+    "Longitude runs pole to pole",
+    "Together they fix a place"
+   ],
+   "caption": "Lines that locate",
+   "picture": "A map pin on the southern tip of India with small crossing lines showing how latitude and longitude mark a place."
+  },
+  {
+   "heading": "Measuring Air Distance",
+   "text": [
+    "Air distance is the straight-line distance between two places, measured in kilometres or miles.",
+    "In Marble, search for the first place, right-click and choose Add Measure Point; do the same for the second place.",
+    "Marble then shows the air distance on the map, for example from Thiruvananthapuram to Mumbai."
+   ],
+   "points": [
+    "Straight-line distance",
+    "Add Measure Point twice",
+    "Distance appears on the map"
+   ],
+   "caption": "As the crow flies",
+   "picture": "A straight measuring line drawn on a globe between two cities, with a ruler icon showing the air distance."
+  },
+  {
+   "heading": "Uses of Air Distance",
+   "text": [
+    "Ships and aeroplanes use air distance to find directions and plan journeys.",
+    "It also helps in calculating the distance of stars and planets and in planning travel.",
+    "We can find the air distance of historic journeys, like Vasco da Gama's voyage from Lisbon to Kozhikode in 1498."
+   ],
+   "points": [
+    "Ships and planes",
+    "Planning journeys",
+    "Historic voyages"
+   ],
+   "caption": "Why it matters",
+   "picture": "An old sailing ship from long ago crossing the ocean from Europe around Africa to the Kerala coast, drawn on a globe."
+  }
+ ],
+ "rhyme": [
+  "Lines that circle, lines that climb,",
+  "Find a place every time,",
+  "From city here to city there,",
+  "Measure straight across the air!"
+ ],
+ "activity": "Using Marble, find the latitude and longitude of your district headquarters and two other cities. Then measure the air distance from your district to Delhi and to Lisbon.",
+ "talk": [
+  "Why is the road distance between two cities usually longer than the air distance?",
+  "How do latitude and longitude help find a place exactly?",
+  "Who might need to know air distances in their work?"
+ ],
+ "summary": "Pilots use digital maps to fly to places without roads. Marble is a virtual globe software that shows the Earth in 3D and can find places, show their latitude and longitude, plan routes and measure air distance. Latitude lines circle the Earth parallel to the equator and longitude lines run from pole to pole; together they fix the position of a place. Air distance is the straight-line distance between two places, measured using Add Measure Point in Marble.",
+ "questions": [
+  {
+   "prompt": "Marble is a —",
+   "options": [
+    "Virtual globe software",
+    "Music software",
+    "Spreadsheet",
+    "Drawing tool"
+   ],
+   "correct_index": 0,
+   "explanation": "It shows the Earth in 3D."
+  },
+  {
+   "prompt": "Air distance is the —",
+   "options": [
+    "Straight-line distance between two places",
+    "Distance by road",
+    "Distance by train",
+    "Height of a plane"
+   ],
+   "correct_index": 0,
+   "explanation": "It is measured in a straight line."
+  },
+  {
+   "prompt": "Lines running from the North Pole to the South Pole are —",
+   "options": [
+    "Lines of longitude",
+    "Lines of latitude",
+    "The equator",
+    "Contour lines"
+   ],
+   "correct_index": 0,
+   "explanation": "Latitude lines circle the Earth."
+  },
+  {
+   "prompt": "Which option is used in Marble to measure distance?",
+   "options": [
+    "Add Measure Point",
+    "Add Frame",
+    "Insert Row",
+    "Fade In"
+   ],
+   "correct_index": 0,
+   "explanation": "Add it at both places."
+  },
+  {
+   "prompt": "The exact position of a place is given by its —",
+   "options": [
+    "Latitude and longitude",
+    "Colour and size",
+    "Name only",
+    "Population"
+   ],
+   "correct_index": 0,
+   "explanation": "Where the two lines meet."
+  },
+  {
+   "prompt": "Vasco da Gama first landed in Kerala at —",
+   "options": [
+    "Kozhikode",
+    "Kochi",
+    "Kollam",
+    "Kannur"
+   ],
+   "correct_index": 0,
+   "explanation": "He reached Kozhikode in 1498."
+  }
+ ]
+}

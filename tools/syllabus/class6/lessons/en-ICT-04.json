@@ -1,0 +1,168 @@
+{
+ "key": "en-ICT-04",
+ "grade": 6,
+ "subject": "ICT",
+ "chapter_no": 4,
+ "lang": "en",
+ "title": "Coding: the Matters in the Game",
+ "subtitle": "Making a maze game in Scratch with sprites, backdrops and code blocks",
+ "hero_picture": "A cartoon little mouse finding its way through a maze to its mother on a computer screen, with colourful coding blocks snapped together beside it.",
+ "sections": [
+  {
+   "heading": "Games Are Made with Code",
+   "text": [
+    "Computer games, mobile apps and many applications are created by programming.",
+    "Scratch is a programming language where instructions are arranged as blocks, which makes it easy for beginners.",
+    "Making a game has two main steps: setting up the backdrop and characters, and coding how they should behave."
+   ],
+   "points": [
+    "Games need programming",
+    "Scratch uses blocks",
+    "Design, then code"
+   ],
+   "caption": "Inside a game",
+   "picture": "Colourful block-coding pieces like puzzle bricks: 'when flag clicked', 'forever', 'if key pressed then' and 'move steps' (generic, no logos)."
+  },
+  {
+   "heading": "Backdrops and Sprites",
+   "text": [
+    "The backdrop is the background of the stage; it can be chosen from the library, drawn or uploaded with Choose a Backdrop.",
+    "Sprites are the characters we control, like the little mouse; they are added with Choose a Sprite.",
+    "Since the mother mouse stays still, she is drawn on the backdrop, and the Mouse1 sprite is added and resized to 30."
+   ],
+   "points": [
+    "Choose a Backdrop",
+    "Choose a Sprite",
+    "Size and position"
+   ],
+   "caption": "Setting the stage",
+   "picture": "A game stage with a maze-like path drawn as a backdrop and a mother mouse resting at the end of it."
+  },
+  {
+   "heading": "Moving with Arrow Keys",
+   "text": [
+    "The game starts when the green flag is clicked, and a forever block keeps checking the keys.",
+    "Inside an If…then block, a Sensing block checks whether an arrow key is pressed; then Point in direction sets the direction and Move steps moves the sprite.",
+    "Point in direction 0 is up, 90 is right, 180 is down and -90 is left. Changing costumes makes the mouse look as if it is walking."
+   ],
+   "points": [
+    "Green flag and forever",
+    "If key pressed then move",
+    "Directions 0, 90, 180, -90"
+   ],
+   "caption": "Controlling the mouse",
+   "picture": "A little mouse sprite facing four directions with arrow keys up, down, left and right shown below it."
+  },
+  {
+   "heading": "Start in the Right Place",
+   "text": [
+    "When the flag is clicked, a go to x: y: block puts the mouse back at the start of the path.",
+    "Point in direction sets which way it faces at the start.",
+    "A switch backdrop block shows the path backdrop at the start of every game."
+   ],
+   "points": [
+    "go to x: y:",
+    "Starting direction",
+    "Reset the backdrop"
+   ],
+   "caption": "Starting fresh",
+   "picture": "The mouse touching a coloured wall and a 'Try Again' style sign shown only as a sad face icon, no text."
+  },
+  {
+   "heading": "Winning and Losing",
+   "text": [
+    "A touching color block checks whether the mouse touches the colour of the mother or the wall.",
+    "When it touches the mother, the backdrop changes to the 'You Won' picture; when it touches the wall, it changes to 'Try Again'.",
+    "A stop all block ends the game. We can make it harder by adding a snake sprite that ends the game when touched."
+   ],
+   "points": [
+    "touching color",
+    "Change backdrop to win or lose",
+    "Stop the game"
+   ],
+   "caption": "The end of the game",
+   "picture": "The little mouse reaching its mother with a happy star burst, and children cheering in front of the computer."
+  }
+ ],
+ "rhyme": [
+  "Click the flag and start the game,",
+  "Arrow keys will guide the way,",
+  "If you touch the wall — try again,",
+  "Reach your mum and shout hooray!"
+ ],
+ "activity": "Build the mouse maze game in Scratch. Then add a snake sprite on the path so that the game ends if the mouse touches it.",
+ "talk": [
+  "Why do we put the key-checking blocks inside a forever block?",
+  "Why was the mother mouse drawn on the backdrop instead of as a sprite?",
+  "How could you change the game to make it more exciting?"
+ ],
+ "summary": "Games are created through programming. In Scratch, instructions are arranged as blocks. We set up the stage with a backdrop and sprites, then code the sprite to move with the arrow keys using green flag, forever, If…then, key pressed, Point in direction and Move blocks. Go to x: y: resets the start position, touching color checks for the mother or the wall, and changing the backdrop shows whether the player won or must try again.",
+ "questions": [
+  {
+   "prompt": "What is the 'point in direction' value to move a sprite to the right?",
+   "options": [
+    "90",
+    "0",
+    "180",
+    "-90"
+   ],
+   "correct_index": 0,
+   "explanation": "90 points right."
+  },
+  {
+   "prompt": "Which block should be changed to make the sprite move faster?",
+   "options": [
+    "move steps",
+    "point in direction",
+    "costume",
+    "backdrop"
+   ],
+   "correct_index": 0,
+   "explanation": "More steps means faster movement."
+  },
+  {
+   "prompt": "In Scratch, characters we control are called —",
+   "options": [
+    "Sprites",
+    "Backdrops",
+    "Frames",
+    "Cells"
+   ],
+   "correct_index": 0,
+   "explanation": "The little mouse is a sprite."
+  },
+  {
+   "prompt": "Which block keeps checking the keys again and again?",
+   "options": [
+    "forever",
+    "stop all",
+    "show",
+    "go to x: y:"
+   ],
+   "correct_index": 0,
+   "explanation": "Forever repeats the instructions."
+  },
+  {
+   "prompt": "Which block checks whether the mouse touched the wall?",
+   "options": [
+    "touching color",
+    "move steps",
+    "switch costume",
+    "say hello"
+   ],
+   "correct_index": 0,
+   "explanation": "It checks for a specific colour."
+  },
+  {
+   "prompt": "When does the game start?",
+   "options": [
+    "When the green flag is clicked",
+    "When the mouse touches the wall",
+    "When the computer is switched off",
+    "When the backdrop is deleted"
+   ],
+   "correct_index": 0,
+   "explanation": "'When flag clicked' starts the code."
+  }
+ ]
+}

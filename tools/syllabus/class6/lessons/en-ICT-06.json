@@ -1,0 +1,168 @@
+{
+ "key": "en-ICT-06",
+ "grade": 6,
+ "subject": "ICT",
+ "chapter_no": 6,
+ "lang": "en",
+ "title": "Audio Recording on a Computer",
+ "subtitle": "Playing, recording, mixing and exporting sound with Audacity",
+ "hero_picture": "A Class 6 student wearing headphones recording her voice into a microphone at a computer, with a colourful sound waveform on the screen.",
+ "sections": [
+  {
+   "heading": "Playing Audio",
+   "text": [
+    "Free audio players like Audacious, Rhythmbox and VLC can play sound files on our computers.",
+    "Most players have the same control buttons: play, pause, stop, previous, next, repeat and shuffle.",
+    "If a file opens in the wrong program, right-click it and use Open With to choose the right application, or set it as the default."
+   ],
+   "points": [
+    "Free audio players",
+    "Common control buttons",
+    "Open With"
+   ],
+   "caption": "Listening on a computer",
+   "picture": "A simple audio player window with play, pause, stop, next, previous, repeat and shuffle buttons (generic, no logos)."
+  },
+  {
+   "heading": "Getting Ready to Record",
+   "text": [
+    "Audacity is free software for recording, editing and converting audio into formats like mp3, ogg and wav.",
+    "Before recording, open Sound Settings and set the input volume for the microphone.",
+    "Use the Test option for the output device to check the left and right speakers. Record in a quiet place."
+   ],
+   "points": [
+    "Audacity records and edits",
+    "Set input volume",
+    "Test speakers, avoid noise"
+   ],
+   "caption": "Checking the sound",
+   "picture": "A computer sound-settings panel with an input volume slider and a speaker test showing left and right speakers."
+  },
+  {
+   "heading": "Recording Your Voice",
+   "text": [
+    "We can record a short introduction to a poem in our own voice: its name, the poet and what it is about.",
+    "Press Record, speak clearly, then press Stop; a waveform shows the rise and fall of the sound.",
+    "Save the work with File → Save Project so it can be opened and edited again later."
+   ],
+   "points": [
+    "Write the introduction first",
+    "Record and stop",
+    "Save Project"
+   ],
+   "caption": "Your voice on the computer",
+   "picture": "An audio editor window with three stacked tracks: a voice track, a poem track and a soft background drone track, each with wavy waveforms."
+  },
+  {
+   "heading": "Tracks and Mixing",
+   "text": [
+    "Tracks are the spaces in Audacity that hold sound; we can add many tracks.",
+    "Using File → Import → Audio, we can add the poem and a background drone (shruti) on separate tracks.",
+    "The Time Shift tool moves clips so the introduction plays first, then the poem, with the drone in the background. Extra parts can be selected and deleted, and Undo fixes mistakes."
+   ],
+   "points": [
+    "Many tracks",
+    "Import poem and drone",
+    "Arrange with Time Shift"
+   ],
+   "caption": "Mixing sounds",
+   "picture": "Sound clips being slid along a timeline with a hand-shaped time-shift tool so the introduction plays first and the poem after it."
+  },
+  {
+   "heading": "Effects and Export",
+   "text": [
+    "Effects like Fade In and Fade Out make sound start and end gently.",
+    "To play the result in any player, use File → Export → Export as MP3.",
+    "Wav files are clearer but larger; mp3 and ogg files are smaller. Listen to music at a safe volume and do not disturb others in public places."
+   ],
+   "points": [
+    "Fade In and Fade Out",
+    "Export as MP3",
+    "Wav is large, mp3 is small"
+   ],
+   "caption": "Finishing touches",
+   "picture": "A finished audio file icon with music notes, next to a fade-in and fade-out curve, and a child listening happily with headphones."
+  }
+ ],
+ "rhyme": [
+  "Press record and speak out clear,",
+  "Watch the waves rise and appear,",
+  "Mix the tracks and fade them slow,",
+  "Export it now and let it go!"
+ ],
+ "activity": "Record a one-minute introduction to your favourite poem or story in Audacity, add soft background music on another track with Fade In and Fade Out, and export it as mp3.",
+ "talk": [
+  "Why should we record in a quiet room?",
+  "Why is it useful to save an Audacity project before exporting?",
+  "What jobs can people with audio-editing skills do?"
+ ],
+ "summary": "Audio players such as Audacious play sound files with common control buttons. Audacity is free software for recording, editing and converting sound. After checking the sound settings, we record our voice, watch the waveform and save the project. Several sounds can be imported into separate tracks, arranged with the Time Shift tool and improved with effects like Fade In and Fade Out. Finally the project is exported as an mp3 file; wav files are clearer but larger.",
+ "questions": [
+  {
+   "prompt": "Which software is used to record and edit sound?",
+   "options": [
+    "Audacity",
+    "Pencil2D",
+    "Stellarium",
+    "Marble"
+   ],
+   "correct_index": 0,
+   "explanation": "Audacity records and edits audio."
+  },
+  {
+   "prompt": "Which file will be smaller in size?",
+   "options": [
+    "mysong.mp3",
+    "mysong.wav",
+    "Both are equal",
+    "Neither can be saved"
+   ],
+   "correct_index": 0,
+   "explanation": "Wav files are larger."
+  },
+  {
+   "prompt": "Which tool moves sound clips forward or backward on a track?",
+   "options": [
+    "Time Shift tool",
+    "Pencil tool",
+    "Zoom tool",
+    "Eraser"
+   ],
+   "correct_index": 0,
+   "explanation": "It slides clips along the timeline."
+  },
+  {
+   "prompt": "Which effect makes sound start gently from silence?",
+   "options": [
+    "Fade In",
+    "Fade Out",
+    "Delete",
+    "Shuffle"
+   ],
+   "correct_index": 0,
+   "explanation": "Fade Out ends sound gently."
+  },
+  {
+   "prompt": "A waveform shows —",
+   "options": [
+    "The rise and fall of sound",
+    "The colour of a picture",
+    "The size of a cell",
+    "The speed of a frame"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a picture of sound."
+  },
+  {
+   "prompt": "To play the edited sound in any player, we —",
+   "options": [
+    "Export it as mp3",
+    "Close Audacity",
+    "Delete the tracks",
+    "Change the font"
+   ],
+   "correct_index": 0,
+   "explanation": "Use File → Export → Export as MP3."
+  }
+ ]
+}

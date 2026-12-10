@@ -1,0 +1,168 @@
+{
+ "key": "en-SS-02",
+ "grade": 6,
+ "subject": "Social Science",
+ "chapter_no": 2,
+ "lang": "en",
+ "title": "Early States",
+ "subtitle": "Ancient Greece, Persia, Rome and early states in India",
+ "hero_picture": "Students from Greece, Iran, Italy and India at a cultural exchange programme on a school stage, each holding a symbol of their country's ancient past.",
+ "sections": [
+  {
+   "heading": "Greek City-States",
+   "text": [
+    "In ancient Greece, cities and nearby villages formed city-states called 'Polis'. Athens and Sparta were the most important.",
+    "Democracy first began in Athens; male citizens elected rulers and made laws, but women, slaves and foreigners were not citizens. It grew under Pericles.",
+    "Sparta was ruled by a few nobles and gave great importance to military training."
+   ],
+   "points": [
+    "Polis: city-state",
+    "Democracy in Athens",
+    "Sparta's military life"
+   ],
+   "caption": "Cities that ruled themselves",
+   "picture": "Ancient Greece: an olive-wreathed runner, the Olympic rings, and citizens of Athens voting with pebbles in an open hall."
+  },
+  {
+   "heading": "Gifts of Greece",
+   "text": [
+    "The Olympic Games began in ancient Greece. The Marathon race remembers a messenger who ran from Marathon to Athens with news of victory.",
+    "Herodotus, the 'Father of History', wrote about the Greco-Persian Wars; Thucydides wrote about the Peloponnesian War.",
+    "Socrates, Plato and Aristotle were great philosophers, and Homer's Iliad tells the story of the Trojan horse."
+   ],
+   "points": [
+    "Olympics and Marathon",
+    "Herodotus: Father of History",
+    "Socrates, Plato, Aristotle"
+   ],
+   "caption": "Ideas that live on",
+   "picture": "The ancient Persian city of Persepolis with tall columns and a king's messenger riding on a long royal road between provinces."
+  },
+  {
+   "heading": "Persia and Rome",
+   "text": [
+    "The Persian Empire with its capital Persepolis was ruled by kings like Cyrus, Darius I and Xerxes. It was divided into provinces called satrapies under governors called satraps. Zoroastrian philosophy began here.",
+    "Rome became a Republic governed by elected consuls. Julius Caesar later became a dictator, and under Augustus Rome became an empire.",
+    "Rome gave the world aqueducts, the Colosseum, laws and town planning; 'all roads lead to Rome'."
+   ],
+   "points": [
+    "Satrapies of Persia",
+    "Roman Republic and Empire",
+    "Aqueducts and Colosseum"
+   ],
+   "caption": "Great empires",
+   "picture": "Ancient Rome: a stone aqueduct carrying water over arches and the great round Colosseum."
+  },
+  {
+   "heading": "From Janapadas to Magadha",
+   "text": [
+    "After the Harappan cities declined, the Vedic Age began. People moved to the Ganga plains, and iron tools increased farming.",
+    "Trade centres grew into towns, and Janapadas ('land where people live') formed around them. Strong ones became the sixteen Mahajanapadas, the 'Second Urbanisation'.",
+    "Magadha rose to power thanks to fertile land, iron and a strong army. Chandragupta Maurya founded the Maurya kingdom with Kautilya's help, and Asoka expanded it."
+   ],
+   "points": [
+    "Vedic Age and iron",
+    "Sixteen Mahajanapadas",
+    "Magadha and the Mauryas"
+   ],
+   "caption": "States in India",
+   "picture": "A map-like illustration of ancient India showing Janapadas growing along the Ganga, with iron ploughs and busy market towns."
+  },
+  {
+   "heading": "Philosophies of Ancient India",
+   "text": [
+    "Jainism was spread by Vardhamana Mahavira, the 24th Tirthankara, who taught non-violence and right belief, knowledge and action.",
+    "Buddhism was founded by Gautama Buddha, born Siddhartha, who attained enlightenment at Bodh Gaya.",
+    "Charvaka philosophy was another school of thought in ancient India."
+   ],
+   "points": [
+    "Jainism: Mahavira",
+    "Buddhism: Gautama Buddha",
+    "Charvaka philosophy"
+   ],
+   "caption": "Paths of thought",
+   "picture": "A peaceful scene of Mahavira and Gautama Buddha teaching people under trees, with a lotus pond nearby."
+  }
+ ],
+ "rhyme": [
+  "Athens voted, Sparta trained,",
+  "Rome built roads where emperors reigned,",
+  "Magadha grew by the Ganga's side,",
+  "Buddha and Mahavira taught far and wide!"
+ ],
+ "activity": "Hold a mini cultural exchange in class. In groups, present one ancient state — Greece, Persia, Rome or Magadha — with a poster of its main features.",
+ "talk": [
+  "How was democracy in ancient Athens different from democracy today?",
+  "Why did Magadha become the most powerful Mahajanapada?",
+  "What contributions of ancient Rome do we still see today?"
+ ],
+ "summary": "Ancient Greece had city-states like Athens, where democracy began, and Sparta, known for military life; Greece also gave the Olympics, history writing and philosophy. The Persian Empire was divided into satrapies, and Rome grew from a republic into an empire. In India, Janapadas grew into Mahajanapadas, and Magadha became the Maurya kingdom. Jainism and Buddhism arose in the 6th century BCE.",
+ "questions": [
+  {
+   "prompt": "Democracy first began in —",
+   "options": [
+    "Athens",
+    "Sparta",
+    "Rome",
+    "Persia"
+   ],
+   "correct_index": 0,
+   "explanation": "Citizens of Athens elected rulers and made laws."
+  },
+  {
+   "prompt": "Who is called the 'Father of History'?",
+   "options": [
+    "Herodotus",
+    "Plato",
+    "Homer",
+    "Augustus"
+   ],
+   "correct_index": 0,
+   "explanation": "Herodotus wrote 'The Histories'."
+  },
+  {
+   "prompt": "Provinces of the Persian Empire were called —",
+   "options": [
+    "Satrapies",
+    "Polis",
+    "Janapadas",
+    "Consuls"
+   ],
+   "correct_index": 0,
+   "explanation": "Satrapies were ruled by satraps."
+  },
+  {
+   "prompt": "Who founded the Maurya kingdom?",
+   "options": [
+    "Chandragupta Maurya",
+    "Asoka",
+    "Dhana Nanda",
+    "Kautilya"
+   ],
+   "correct_index": 0,
+   "explanation": "He defeated Dhana Nanda in 321 BCE."
+  },
+  {
+   "prompt": "Gautama Buddha attained enlightenment at —",
+   "options": [
+    "Bodh Gaya",
+    "Pataliputra",
+    "Rajagriha",
+    "Athens"
+   ],
+   "correct_index": 0,
+   "explanation": "He became the Buddha at Bodh Gaya in Bihar."
+  },
+  {
+   "prompt": "The 24th Tirthankara of Jainism was —",
+   "options": [
+    "Vardhamana Mahavira",
+    "Gautama Buddha",
+    "Asoka",
+    "Pericles"
+   ],
+   "correct_index": 0,
+   "explanation": "Mahavira is also called 'Jina'."
+  }
+ ]
+}

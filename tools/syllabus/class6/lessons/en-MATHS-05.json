@@ -1,0 +1,168 @@
+{
+ "key": "en-MATHS-05",
+ "grade": 6,
+ "subject": "Mathematics",
+ "chapter_no": 5,
+ "lang": "en",
+ "title": "Decimal Forms",
+ "subtitle": "Place value, decimals and fractions, adding and subtracting decimals",
+ "hero_picture": "A pencil next to a ruler showing 5 centimetres and 7 millimetres, with the number 5.7 cm written on a small card.",
+ "sections": [
+  {
+   "heading": "What Is a Decimal?",
+   "text": [
+    "A pencil 5 centimetres 7 millimetres long is 5 7/10 centimetres, written as 5.7 centimetres.",
+    "So 5.7 is the decimal form of 5 7/10, and 4.29 is the decimal form of 4 29/100.",
+    "The dot is called the decimal point."
+   ],
+   "points": [
+    "5 7/10 = 5.7",
+    "4 29/100 = 4.29",
+    "The decimal point"
+   ],
+   "caption": "Measures in decimals",
+   "picture": "A place-value chart with columns for hundreds, tens, ones, a decimal point, tenths and hundredths, filled in for 247.39."
+  },
+  {
+   "heading": "Place Value",
+   "text": [
+    "Digits to the left of the dot show ones, tens, hundreds and so on; digits to the right show tenths, hundredths and thousandths.",
+    "247.39 = 2 hundreds + 4 tens + 7 ones + 3 tenths + 9 hundredths.",
+    "23.40 = 23.4, but 23.04 means 23 and 4 hundredths."
+   ],
+   "points": [
+    "Left: wholes",
+    "Right: tenths, hundredths…",
+    "23.4 is not 23.04"
+   ],
+   "caption": "Every digit has a place",
+   "picture": "A metre tape and a weighing scale showing measures like 23.40 metres and 3.250 kilograms, with a water bottle marked 10.75 litres."
+  },
+  {
+   "heading": "Decimals and Fractions",
+   "text": [
+    "7.3 = 73/10, 7.31 = 731/100 and 7.319 = 7319/1000.",
+    "The number of digits after the point tells the number of zeros in the denominator.",
+    "4 metres 3 centimetres = 4.03 metres; 3 kilograms 25 grams = 3.025 kilograms."
+   ],
+   "points": [
+    "One digit: tenths",
+    "Two digits: hundredths",
+    "Three digits: thousandths"
+   ],
+   "caption": "Two ways to write",
+   "picture": "Two lines drawn end to end, 4.3 cm and 2.5 cm, adding up to 6.8 cm on a ruler."
+  },
+  {
+   "heading": "Adding Decimals",
+   "text": [
+    "4.3 cm + 2.5 cm = 43 mm + 25 mm = 68 mm = 6.8 cm.",
+    "We can also add as fractions: 3.5 + 6.25 = 350/100 + 625/100 = 975/100 = 9.75.",
+    "Using place values, line up the decimal points and add tenths with tenths, hundredths with hundredths."
+   ],
+   "points": [
+    "Change to smaller units",
+    "Add as fractions",
+    "Line up the points"
+   ],
+   "caption": "Putting decimals together",
+   "picture": "A jar of oil with 3.5 litres and another 6.25 litres being poured in; a bag of rice on a scale."
+  },
+  {
+   "heading": "Subtracting Decimals",
+   "text": [
+    "8.5 − 3.2 = 85/10 − 32/10 = 53/10 = 5.3.",
+    "8.5 − 3.7 = 4.8; when tenths are not enough, take 1 from the ones place.",
+    "15 − 4.25 = 1500/100 − 425/100 = 1075/100 = 10.75 kg of rice left."
+   ],
+   "points": [
+    "Subtract like fractions",
+    "Borrow when needed",
+    "Write whole numbers with .00"
+   ],
+   "caption": "Taking decimals away",
+   "picture": "A long eerkkil stick with a piece broken off, and a sack of rice with 4.25 kg being scooped into a bag."
+  }
+ ],
+ "rhyme": [
+  "Left of the dot, the wholes reside,",
+  "Tenths and hundredths on the right side,",
+  "Line up the points, then add with care,",
+  "Decimals are easy, I declare!"
+ ],
+ "activity": "Measure five things at home in centimetres and millimetres. Write each length in decimal form and add two of them together.",
+ "talk": [
+  "Why are 23.40 and 23.4 the same but 23.04 different?",
+  "How many digits come after the decimal point in thousandths?",
+  "How would you add 2.5 kg and 3.125 kg?"
+ ],
+ "summary": "Decimals are another way of writing fractions with denominators 10, 100, 1000 and so on. Digits to the left of the decimal point show wholes and digits to the right show tenths, hundredths and thousandths. Decimals can be written as fractions and back again. We add and subtract decimals by changing them to fractions with the same denominator or by lining up place values.",
+ "questions": [
+  {
+   "prompt": "The decimal form of 4 29/100 is —",
+   "options": [
+    "4.29",
+    "4.029",
+    "42.9",
+    "429"
+   ],
+   "correct_index": 0,
+   "explanation": "29 hundredths come after the point."
+  },
+  {
+   "prompt": "In 247.39, the digit 3 stands for —",
+   "options": [
+    "3 tenths",
+    "3 hundredths",
+    "3 tens",
+    "3 ones"
+   ],
+   "correct_index": 0,
+   "explanation": "The first digit after the point is tenths."
+  },
+  {
+   "prompt": "7.31 as a fraction is —",
+   "options": [
+    "731/100",
+    "731/10",
+    "731/1000",
+    "73/10"
+   ],
+   "correct_index": 0,
+   "explanation": "Two digits after the point: denominator 100."
+  },
+  {
+   "prompt": "4 metres 3 centimetres in metres is —",
+   "options": [
+    "4.03",
+    "4.3",
+    "4.003",
+    "43"
+   ],
+   "correct_index": 0,
+   "explanation": "3 cm is 3/100 metre."
+  },
+  {
+   "prompt": "4.3 + 2.8 = ?",
+   "options": [
+    "7.1",
+    "6.11",
+    "6.1",
+    "7.11"
+   ],
+   "correct_index": 0,
+   "explanation": "43 + 28 = 71 tenths."
+  },
+  {
+   "prompt": "15 − 4.25 = ?",
+   "options": [
+    "10.75",
+    "11.25",
+    "10.25",
+    "11.75"
+   ],
+   "correct_index": 0,
+   "explanation": "1500 − 425 = 1075 hundredths."
+  }
+ ]
+}

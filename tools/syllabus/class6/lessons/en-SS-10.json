@@ -1,0 +1,168 @@
+{
+ "key": "en-SS-10",
+ "grade": 6,
+ "subject": "Social Science",
+ "chapter_no": 10,
+ "lang": "en",
+ "title": "Through the Oceans",
+ "subtitle": "The water cycle, the oceans, water movements and ocean conservation",
+ "hero_picture": "A sailboat crossing a deep blue ocean under a wide sky, with dolphins leaping and a globe showing that most of the Earth is water.",
+ "sections": [
+  {
+   "heading": "Water and the Water Cycle",
+   "text": [
+    "About 71% of the Earth's surface is covered with water. Sources include oceans, rivers, lakes, wells and underground water.",
+    "Water evaporates, condenses into clouds, fog and dew, and falls back as rain, snow or hail. This continuous circulation is the water cycle.",
+    "The hydrosphere is all the water on, under and above the Earth's surface in solid, liquid and gas forms."
+   ],
+   "points": [
+    "71% of Earth is water",
+    "Evaporation, condensation, precipitation",
+    "The hydrosphere"
+   ],
+   "caption": "Water on the move",
+   "picture": "The water cycle: the sun warming the sea, water vapour rising to form clouds, rain falling on hills and flowing back through rivers to the sea."
+  },
+  {
+   "heading": "Salt Water and Fresh Water",
+   "text": [
+    "About 97% of the Earth's water is salty sea water; only 3% is fresh water.",
+    "Much of the fresh water is frozen in ice sheets and glaciers, so very little is available for living beings.",
+    "Oceans control weather, support habitats and provide resources. World Ocean Day is observed on 8 June."
+   ],
+   "points": [
+    "97% salty",
+    "Little fresh water",
+    "World Ocean Day: 8 June"
+   ],
+   "caption": "Precious water",
+   "picture": "A big drop of water divided to show that almost all the Earth's water is salty sea water and only a little is fresh water, much of it frozen in glaciers."
+  },
+  {
+   "heading": "The Five Oceans",
+   "text": [
+    "The Pacific is the largest and deepest ocean; the Mariana Trench in it is the deepest point on Earth, and Point Nemo is the spot farthest from land.",
+    "The S-shaped Atlantic is the second largest and has the busiest sea routes and the Mid-Atlantic Ridge. The Indian Ocean, the only ocean named after a country, includes the Arabian Sea and Bay of Bengal.",
+    "The Southern Ocean surrounds Antarctica, and the Arctic Ocean, the smallest and shallowest, surrounds the North Pole."
+   ],
+   "points": [
+    "Pacific: largest, deepest",
+    "Atlantic and Indian Oceans",
+    "Southern and Arctic Oceans"
+   ],
+   "caption": "Oceans of the world",
+   "picture": "A world-map style picture of the five oceans in different shades of blue — Pacific, Atlantic, Indian, Southern and Arctic — with islands dotted around (no text)."
+  },
+  {
+   "heading": "Waves, Tides and Currents",
+   "text": [
+    "Waves are formed by wind blowing over the sea surface; stronger winds make bigger waves.",
+    "High and low tides are the rise and fall of sea level caused by the pull of the Sun and Moon.",
+    "Ocean currents are streams of water flowing in fixed directions, driven by wind, temperature, salinity and the Earth's rotation. Sea water is salty because of dissolved mineral salts; this is called salinity."
+   ],
+   "points": [
+    "Wind makes waves",
+    "Moon and Sun make tides",
+    "Currents and salinity"
+   ],
+   "caption": "The restless sea",
+   "picture": "Waves rolling onto a Kerala beach, the moon above the sea causing high tide, and an arrow-like ocean current flowing far out at sea."
+  },
+  {
+   "heading": "Oceans and Us",
+   "text": [
+    "Oceans give us fish and other resources, sea routes for trade, oxygen, a milder climate and beautiful coasts.",
+    "Pollution from plastic and chemicals threatens marine life.",
+    "We can protect oceans by keeping plastic out, keeping coasts clean, avoiding overfishing and spreading awareness."
+   ],
+   "points": [
+    "Gifts of the ocean",
+    "Pollution threatens life",
+    "Let's protect the oceans"
+   ],
+   "caption": "Caring for the sea",
+   "picture": "Children cleaning plastic from a beach on World Ocean Day, with fishing boats, a busy port and a sea turtle swimming safely nearby."
+  }
+ ],
+ "rhyme": [
+  "Sun lifts water to the sky,",
+  "Clouds bring rain as they pass by,",
+  "Rivers run to oceans wide,",
+  "Keep them clean on every side!"
+ ],
+ "activity": "Draw and label the water cycle. Then write three promises to keep your nearest river, pond or beach free from plastic.",
+ "talk": [
+  "Why doesn't the water on Earth run out even though we use it every day?",
+  "Why is so little of the Earth's water available for drinking?",
+  "What can your school do to help protect the oceans?"
+ ],
+ "summary": "About 71% of the Earth is covered with water, and the water cycle keeps it moving through evaporation, condensation and precipitation. Most of the water is salty; only 3% is fresh. The five oceans are the Pacific, Atlantic, Indian, Southern and Arctic. Waves, tides and currents are movements of ocean water. Oceans give us many resources, so we must protect them from pollution.",
+ "questions": [
+  {
+   "prompt": "About how much of the Earth's surface is covered by water?",
+   "options": [
+    "71%",
+    "29%",
+    "50%",
+    "97%"
+   ],
+   "correct_index": 0,
+   "explanation": "71% of the surface is water."
+  },
+  {
+   "prompt": "The largest and deepest ocean is the —",
+   "options": [
+    "Pacific Ocean",
+    "Atlantic Ocean",
+    "Indian Ocean",
+    "Arctic Ocean"
+   ],
+   "correct_index": 0,
+   "explanation": "The Pacific covers about one-third of the Earth."
+  },
+  {
+   "prompt": "The only ocean named after a country is the —",
+   "options": [
+    "Indian Ocean",
+    "Pacific Ocean",
+    "Atlantic Ocean",
+    "Southern Ocean"
+   ],
+   "correct_index": 0,
+   "explanation": "It is named after India."
+  },
+  {
+   "prompt": "Tides are caused mainly by the pull of the —",
+   "options": [
+    "Moon and Sun",
+    "Wind only",
+    "Fish",
+    "Ships"
+   ],
+   "correct_index": 0,
+   "explanation": "Gravity of the Moon and Sun causes tides."
+  },
+  {
+   "prompt": "The deepest point on Earth is in the —",
+   "options": [
+    "Mariana Trench",
+    "Java Trench",
+    "Puerto Rico Trench",
+    "Mid-Atlantic Ridge"
+   ],
+   "correct_index": 0,
+   "explanation": "It is in the Pacific Ocean."
+  },
+  {
+   "prompt": "World Ocean Day is observed on —",
+   "options": [
+    "8 June",
+    "5 June",
+    "22 March",
+    "24 December"
+   ],
+   "correct_index": 0,
+   "explanation": "It reminds us to protect the oceans."
+  }
+ ]
+}

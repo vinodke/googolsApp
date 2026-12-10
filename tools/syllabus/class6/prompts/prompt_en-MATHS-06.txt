@@ -1,0 +1,7 @@
+A 3x2 grid of six separate square illustrations for a Class 6 children's lesson, each in its own panel, separated by wide plain white gutters, all six panels the same size. Consistent style across all panels: warm flat vector children's-book illustration, soft rounded shapes, bright friendly pastel colours, clean simple background, Kerala (South India) setting where relevant, cute and gentle, nothing scary. ABSOLUTELY NO text, letters, numbers, labels, captions or writing anywhere.
+Panel 1 (top-left): A number chart from 1 to 50 on a classroom wall with multiples of 2 circled in blue and multiples of 3 in green, and children pointing at numbers like 6 and 12.
+Panel 2 (top-middle): Rows of counters arranged in groups of 4 and groups of 2, showing every multiple of 4 is also a multiple of 2.
+Panel 3 (top-right): A factor tree for 60 branching into 2 × 30, then 2 × 15, then 3 × 5, with prime numbers in coloured circles at the ends.
+Panel 4 (bottom-left): Prime numbers 2, 3, 5, 7, 11, 13 shown as lonely single rows of beads that can't be arranged into rectangles, while 6 and 12 form rectangles.
+Panel 5 (bottom-middle): All factors of 30 arranged neatly: 1; the primes 2, 3, 5; their products 6, 10, 15; and 30.
+Panel 6 (bottom-right): The sieve method: a 1–50 grid where multiples of 2, 3, 5 and 7 are crossed out in different colours, leaving the prime numbers highlighted.

@@ -1,0 +1,168 @@
+{
+ "key": "en-BSC-08",
+ "grade": 6,
+ "subject": "Basic Science",
+ "chapter_no": 8,
+ "lang": "en",
+ "title": "Motion in Daily Life",
+ "subtitle": "Motion, rest, kinds of motion, force and gears",
+ "hero_picture": "A colourful children's park with a giant wheel, swings, a seesaw, a slide and a merry-go-round, children riding and a child watching from below.",
+ "sections": [
+  {
+   "heading": "What Is Motion?",
+   "text": [
+    "Motion is the change in position of an object with time. A flying bird is in motion because its position keeps changing.",
+    "Whether something is moving depends on a reference body. Two friends on a giant wheel do not move with respect to each other, but they move with respect to a child on the ground.",
+    "A state in which the position does not change is a state of rest. Yet everything on Earth moves along with the Earth around the Sun."
+   ],
+   "points": [
+    "Motion: change of position",
+    "Reference body",
+    "Rest is also relative"
+   ],
+   "caption": "Moving or not?",
+   "picture": "Two friends sitting together on a turning giant wheel while a child on the ground waves at them, showing that motion depends on who is watching."
+  },
+  {
+   "heading": "Kinds of Motion",
+   "text": [
+    "A balloon rocket moving along a straight string shows linear motion.",
+    "A top spinning about its own axis shows rotational motion; the Earth's rotation causes day and night. The tip of a clock's hand moving round shows circular motion.",
+    "A swing moving to and fro about its equilibrium position shows oscillation."
+   ],
+   "points": [
+    "Linear: straight line",
+    "Rotation and circular motion",
+    "Oscillation: to and fro"
+   ],
+   "caption": "Many ways to move",
+   "picture": "Kinds of motion: a balloon rocket zooming along a straight string (linear), a spinning top (rotation), a clock's second hand going round (circular), a swing going to and fro (oscillation)."
+  },
+  {
+   "heading": "Vibration and Sound",
+   "text": [
+    "Very fast oscillation is vibration. A steel scale, a stretched rubber band and a tuning fork vibrate when struck.",
+    "Sound is produced by vibration. Our vocal cords vibrate when we speak.",
+    "Strings vibrate in a veena and violin, the skin vibrates in a chenda, and air vibrates in a flute."
+   ],
+   "points": [
+    "Vibration: fast oscillation",
+    "Vibration makes sound",
+    "Musical instruments"
+   ],
+   "caption": "Music from motion",
+   "picture": "Vibration making sound: a tuning fork being struck, a veena's strings being plucked, a chenda drum being beaten and a child humming with a hand on the throat."
+  },
+  {
+   "heading": "Force and Motion",
+   "text": [
+    "A push or a pull is needed to move an object at rest, like a notebook on a table.",
+    "Force is also needed to stop a moving ball, to change its speed and to change its direction.",
+    "Our heart beats, lungs breathe and body parts move all the time; exercise uses many kinds of motion for good health."
+   ],
+   "points": [
+    "Force starts motion",
+    "Force stops and turns",
+    "Movement in our body"
+   ],
+   "caption": "Push, pull and play",
+   "picture": "Children playing football: one kicks the ball forward, one changes its direction, one kicks it up and another stops it with the foot."
+  },
+  {
+   "heading": "Gears and Wheels",
+   "text": [
+    "In a bicycle, force on the pedal turns the big gear, the chain carries the motion to the small gear and the back wheel turns.",
+    "A big wheel turning a small wheel increases speed; a small wheel turning a big wheel decreases speed.",
+    "Belts, gears and axles carry force from one place to another in vehicles and machines."
+   ],
+   "points": [
+    "Pedal, chain and gears",
+    "Big to small: faster",
+    "Machines move force"
+   ],
+   "caption": "Carrying motion along",
+   "picture": "A bicycle with its pedal, big front gear, chain and small back gear, and a board with plastic lids joined by rubber bands turning at different speeds."
+  }
+ ],
+ "rhyme": [
+  "Swings go to and fro, to and fro,",
+  "Wheels go round and round they go,",
+  "Straight like an arrow, spin like a top,",
+  "A push to start and a pull to stop!"
+ ],
+ "activity": "Make a balloon rocket on a string and a swing with a stone and thread. Name the kind of motion each shows and find two more examples of each at home.",
+ "talk": [
+  "Are the trees at school moving or at rest? Explain using a reference body.",
+  "Why does a bicycle use a big gear at the pedal and a small gear at the wheel?",
+  "How is vibration different from oscillation?"
+ ],
+ "summary": "Motion is the change in position of an object, and it is judged with respect to a reference body. Motion can be linear, rotational, circular or oscillatory, and fast oscillation is vibration, which produces sound. Force is needed to start, stop or change the speed and direction of motion. Gears, belts and chains carry motion from one place to another; a big wheel turning a small wheel increases speed.",
+ "questions": [
+  {
+   "prompt": "The motion of a swing is —",
+   "options": [
+    "Oscillation",
+    "Linear motion",
+    "Rotation",
+    "Circular motion"
+   ],
+   "correct_index": 0,
+   "explanation": "A swing moves to and fro about its equilibrium position."
+  },
+  {
+   "prompt": "A spinning top shows —",
+   "options": [
+    "Rotational motion",
+    "Linear motion",
+    "Oscillation",
+    "Vibration"
+   ],
+   "correct_index": 0,
+   "explanation": "It turns about its own axis."
+  },
+  {
+   "prompt": "Very fast oscillation is called —",
+   "options": [
+    "Vibration",
+    "Rotation",
+    "Rest",
+    "Circular motion"
+   ],
+   "correct_index": 0,
+   "explanation": "Vibration is quick oscillation and makes sound."
+  },
+  {
+   "prompt": "An object is said to be moving with respect to a —",
+   "options": [
+    "Reference body",
+    "Gear",
+    "Swing",
+    "Sound"
+   ],
+   "correct_index": 0,
+   "explanation": "Motion is always judged against a reference body."
+  },
+  {
+   "prompt": "What is needed to stop a moving ball?",
+   "options": [
+    "Force",
+    "Light",
+    "Sound",
+    "Heat"
+   ],
+   "correct_index": 0,
+   "explanation": "A force is needed to stop, start or turn a moving object."
+  },
+  {
+   "prompt": "When a big wheel turns a small wheel, the speed of the small wheel —",
+   "options": [
+    "Increases",
+    "Decreases",
+    "Stays the same",
+    "Becomes zero"
+   ],
+   "correct_index": 0,
+   "explanation": "The smaller wheel turns more times."
+  }
+ ]
+}
